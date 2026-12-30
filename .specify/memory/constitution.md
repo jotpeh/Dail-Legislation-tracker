@@ -1,50 +1,73 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+Version change: (unfilled template) -> 1.0.0
+Modified principles: none renamed (all newly defined)
+Added sections: Core Principles I-V, Technology & Data Constraints,
+  Development Workflow & Quality Gates, Governance
+Removed sections: none
+Templates requiring updates: none
+Deferred TODOs: none
+-->
+
+# Oireachtas Legislative Tracker Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Verified, Source-Grounded Summaries (NON-NEGOTIABLE)
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+Every LLM-generated summary MUST pass the checks in `verification.py` (name, role,
+current-member, and chamber sanity) against transcripts and reference members before
+it is included in a report. Claims that cannot be verified MUST be dropped or flagged,
+and MUST NOT be published silently. Rationale: reports describe real legislators, so
+a fabricated name or role is a real-world harm.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. Local-First LLM, Official Data Only
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+Summarization MUST use the local Ollama model; third-party LLM APIs MUST NOT be used.
+Facts MUST come from the Oireachtas API or cached reference data
+(`data/members_cache.json`), never from model memory.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Modular Pipeline with Clear Boundaries
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+The pipeline keeps harvester, persistence (`LegislativeDB`, SQLite), brain, editor,
+and messenger/verification stages separate. `main.py` MUST only orchestrate. Chamber
+logic MUST live in `chamber.py`. New pipeline stages MUST be separate modules.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### IV. Test Coverage for Deterministic Logic
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Parsing, chamber classification, verification, persistence metrics, and API response
+shapes MUST have pytest-style tests (`test_*.py`) added or updated in the same change.
+Bug fixes MUST include a regression test. LLM output itself MUST NOT be asserted.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. Observability and Reproducibility
+
+Pipeline code MUST use `logging` (INFO by default, `--debug` for detail) and MUST NOT
+use bare `print`. Runs MUST be idempotent over the SQLite database. Report filenames
+MUST keep the `report_<chamber>_YYYY_WW.md` format, and the bill initiation export MUST
+remain `active_bills_initiation.csv`.
+
+## Technology & Data Constraints
+
+- Python 3 only; dependencies are limited to `requirements.txt` (requests, ollama,
+  tqdm, fastapi, uvicorn). A new dependency MUST be justified in its PR.
+- Generated artifacts (`oireachtas_tracker.db`, `raw_data/`, `*.pyc`, `venv/`) MUST NOT
+  be hand-edited.
+- Usage MUST respect Oireachtas API terms and rate limits.
+
+## Development Workflow & Quality Gates
+
+- Changes MUST be reviewed against this constitution.
+- Tests MUST pass before merge.
+- CLI flags (`--debug`, `--limit-bills`, `--days`) MUST remain backward compatible
+  unless this constitution is amended.
+- Changes to report or CSV output formats MUST update `README.md`.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes other practices. Amendments are made by pull request
+editing this file, with an updated Sync Impact Report and a semantic version bump:
+MAJOR for removal or redefinition of a principle, MINOR for a new or expanded
+principle or section, PATCH for wording clarifications. Compliance MUST be reviewed on
+every PR. Runtime guidance lives in `README.md`.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-12-30 | **Last Amended**: 2026-12-30
