@@ -1,0 +1,722 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_disability_matters/2026-12-02/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_disability_matters/2026-12-02/debate"/>
+          <FRBRdate date="2026-12-02" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_disability_matters"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_disability_matters/2026-12-02/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_disability_matters/2026-12-02/debate/mul@"/>
+          <FRBRdate date="2026-12-02" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_disability_matters/2026-12-02/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_disability_matters/2026-12-02/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-19" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="AislingDempsey" href="/ie/oireachtas/member/id/Aisling-Dempsey.D.2024-11-29" showAs="Aisling Dempsey"/>
+        <TLCPerson eId="GillianToole" href="/ie/oireachtas/member/id/Gillian-Toole.D.2024-11-29" showAs="Gillian Toole"/>
+        <TLCPerson eId="KeiraKeogh" href="/ie/oireachtas/member/id/Keira-Keogh.D.2024-11-29" showAs="Keira Keogh"/>
+        <TLCPerson eId="LauraHarmon" href="/ie/oireachtas/member/id/Laura-Harmon.S.2025-01-29" showAs="Laura Harmon"/>
+        <TLCPerson eId="LiamQuaide" href="/ie/oireachtas/member/id/Liam-Quaide.D.2024-11-29" showAs="Liam Quaide"/>
+        <TLCPerson eId="MargaretMurphyOMahony" href="/ie/oireachtas/member/id/Margaret-Murphy-O'Mahony.D.2016-10-03" showAs="Margaret Murphy O'Mahony"/>
+        <TLCPerson eId="MauriceQuinlivan" href="/ie/oireachtas/member/id/Maurice-Quinlivan.D.2016-10-03" showAs="Maurice Quinlivan"/>
+        <TLCPerson eId="MichealCarrigy" href="/ie/oireachtas/member/id/Micheál-Carrigy.S.2020-03-30" showAs="Micheál Carrigy"/>
+        <TLCPerson eId="RuairiOmurchu" href="/ie/oireachtas/member/id/Ruairí-Ó-Murchú.D.2020-02-08" showAs="Ruairí Ó Murchú"/>
+        <TLCPerson eId="SeamusHealy" href="/ie/oireachtas/member/id/Seamus-Healy.D.2000-06-22" showAs="Seamus Healy"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM NITHE A BHAINEANN LE MÍCHUMAS</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Disability Matters</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-02">Dé Céadaoin, 02 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-02">Wednesday, 02 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 09:30 a.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 09:30 a.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#MichealCarrigy">Micheál Carrigy</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#LauraHarmon">Laura Harmon</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#AislingDempsey">Aisling Dempsey</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#MargaretMurphyOMahony">Margaret Murphy O'Mahony.</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#SeamusHealy">Seamus Healy</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#KeiraKeogh">Keira Keogh</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#RuairiOmurchu">Ruairí Ó Murchú</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#LiamQuaide">Liam Quaide</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#GillianToole">Gillian Toole.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">
+            <person as="#Chair" refersTo="#MauriceQuinlivan">Teachta / Deputy Maurice Quinlivan sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>National Human Rights Strategy for Disabled People: Discussion<recordedTime time="2026-12-02T09:30:00+00:00"/></heading>
+        <speech by="#MauriceQuinlivan" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T09:30:00+00:00"/></from>
+          <p eId="para_12">Apologies have been received from Senator Nikki Bradley.</p>
+          <p eId="para_13"> The purpose of today’s meeting is to discussion the implementation of the national human rights strategy for disabled persons. On behalf of the committee, I extend a warm welcome to the representatives from the Department of the Taoiseach: Ms Elizabeth Canavan, assistant secretary, social policy and public service reform; Mr. Nigel Clarke, principal officer, disability unit; and Dr. Joanne McCarthy, assistant principal, disability unit. From the National Disability Authority, I welcome Dr. Aideen Hartney, chief executive, and Dr. Rosalyn Tamming, head of policy, research and public affairs.</p>
+          <p eId="para_14"> Before we begin, and as I always do, I must read a note on privilege and housekeeping matters. All witnesses are reminded of the long-standing parliamentary practice that they should not criticise or make charges against a person or entity by name or in such a way as to make him, her or it identifiable or otherwise engage in speech that might be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed by me to discontinue their remarks. It is imperative that they comply with any such direction. The evidence of witnesses physically present or who give evidence within the parliamentary precincts is protected pursuant to both the Constitution and statute by absolute privilege.</p>
+          <p eId="para_15"> I remind members of the constitutional requirement that to participate in public meetings, they must be physically present within the confines of the Leinster House complex.</p>
+          <p eId="para_16"> I call Ms Canavan to make her opening statement.</p>
+        </speech>
+        <speech by="#" eId="spk_2">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T09:30:00+00:00"/></from>
+          <p eId="para_17">I thank the committee for inviting us here today. My colleagues and I welcome the opportunity to meet it to discuss the role of the disability unit in the Department of the Taoiseach and our work to support greater cross-Government collaboration and improved outcomes for disabled people and their families.</p>
+          <p eId="para_18"> The Government is committed to improving the lives of disabled people, advancing their rights and enabling them to reach their full potential. The National Human Rights Strategy for Disabled People 2025-2030, published in September 2025, marked an important milestone. Developed in close co-operation with disabled people's organisations, DPOs, it sets out the Government's vision for advancing the rights, inclusion and participation of disabled people, and provides a framework for action.</p>
+          <p eId="para_19"> Significant additional investment is being made in disability services and in the wider public services that disabled people and their families rely on every day. Alongside this, substantial work is under way across the Government to strengthen and reform services, increase capacity, and improve inclusion and participation across society.</p>
+          <p eId="para_20"> While some progress has been made, we know that many disabled people and their families continue to face difficulties accessing supports, navigating services and understanding what help is available to them. The challenge is to ensure that policy commitments and related investments translate into meaningful improvements in people's daily lives.</p>
+          <p eId="para_21"> The disability unit was established by the Taoiseach to support a whole-of-government response to this challenge. Our role is to help drive implementation of key commitments, improve co-ordination across Government, and support efforts to make services and supports easier for disabled people and their families to access and navigate.</p>
+          <p eId="para_22"> We know that disabled people and their families do not experience Government through individual Departments or programmes. They experience it through the process of trying to access the supports and services they need. Many of the issues that matter most to disabled people and their families cut across health, education, housing, employment, transport and independent living.</p>
+          <p eId="para_23"> The purpose of the unit is to help bring the relevant Departments, DPOs and others together around shared priorities and to support a more co-ordinated response to these challenges. Importantly, the unit takes a collaborative approach while respecting the prerogatives and responsibilities of individual Ministers and Departments. The unit is not intended to displace ministerial or departmental accountability or oversight, but to complement and support their efforts by focusing on delivering positive, tangible change.</p>
+          <p eId="para_24"> A central focus of the unit has been working with the Department of Children, Disability and Equality to support implementation of the National Human Rights Strategy for Disabled People. The unit supports the Taoiseach in chairing the delivery and monitoring committee for the strategy, which brings together Ministers, senior officials, DPOs and civil society representatives to oversee implementation and monitor progress. Importantly, the committee provides an opportunity for the Government to hear directly from disabled people and their representative organisations about how implementation is being experienced in practice, what is working well and where further progress is required.</p>
+          <p eId="para_25"> Two meetings of the delivery and monitoring committee have taken place to date, with a third scheduled for January. Detailed updates on strategy implementation are published after each meeting of the committee. The unit is also the secretariat for the Cabinet subcommittee on disability, helping to ensure that disability issues receive sustained attention at the centre of Government.</p>
+          <p eId="para_26"> Listening to disabled people and learning from lived experience is central to the work of the unit. Since its establishment, the unit has met over 25 stakeholder organisations, including DPOs, disability organisations, family representatives and service providers. The unit also publishes an annual budget spotlight report on disability. This report examines the budget through a disability lens and provides a whole-of-government picture of the investments and measures, both targeted and mainstream, that impact on disabled people and their families. A second budget report, covering budget 2027, will be published shortly.</p>
+          <p eId="para_27"> While very significant challenges remain, progress is being made. The National Human Rights Strategy for Disabled People 2025-2030 is now in place, structures have been established to support its implementation and oversight, and engagement with disabled people and stakeholders is informing the Government's response to disability issues. Alongside this, the past year has seen important developments, including a significant increase in special education places, the launch of the education therapy service, ETS, new training places for key disability therapies, the inclusion of specific targets for disabled people in future social housing delivery, the introduction of a cost-of-disability payment and stepped-up investment in specialist disability services.</p>
+          <p eId="para_28">The work of the disability unit is grounded in the simple principle that disabled people and their families should experience services and supports that are easier to access, better co-ordinated and more responsive to their needs. Ultimately, our focus is on ensuring that the commitments set out in the National Human Rights Strategy for Disabled People 2025-2030 and the significant investment being made across government translate into real improvements in the day-to-day lives of disabled people and their families. I thank the Chair and am happy to take any questions members may have.</p>
+        </speech>
+        <speech by="#MauriceQuinlivan" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_29">I thank Ms Canavan. I now invite Dr. Hartney to make her opening statement.</p>
+        </speech>
+        <speech by="#" eId="spk_4">
+          <from> Dr. Aideen Hartney<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_30">The National Disability Authority, NDA, welcomes this opportunity to appear before the Oireachtas Joint Committee on Disability Matters on the topic of the implementation of the national human rights strategy for disabled people, with a focus on research and data. The NDA is a statutory agency established to provide evidence-informed advice and guidance to the Government on disability policy and practice, and to promote awareness and application of universal design. We also have a role to support the development and use of data and statistics relevant to programmes and services delivered to disabled people, as well as a number of statutory monitoring duties.</p>
+          <p eId="para_31"> As the committee has been hearing, the national human rights strategy was launched in September 2025. Organised under five pillars, it sets out a whole-of-government approach to ensuring that disabled people are supported and empowered to live full lives of their own choosing. The strategy is delivered through a series of multi-annual action plans, the first of which runs to the end of 2026. Progress on commitments under these action plans is overseen by the delivery and monitoring committee, chaired by the Taoiseach, which will have its third meeting in early January. The members of the five pillars of the strategy are now considering actions for inclusion in the next programme plan of actions.</p>
+          <p eId="para_32"> The NDA was asked by the Department of Children, Disability and Equality to chair two groups under the strategy: a data and evidence working group and a disability research and data advisory group. The purpose of the data and evidence working group is to facilitate the work of the delivery and monitoring committee. Some of its specific tasks are: to develop a human rights-based monitoring framework for the strategy that includes the identification of appropriate indicators of progress; to identify relevant data to support monitoring of indicators and, where no data exist, propose ways of filling data gaps; to support the Department in compiling biannual data on progress and key milestones in relation to commitments under the strategy; and to provide a mid-term and end-of-strategy evaluation of progress of the strategy in progressively realising the obligations in the United Nations Convention on the Rights of Persons with Disabilities. Membership of the working group includes nominees from the Departments that lead the pillars of the strategy and nominees from the disabled persons’ organisations, DPO, group. The working group was established in May 2026 and will have met four times by end of December.</p>
+          <p eId="para_33"> The primary focus to date has been the development of the human rights-based monitoring framework. Having reviewed a number of models, we adopted the structure, process and outcome framework, which was developed by the Office of the United Nations High Commissioner for Human Rights. Indicators for the monitoring framework were selected following a structured and iterative process guided by internationally recognised principles. These emphasise the importance of selecting a manageable number of meaningful indicators that are directly linked to strategic outcomes, can be measured consistently over time, and provide information that is useful for policy, learning and decision-making. Therefore, rather than having an indicator associated with every commitment in the strategy, the framework focuses on a limited number of strategically important indicators that collectively provide an evidence base for assessing progress over time. Just under 80 indicators have been drafted across the five pillars of the strategy and the cross-cutting issues. The pillar members, including their DPO members, are currently providing feedback on these indicators. It is intended that a final framework will be presented at the delivery and monitoring committee meeting in January and, subject to its adoption, monitoring activities can commence for the lifetime of the strategy. With the Chair's permission I will now pass over to Dr. Rosalyn Tamming to deliver the rest of the statement.</p>
+        </speech>
+        <speech by="#" eId="spk_5">
+          <from> Dr. Rosalyn Tamming<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_34">Approximately half the indicators focus on quantitative outcomes such as the number of disabled people accessing employment, education or services relative to non-disabled people, length of time on waiting lists, accessibility of services, poverty levels, etc. While some of these can act as proxies for better outcomes for disabled people, there is a desire among many stakeholders for the indicators to capture impact on people’s day-to-day lives, including whether disabled people are experiencing greater independence, inclusion, choice and better quality of life and whether they have more control and autonomy in their lives. These measures are rarely available in routine data sources. They are resource-intensive to collect as they generally require qualitative data collection and bespoke surveys. Our attention next year will turn to effective ways to do this but it will not be possible to demonstrate these impacts for all groups across all sectors. The findings of the Irish disability survey, data from the Health Research Board’s national ability supports system, and the increased ability through Ireland’s national data infrastructure to link and access data, as outlined in the new public service data strategy, will support this work.</p>
+          <p eId="para_35"> The disability research and data advisory group is one of three capacity-strengthening initiatives in the strategy. It has two parts. The first is to conduct an Irish disability survey, and this is being led by the CSO, for roll-out after the 2027 census. The second is to support delivery of a more strategic approach to disability research and data across the public sector. The group was established in January 2026 and will have met five times by the end of December. This group includes representatives from Departments, the DPO group, academics and other government agencies. The group is advising on a number of pieces of work being led by the NDA to support a more coherent and co-ordinated approach to disability research. These include: compiling a who-is-doing-what resource on disability research in Ireland; creating a list of disability research priorities; a review of research networks to inform how best to disseminate disability research and create connections with policy makers; and a compilation of disability data gaps. It is intended that these activities will strengthen the quality and use of existing and new data to inform disability policy, service delivery and future resource allocation requirements. This group was set up initially for one year and the next meeting will discuss the future of the group.</p>
+          <p eId="para_36"> We would like to thank the members of both groups for their valuable input and thank the pillar groups for their valuable feedback on indicators. We look forward to supporting the collection and analysis of data gathered under them over the course of the strategy, while noting the importance of also capturing information on meaningful outcomes for disabled people. We thank members for their attention and would be happy to discuss any of these matters in further detail.</p>
+        </speech>
+        <speech by="#MauriceQuinlivan" eId="spk_6">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_37">I thank Dr. Hartney and Dr. Tamming. I propose that we put the opening statements on the committee website. Is that agreed? Agreed. I now invite members to put their questions according to the rota.</p>
+        </speech>
+        <speech by="#LiamQuaide" eId="spk_7">
+          <from>Deputy Liam Quaide<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_38">I thank the witnesses for being here today. The strategy commits to a single point of access across primary care, CAMHS and the children's disability network teams, CDNTs, for children and young people, so that young people are not passed from one waiting list to the next. This is an initiative I would very much welcome but it is important to say that it is not a substitute for resourcing those services. Primary care in particular is drastically under-resourced.</p>
+          <p eId="para_39"> I have heard recently from clinicians that the single point of access is not working in at least some parts of the country. It is still unclear to me whether consultant psychiatrists in CAMHS have fully signed up to this process of deciding who sees a child when there is disagreement between those services. I raised this with the HSE at this committee in March. I emphasised the fact that there can be a considerable power difference between clinicians. If a staff grade speech and language therapist is in dispute with an experienced consultant psychiatrist, that is quite a daunting prospect. There needs to be a clear adjudication process in those cases. I am hearing on the ground that there are quite a lot of instances of children with very complex needs being diverted from CAMHS and it is not clear which service they should be seen in. Beyond that, many of the clinicians who are caught up in those disputes are very much of the opinion that a child in question may require CAMHS.</p>
+          <p eId="para_40"> What is the witnesses' understanding of how that process works? To what degree is that actually happening on the ground at the moment? If there is a disputed case, let us say between a CDNT and CAMHS, and neither service can come to a determination on that, what happens then and who takes responsibility?</p>
+        </speech>
+        <speech by="#" eId="spk_8">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_41">I should say that we are not the experts on all the detail of all the sectors. That is not to say we will not try to answer the Deputy's questions, but obviously we are not the experts in the area.</p>
+          <p eId="para_42">One of the work streams is around children's services, and we would see a single point of access as a really important part of how we begin to clear the forest for families particularly and, indeed, for other clinicians and GPs who are referring into the system.</p>
+          <p eId="para_43"> Our understanding at this stage is that, while that roll-out has commenced, it has been a little bit slower than we would like. This is something we will be keeping a close watch on because we think it has great potential to yield for families, but also to allow for better deployment of resources and not have people on multiple waiting lists, as we know is the case, or being bounced around services, which is more troubling for families.</p>
+          <p eId="para_44"> At this stage, our plan is to keep a focus on what is happening, get updates on the level of roll-out and whether it is consistent across the system, and, ultimately, what the impacts are. With any new system like this, we are inevitably going to have to see how it lands and how it works in reality, and possibly tweak it. Our objective, which is why we have picked this as a work stream, is to make sure that these things work as they are intended to and achieve the impact they are intended to.</p>
+        </speech>
+        <speech by="#LiamQuaide" eId="spk_9">
+          <from>Deputy Liam Quaide<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_45">Does Ms Canavan have any sense of what is meant to happen when there is a stand-off between services and a child is in limbo?</p>
+        </speech>
+        <speech by="#" eId="spk_10">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_46">My understanding, and colleagues may wish to add to this if they can, is that there is going to be a kind of point person who is sitting in the middle of the clinicians to ensure that happens in a collegial, multidisciplinary way. Most clinicians are used to working in multidisciplinary teams. I do not see the issue arising, but it is the kind of issue that, if it does arise, we need to find out how it gets levelled out.</p>
+        </speech>
+        <speech by="#LiamQuaide" eId="spk_11">
+          <from>Deputy Liam Quaide<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_47">I think the whole point of the single point of access now is that disputes are arising. A lot of that comes back to the services being under-resourced, and then you get defensive practice because people become quite territorial, understandably, of the limited resources that they have. Would Ms Canavan be able to get the written protocol that the HSE has devised on this and send it back to the committee? Also, could she give us some sense, in writing, of the degree to which this has actually been operationalised?</p>
+        </speech>
+        <speech by="#" eId="spk_12">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_48">We can certainly get an update on the roll-out at this stage, and I am sure that there is documentation on the process itself. We can certainly get that for members.</p>
+        </speech>
+        <speech by="#" eId="spk_13">
+          <from> Dr. Rosalyn Tamming<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_49">Last year, we did a review of CDNTs on behalf of the HSE. It is not published yet, but we are close to publishing. A lot of the issues Deputy Quaide talked about came up, and the single point of access was really seen as a method of addressing those. Since it is so new, there will be teething problems. As the Deputy said, it does not necessarily solve the resourcing issue, but it is a very positive development and keeping an eye on it and evaluating as we go is important</p>
+        </speech>
+        <speech by="#LiamQuaide" eId="spk_14">
+          <from>Deputy Liam Quaide<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_50">Can the unit address the utterly unacceptable way that the HSE is answering parliamentary questions on disability issues? It is not confined to just disability issues. I will give an example. I have asked how far children in disability services have been placed from home. There are around 300 disabled young people in residential settings at the moment. I was given the usual line that the information is not routinely collated. A large concentration of those 300 service users are under the care of about three private, for-profit companies that are being paid very large sums of money by the HSE. The HSE could just write to those companies and ask for that information. It is a limited number of service users.</p>
+          <p eId="para_51"> When I eventually got a breakdown, the figures I got did not tally with the response to an earlier parliamentary question on the overall total of children in residential placements. I have spent months trying to get the HSE to explain that discrepancy. I raised the issue more broadly here a couple of months back with Mellany McLoone, who is an integrated healthcare manager in north Dublin. The <i>Irish Examiner</i> has actually been trying to pursue this information with the HSE as well, and we are just getting completely stonewalled.</p>
+          <p eId="para_52"> I have had two separate meetings with the HSE on its failure to answer very reasonable parliamentary questions over the past year and a half, and the issue is getting worse, if anything. It is a real insult to the families of those children that the HSE cannot get basic information. How can we plan services for the future? I know of one young person who was placed over 200 km from home for several years. It is also an insult to TDs who are trying to access that information on behalf of constituents.</p>
+        </speech>
+        <speech by="#MauriceQuinlivan" eId="spk_15">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_53">Does anyone wish to respond to that very quickly?</p>
+        </speech>
+        <speech by="#" eId="spk_16">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_54">Unfortunately, we would not have the absolute detail of that. We are very mindful of the issue of children in residential placements and, indeed, that some are placed further away from home than anyone would like.</p>
+          <p eId="para_55"> In terms of the detail, that is really a matter for the HSE or, indeed, the Department of Children, Disability and Equality</p>
+        </speech>
+        <speech by="#LiamQuaide" eId="spk_17">
+          <from>Deputy Liam Quaide<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_56">It just feels like the HSE is a law unto itself with regard to providing this information. One function that could be beneficial for the disability unit could be to hold the HSE to account on this.</p>
+        </speech>
+        <speech by="#" eId="spk_18">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_57">In general terms, we want to see an improvement across the board in terms of data in the system, and there are a number of measures under way in relation to that. The work of the National Disability Authority, NDA, is going to be important in that regard. It is something that we know has to improve right across the board. It is moving in the right direction and there is a new IT platform at the beginning stages of being rolled out.</p>
+        </speech>
+        <speech by="#LiamQuaide" eId="spk_19">
+          <from>Deputy Liam Quaide<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_58">I am sorry, Chair. I could not see the clock.</p>
+        </speech>
+        <speech by="#" eId="spk_20">
+          <from> Dr. Rosalyn Tamming<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_59">The Health Research Board, HRB, gave us a presentation recently and it has a very good geomapping project. It did something specifically on children, so there is a lot of work happening in this area.</p>
+        </speech>
+        <speech by="#KeiraKeogh" eId="spk_21">
+          <from>Deputy Keira Keogh<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_60">I thank the witnesses for coming in this morning and for the work they are doing. It was a really positive day in September 2025 when the strategy was launched, and the fact that there were so many disabled people in the room who were so proud of having co-created it. I think we were all very excited as well when we heard about the disability unit in the Department of the Taoiseach.</p>
+          <p eId="para_61"> I am thinking about people viewing from home. We have all the relevant Departments that are involved in the different areas of disability, the unit within the Department of the Taoiseach, the National Human Rights Strategy for Disabled People 2025-2030, the monitoring committee for that strategy, the National Disability Authority helping to monitor that committee - it has put a framework together to help to monitor the committee - and another consultation, called Equal Lives, being launched last week.</p>
+          <p eId="para_62"> When you are at home listening to that and you are a person with a disability, it just sounds like a strategy on top of a strategy, a group on top of a group, and another framework. I would love to hear what concrete commitments we made at the launch of the strategy for 2025 and 2026 that we can point to in terms of delivery so far. What commitments are at risk of not being met by the end of 2026? I am thinking about how, under inclusive education, we committed to expanding the access and inclusion model, AIM. It is great to see that we will be expanding that from September 2027, but is that a missed deadline or do we count that as a commitment followed because it was announced in 2026? When I look at the commitment to ensure that disabled students have access to the appropriate levels of support through the national therapy service, it is really positive that we have launched the national therapy service, but we know that is only in a number of schools and I do not know if all of those teams are full. Is that a commitment met or lost? On employment, we said that we would launch a media campaign in 2025 and 2026 to change attitudes towards disabled people. These are examples of the commitments that are in the strategy for 2025 and 2026. I would love to hear the witnesses speak to some of the commitments that we have delivered on and some of the ones that are potentially at risk of not being delivered by 2026.</p>
+          <p eId="para_63"> Will the unit's representatives talk about exactly how it is cross-cutting through Departments when they stumble upon challenges?</p>
+        </speech>
+        <speech by="#" eId="spk_22">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_64">There is a lot in that.</p>
+        </speech>
+        <speech by="#KeiraKeogh" eId="spk_23">
+          <from>Deputy Keira Keogh<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_65">Sorry.</p>
+        </speech>
+        <speech by="#" eId="spk_24">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_66">I will start with the unit in simple terms. I appreciate what the Deputy said about all of the structures. I struggle to get my own head around it sometimes. What is really important from our point of view is that we are the unit in the Department, sitting with the Taoiseach at the Cabinet committee, setting that agenda with him. It really is about a step-change and giving focus at the highest level of Government.</p>
+          <p eId="para_67">The Cabinet committee meets extremely regularly. It is one of the committees that meets most regularly. Despite all the structures, it is important to say that the focus has been brought to bear.</p>
+          <p eId="para_68"> What we have tried to focus on, what we do and how the Taoiseach's office operates in general terms is bringing that added weight and that sense of urgency. We are focused on troubleshooting, seeing what the obstacles are, ensuring Departments are working well together and that individual initiatives are not going in opposite directions or on parallel tracks when they could be integrated. That is the kind of work we do.</p>
+        </speech>
+        <speech by="#KeiraKeogh" eId="spk_25">
+          <from>Deputy Keira Keogh<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_69">Will Ms Canavan give a practical example?</p>
+        </speech>
+        <speech by="#" eId="spk_26">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_70">I should refer the Deputy to the programme plan. We picked a number of things that we were going to focus on over the first 18 months and one of those is transforming children's services. For example, on the education therapy service, we were mindful that we were setting up a new service. We already have challenges around recruitment. We wanted to ensure that the education therapy service and the existing CDNT and primary care services worked well together. One of the things we have been insistent on is that the therapy service is developed in concert with all of the other developments that are happening within the CDNT and the primary care service. That has been important. We have been sitting fairly hard to ensure that happens. We are happy it is happening and has happened. That is an area where we have tried to be much clearer about what needs to happen.</p>
+          <p eId="para_71"> Other areas we would point to and one of the things we have been doing is around the budget report. In advance of the budgets in the past two years, we have talked to each of the Departments. We look at what their priorities are and how well they are aligned with the existing commitments. We also look at how well they are sequenced for prioritisation and how they will work with other elements within the overall strategy. We do not make those decisions ultimately, but it allows us an opportunity to interrogate, see what is coming through and what is being planned for and asked for in the context of the Estimates process. It also allows us to brief the Taoiseach and the Cabinet committee. It brings more of a whole-of-government sense of what the Government is doing in the round. That budget report is useful. It is useful to know that it is going to be done. After the budget, everyone is going to be able to see in plain sight both the targeted and universal measures that impact disabled people. That visibility has been important. Those are two examples.</p>
+          <p eId="para_72"> In terms of deliverables, we are just over a year into the full implementation. There is a biannual report. One was published last summer and a further report will be published soon. That work is undertaken by the secretariat within the Department of Children, Disability and Equality. It is fair to say there has been a strong focus on getting the structures up and running and ensuring the delivery and monitoring committee, DMC, is well set up and the DPOs are embedded in the various structures and work streams. That has been an important part of trust building at the early stages.</p>
+          <p eId="para_73"> We have seen an increase of 25% in the investment in disability services over budgets 2026 and 2027, including increased provision for residential respite and therapy. We have seen a big increase in special education classes, with approximately 52,000 teachers and special needs assistants now working with those with special educational needs.</p>
+          <p eId="para_74"> The therapy service has been established. It is at an early stage. The plan is to continue to roll that out. The pipeline of recruitment is obviously important. That is going reasonably well but perhaps not as fast as they would like. We brought in through this year's budget the new cost-of-disability payment, alongside a number of other increases in social protection and income supports that will benefit disabled people and their families. We have already talked about, for example, the single point of access and the autism assessment and intervention protocol. There is also a significant investment. We have worked with Departments, including the Department of further and higher education, on a cross-government basis to consider that pipeline of therapy places. There has been a substantial amount of additional investment for healthcare professionals over recent years.</p>
+        </speech>
+        <speech by="#" eId="spk_27">
+          <from> Dr. Rosalyn Tamming<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_75">I just received an invitation to the campaign event. I think it is happening this week. I am not sure when. In fact, it was yesterday.</p>
+        </speech>
+        <speech by="#" eId="spk_28">
+          <from> Dr. Aideen Hartney<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_76">I thank the Deputy. On the point about it looking like a strategy on top of a strategy, the intention of the national strategy is that it is a mainstream and whole-of-government approach and all Departments have commitments as part of their mainstream delivery of services to recognise the rights of disabled people. The equal lives strategy is a microcosm of it that focuses specifically on residential and specialist services that will be provided. Mainstream is first and then the additional element is needed for people who have particular needs.</p>
+        </speech>
+        <speech by="#AislingDempsey" eId="spk_29">
+          <from>Deputy Aisling Dempsey<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_77">I thank the witnesses for being here. I want to ask about inclusive education and the commitments in that regard. Like my colleague, I was pleased to see the establishment of the disability unit. As my colleagues have said, any issue that comes to us unfortunately has a cross-departmental element to it and it can sometimes be difficult to get a straight answer. I was pleased to see this. I know that special education is of particular interest to the Taoiseach. He is proud of his record in that regard.</p>
+          <p eId="para_78"> As an example, a school in my area of Meath West has no special class at all. The secondary school down the road has three special classes. It is unusual in special education for the secondary school to have those classes. The school was written to and asked if it would be willing to take on a special class. Its representatives wrote back and said they would be willing to take two. They never heard from the NCSE again. The reason for that is that, unfortunately, when the new school build was done the Department did not have the foresight to hang onto the old primary school. We have now run out of space and it would be a very expensive to build special classes.</p>
+          <p eId="para_79"> I will get to my point. Every school in this country should have at least one special class. Our children should be going to school in our communities. In this case, the children will leave their communities and will possibly come back for secondary school education but might not fit the admissions policy for their local school. We will not even get onto school transport and how much it costs to do what we are doing at the moment. Will the witnesses outline what work has been done or what it is intended to do in that regard?</p>
+        </speech>
+        <speech by="#" eId="spk_30">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_80">I will say again that the Department of Education and Youth and the NCSE are best positioned to talk about individual cases. This topic has very much been a focus of the Cabinet committee in making progress. We are mindful of the considerable anxiety for parents about what is happening and whether they will have places or not. As I mentioned earlier, there has been significant investment.</p>
+          <p eId="para_81"> Areas of focus have included the transition of children from preschool to primary. This year, the budget provides for an extension of AIM to a wider cohort of children. The idea is to have a more supported and earlier understanding of who is coming forward. That is one part of it.</p>
+          <p eId="para_82"> The Department of Education and Youth is clear that it wants children to be able to go to school in their own communities with their siblings to the greatest extent possible. That has been a drive of more recent times around the extension of special classes, special schools and the additional investment. It is going to take a bit more time. The ultimate aim is that young children should not have to leave their own communities to attend a special class or school. Inevitably at the moment, as the Deputy said, there are schools that are in a better position than others and have space. Ensuring there is a place is part of what is driving that. On specific locations, the Department would be better positioned to answer. It is our ambition that children should go to school with their brothers and sisters in their own communities with their friends.</p>
+        </speech>
+        <speech by="#" eId="spk_31">
+          <from> Mr. Nigel Clarke<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_83">We had an important moment this week with the launch of the first meeting of the forum on inclusive education. It is going to be an important initiative for the Department of Education and Youth. It is time-bound and six months is the target. We hope it will be there or thereabouts. It will look at the totality of the issue. This is an exceptionally complicated space with an awful lot of stakeholders and people who want to get this right. We are supportive of what the Department is trying to do in bringing together as many of the right people around the table, including DPOs, representing the voices of disabled people, to try to map out how we can achieve exactly what the Deputy is describing.</p>
+        </speech>
+        <speech by="#AislingDempsey" eId="spk_32">
+          <from>Deputy Aisling Dempsey<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_84">Employment has been mentioned. The Department of Social Protection recently held a jobs fair in Navan for people living with disability. It was a fantastic success. I commend everyone who was involved in that. My colleague, the Minister, Deputy Lawless, is doing a lot in higher education to ensure all of these things move on and we are catering for people living with disability. As my colleague has said, we have a lot of strategies upon strategies. Will there be more events, fairs and ways to engage with families and with people living with disability to encourage them into the workforce, and also to encourage employers to participate in these schemes?</p>
+        </speech>
+        <speech by="#" eId="spk_33">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_85">This is something the Taoiseach and the Minister, Deputy Calleary, have been really strong on, in terms of the potential and the ambition of people with disabilities. Certainly, it is something that has been discussed in the context of the delivery and monitoring committee. What is really clear to us from people with disabilities is that they have ambition, not just to get a job but to have meaningful work, a career path and all of those things.</p>
+          <p eId="para_86"> A couple of important things have happened in the context of the budget, including measures around ensuring access to employment. There are changes in the targets - Mr. Clarke will remind me in a minute and give the details - in terms of the number of hours worked and the supports for people to enter into employment. There is a reduction in the requirement and the number of hours. Second to that is the idea that we really need to support employers and encourage them to see the potential. A lot of work has been done by the Department of enterprise, the Department of Social Protection and DPO groups to talk to employers about what is holding them back and what kind of worries people have. There are some very good initiatives within the Civil Service. There is new guidance coming out with regard to how to support a person with a disability and have a protocol around that. This is something that will be useful for the wider population as well. We have the launch this week of the "see the ability" campaign. That is really important. Everybody understands that there is a cultural or societal issue here in terms of seeing the potential of people and understanding their ambition. There is, of course, a much wider understanding of what constitutes disability now. It is a really broad group of people. It is about people having the confidence to disclose and seek the support or the accommodations they need, but it is also about employers stepping up. There are a number of measures. Mr. Clarke might say a bit more on the detail.</p>
+        </speech>
+        <speech by="#" eId="spk_34">
+          <from> Mr. Nigel Clarke<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_87">I will say a couple of quick things on that. Obviously, it is one of the five pillars. Importantly, it is jointly led by the Departments of enterprise and social protection. It provides supports and then also works with employers. That is the real transformative part of what we are trying to achieve in the national human rights strategy.</p>
+          <p eId="para_88"> I will mention two or three other things very quickly. The employment event that the Deputy mentioned was the disability work and skills week in October. The first disability and employment week took place last year. The Department of Social Protection is a very big supporter of this. It will continue. This is, essentially, a new initiative to have a specific disability employment week each year as a new initiative under the national human rights strategy.</p>
+          <p eId="para_89"> As Ms Canavan mentioned, the Department of Social Protection has adjusted the wage subsidy scheme, so now it is eight hours instead of 15 hours. That means supports are available to employers if someone works eight hours. It used to be 15 hours. We hope that should encourage or facilitate more people to enter employment.</p>
+          <p eId="para_90"> The Minister of State, Deputy Dillon, is chairing a new employers' forum for direct engagement with employers. This brings together DPOs, employers and other stakeholders to talk about what more can be done particularly around that.</p>
+          <p eId="para_91"> There are quite a few more things I could mention, but I will conclude by referring to the media campaign which started this week. The first phase is very much targeted at employers and there will be further phases targeted at other stakeholders. As Ms Canavan said, this is a big priority and an area on which we would like to see progress.</p>
+        </speech>
+        <speech by="#SeamusHealy" eId="spk_35">
+          <from>Deputy Seamus Healy<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_92">I thank the witnesses for their presentations and for being with us this morning. One of the things we come across here regularly, as Deputy Quaide has indicated, is the question of evidence or the lack of evidence or quality evidence. What is the data and evidence working group? What is it going to do for us? Is it going to give us the evidence we really need? When might it do that?</p>
+          <p eId="para_93"> Second, parents often say to us that they struggle for everything in many different areas. The unit in the Taoiseach's office is welcome and helpful, but is there not a need for something like a one-stop shop locally, or something like that? Is there any possibility that might happen? When parents are in difficulty, they need somewhere to go to find out where they are at or where they need to go. Is there anything coming in relation to that?</p>
+          <p eId="para_94"> The final question is on the single point of access. I know the witnesses have said it is rolling out, but slowly. What does that mean? What areas of the country are covered? Will south Tipperary be covered, for instance? How does it operate? Is it in operation long enough to know what the outcomes are or what the possible outcomes might be?</p>
+          <p eId="para_95"> The three areas I have asked about are the evidence, the one-stop shop and the single point of access.</p>
+        </speech>
+        <speech by="#" eId="spk_36">
+          <from> Dr. Rosalyn Tamming<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_96">I will take the evidence question. The data and evidence working group is a small part of a much wider system. All of it needs to work together to try to improve the data and evidence. The data and evidence working group is primarily focused on indicators to monitor whether the strategy itself is delivering. There are limitations because administrative or CSO data, primarily, is used. There are gaps in how often that is available. It may not measure exactly what you want to measure. There are gaps in measuring the real lived experience and whether somebody's day-to-day life improves. There is a gap there. We can tell the committee that a waiting list reduced, for example, but does that mean the children who got the service enjoyed a good quality service and are having a more fulfilled life? Maybe not, but some things can be inferred. There are ways of collecting that type of more qualitative data, which needs to complement the quantitative data. However, there are some great advances in the space. I mentioned the HRB earlier and its national ability support system. It has now integrated with the integrated management system for children's services. All the CDNT data is now within that system. The national day services database is now within that system. It is all coming together much more coherently. The Department and the HSE are working very closely together to address some of the gaps. There are some places where databases are still on Excel spreadsheets and they are not that analysable. A lot of work has to be done to lift all boats and improve the data infrastructure overall. Our groups that I mentioned will be contributing to that, but certainly not doing everything required.</p>
+        </speech>
+        <speech by="#SeamusHealy" eId="spk_37">
+          <from>Deputy Seamus Healy<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_97">I thank Dr. Tamming.</p>
+        </speech>
+        <speech by="#" eId="spk_38">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_98">I will add that data and evidence is one of the work streams we have. We know there are pockets of data but they are not well connected. There are a couple of important things that Departments are beginning to work together on, for example around appropriate data sharing so we can begin to match data and understand a little bit more about the cohort. Rather than having something about a group over here and another group over there, we begin to understand the complexity of children and their lives through appropriate data sharing, particularly as people move from one service to another.</p>
+          <p eId="para_99"> The other important development I mentioned earlier is the roll-out of an IT platform, community connect, for all of the case management of services within the HSE. That will be incredibly important. We are not there yet, but that is beginning to be rolled out this year as well. We know there is a gap in our understanding of exactly who we are talking about when we talk about people with disabilities and the complexities of the need.</p>
+          <p eId="para_100">The people who make up the cohort differ in terms of their needs. That is the first point.</p>
+          <p eId="para_101"> On the single point of access, we do not have that level of detail to give the committee today but we will come back with an update on the roll-out, as far as we understand it, and the documentation that supports its implementation. We will get that from the HSE. In meeting with many stakeholders over the period, one of the issues of which we became acutely aware is how complicated the system is for children and their families. People enter the system at various points, whether it is at birth, when a child is missing milestones or later in childhood. That is really challenging, and parents are extremely nervous and anxious about how they will get into the system and navigate those multiple points of access.</p>
+          <p eId="para_102"> One of the things we identified very early on as a project that we would take the lead on is around communications and trying to understand how people can access information that is reliable and integrated across the board in terms of the various services people might need, the points of entry and all of that. Dr. McCarthy, who has been doing this work, might say a little more about it.</p>
+        </speech>
+        <speech by="#" eId="spk_39">
+          <from> Dr. Joanne McCarthy<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_103">As my colleague said, one of the main issues raised when we meet with stakeholders relates to the complexity of navigating the process. Parents who are already extremely stretched - I am sure members meet such families in their constituencies - feel they must become the main co-ordinators in terms of their child's access to services. We are hearing this at a time when significant investment is going in across the system for people with disabilities, with really good initiatives taking place, including in education, early years care and on the single point of access. The question is whether families are really feeling the full benefit of that.</p>
+          <p eId="para_104"> Our project is trying to identify the core challenges families are facing, when they face them, who is in that space and how we can better create that stitch. It is not actually about enhancing service models, because that is not what we do as a unit. We are trying to ensure that we massage the relationship between services in order to enable families to travel along the pathway in a much more seamless way. What we have done is-----</p>
+        </speech>
+        <speech by="#MauriceQuinlivan" eId="spk_40">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_105">I apologise for interrupting, but I have to suspend proceedings because we have to evacuate the building. I ask everyone to make their way to the exits.</p>
+        </speech>
+        <summary eId="sum_5">
+          <i> Cuireadh an suí ar fionraí ar 10.22 a.m. agus cuireadh tús leis arís ar 10.44 a.m.</i>
+        </summary>
+        <summary eId="sum_6">
+          <i> Sitting suspended at 10.22 a.m. and resumed at 10.44 a.m.</i>
+        </summary>
+        <speech by="#" eId="spk_41">
+          <from> Dr. Joanne McCarthy<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_106">I was mid-flow before the suspension. I will try to remember what I was saying. I was on a roll. This was an issue before I ever joined the unit and before the unit was established. It was an issue that Ms Canavan and many of those on the health team were hearing about. Families were in distress and feeling that they were being battered from pillar to post. They did not understand the pathways or opportunities available. They said that they felt they were becoming responsible not just for caring for a child with quite significant needs but also for navigating the structures and services at the same time. As Ms Canavan and Mr. Clarke have said, one of the key things in our Department is that we like to listen and to hear the lived experience, whether it is the lived experience of families, DPOs or service providers. It is almost a sense check to figure out what is working well and what is not. One of the key things we heard coming back all the time was that everybody understood that there will always be an issue around access to services. One of the key things that frustrated them across the system was the communication. People were not even sure about how to get access and how to get themselves on a list. That chimes with the work and priorities of the unit.</p>
+          <p eId="para_107"> One of the key things when we came in, and it is in our work plan, related to considering how best to create clearer communications for families so that they understood and were not frustrated by the system's lack of communications or signposting. Initially, that sounded simple but when we looked at it and travelled the pathways that families have to travel, we realised the amount of system engagement they have. There are multiple systems involved and not through any fault of their own, they do not always create a stitch with the other services with which families are also trying to communicate.</p>
+          <p eId="para_108"> In the past quarter, we did some background research to try to better understand the situation in order that we were not stepping into spaces where a lot of work is already going on. We were looking to see where we could bring the most added value from the perspective of communications. While we have identified where we see opportunities and challenges, we have also identified a facilitator to come in. We are going to do a series of workshops in quarters 1 and 2 of next year. That will bring together all stakeholders. It is not just those stakeholders from whom we have heard but also those within the system, across other Departments and services. We can then begin to look at where there are currently efforts to apply best practice communications. Some families are not experiencing those in a positive way. We can then look at a list of opportunities that could be developed to better streamline communications so that families can have a more seamless experience.</p>
+          <p eId="para_109"> I will give an example. Not all families are the same. We know that. Some families are aware that their children will have a disability before they are born. For others, it appears incrementally. Perhaps the primary care practitioner tells them that their children are missing their milestones. Then they do the ECCE year and are told that there is an issue when you look at those children against their peers. There are different ways in which families enter the system. The first thing we will do is to try to understand are there pinch points in that regard. We will then consider which services should be working better and whether there are gaps within those communication processes. We are going to look at a list of potential options that could be considered. Some will be simple. There could be a working protocol between a clinician in one service and a clinician in another service to ensure they are across handovers. Other options will be more medium to long term.</p>
+          <p eId="para_110"> I should say that this is not about enhancing service. That is not the role of our Department. It is about trying to create the best outcomes for the investment and the direction we are travelling. This is about listening to the voices of families and the experiences of service providers to figure out how best we can include the stitch so that families have one thing fewer to worry about on their journey. We hope that by the third quarter of 2027 we will have a list of projects and options to better support families and services to plan for clearer communications with families.</p>
+        </speech>
+        <speech by="#GillianToole" eId="spk_42">
+          <from>Deputy Gillian Toole<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_111">I wish everybody a good morning and thank them for meeting us. I hope this will be the first of many meetings, going forward. I will throw in a couple of suggestions towards the end of my contribution in that regard. I thank the witnesses for the work they do and for their commitment to trying to resolve issues and make life better for families across the board.</p>
+          <p eId="para_112"> I commend a neighbour and friend Mr. Jack Kavanagh, who has just finished two terms with the NDA. He is a passionate advocate with immense lived experience, which he brought to his role.</p>
+          <p eId="para_113"> There are four areas I would like to flag and tease out. Will the next plan of action for 2027 and 2028 address mainstream education services?</p>
+          <p eId="para_114">Recently, the committee published a report on inclusive education and last week a report on living arrangements. Where do they fit in the mix? How are they considered? </p>
+          <p eId="para_115"> I am flying a kite with my second query, which again, relates to the reports from the committee. Duplication of function and of purpose is always a fear of mine. It can lead to a dilution of funding and an exhaustion of human resources. To avoid that I suggest, if at all possible, that the reports from the unit in totality, including the data monitoring piece, etc., be exchanged with the committee. I am not sure whether this is pertinent but should the committee perhaps be represented on the delivery and monitoring committee from the public representation aspect?</p>
+          <p eId="para_116"> As the NDA has been reviewing personalised budgets, can the witnesses give us some information on its deliberations about those? We have had very positive feedback from a very small percentage of the population that has been lucky, because it has been a little bit like a secret of Fatima, but it has been transformational for people. Is the authority looking at evidence in the area of art and equine therapies? They have been proving to be highly supportive and transformative, particularly from the point of view of waiting-list initiatives and linking back to mainstream and where families are waiting for improvements in single point of access, etc. </p>
+          <p eId="para_117"> My fourth query is broad enough but it has a core point. How does the unit identify and address barriers to delivery and to facilitating co-operation between Departments and agencies and supporting accountability for the implementation of the commitments? I am conscious from Ms Canavan's opening statement that the unit takes a collaborative approach, while respecting the prerogatives and responsibilities of individual Ministers and Departments. I will flesh out that piece with an example. The advocacy groups Before We Die, Homes For Us and the Special Hands activity group from County Meath have appeared before the committee. A common denominator is clustered housing for their loved ones but that is directly opposed to a policy of decongregation. Who will have responsibility and where will accountability lie? We have the lived experience, the DPOs and the individuals. They will flag issues. I will be blunt and will use a business example: how will the customer be satisfied? This could be the child requiring mainstream services or the young adult or adult wanting to live near or with a group of their friends. Who will take responsibility for that? I have thrown out a lot of questions so some of it may go in to the second round. </p>
+        </speech>
+        <speech by="#" eId="spk_43">
+          <from> Dr. Rosalyn Tamming<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_118">I can take the personalised budgets question. We did an evaluation of the personalised budgets demonstration project. We have had a lot of engagement with the HSE and the Department since and it has now gone to the Minister for sign-off. I hope we will be in a position to publish quite soon. The evaluation ended up being very different from what was envisaged at the beginning of the project. This was because the implementation changed and quite a small number of people - around 49 or 50 - through the demonstration project had a budget and 18 of those took part in the evaluation. From the evaluation there has been good learning for a future programme. The existing programme cannot just be scaled up. It will have to be rethought because there are some structural issues with it. The evidence we have from the evaluation is not enough to make a recommendation about a particular model being scaled up across the country. A lot of work needs to be done. I agree with the Deputy that the overwhelming response we got from the budget holders themselves was that they loved having a personalised budget. They would not change that but they had a lot of challenges in getting it. </p>
+        </speech>
+        <speech by="#" eId="spk_44">
+          <from> Dr. Aideen Hartney<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_119">I would add that the parameters of the project were such that there was no new funding available for the roll-out. Personalised budgets were to be spent on HSE-funded services and supports and not on therapies. The specific areas the Deputy has been asking for would not have been encompassed in this evaluation. </p>
+        </speech>
+        <speech by="#GillianToole" eId="spk_45">
+          <from>Deputy Gillian Toole<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_120">Is it envisaged that the roll-out of personalised budgets will be part of a work plan, following the evaluation? </p>
+        </speech>
+        <speech by="#" eId="spk_46">
+          <from> Dr. Aideen Hartney<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_121">That would be a matter for the Department but we think that it merits further exploration because it is, as the Deputy says, such a positive initiative. </p>
+        </speech>
+        <speech by="#" eId="spk_47">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_122">I will start with the next plans of action. The DMC meeting in January will probably talk a little bit about that and the process is going to kick off. They are all managed within the pillars and the leads will drive that, with representation from the DPOs. I am not sure when the delivery date will be for those second action plans but the work will commence in January, through the pillar structure. </p>
+          <p eId="para_123"> Regarding inclusive education, as I mentioned earlier, everybody is of the view that we want to drive as much support as possible for children through mainstream services and locally. It is worth noting that about 25% of the student population is supported in mainstream classes. That is something we want to keep driving towards. Earlier, Mr. Clarke mentioned the forum on inclusive education and that will be an opportunity to tease out more about the breadth of need that is there now and the different kinds of needs children and young people have, compared with the models we are working with, which were based on intellectual, physical and sensory disability. </p>
+          <p eId="para_124"> We welcome the report on living arrangements. It is very timely and it raises a lot of very important issues that need to be very carefully considered. There is no doubt that there is a major issue in terms of understanding what the need for the future is and what kind of planning arrangements are needed. Much of what is in the report is aligned with Government's ambition for improved co-ordination of the arrangements between housing and disability services, as well as the greater availability of accessible housing and a much more data-driven, evidence-informed strategic approach to how we are meeting the needs of this cohort. </p>
+          <p eId="para_125"> A couple of things are important around the inclusion of specific targets for local authorities under the housing delivery action plans. They are currently being developed and we expect those targets will land shortly. They are intended to set much clearer, upfront targets at local authority level for accessible housing and specialist housing solutions for disabled people. The HSE has also set up regional structures and has appointed someone at regional level to make that connection. That is a really important area where we need a lot more planning and data. The Taoiseach and Ministers have met the Before We Die group. A lot of the issues this group has raised are in this space as well. We will be formally going back to the group on some of the issues raised, as we committed to doing so. </p>
+          <p eId="para_126"> The reports of the unit will be published. We expect to produce our annual report and the budget report very shortly. </p>
+        </speech>
+        <speech by="#MargaretMurphyOMahony" eId="spk_48">
+          <from>Senator Margaret Murphy O'Mahony<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_127">I welcome the witnesses and thank them for the great work they do. I had a conversation with the then newly-elected Taoiseach at the start of this Government's term. He said that if the Government left the disability sector in a better place than when it started he would be very happy. The witnesses are helping him to achieve that. </p>
+          <p eId="para_128"> I will start with the disability unit. Please expand on how concerns raised by the disability organisations find their way to directly influencing Government policy. </p>
+        </speech>
+        <speech by="#" eId="spk_49">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_129">As was mentioned earlier, there are a lot of structures and a lot of ways in which the DPOs can engage with the system through the pillars and through the secretariat of the Department of Children, Disability and Equality. </p>
+          <p eId="para_130">There are a lot of structures and formal ways of doing that. We have taken the view from the setting up of the unit that we wanted to have it fairly open and to hear first-hand ourselves what is happening for stakeholders. We have had a very wide range of meetings over the last period and we have been very open to meeting people who want to express their concerns to us. That is really important to us. We have prepared a short account for the Taoiseach of the kind of issues people are raising with us. A very important part of our role has been to build a little bit of trust. While we obviously trust our colleagues and the work they are doing, it is really important that we hear at first hand what the daily struggles of ordinary families are. There is no doubt that there is a diverse and changing disability landscape. There is a lot of concern about children's access to health and education. On the adult side, employment and independent living have come through as really important as well.</p>
+          <p eId="para_131"> Again, there are the issues of workforce and the need for stability. Where we have investment need but are struggling to recruit, we need to make sure there is a consistent pipeline of people coming through the education system to support that. We are very clear that if we are not speaking to people and keeping in touch with what is actually going on for individuals who are living their lives, we will not be able to help so part of what we are trying to do is keep a fairly open door. That informs us in terms of the issues that need to come forward for the Cabinet committee. We also work closely with the DPOs and the Department of children in terms of the agenda for the departmental management committee. They are important opportunities to engage with issues. We talk to the Taoiseach about what might come on the Cabinet committee in order to prompt discussions about areas we know are causing friction or where we are concerned that we might not be implementing as fast as we would like or not having the intended impact. </p>
+        </speech>
+        <speech by="#MargaretMurphyOMahony" eId="spk_50">
+          <from>Senator Margaret Murphy O'Mahony<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_132">I thank Ms Canavan. My next question is for the NDA. Many stakeholders have emphasised the importance of measuring things like independence, choice and quality of life. How can those types of things be measured, captured and reported on? TI mean things that are more feelings than solid.</p>
+        </speech>
+        <speech by="#" eId="spk_51">
+          <from> Dr. Rosalyn Tamming<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_133">It is challenging. It can be done and there are lots of methods out there to do it but each one is quite resource intensive. Just looking at the volume of feedback we got on the indicators, there are five pillars and, say, four areas within each pillar that people would like more depth on. In the next programme plan of action, I would like to see us put in a couple of things we feel, along with DPOs, that we prioritise where additional data needs to be collected and that such data is collected.</p>
+          <p eId="para_134"> We also have the Irish disability survey coming up. As that will be in 2028, we will not be able to measure a before and after until the next time it is done. It gets a little more towards lived experience than the census, for example. It is a little more in depth. There are various ways that will contribute but it has to be bespoke surveys which are done or different methods of data collection. </p>
+        </speech>
+        <speech by="#" eId="spk_52">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_135">It is probably worth mentioning the CSO has published a really good report on how it is trying to approach capturing the balance of the hard statistics and more that is about the lived experience. It has done a lot of international work looking at the different methods. The NDA was involved in that as well. </p>
+          <p eId="para_136"> On indicator sets, I have worked a lot in the children’s area as well and you have to start with what you have and you want to make them as comparable as possible with other countries and over time. That is really important. You are often trying to find trends rather than absolutes. Sometimes you start and there are data gaps but we keep going until we can fill those data gaps. We do the same on the child poverty side as well. Again, when you look at child poverty data, you tend to look at very specific things like income but that does not tell the whole story so we have developed a child poverty dashboard. We are not happy with all the data points we have but they are good proxies for the variety of things we are trying to measure, including things like participation that other indicators are not going to capture. You just have to start with the best you have and try to fill those gaps.</p>
+        </speech>
+        <speech by="#MargaretMurphyOMahony" eId="spk_53">
+          <from>Senator Margaret Murphy O'Mahony<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_137">Thank you. Turning to the disability unit again, to say some Department are not as committed is wrong but maybe they are not acting as if they are as committed as other Departments under the national human rights strategy. What can the unit do if some Departments are delaying it or might not be delivering for various reasons? We will not wrong anyone.</p>
+        </speech>
+        <speech by="#" eId="spk_54">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_138">Prior to the unit, we always had an eye on disability as part of our broader responsibility. My responsibility was for health. We worked very closely with the Department of children as we were working our way through those issues and one of the things we did at its request was call in all the relevant Departments and really try to figure out how we would stich in that engagement right into the pillar process. Part of what we proposed at that stage was the idea of the leads of the pillars and, indeed, the joint leads. There are some areas where it is completely self-evident what Department will lead but there are others where you needed to have joint leads. We saw that it was important that if you try to force one to take the lead it would not be able to cover all the ground. We negotiated that sense of people working jointly together. That has really worked. The employment pillar is an example of where that has worked really well. There was a lot of concern among various Departments that they did not want to have the whole baby, understandably, because they did not have the levers. That has worked really well and we are seeing the fruits of that. That is the kind of thing we have been doing. </p>
+        </speech>
+        <speech by="#MargaretMurphyOMahony" eId="spk_55">
+          <from>Senator Margaret Murphy O'Mahony<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_139">Thank you.</p>
+        </speech>
+        <speech by="#MichealCarrigy" eId="spk_56">
+          <from>Deputy Micheál Carrigy<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_140">I welcome all the officials. The end of the opening statement from the officials in the Taoiseach’s office noted it was focused on ensuring the commitment set out in strategy and that investment is put in place and that it makes improvements in day-to-day lives for disabled persons. I was delighted when the Taoiseach at the time, Leo Varadkar, set up the initial section within the Department of the Taoiseach. I chaired a joint committee on autism where “silos” was the word we heard at nearly every single meeting. No Departments were talking to one another and that is the reason the section was set up. From talking to various DPOs, through my work on this committee and previously as Chair of the autism committee, I know the organisations do feel they are being listened to and that is important. They co-created the strategy but it is important they co-create its implementation and give the feedback to the relevant people in the relevant Departments. The fact the Taoiseach of the day chairs the committee and the DPOs are at the table with the Taoiseach giving their experiences is important. I compliment everyone involved on the work they have done in the area and particularly in the Department of Children, Disability and Youth. I hear back as a member of this committee that they are being listened to. </p>
+          <p eId="para_141"> How is the whole-of-government approach going? A number of Departments have significant roles. They were mentioned in the opening statement. I was listening to the meeting online. Do all Departments understand what their roles are? Are they playing their part in implementing it to make meaningful change to people? I question if all are; I will not name Departments. Are the actions ambitious enough to see the change we need to see made to give people a good quality of life? Are we costing the budgets annually across Departments to make sure we have the funding in place to implement all these changes? Perhaps contradicting what I said earlier, are disabled people involved enough? I am hearing back from those I am talking to but are all the Departments listening to those people who are involved?</p>
+          <p eId="para_142">I will leave it at those questions and then I might go on to the area of the autism strategy at the end.</p>
+        </speech>
+        <speech by="#" eId="spk_57">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_143">It is positive to hear that people feel they are being listened to. The Department of children has given a really strong lead in the way it has structured the whole strategy and the way it went about even putting it together and that co-creation process. That is definitely feeding through and it is the way we are doing business and the way all Departments are expected to do business. It is probably fair to say that some pillars were a little slower getting off the blocks. The leads were just a little slower than others. That was raised, but we are happy that everything is up and moving now and going reasonably well. It is early days. It is fine to talk about being listened to, but people want their lives to change. We have to be really clear about that, but it is early days. The roles are very clear, and the Taoiseach is very clear at the Cabinet committee as to what he expects of individual Ministers and officials in terms of the various things that are set out in the strategy. There is a very clear programme of work for everybody, and the biannual reporting is capturing at fairly short intervals how things are going. That is something we work with the Department of children on to make sure we are bringing the right topics to the table. We are not interested in the things that are going well; we are interested in the things that need that conversation and that need that finding out of what is going on as to what the barriers are or where maybe there is some friction between Departments, agencies or whatever it is. That is what we are interested in.</p>
+          <p eId="para_144"> It will be interesting to see what comes in the second action plan. Departments obviously have to work within the Vote they have available. As for what we try to do, I would describe us as advocates within the system. In the run-up to budgetary processes, we ask Departments to look at the alignment between their commitments and what they are looking for in the Estimates process. No Department ever got every bit of money it ever asked for, but that is part of our holding them to account as to whether they are making the pitch for the right things and whether those are the right priorities, advising the Taoiseach on our understanding of all that and reporting back on it. That is really important. Those are the kinds of things we do.</p>
+          <p eId="para_145"> In terms of ambition, listening and the complexity, if you take an issue like the cost of disability, the Government was very anxious to show its form and its commitment to that this year. It introduced the measure it did in the budget, but that is far from a finished conversation or a finished story. It is very much a first step. The Department of Social Protection has been very much engaged with the sector in lots of different ways and with the stakeholders to try to figure out how to build something that is more fit for purpose. That work is ongoing. There is a lot of complexity in some of these areas. Departments, in general, are getting on with it. One or two got off to a slow start, and that certainly was raised at the DMC, but we are pretty happy that is resolved.</p>
+        </speech>
+        <speech by="#MichealCarrigy" eId="spk_58">
+          <from>Deputy Micheál Carrigy<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_146">We might get a chance later to ask other questions. Sometimes the easiest thing to do is write a strategy. The implementing of it is where the real, hard work is. That is why I am delighted to see that disabled people's organisations are at the coal face of it, working with the Department officials. I am hearing back that it is making a difference. Have any issues been identified within the strategy that are maybe slowing things down? Has the Department looked at the strategy or maybe reviewed it to see whether any tweaks need to be made to it?</p>
+        </speech>
+        <speech by="#" eId="spk_59">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_147">I have been involved in writing enough strategies to know that is the easy part, for sure. I am not aware that there is anything in particular that we are saying is not fit for the strategy, but with the biannual reporting, we should be flushing out things that are failing to progress. Sometimes the failure to progress is because it is not quite the right thing or it is not the right way of doing it.</p>
+          <p eId="para_148"> Did Mr. Clarke wish to speak?</p>
+        </speech>
+        <speech by="#" eId="spk_60">
+          <from> Mr. Nigel Clarke<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_149">Just briefly. The strategy has to be a living, iterative process so it is subject to change reflection. There will be a medium-term review. We are really only a year and a bit in. It is very early doors. We are happy, and the DPOs and those who were involved in the co-creation of the strategy are happy, that the totality of what they want addressed is in the strategy. Now we need to progress, we need to get on delivering it and we need to make that difference. There are some very tricky things in the strategy. Some things will take time. Some things are very tricky and will take a lot of teasing out, but we have started. We can point to things already done, but it is a five-year strategy. We are a little over a year into it, but there is a medium-term review. We are very reflective on this, and that is part of how we are approaching it.</p>
+        </speech>
+        <speech by="#LauraHarmon" eId="spk_61">
+          <from>Senator Laura Harmon<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_150">I thank all the witnesses for being here. They are doing really important work, and we really welcome this opportunity to have this discussion. It is important to say - and I think everybody in this room probably agrees - that we need to do better when it comes to this area. We need to do better for disabled people in Ireland across the board.</p>
+          <p eId="para_151"> One area I wish to zone in on and to see if the witnesses have further comment on is employment and the current employment rates. I know, if I am correct, that Ireland is nearly 20% behind the EU average in terms of disability employment. Just last week I had the pleasure of meeting with a group called Horizons in Cork. I met with a woman called Marie Healy, who is incredible. She is working in Dripsey Castle in Cork and she told me how much that opportunity had literally changed her life, from financial independence to being able to even get the bus on her own, to pay for the bus, not to be reliant on family members, and how much she loves her job, how much she enjoys working with her colleagues and how much it has benefited her employer as well. We hear a lot of rhetoric in this country about employment rates - in recent months I think even from the highest levels of the Government, encouraging people to have employment - whereas I believe there is a whole sector of society here who would love to have opportunities to take up employment but who are not able to do that for several different reasons. I do not know if any of the witnesses would like to comment on that specific area of what is being done and how it is being done in terms of linking up the different Departments and consulting with the DPOs and disabled people.</p>
+        </speech>
+        <speech by="#" eId="spk_62">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_152">The rate of employment among people with disabilities is something we are really not happy with. The employment participation rate of disabled people of working age in Ireland is 49%, compared with 71% among the wider working population. It is a big employment gap, and not only is it dealt with in the national human rights strategy but it is also one of our work streams. It is something the Taoiseach and the Minister, Deputy Calleary, are really focused on. There are probably a couple of different pieces to that. We are trying to look at this right from the beginning.</p>
+          <p eId="para_153"> I will start with young people. There is a new education transitions programme they are looking to beef up further. They have already been doing this work, but it is a matter of strengthening it to really give young people with disabilities the ambition to set out the pathways much more clearly and to start doing that much earlier. That is for children of all abilities. It is to make that a much more cogent part and a coherent part of the way in which we think about their future lives. There are already a number of arrangements in place in terms of access to further and higher education and various schemes and programmes. That work is continuing in terms of supporting people to do higher qualifications if that is their ambition and to have a place for them and to have universities and further and higher education institutions that can provide for and accommodate their needs. That is one part of the picture.</p>
+          <p eId="para_154"> Another part of the picture is employers themselves. We have mentioned already a lot of work going on this year. A junior Minister in the Department of enterprise is holding the forum. A lot of work has been going on around employers and what the challenge for employers is to really get underneath that. We mentioned earlier that a national campaign is being launched this week to see the ability of people as opposed to their disability. That is really important. Mr. Clarke referred earlier to some of the changes we have had in terms of the supports for employers as well, and that is important.</p>
+          <p eId="para_155"> Another piece of work is around local enterprise and the idea that people with disabilities have ambitions to be entrepreneurs and are entrepreneurs. The new disability strategy contains a priority action to promote inclusion and accessibility in entrepreneurship through the local enterprise offices.</p>
+          <p eId="para_156">There are 31 LEOs and all of their staff are getting disability awareness training. That training is intended to continue through the lifetime of the strategy. We talked about the work and access scheme, the back to work enterprise allowance and amendments to the wage subsidy scheme. These are all important measures.</p>
+          <p eId="para_157"> That is probably about it. It is a really big focus for us and we have dealt with and will be dealing with it again at the DMC.</p>
+        </speech>
+        <speech by="#" eId="spk_63">
+          <from> Dr. Aideen Hartney<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_158">I thank the Senator. To add to all the activity Ms Canavan has outlined, it is important to be aware of the speed challenge in this space. It is great that the Department of enterprise is now involved as a co-lead on the pillar with the Department of Social Protection and the initiatives being progressed there are all very positive.</p>
+          <p eId="para_159"> On the point about the wage subsidy scheme and the decrease in hours required for that, it will take time for people to become aware of and be comfortable with that. For example, there was the Make Work Pay for People with Disabilities report back in 2017, which steadily increased the earnings disregards for people. Years later, some people still have the wrong information in their heads and, therefore, the fear that if they take up employment, they will lose access to benefits, the medical card and things like that. It is important for the committee to understand that we should not underestimate how long it takes to increase the confidence of disabled people in seeking employment and that it will not disadvantage them in some way, just as it takes time to change employer attitudes. Maybe it is worth saying that we published an e-learning module on our website about disability awareness for employers. It is just lots of practical things that help to break down some of the fears and unknowns that many employers have to try to turn that tide. It is a long game rather than a quick win.</p>
+        </speech>
+        <speech by="#" eId="spk_64">
+          <from> Dr. Rosalyn Tamming<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_160">I was going to say the same thing.</p>
+        </speech>
+        <speech by="#LauraHarmon" eId="spk_65">
+          <from>Senator Laura Harmon<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_161">That is great. I thank the witnesses very much.</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_66">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_162">Cuirim fáilte roimh na finnéithe. There is the unit, then the Taoiseach chairs the delivery and monitoring committee for the strategy and under that the officials and the NDA facilitate as regards the information. There is a data and evidence working group and the disability research and data advisory group. The unit also operates a secretariat to the Cabinet committee on disability. How does that work and how often does it happen?</p>
+          <p eId="para_163"> The other thing I will throw in is that there is an issue, or there has been, that we have not had the correct level of data. That has obviously been improved. When do the officials see us being in a better place with that and with sharing? When will we have the IT case management system? These are all elements that we probably should have had many years ago.</p>
+        </speech>
+        <speech by="#" eId="spk_67">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_164">The data piece is something that has been improving right across the board in terms of investment in the HSE, which is a critical player in this. I do not have a timeline for when that will be fully rolled out. It is going to take a little more time but the roll-out has started. It is going to be really important. Another important initiative that arose at, I believe, the Cabinet committee was the use of the PPS number to allow for the appropriate sharing of data and matching of data. That is critical because as Dr. McCarthy was talking about earlier, families, children and young people are interacting with different parts of the system in multiple ways and we have no way currently of being able to see that complexity.</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_68">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_165">Yes, and that has blown up particularly in relation to housing if you are talking about regular disability housing-----</p>
+        </speech>
+        <speech by="#" eId="spk_69">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_166">Yes.</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_70">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_167">-----right through to supports and residential. People are engaged with services yet the HSE does not know and you are talking about the local authorities having a different list. While there is work being done, we are nowhere near where that needs to be, even on knowing the need, never mind delivering on it.</p>
+        </speech>
+        <speech by="#" eId="spk_71">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_168">That is going to improve quite a bit and unlocking that data sharing is going to be critical to that. We have the national ability supports system, NASS, database and we also have the internal disability supports application management tool, DSAMT. Sometimes, people add those two things together. There is an overlap between them. We are trying to tease all of that out. If we can use PPS numbers, it helps with that. On the housing piece in particular, putting in place the regional leads in the HSE is going to be a real game-changer, alongside targets for the local authorities. We can see it ourselves in terms of the way in which the Department, the HSE-----</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_72">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_169">I am sorry to interrupt. In some local authorities, there is probably an element of a relationship that has been built up over years, but there is a difference from local authority to local authority.</p>
+        </speech>
+        <speech by="#" eId="spk_73">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_170">That is in our sights in terms of standardising that relationship, understanding what the targets are and having a shared understanding of who the cohort are, what their level of need is and when they are likely to need that support. That work is well under way, those regional leads are being appointed and we hope that, over the course of the coming year, we will have a much clearer line of sight of what exactly the level of need is so that we can begin to match that.</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_74">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_171">Ms Canavan thinks that they will all be in position and we will have a significant amount of data on what the need is over the next 12 months.</p>
+        </speech>
+        <speech by="#" eId="spk_75">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_172">We will have the targets shortly on the housing side. The regional leads will be in place, I expect, in the next couple of months.</p>
+        </speech>
+        <speech by="#" eId="spk_76">
+          <from> Mr. Nigel Clarke<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_173">There are a couple of other bits that are probably linked to this. One is the disability capacity review. This is the work that is ongoing and should be finalised relatively soon. It will map out to 2040 the expected level of demand. That work is being developed by the Department of children and will be a very important piece.</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_77">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_174">Is Mr. Clarke fairly sure that it will have access to every piece of information that it needs?</p>
+        </speech>
+        <speech by="#" eId="spk_78">
+          <from> Mr. Nigel Clarke<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_175">Yes. The Department is working on the basis of demographics but also of access to NASS and other datasets. They will all essentially be mapped off against one another at a macro level. As Ms Canavan has said, there has been a lot of progress on datasets and matching of datasets.</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_79">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_176">On data sharing, Ms Canavan has talked about the regional leads but will the HSE and the local authorities be able to share whatever information they have separately?</p>
+        </speech>
+        <speech by="#" eId="spk_80">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_177">Appropriately, obviously, in terms of individuals.</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_81">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_178">GDPR. I get it.</p>
+        </speech>
+        <speech by="#" eId="spk_82">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_179">Also, the CSO is able, rather than looking at individual records, to look at a cohort-level match and say that people who have this need also have this need or are also living in this area. That is part of what we will be able to do.</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_83">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_180">I know, but that is only roughly. At some point, you are going to need specifics.</p>
+        </speech>
+        <speech by="#" eId="spk_84">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_181">Yes. Appropriate data sharing is definitely the way to go. There was a new national data strategy published by the Department of public expenditure in the last few weeks and appropriate data sharing is one of the top things on that list because that helps us all plan and understand what people's needs are. We have also been doing a fair bit of cheerleading for the disability census. That is going to be important as well.</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_85">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_182">That is all vital. In fairness to Deputy Toole, she raised some of the issues around housing. It is about seeing that being delivered upon. The other one is children's services. The education therapy service was mentioned. There is the CDNT review. What are the general results of that? If I was going to take a wild guess, we would not start with assessments of need and CDNTs if we were starting again. We would look at something very different. It probably would be therapies within early learning settings and schools. My fear is that we are not going to be able to deliver all of these services all at once while dealing with the autism assessment protocol and everything else. We are doing bits here and there rather than looking at putting the supports where the need is, dealing with the majority and then whatever bespoke services are required after that. That is my single transferable speech.</p>
+        </speech>
+        <speech by="#" eId="spk_86">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_183">I will let Dr. Tamming say a little more about the specific review. Would we start here?</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_87">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_184">No.</p>
+        </speech>
+        <speech by="#" eId="spk_88">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_185">But then disability-----</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_89">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_186">I know there needs to be an evidence base.</p>
+        </speech>
+        <speech by="#" eId="spk_90">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_187">Disability has changed a hell of a lot over the period, so that is really important. The review is critical and I will let Dr. Tamming speak to that. It is also fair to say that there have been resourcing challenges across the CDNT piece, so we have not been dealing with a consistent application of the model and-----</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_91">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_188">It still could not deliver, even if the Government filled every position.</p>
+        </speech>
+        <speech by="#" eId="spk_92">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_189">What I would also say is primary care is incredibly important-----</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_93">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_190">They all are.</p>
+        </speech>
+        <speech by="#" eId="spk_94">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_191">-----and that is where we need to put a lot of our effort as well because that is where we really-----</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_95">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_192">Most of the kids are in school. That is where a lot of the issues are, and if we could only put the supports in there.</p>
+        </speech>
+        <speech by="#MauriceQuinlivan" eId="spk_96">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_193">Deputies Carrigy and Toole can come in for one minute each. They have to be brief because we have to be out of this room at half-past one.</p>
+        </speech>
+        <speech by="#MichealCarrigy" eId="spk_97">
+          <from>Deputy Micheál Carrigy<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_194">I will get straight to it. We spoke about the autism innovation strategy before. It is in the programme for Government to legislate for it. Where is it at?</p>
+          <p eId="para_195"> The autism innovation fund is in the 2025-26 strategy. I raised it with the Taoiseach during Questions on Policy or Legislation. It was never opened, and there is no application process for the family groups that it was intended for over the past two years. I got back parliamentary question responses informing me that it was nowhere near being opened up for applications. An official in the Department told me that my son was not privileged enough to have something legislated to give him equal rights. He and others are entitled to equal rights, and that is what we are all trying to do here. It is not a privilege to have that put on a legal basis. Doing that would show the disabled community how serious we are we when it comes to legislating rights for all disabilities.</p>
+        </speech>
+        <speech by="#" eId="spk_98">
+          <from> Mr. Nigel Clarke<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_196">The legislative piece is going to be looked at in the context of the review of the Disability Acts, which is very much under way. The intention is to look at how that can be done under that review.</p>
+          <p eId="para_197"> On the autism innovation fund, we are not over it. We will prompt again-----</p>
+        </speech>
+        <speech by="#MauriceQuinlivan" eId="spk_99">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_198">I am sorry. We are way over time.</p>
+        </speech>
+        <speech by="#GillianToole" eId="spk_100">
+          <from>Deputy Gillian Toole<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_199">Have we a timeline for the cost-of-disability payment? There is also the question of accountability for the implementation of commitments. Dr. McCarthy mentioned projects. How will they be mainstreamed?</p>
+        </speech>
+        <speech by="#" eId="spk_101">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_200">Regarding timelines, that is going into its own further co-creation process.</p>
+        </speech>
+        <speech by="#" eId="spk_102">
+          <from> Mr. Nigel Clarke<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_201">A payment will be made in quarter 1. There is a date, but I do not know it. Some €119 million will go out to 240,000 people in quarter 1.</p>
+        </speech>
+        <speech by="#" eId="spk_103">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_202">That is in 2027. I am sorry, but I missed the Deputy's second question.</p>
+        </speech>
+        <speech by="#GillianToole" eId="spk_104">
+          <from>Deputy Gillian Toole<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_203">It was about accountability for implementation of the commitments.</p>
+        </speech>
+        <speech by="#" eId="spk_105">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_204">We have the biannual report, we have the DMC and we have the Cabinet committees. That is the way we are working it at the moment.</p>
+        </speech>
+        <speech by="#" eId="spk_106">
+          <from> Mr. Nigel Clarke<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_205">We also have the committee members, by the way.</p>
+        </speech>
+        <speech by="#" eId="spk_107">
+          <from> Ms Elizabeth Canavan<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_206">Most Departments feel that they are put to the pin of their collar. If there is anything raised with us, and if we do not raise it formally through those structures, we raise it privately with them.</p>
+          <p eId="para_207"> On the projects that Dr. McCarthy referred to, we want to see what comes out of this communications piece. My vision of this has always been that at no matter what stage it becomes apparent to a parent that they need some help, they see a clear pathway that is not going off in 50 different directions and they are not terrified of what it is. We want to see what will be useful, and when we get the output of that, we will publish it and bring options to the Government on the best way forward.</p>
+        </speech>
+        <speech by="#" eId="spk_108">
+          <from> Dr. Joanne McCarthy<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_208">The consultations will include colleagues from other Departments as well. They will hear about it as well and be expected to-----</p>
+        </speech>
+        <speech by="#MauriceQuinlivan" eId="spk_109">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_209">Deputy Ó Murchú asked about the CDNT review.</p>
+        </speech>
+        <speech by="#" eId="spk_110">
+          <from> Dr. Rosalyn Tamming<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_210">We did not look at it from the perspective of where we would start if we did not start here. We looked at it from the point of view that we had a CDNT service. It was set up against 12 principles. How is it performing against those? The review threw up a lot of issues and people gave their opinions on how it could be improved. One of the things was that CDNTs should not be looked at in isolation of primary care and child and adolescent mental health services, CAMHS.</p>
+        </speech>
+        <speech by="#RuairiOmurchu" eId="spk_111">
+          <from>Deputy Ruairí Ó Murchú<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_211">Communication was a major thing.</p>
+        </speech>
+        <speech by="#" eId="spk_112">
+          <from> Dr. Rosalyn Tamming<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_212">Yes. It came up, and it included communications with parents and between professionals. There were a lot of issues. Hopefully, the review will be published relatively soon. We have a meeting with the HSE tomorrow to try to advance that.</p>
+        </speech>
+        <speech by="#MauriceQuinlivan" eId="spk_113">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_213">I apologise to members that the unintended suspension led to us having a shorter time than we were supposed to. There is another committee coming into the room, so the meeting is now over.</p>
+          <p eId="para_214"> I thank the witnesses for attending and for the very useful information they supplied us with before the meeting, as well as for their contributions.</p>
+        </speech>
+        <summary eId="sum_7"> Cuireadh an comhchoiste ar athló ar 11.34 a.m. go dtí 9.30 a.m., Dé Céadaoin, an 9 Nollaig 2026.</summary>
+        <summary eId="sum_8"> The joint committee adjourned at 11.34 a.m. until 9.30 a.m. on Wednesday, 9 December 2026.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

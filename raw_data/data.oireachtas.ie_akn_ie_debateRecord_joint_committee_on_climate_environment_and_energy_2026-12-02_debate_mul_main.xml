@@ -1,0 +1,945 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_climate_environment_and_energy/2026-12-02/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_climate_environment_and_energy/2026-12-02/debate"/>
+          <FRBRdate date="2026-12-02" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_climate_environment_and_energy"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_climate_environment_and_energy/2026-12-02/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_climate_environment_and_energy/2026-12-02/debate/mul@"/>
+          <FRBRdate date="2026-12-02" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_climate_environment_and_energy/2026-12-02/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_climate_environment_and_energy/2026-12-02/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-05" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="AliceMaryHiggins" href="/ie/oireachtas/member/id/Alice-Mary-Higgins.S.2016-04-25" showAs="Alice-Mary Higgins"/>
+        <TLCPerson eId="BarryHeneghan" href="/ie/oireachtas/member/id/Barry-Heneghan.D.2024-11-29" showAs="Barry Heneghan"/>
+        <TLCPerson eId="GarethScahill" href="/ie/oireachtas/member/id/Gareth-Scahill.S.2025-01-29" showAs="Gareth Scahill"/>
+        <TLCPerson eId="JenniferWhitmore" href="/ie/oireachtas/member/id/Jennifer-Whitmore.D.2020-02-08" showAs="Jennifer Whitmore"/>
+        <TLCPerson eId="JohnClendennen" href="/ie/oireachtas/member/id/John-Clendennen.D.2024-11-29" showAs="John Clendennen"/>
+        <TLCPerson eId="MalcolmNoonan" href="/ie/oireachtas/member/id/Malcolm-Noonan.D.2020-02-08" showAs="Malcolm Noonan"/>
+        <TLCPerson eId="NaoiseOCearuil" href="/ie/oireachtas/member/id/Naoise-Ó-Cearúil.D.2024-11-29" showAs="Naoise Ó Cearúil"/>
+        <TLCPerson eId="NaoiseOMuiri" href="/ie/oireachtas/member/id/Naoise-Ó-Muirí.D.2024-11-29" showAs="Naoise Ó Muirí"/>
+        <TLCPerson eId="PaDaly" href="/ie/oireachtas/member/id/Pa-Daly.D.2020-02-08" showAs="Pa Daly"/>
+        <TLCPerson eId="ReadaCronin" href="/ie/oireachtas/member/id/Réada-Cronin.D.2020-02-08" showAs="Réada Cronin"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM AERÁID, COMHSHAOL AGUS FUINNEAMH</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Climate, Environment and Energy</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-02">Dé Céadaoin, 02 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-02">Wednesday, 02 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 12:30 p.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 12:30 p.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#JohnClendennen">John Clendennen</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#MarkDuffy">Mark Duffy</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#ReadaCronin">Réada Cronin</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#AliceMaryHiggins">Alice-Mary Higgins</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#PaDaly">Pa Daly</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#MalcolmNoonan">Malcolm Noonan</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#BarryHeneghan">Barry Heneghan</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#GarethScahill">Gareth Scahill.*</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#NaoiseOCearuil">Naoise Ó Cearúil</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_12">
+                  <person refersTo="#JenniferWhitmore">Jennifer Whitmore.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">* In éagmais / In the absence of Senator Noel O'Donovan.</summary>
+          <summary eId="sum_5">
+            <person as="#Chair" refersTo="#NaoiseOMuiri">Teachta / Deputy Naoise Ó Muirí sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>General Scheme of the Electricity (Supply) (Amendment) Bill 2026: Discussion<recordedTime time="2026-12-02T12:30:00+00:00"/></heading>
+        <speech by="#NaoiseOMuiri" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T12:30:00+00:00"/></from>
+          <p eId="para_13">Apologies have been received from Deputies Malcolm Byrne and Ciarán Ahern. Apologies have been received from an Seanadóir Noel O'Donovan, who will be substituted for by Senator Gareth Scahill today.</p>
+          <p eId="para_14"> We are engaging with witnesses on pre-legislative scrutiny of the general scheme of the electricity (supply) (amendment) Bill 2026. The Bill aims to improve the resilience and reliability of Ireland's electricity network by strengthening powers to manage vegetation and forestry-related risks, prevent damage to electricity infrastructure and support the restoration of power following severe weather events. The committee previously agreed to undertake pre-legislative scrutiny and we plan to report to Dáil Éireann by 9 February 2027. The committee has also invited public submissions on the proposed legislation. The public consultation opened on Monday, 30 November, and will close on Monday, 7 December.</p>
+          <p eId="para_15"> I welcome the following witnesses to the first session: from the Department of Climate, Energy and the Environment, Mr. Shane Hennessy, principal officer, Mr. Christiaan Feehan, assistant principal officer, and Ms Noelle Carroll, higher executive officer; from ESB Networks DAC, Mr. Brian Brady, head of network resilience and climate adaptation, Ms Karen McGeough, senior manager for storm resilience and readiness, and Mr. Declan Whyte, forestry manager; and from the Department of Agriculture, Food and the Marine, Mr. Seamus Dunne, senior forestry inspector, and Mr. Emmet Byrnes, forest inspector grade 1.</p>
+          <p eId="para_16"> I remind everybody in attendance to make sure their mobile phones are on silent mode or switched off.</p>
+          <p eId="para_17"> Before I invite the witnesses to deliver their opening statements, I advise them of the following in relation to parliamentary privilege. Witnesses and members are reminded of the long-standing parliamentary practice that they should not criticise or make charges against any person or entity by name or in such a way as to make him, her or it identifiable, or otherwise engage in speech that might be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative that they comply with any such direction.</p>
+          <p eId="para_18"> The format of the meeting is that I will invite the witnesses to make an opening statement to a maximum of five minutes. Once they have been delivered, I will then call members of the committee, in the order they have indicated to me, to put their questions. The committee operates a rota system, which gives each member an initial five minutes.</p>
+          <p eId="para_19">Those five minutes are for questions and answers, so I ask that members be succinct in their questions and witnesses succinct in their responses. The duration of the meeting is limited and, therefore, times must be strictly adhered to. I ask everybody to please focus on their contributions.</p>
+          <p eId="para_20"> I call on Mr. Hennessy to give his opening statement on behalf of the Department of Climate, Energy and Environment in conjunction with the Department of Agriculture, Food and the Marine.</p>
+        </speech>
+        <speech by="#" eId="spk_2">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T12:40:00+00:00"/></from>
+          <p eId="para_21">I thank the Chair, Deputies and Senators for the invitation to appear before the committee today to discuss the general scheme of the electricity (supply) (amendment) Bill 2026. I am accompanied today by Christian Feehan and Noelle Carroll, and we welcome the opportunity to assist the committee in its consideration of the proposed legislation.</p>
+          <p eId="para_22"> Before turning to the substance of the general scheme, I would like to acknowledge the considerable contribution of ESB Networks, the Department of Agriculture, Food and the Marine, the Office of the Attorney General, Coillte, forestry and landowner representative organisations and other stakeholders whose expertise, operational experience and engagement have informed the proposals before the committee.</p>
+          <p eId="para_23"> At its heart, this legislation is about protecting communities and the customers who depend on a safe, secure and reliable electricity supply. It is about reducing the likelihood, scale and duration of electricity outages during severe weather events and strengthening the resilience of critical infrastructure upon which homes, farms, businesses and essential public services depend.</p>
+          <p eId="para_24"> The immediate context for this legislation was Storm Éowyn. Approximately 768,000 customers lost electricity supply, more than 10,000 network faults were recorded and approximately 4,500 poles required replacement. Restoration of supply required the largest recovery operation in the history of ESB Networks.</p>
+          <p eId="para_25"> However, the consequences extended well beyond the electricity network itself. Businesses and farms experienced prolonged disruption, telecommunications and water services were affected and communities across the country experienced significant disruption to daily life. The financial consequences were also substantial. Insured losses are estimated to have exceeded €300 million while ESB Networks incurred €75 million in direct operating expenses and approximately €110 million in total costs, while Coillte reported direct losses exceeding €80 million arising from windblown forestry. The experience reinforced a fundamental point: electricity network resilience is not solely an energy issue; it is also an issue of economic resilience, community well-being, climate adaptation and the functioning of critical infrastructure.</p>
+          <p eId="para_26"> While effective emergency response and restoration capabilities remain essential, resilience cannot be built solely around responding to damage after it has occurred. It requires the proactive identification and management of foreseeable risks. This is also central to Ireland’s wider climate adaptation agenda. The challenge extends beyond responding to Storm Éowyn to ensuring that our electricity network remains resilient under future climate conditions. The Department's response to Storm Éowyn has therefore been structured around three complementary pillars: operational resilience, network investment and legislative reform.</p>
+          <p eId="para_27"> The first pillar is operational resilience. Following Storm Éowyn, ESB Networks implemented a substantial resilience programme targeting those parts of the network identified as being particularly vulnerable. Approximately 3,782 km of electricity infrastructure within forestry areas has been assessed and more than 1,800 forestry owners have been engaged. Approximately 25,000 km of hedgerows have been inspected and maintained, while works have been completed on more than 12,000 vulnerable trees. Additional forestry harvesting resources have been mobilised, emergency material stocks have been increased, mutual aid arrangements have been strengthened and operational preparedness has been enhanced. Work has also been undertaken to strengthen workforce capacity through targeted training initiatives and the expansion of specialist skills relevant to forestry operations, vegetation management and network restoration. Importantly, this work has not waited for legislation. Significant resilience measures have already been delivered and continue to be delivered while the legislative framework is being developed.</p>
+          <p eId="para_28"> The second pillar is network investment. Through price review 6, PR6, provision has been made for investment of up to €18.9 billion in Ireland’s electricity networks between 2026 and 2030, including approximately €990 million specifically directed towards resilience and climate adaptation.</p>
+          <p eId="para_29"> The third pillar is legislative reform. Much of the existing statutory framework governing vegetation management and engagement with landowners has its origins in legislation enacted almost a century ago. While that framework provides important operational powers, it was not designed to support the scale or nature of the preventative, risk-based resilience programmes now required. The general scheme comprises several interrelated measures, including enhanced proactive vegetation management powers, enhanced emergency restoration powers, forestry corridors comprising electricity safety corridors and forestry resilience zones, a statutory compensation framework, enhanced inspection and assessment powers and environmental safeguards.</p>
+          <p eId="para_30"> The framework evolved significantly during its development, informed by operational experience, extensive stakeholder engagement, legal review and interdepartmental collaboration. A range of approaches was considered from substantially greater intervention through to greater reliance on existing statutory and operational arrangements. The framework before the committee reflects a deliberate policy choice. The Department considers that a balanced, risk-based approach offers a more sustainable and deliverable long-term solution than either widespread corridor clearance or maintaining existing arrangements without change. The objective is not to remove forestry from significant parts of the landscape; it is to ensure that forestry and electricity infrastructure can continue to coexist in a manner that supports a resilient electricity network and a productive, sustainable forestry sector. The framework is intended to support that coexistence through a balanced and proportionate approach to resilience management, informed by operational experience, stakeholder engagement and evidence-based decision-making.</p>
+          <p eId="para_31"> Affordability is also an important consideration. However, the costs of strengthening resilience must be considered alongside the wider economic and societal costs of network vulnerability. The framework has also been developed having regard to environmental assessment requirements, forestry legislation, property rights and wider legal obligations, recognising that resilience measures must be capable of operating within these existing frameworks. Throughout development of the framework, careful consideration was given to ensuring that resilience measures could operate in a manner that is both legally robust and consistent with existing environmental obligations.</p>
+          <p eId="para_32"> Ultimately, the Department’s objective is to deliver better outcomes for communities and electricity customers through a framework that balances resilience, sustainability, affordability and fairness. Alongside operational resilience measures and substantial network investment, the proposed legislation is intended to provide the statutory foundations necessary to support a more resilient electricity network in the years ahead.</p>
+          <p eId="para_33"> The Department considers that the general scheme provides an appropriate basis for progressing these objectives. The framework before the committee reflects extensive operational experience, stakeholder engagement and legal and policy development undertaken since Storm Éowyn. We welcome the opportunity to engage with the committee on the framework and look forward to hearing members' views, questions and recommendations.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T12:40:00+00:00"/></from>
+          <p eId="para_34">I call on Mr. Brady to deliver his opening statement on behalf of ESB.</p>
+        </speech>
+        <speech by="#" eId="spk_4">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T12:40:00+00:00"/></from>
+          <p eId="para_35">I thank the Cathaoirleach and members of the committee for the invitation to contribute to the committee's pre-legislative scrutiny of the general scheme of the Bill, which will provide for proactive vegetation management and the establishment and maintenance of forestry corridors to provide resilience for the network.</p>
+          <p eId="para_36"> I am head of network resilience and climate adaptation in ESB Networks. I am joined by senior managers Declan Whyte, who is responsible for network forest and vegetation strategy, and Karen McGeough, who is responsible for storm resilience and readiness. We welcome this opportunity to discuss an enduring framework for managing vegetation adjacent to power lines so that homes, farms and businesses will have a reliable electricity supply.</p>
+          <p eId="para_37"> Our climate is changing. This means wetter winters and potentially more intense storms for Ireland. These conditions increase the risk of trees falling onto power lines and increase complexity to carry out repairs. Recent extreme winds have shown how serious this risk can be. We recognise the hardship that families, farms, businesses and communities experienced during Storm Éowyn. Those experiences show why we must adapt to climate change and reduce the risk of falling trees damaging the electricity network. This is what the Bill is about.</p>
+          <p eId="para_38"> Our Storm Éowyn review, which was published in October 2025, found that over 59% of recorded faults involved trees from adjacent hedgerows and forestry. Fallen forestry can damage overhead lines and poles and obstruct access for repair crews, prolonging restoration. Alongside our continued regular investment and maintenance programmes, ESB Networks has been progressing a number of strategic initiatives since the storm, including the establishment of a resilience programme to cut at-risk trees in the worst-affected locations, increasing our stock of materials needed for storm repairs and strengthened mutual assistance arrangements for getting help from other electricity operators.</p>
+          <p eId="para_39"> A core element of our Winter 2025 Grid Resilience Plan published in March 2025 is a voluntary programme of clearing high-risk hedgerow trees and forestry in danger of falling on our electricity network. Since that date, we have engaged with over 1,900 forestry owners. Through this programme, voluntary agreement has been reached to clear over 40 km of high-risk forestry corridors. We have also addressed over 16,000 diseased and damaged hedgerow trees. I want to take this opportunity to acknowledge the co-operation of landowners and forestry representatives in achieving this. We have made provision to continue this programme through 2027 in anticipation of this legislation.</p>
+          <p eId="para_40"> Ireland has a dispersed rural population served predominantly by an overhead electricity network. Therefore, the risks presented by storms will always be with us, but the worst impacts can be reduced as we continue this work over a number of price reviews.</p>
+          <p eId="para_41">We welcome the Government’s decision to bring forward legislation to put forestry corridors on a statutory footing. Our objective is a proportionate framework that allows electricity infrastructure and forestry to exist alongside one another, while reflecting a lowest-cost approach for the electricity customer and the State. This statutory framework will enable the delivery of an efficient, resilient and enduring forestry corridor solution for the distribution electricity system while coexisting with a growing forestry sector.</p>
+          <p eId="para_42"> In considering the objective, we have developed a technical proposal for resilient forestry corridors, which is published on our website. We emphasise three priorities. The first is to stop the risk getting worse. New planting and replanting of forestry offers an opportunity to consider how best to reduce windthrow risk in future storms, particularly in the resilience zone, which extends 55 m centred on the electricity network. Only the 20 m safety zone is to be kept clear of forestry. Clear-felling beyond the safety zone should only be a last resort and be done in limited cases where risk cannot otherwise be adequately managed. The second is to take a risk-based approach to existing forestry. Risk assessment of existing or legacy forests recognises that risk differs with species, age, height, exposure and ground conditions. Intervention can then focus on locations where windblow presents a high risk to customers. The framework provides forest owners with an opportunity to address identified risks within an appropriate timeframe and for ESB Networks to address the risk where it remains, including resilience maintenance. The third is fair compensation. We support fair, transparent and proportionate compensation, with the detailed arrangements to be set out in secondary legislation. In anticipation of this, ESB Networks undertakes that forest owners entering into voluntary agreements with us today will not be disadvantaged in compensation terms by proceeding before the statutory arrangements are in place.</p>
+          <p eId="para_43"> ESB Networks supports the general scheme of the Bill. In the context of climate change, the nature of the electricity network and the criticality of a resilient electricity supply to homes, farms and businesses, ESB Networks considers this legislation to be an imperative. This statutory framework will enable a reliable electricity supply, which takes into account the impact on commercial forestry and is cognisant of the costs borne by the electricity customer and the State. We look forward to working with the Government, landowners and the forestry sector as the Bill progresses.</p>
+          <p eId="para_44"> I thank the Cathaoirleach. We are happy to take the committee's questions.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_5">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_45">Go raibh maith agat. I will call members in the order they indicated to me. I call an Seanadóir Noonan.</p>
+        </speech>
+        <speech by="#MalcolmNoonan" eId="spk_6">
+          <from>Senator Malcolm Noonan<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_46">I welcome our witnesses and commend ESB Networks on its incredible work. Storm Éowyn was an unprecedented event and I commend the work done by crews and international crews managing the fallout of it.</p>
+          <p eId="para_47"> I welcome the general scheme of the Bill. I have questions about what might have been seen as excessive management of vegetation, perhaps of roadside trees, though maybe not in ESB Networks case. Does ESB Networks have at its disposal ecologists and agriculturists, either on the payroll or in an advisory role, who work to manage and assess trees regarding whether their complete removal or a reduction in their crown is required?</p>
+        </speech>
+        <speech by="#" eId="spk_7">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_48">I will ask Mr. Whyte to comment on the exact qualifications of our arborists who cut the trees. For the diseased and damaged trees, including those with ash dieback, which we come across in hedgerows and cut out entirely, we are at the end of a tendering process for the planting of compensatory trees in lieu of them. We hope this winter to plant between 40,000 and 50,000 in total.</p>
+        </speech>
+        <speech by="#" eId="spk_8">
+          <from> Mr. Declan Whyte<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_49">We have doubled our arborists who are cutting trees. A new course was established in 2023 in the Galway and Roscommon Education and Training Board and we had input into the course make-up. Approximately 60% of those who participate in that two-year level 6 course work for our contractors. On top of that, we have access to ecologists through engineering on major projects and outsourced contracting and consultancy businesses. We also have in-house arborists and foresters in the business. Between ESB Networks, our contractors and consultants, we are adequately covered in that space.</p>
+        </speech>
+        <speech by="#MalcolmNoonan" eId="spk_9">
+          <from>Senator Malcolm Noonan<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_50">I appreciate that after a storm event the imperative is to restore power to households and businesses but in the longer term, and I am not sure it can be dealt with in this legislation, is there an opportunity to look at the general health of roadside trees, not necessarily forestry? Perhaps it is a local authority issue. Is there an opportunity to look at the general health of tress that may impact on ESB Networks powerlines and make assessments, in individual cases, about whether a tree might be better left upstanding and reduced rather than removed completely?</p>
+          <p eId="para_51"> In the case of ash dieback, there are some positive indicators that we may be able to find resilience in approximately 10% of ash trees. Some of that may involve leaving some ash trees upstanding. What we have noticed in recent years is significant removal of ash that could impede our opportunity to try to build resilience into the provenance of ash trees in Ireland. Does ESB Networks have any comment on that?</p>
+        </speech>
+        <speech by="#" eId="spk_10">
+          <from> Mr. Declan Whyte<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_52">We inspect our medium voltage, MV, network on a three-year basis. Our timber contractors inspect it and the inspections occur in advance of the crews coming to clear the vegetation away from the network. We select weakened and diseased trees only. We do not remove all trees.</p>
+        </speech>
+        <speech by="#MalcolmNoonan" eId="spk_11">
+          <from>Senator Malcolm Noonan<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_53">Okay. There is no clock, Chair.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_12">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_54">I know. I am watching it, Senator, but unfortunately the technology is not working again this week.</p>
+        </speech>
+        <speech by="#MalcolmNoonan" eId="spk_13">
+          <from>Senator Malcolm Noonan<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_55">The Cathaoirleach can ring a bell or something.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_14">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_56">I can, or do a dance.</p>
+        </speech>
+        <speech by="#MalcolmNoonan" eId="spk_15">
+          <from>Senator Malcolm Noonan<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_57">Did ESB Networks engage with the Department of Housing, Local Government and Heritage on the revised rural housing policy, which emerged in the past year? Under it, we could see a lot more one-off rural housing, which has an impact on ESB Networks and its networks in providing powerlines to all the new houses. Is ESB Networks concerned about a wider proliferation of dispersed rural housing, which could have an impact from an economic point of view on the delivery of power and storm resilience?</p>
+        </speech>
+        <speech by="#" eId="spk_16">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_58">On the Senator's first question, certainly in my remit, I am not aware of any engagement with that Department, but that is not to say there was none. We are available to support any review any Department is doing and happy to contribute to it. We are in the business of connecting electricity to anyone who wants it anywhere in the State. We are happy to do that. We do it well and provide a reliable electricity supply. </p>
+        </speech>
+        <speech by="#MalcolmNoonan" eId="spk_17">
+          <from>Senator Malcolm Noonan<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_59">This is my final question.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_18">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_60">This is your last question, a Sheanadóir.</p>
+        </speech>
+        <speech by="#MalcolmNoonan" eId="spk_19">
+          <from>Senator Malcolm Noonan<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_61">Some of the challenges around forestry corridors and the way forestry is managed in Ireland might be affected by the clear-cutting of forestry in one large swathe. On recommendations from this committee that come out of the pre-legislative scrutiny, could consideration around continuous cover forestry or a different approach to forestry management help to build resilience in our forestry network?</p>
+        </speech>
+        <speech by="#" eId="spk_20">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T12:50:00+00:00"/></from>
+          <p eId="para_62">In my opening statement, I talked about the first step being to stop the risk getting greater. That is what I was talking about in how we consider how we plant forestry to future-proof it for climate adaptation, no more than the electricity network. During the summer we published an international review where we looked at what other countries are doing in forestry and how they manage it. Continuous cover management is certainly good and native forest plantations are far more resilient than commercial forests, so consideration should be given to how we adapt our planting designs to make them more resilient. As I said, we use a clear 20 m zone, for safety reasons.</p>
+          <p eId="para_63">Outside that is a falling distance, which is 55 m wide, and we call that a resilience zone. Those would be fairly standard terms across the industry as a whole. Planting in that resilience zone should not be stopped. We should use as much space for afforestation as we can get. We should plant there, but in that area in particular we should consider how we plant resilient forest. That could be mixed species. It could be planting at different times, so that it is mixed age. It could be native forest or it could be continuous forest management, as the Senator said. They are all options.</p>
+        </speech>
+        <speech by="#ReadaCronin" eId="spk_21">
+          <from>Deputy Réada Cronin<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_64">I thank the witnesses for coming in. This legislation is in front of us because of the trauma that hit the country. Deputies Claire Kerrane, Mairéad Farrell and Rose Conway-Walsh are still traumatised by Storm Éowyn and what their constituents went through, some of them being without electricity for several weeks. I would like to concentrate on the Department first, and on network resilience. The Department places considerable emphasis on vegetation management, but what proportion of the outages during Storm Éowyn were caused by weaknesses in the electricity infrastructure itself? We know that the grid is under significant strain now from increased numbers of data centres. Are we addressing the weaknesses in the system? Has the Department considered whether we should be undergrounding in certain areas? Has it done a cost analysis on that?</p>
+        </speech>
+        <speech by="#" eId="spk_22">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_65">The Deputy raised grid capacity, connections and resilience, but today is about the resilience of the network with regard to forestry. The way in which we have approached it is to focus on damage that could potentially be caused by vegetation, and to ensure that there is a framework in place for preventative vegetation management where vegetation is likely to impact infrastructure. To the Deputy's point about undergrounding, my understanding is that there are cost and environmental implications to doing that. I might ask ESB Networks to give more detail on why undergrounding in forestry areas is not part of what we are looking at today.</p>
+        </speech>
+        <speech by="#" eId="spk_23">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_66">There are two parts to the Deputy's question. On the first, vegetation and forestry accounted for 59% of the faults. Forestry was 8.5%, but even though it is only 8.5%, it has quite a disproportionate effect because of the amount of work and time needed to clear those faults. On the rest of the faults and the condition of the network, we have published another report on our website, which is freely available. We looked at the design standard and the strength of our network, with a view to considering where the other faults are coming from. It is an interim report and I will explain why. It identified that the vast majority of our network is good for wind speeds of 180 km/h, but we published it as an interim report because we want to consider what wind speeds our network will need to withstand in future storms, given that the climate is changing. We expect to publish the final report in the coming weeks.</p>
+        </speech>
+        <speech by="#ReadaCronin" eId="spk_24">
+          <from>Deputy Réada Cronin<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_67">Is this about vegetation management?</p>
+        </speech>
+        <speech by="#" eId="spk_25">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_68">No, this is about the strength of the network. It is about its inherent mechanical strength.</p>
+        </speech>
+        <speech by="#ReadaCronin" eId="spk_26">
+          <from>Deputy Réada Cronin<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_69">The Department is giving vegetation management powers to the ESB. Does Mr. Brady think that will require more resources for ESB Networks?</p>
+        </speech>
+        <speech by="#" eId="spk_27">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_70">In terms of forestry corridors under this legislation, we have had a programme up and running since Storm Éowyn of contacting forest owners and cutting corridors. We expect to be able to continue that with broadly the same level of resources we are using today.</p>
+          <p eId="para_71"> The Deputy's second question was about undergrounding. We are a rural country, characterised by very long lengths of overhead network per customer - roughly three times more network length per customer than the UK. Anything done on our network involves scale. As I mentioned, when Senator Noonan asked me about another matter, we published an international review during the summer, which was conducted by KPMG. One of the specific parts of that review covers undergrounding. It looks at what other utilities have done on undergrounding and the costs associated with it. To cut a long story short, it is too expensive. Disproportionately expensive would be the term.</p>
+        </speech>
+        <speech by="#ReadaCronin" eId="spk_28">
+          <from>Deputy Réada Cronin<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_72">What is ESB Networks doing? It will cost €990 million for resilience and climate adaptation in the €18.9 billion investment programme. How was that figure calculated and what assurances can Mr. Brady give us that it will not be passed on to customers?</p>
+        </speech>
+        <speech by="#" eId="spk_29">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_73">The €990 million referred to is part of the price review 6 programme, which is our programme of work for the next five years. It covers a whole range of activities on our network to strengthen it and make it fit for purpose. For example, it includes replacing 80,000 poles, reconductoring of the order of 3,000 km, safety clearance timber-cutting and approximately 4,000 remote switches on the network, which isolate faults more quickly. That is part of the price review, which was put in place last year with the regulator.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_30">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_74">I am thinking of the pieces that intersect with this. I recall that when I had just come into the Seanad, we had the Heritage Bill 2016. One of the changes made at that time related to, for example, road safety. There was an overlap whereby a landowner would have to go to the council, and the council would basically have responsibility for decisions on hedge-cutting outside the permitted period. A change happened that I think was a bad idea. We had looked to strengthen the provision so that concerned persons, not necessarily landowners or those with an economic interest in land, would have a mechanism by which they could alert local councils to things they saw that may be risks, which would then be assessed by the council. What actually happened in that legislation was that it shifted to where the Roads Act would be directly interpreted by every landowner without any recourse to the council. There were many problems with that because it meant we began to have less of a record of what was actually happening, as well as less of a standard. Hedgerows are a key part of our climate targets. Ireland has much less forestry than most other countries in Europe, so we count our hedgerows to try to meet our cover requirements and our carbon requirements.</p>
+          <p eId="para_75"> Under the notice section of the general scheme, there are notifications for landowners and those with an interest in the land, but I am wondering about engagement with local councils. I understand there may be emergencies in which that cannot be done, but there is what needs to be done because a storm is coming next week, and then there is what is done in a preventative way because there may be storms this winter. In those contexts, is there or should there be scope in the legislation for engagement with the local authorities rather than just with the landowners? Is that being looked at, or could it be strengthened in the Bill?</p>
+          <p eId="para_76"> On the powers being given, such as lopping and cutting, the witnesses mentioned the idea of a shift in the forestry model. I think that is what we need. Could ESB Networks or others initiate or suggest planting, preventative nature-based solutions or a shift in planting type with regard to our hedgerows? We should be looking for change rather than removal, but the powers being given here seem to be all removal powers.</p>
+        </speech>
+        <speech by="#" eId="spk_31">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:00:00+00:00"/></from>
+          <p eId="para_77">On the Senator's first question about council engagement, the current engagement with landowners is, as the Senator said, the seven-day notice period. Engagement with councils is something we could look to incorporate, depending on the recommendations in the report. However, much of what is in the Bill is the proactive maintenance part.</p>
+          <p eId="para_78">Obviously, during emergency situations where ESB Networks on the ground see a potential issue with a tree or vegetation interfering with the network, it would have the rights to cut that. We could definitely look at doing something around engagement with the Department of housing and local councils on that proactive piece.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_32">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_79">Did Mr. Brady want to come in on that?</p>
+        </speech>
+        <speech by="#" eId="spk_33">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_80">I do not think I have a whole lot more to add.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_34">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_81">On practical engagement, for example, when we talk about mature trees in particular, that is not really in the Bill. It does not say just the weakened and damaged trees. There is also scope for those trees that pose a potential and foreseeable risk. </p>
+          <p eId="para_82"> I have talked a lot about Japanese root binding. When we look at trees that are 100 years old or those that are larger and more substantial, tree relocation is a practice that exists. It is not commonly used in Ireland, but could this be something we look at as one option for ESB Networks? I am not talking about the one-week, a storm is coming risk, but the preparation for a coming winter risk. Is tree relocation something ESB Networks has looked at, particularly when we talk about larger, more substantial mature trees in this context?</p>
+        </speech>
+        <speech by="#" eId="spk_35">
+          <from> Mr. Declan Whyte<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_83">In effect, we inspect our network on a three-yearly cycle, so about one third of our network is inspected every year on the MV level. We have fully qualified arborists who go out in advance of any cutting crews. They inspect the health of the trees. We only remove diseased trees. We do not remove firm trees that do not pose a risk to the network.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_36">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_84">The question really is that in the long term, would ESB Networks consider moving trees, even if they are healthy, if it knows they will be problematic in the long term? That is the Senator's question.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_37">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_85">It is. The legislation is not restricted to diseased trees. For example, we know the insurance industry has pressed for removal of healthy trees in the past. There is not that safeguarding in the legislation, so I am looking to a wider range of tools that might be deployed.</p>
+        </speech>
+        <speech by="#" eId="spk_38">
+          <from> Mr. Declan Whyte<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_86">That is not currently a practice we would undertake. </p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_39">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_87">Again, that is one we could maybe provide for in this legislation. It literally says lop and cut, so it gives ESB Networks a very narrow tool.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_40">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_88">I have to bring in Deputy Whitmore, but we will come around again.</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_41">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_89">I have a couple of questions. The emergency corridor is set at 20 m. Where did that figure come from? That is 10 m on either side. I presume ESB Networks has done risk assessments on whether or not that would capture the most high-risk potential falls. The ESB puts a huge amount of work into this on an annual basis, with 25,000 km of hedgerows and 3,700 km of electricity infrastructure within forestry areas being assessed. How much of that would be within Coillte forestry? Is that figure known?</p>
+        </speech>
+        <speech by="#" eId="spk_42">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_90">The 20 m safety zone is primarily there for the safety of both electrical and forestry staff, if they are working near the network. It provides a level of resilience for the network for loose branches and that kind of thing, rather than falling trees. It comes from the long-established and long-standing arrangement of what the corridor is. There has been no change to that. </p>
+          <p eId="para_91"> I forget the second question.</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_43">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_92">How much of the 3,700 km of electricity infrastructure within forestry is within Coillte lands?</p>
+        </speech>
+        <speech by="#" eId="spk_44">
+          <from> Mr. Declan Whyte<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_93">That figure is currently 25%.</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_45">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_94">That is within Coillte lands.</p>
+        </speech>
+        <speech by="#" eId="spk_46">
+          <from> Mr. Declan Whyte<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_95">Within Coillte estates.</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_47">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_96">Following up on Senator Noonan's comments relating to whether the resilience zone should be reviewed, at present, if Sitka spruce is in an area, it is going to be a lot more vulnerable to winds. Have there been conversations between ESB Networks and Coillte on having a proactive approach to that zone and ensuring there is continuous cover forestry or native cover in that zone to prevent any risk of falls?</p>
+        </speech>
+        <speech by="#" eId="spk_48">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_97">Yes, we have conversations. We have been working closely with the Department of agriculture and our own Department, and there are plenty more conversations to be had as the legislation goes on. The scope of this Bill is designed to be the least amount of powers necessary and it is at the discretion of the landowner to decide what to plant in that area. They have the scope to plant what they want but I expect with climate change, they will have an interest in considering or reconsidering how and where they plant.</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_49">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_98">ESB Networks covers the cost of the work it currently conducts on those Coillte lands.</p>
+        </speech>
+        <speech by="#" eId="spk_50">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_99">Yes.</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_51">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_100">There is no financial disincentive for Coillte. It has to make its decisions on a commercial basis. While it might be beneficial from a long-term and climate perspective to have a more resilient corridor there, it would be more costly for it to do that. From a commercial perspective, it does not make financial sense for it to do this, particularly in the event there is any damage or maintenance required, ESB Networks will cover that cost.</p>
+        </speech>
+        <speech by="#" eId="spk_52">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_101">This is not just Coillte. It is all forestry, including private. Within a forest scheme, if you are starting a forest today, everyone is obliged to plant a quota of broadleaf trees as well as the commercial forest. Certainly, consideration could be given to planting that quota of broadleaf in this resilient zone. In fact, in our own studies and proposal we published on our website, we demonstrated in 90 cases we surveyed so far that 92% of those cases would be addressed with the broadleaf quota in this resilient zone. By doing so, we have looked to prove there would be no reduction in commercial forestry hectares if this kind of approach were adopted. Broadleaf trees could be planted in this area and still have full commercial forest cover.</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_53">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_102">Is there any intention for the Department to give Coillte guidance that within that zone, it would have to plant from a resilience perspective?</p>
+        </speech>
+        <speech by="#" eId="spk_54">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_103">No, not currently. Within the resilience zone, if trees are identified through the risk-based assessment and removed, there is no replanting obligation currently set out in the legislation because ESB Networks is availing of a public body exemption around clearance of trees. The answer to the Deputy's question is "No". We are primarily concerned with energy resilience and ensuring the network is secure. The focus has been on that aspect and the replanting obligation is then left up to the landowner, private or Coillte.</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_55">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_104">As regards the remit, which is something Senator Higgins has done work on, if part of Coillte's remit was not just commercial and it had to take in nature or climate issues, that would then enable it to make those kinds of decisions. However, at present, it is making its decision based purely on the commercial. It seems ridiculous that when we talk about a State landowner that has 25% of the kilometres of infrastructure, we have one arm of the State cleaning up, fixing the problems and maintaining, while another arm of the State puts inappropriate forestry in areas that will just cost money or cause damage or potential blackouts. Would a change in the remit to incorporate climate requirements and adaptation be something the Department would welcome for Coillte?</p>
+        </speech>
+        <speech by="#" eId="spk_56">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_105">I suppose the balance that has to be struck in the legislative framework is around resilience and affordability when it comes back to the cost to the consumer. That is ultimately what we set out to achieve in this framework. There is work to do with regard to further legislation and drafting of the Bill, but also complementary work streams around things like compensation, risk assessment and environmental considerations, all of which provide opportunity for inclusion. </p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_57">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_106">The broader question relates to a change in mandate for Coillte to bring these areas into its mandate. What is the Department's-----</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_58">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T13:10:00+00:00"/></from>
+          <p eId="para_107">The proposal in my legislation was for it to be socially, environmentally and economically sustainable. That would tackle this kind of issue exactly.</p>
+        </speech>
+        <speech by="#" eId="spk_59">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_108">We very much continue to be focused on network resilience but I might ask my colleague from the Department of agriculture to comment on the Coillte commercial aspect.</p>
+        </speech>
+        <speech by="#" eId="spk_60">
+          <from> Mr. Seamus Dunne<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_109">Obviously, Coillte does not just have a commercial mandate. We have a letter of expectation with Coillte every year and it has a forest strategy that deals with its objectives around nature, people, wood and climate. It is committed to 30% of its land being devoted to nature by 2030 and 50% of its land to be devoted to nature into the long-term. It has a strategy that incorporates all sustainable forest management and not just the harvesting of logs for commercial purposes.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_61">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_110">I thank Mr. Dunne. Now we will come-----</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_62">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_111">It is just in relation to the letter of expectation.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_63">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_112">Very quickly, because we have others indicating.</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_64">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_113">Is that available?</p>
+        </speech>
+        <speech by="#" eId="spk_65">
+          <from> Mr. Seamus Dunne<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_114">I will have to check that, I am not quite sure. That may be commercial-----</p>
+        </speech>
+        <speech by="#" eId="spk_66">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_115">There was a lot of mention of Coillte there but, just as a reminder, three quarters of the corridors are private. That is where the primary focus would be. The second would be cost. Our proposal we put forward is geared around least cost both for the electricity customer, who would not be found paying for replanting arrangements, and for the State. This proposal is designed around least cost while achieving resilience. It is at the discretion of the landowner or forest owner to decide how they want to arrange their forest scheme. There is scope there for them to plant the broadleaf in that area, if they wish.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_67">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_116">I call an Seanadóir Scahill, who is substituting for an Seanadóir O'Donovan.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_68">
+          <from>Senator Gareth Scahill<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_117">I thank the Cathaoirleach and the witnesses for coming in today. I am from Roscommon. The joke is I was 13 nights without power and it was restored the night before I was appointed to the Seanad. I was nearly the first person without electricity appointed to the Seanad since Lemass. This has been a major problem for us and it has not just been Storm Éowyn. We have had repeated instances since. I know the heads of the Bill were ready a long time ago. We were expecting the electricity (supply) (amendment) Bill to come before us last November. We are in December of the following year now but I know the Department has been very proactive on that since. What has been come up with now is a more targeted, risk-based approach that recognises the importance of both protecting the infrastructure but also the interests of our farmers and forestry.</p>
+          <p eId="para_118"> The ESB has assessed 3,782 km of infrastructure. How many kilometres have been identified as high-risk and requiring intervention?</p>
+        </speech>
+        <speech by="#" eId="spk_69">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_119">I thank the Senator. I will ask Mr. Whyte to cover that in a little bit more detail in a minute. We started immediately after Storm Éowyn to get this programme going. We had no ongoing commercial, industrial-scale harvester on the ground before Éowyn. We had our first harvester on the ground after Éowyn in an enduring fashion on a planned programme by July, three months after we published our winter plan. We have not stopped that since nor will we. The idea of that is we have that programme going in anticipation of the legislation so we are not waiting for this legislation either. With the 3,000 km odd of corridors, not all of it is high risk and we will cover what is and what is not in a minute-----</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_70">
+          <from>Senator Gareth Scahill<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_120">I am just looking at the clock. If Mr. Brady could even give us a county breakdown of what has been identified, that would be very useful to the committee. Mr. Brady identified that voluntary agreements have been secured for 40 km. How many of those have been cleared or what has been cleared within that agreement?</p>
+        </speech>
+        <speech by="#" eId="spk_71">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_121">All 40 km has been cleared.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_72">
+          <from>Senator Gareth Scahill<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_122">All 40 km has been cleared in that; great. Do we have sufficient specialist forestry contractors and personnel to deliver on this programme?</p>
+        </speech>
+        <speech by="#" eId="spk_73">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_123">Yes. In terms of individual timber cutters, we have grown that from about 270 or 280 two to three years ago. We have over 500 now and we have scope for up to six harvesters. We have varying degrees of harvesters mobilised, depending on what access we have, but we have enough capacity, yes.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_74">
+          <from>Senator Gareth Scahill<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_124">Okay. In the opening statements, it was said the ESB has engaged with 1,900 landowners on this whole programme. The Department has acknowledged the detailed compensation methodology has yet to be developed. That will be very important because we have to look after the forestry owners and farmers and bring them with us. I will ask a couple of questions and the witnesses can come in afterwards. Will compensation cover the full financial loss incurred by forestry owners rather than simply the current value of the trees being removed? Will landowners have access to an independent valuation or appeals mechanism on that? Ultimately, who will be paying this compensation? Is it the ESB Networks, the Exchequer or electricity customers through our network charges? They are all useful things, if anyone can come in on that.</p>
+        </speech>
+        <speech by="#" eId="spk_75">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_125">I thank the Senator. On the compensation of the full cost, as I mentioned to Deputy Whitmore, the compensation workstream is to commence in the new year. On the elements of that compensation, such as land value and timber yield, we want to be very sure we are including all of the necessary elements in coming up with an appropriate, transparent and equitable formula for cost recovery to landowners. We will absolutely be looking at all of the elements. On whether it is 100% of full cost, the legislation, as it is set out now, is that there would be no double payments. We have to look back and see what has happened in the past.</p>
+          <p eId="para_126"> On the independent evaluation or appraisal process, within the draft heads of Bill, we set out that there would be an opportunity for a review within ESB Networks of decisions made with regard to removal of forestry within the forestry resilience zones, for example. That is something that is to be established outside of the operational element within ESB Networks to look at these queries. What was the Senator's last question?</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_76">
+          <from>Senator Gareth Scahill<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_127">This for the ESB. It has made a significant commitment in its contribution today in the opening statement that forestry owners entering voluntary agreements now will not be disadvantaged by doing so before statutory compensation agreements are introduced. Will ESB Networks confirm that where the eventual statutory compensation is greater than what a landowner receives under the voluntary agreement today, landowners will be entitled potentially to receive the difference?</p>
+        </speech>
+        <speech by="#" eId="spk_77">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_128">That is the intention, yes. On the Senator's other question in terms of the current programme running at the moment in terms of bearing costs, we submit those costs and the programme to the regulator for approval and that forms part of our price review. Ultimately, they go on the network charge.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_78">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T13:20:00+00:00"/></from>
+          <p eId="para_129">I thank everyone for coming in. I welcome the moves that have been made in this Bill. Even before Storm Éowyn, there have been areas of my county in Kerry towards Glanteenassig where, on a regular basis, there was a cluster of houses numbering maybe 25 or 30 households that were affected by a piece of forestry. The owner was from outside the county and difficult to contact. They were cut off due to trees falling on the lines.</p>
+          <p eId="para_130"> I see from the PLS submission and the briefing by the Department that the Bill should be seen in the context of wider resilience measures and of Storm Éowyn. The overall objective is to protect public safety. There are various definitions under the various heads of Bill about electricity safety corridors, forestry resilience zones and environmental compliance, but the forestry does not just affect the electricity lines. In some forestry, particularly in mountainous areas - the last election was mentioned by Senator Noonan - in the town of Listowel, there was heavy rain upstream of the River Feale and the tributaries. Water came down in a surge. There was a report completed as to why Listowel town was affected in two separate areas within a half an hour of each other. It did not mention this at all and did not deal with the amount of rainwater coming in upstream.</p>
+          <p eId="para_131">People in the area, however, will say there are a number of basins in the Owveg, Smearlagh and Feale tributaries, such that 20 or 30 years ago when rainwater came down, because of vertical drainage on the forestry upstream, the bogs would soak up like a sponge and release over ten days or two weeks the heavy rainwater that fell. That does not happen any more, according to people in the area. The water goes into the channels - not horizontal drainage but vertical drainage - and the volumes of water are multiples of what used to go into those tributaries causing a surge at one time near Bridge Road in Listowel and about 20 minutes or half an hour later in Killacrim, so there was clearly a surge. Some measures have been taken, increasing a bank on the river and so on, which is fine, but when you are talking about public safety, environmental compliance and forestry management, will this Bill address some of those concerns to make sure that the volumes do not come in? That would also have an effect if there are lines in the area and heavy flooding. Advice could be given or mandated.</p>
+        </speech>
+        <speech by="#" eId="spk_79">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_132">To the first part of the Deputy's question, specifically with regard to potential tree removal within the forestry resilience zone, it is intended that a full risk assessment would be carried out to take into account things like the Deputy mentioned around soil types, tree height and prevailing conditions. When it comes to drainage and those other elements, I might pass over to my colleague in the Department of agriculture to give the Deputy a more qualified answer, if that is okay, because-----</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_80">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_133">That part of making the corridors seems to be well addressed in the Bill, in fairness. It is more the wider environment and public safety. It would seem a shame if this were not dealt with in this Bill while we have the opportunity to deal with it.</p>
+        </speech>
+        <speech by="#" eId="spk_81">
+          <from> Mr. Seamus Dunne<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_134">The first thing to say from a forestry perspective is that well-planned forests have a role to play in flood prevention. They should not be a cause of flooding. We have a lot of legacy forests. One of the issue we have in forests is that a mistake that was put on the landscape 40 years ago can still be with us today. There were a lot of very large plantings on the uplands with drains - the Deputy calls them vertical drains - and they have caused some issues. That was a practice of the past but-----</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_82">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_135">I should have said there was also consensus in the area among anglers and fishermen that the run-off has led to acidity in the water and the fish stock in the area, trout, has been absolutely devastated in the past 20 or 30 years in and around the Knocknagashel-Brosna area.</p>
+        </speech>
+        <speech by="#" eId="spk_83">
+          <from> Mr. Seamus Dunne<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_136">Practices have changed quite considerably over that period.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_84">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_137">Will this Bill address any of those vertical drainage-type concerns? I am sure there is a more technical name for it.</p>
+        </speech>
+        <speech by="#" eId="spk_85">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_138">No, other than, as we mentioned, around the risk assessment to necessitate removal of vegetation. You are looking at the conditions, but it is not within the bounds of the Bill to prescribe elements of forestry policy.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_86">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_139">Do the witnesses think it might be an idea, while we are going through this system over the next few months, for that to be addressed in this Bill, from a Department of agriculture point of view? Could a survey of some sort be carried out, given the quite serious impact it had on households and given that the report that was commissioned into the flooding was completely silent on the possible impact of flooding arising from upstream plantations? I would not really call them forestry; they are more plantations. Is that something that should be addressed as a matter of urgency, given the relative silence of the report, and to give people in Listowel and other areas the answers?</p>
+        </speech>
+        <speech by="#" eId="spk_87">
+          <from> Mr. Seamus Dunne<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_140">Sure. We would just have to consider whether it is something appropriate to the Bill or something that needs to be examined separately.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_88">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_141">The point is made that the witnesses should take the matter away for consideration.</p>
+        </speech>
+        <speech by="#" eId="spk_89">
+          <from> Mr. Seamus Dunne<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_142">We can do that. That is no issue.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_90">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_143">This is a very necessary Bill in terms of mitigating the outages we have seen in recent times, particularly around Storm Éowyn, with almost 800,000 houses affected.</p>
+          <p eId="para_144"> My first question is about the implementation. A survey of nearly 4,000 km of grid has been done, but is that being broken down county by county in terms of priority or is it starting in the west and finishing in the east? How does this actually get implemented on a practical level?</p>
+        </speech>
+        <speech by="#" eId="spk_91">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_145">The immediate programme under the winter 2025 plan, which we will finish at the end of this year, was focused on the worst-affected areas in recent storms. There is a map in the published winter plan report that sets out those areas and they are predominantly in the west and the north west. Next year's programme and onwards, however, will expand to a more national programme, and we will look at the worst-affected areas or the highest risk forestry in all areas.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_92">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_146">Is there a breakdown of new versus existing? Considering we are putting an investment of almost €20 billion into infrastructure around energy, will there be a need to clear pathways for new lines of any description, or is it all existing?</p>
+        </speech>
+        <speech by="#" eId="spk_93">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_147">In the vast majority of cases, it is more that forest is planted adjacent to existing lines rather than lines put through existing forest. If it occurs where we place a line through an existing forest, we clear a corridor through it. It might be no harm to remind the committee, just in general, that while there are 3,000 km of forestry corridors, they do not all present the same risk. They are also not all the same age. We are doing this on a risk basis. A particular phase of private plantation that happened in the 1990s - there is a glut of it - is now maturing. That is a particular risk right now that we are looking at, but all the plantations that have happened for the past ten or 15 years are still young and those corridors do not present a risk right now.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_94">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_148">From a Department perspective, this is focused solely on electricity, but should the likes of telecommunications infrastructure be bundled together here? Does it occur at any stage, where there is a doubling up or they are running in tandem, that we are making provision for multiple services, as such?</p>
+        </speech>
+        <speech by="#" eId="spk_95">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_149">Obviously, a lot of the work we are doing is in response to Storm Éowyn and then increasing resilience but in recent times, through the Department of communications, there have been efforts around increasing resilience around essential infrastructure. We are looking to engage with the Department on that around complementary measures.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_96">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_150">What does Mr. Hennessy think is a practical timeframe for the implementation of this?</p>
+        </speech>
+        <speech by="#" eId="spk_97">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_151">It has been said that it could go to 20 to 25 years. Mr. Brady just mentioned the maturity of the various forestry parcels. Not all forestry is due for harvesting and the profile will then change over time whereby when we are getting out to 25 years, trees planted five or ten years ago are coming due for harvesting. That is what we are looking at. That is the horizon.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_98">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_152">I think there is a budget of nearly €1 billion in terms of that resilience piece. Is that correct?</p>
+        </speech>
+        <speech by="#" eId="spk_99">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_153">In the current price review there is a budget of approximately €1 billion, but that is all assigned for existing programmes of work, so-----</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_100">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_154">So that will not be for that lifetime-----</p>
+        </speech>
+        <speech by="#" eId="spk_101">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_155">No.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_102">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_156">What we are talking about that is PR6?</p>
+        </speech>
+        <speech by="#" eId="spk_103">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_157">This will be an enduring programme. To come back on the previous piece, it is not a static problem. Even with forest that matures and may present a risk, quite often we expect to find that a forester will clear-fell it themselves to take the value of the crop and it will never be necessary for an electricity company to come in and clear that forest.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_104">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_158">Okay. If the €1 billion is the allocation or provision under the current PR, and Mr. Hennessy is talking about a timeframe of 25 years, what are we talking about as a full financial cost for this resilience exercise?</p>
+        </speech>
+        <speech by="#" eId="spk_105">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_159">Maybe I will phrase it for next year to give an indication of what it will cost us next year.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_106">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_160">Yes.</p>
+        </speech>
+        <speech by="#" eId="spk_107">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_161">For next year, we have submitted a programme to the regulator for 55 km of forestry corridors and to address approximately 12,000 to 14,000 diseased and damaged hedgerow trees. We are clearing both hedgerow trees and forestry. With surveys, the cost of harvesting it and so on and the cost of compensation, it is of the order of €28 million.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_108">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:30:00+00:00"/></from>
+          <p eId="para_162">If I were to do a quick calculation based on 4,000 km of identified network, and Mr. Brady says it will cost €25 million for 55 km, we are probably looking at €50 million for 100 km. Are we looking at €4 billion?</p>
+        </speech>
+        <speech by="#" eId="spk_109">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_163">I do not think that would be correct.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_110">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_164">That is off the top of my head.</p>
+        </speech>
+        <speech by="#" eId="spk_111">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_165">I ask Deputy Clendennen to bear in mind what I have said about not all of them maturing at the same pace. Some will get clear felled under harvesting anyway and we will never go near them. Many corridors on good dry ground that are not wet do not present a risk. It is more that it is an enduring programme that will be dealt with annually as the risk matures, rather than a finite piece of work.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_112">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_166">I have a couple of questions. Who prescribes what can happen in forestry resilience zones? Who will have the authority to say what can and cannot be done?</p>
+        </speech>
+        <speech by="#" eId="spk_113">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_167">As set out in the legislation, it is productive forestry. There is an electricity safety corridor in the middle, with 10 m on either side of the electricity infrastructure, and then 17.5 m on either side of this, out to 55 m overall. Forestry within the resilience zone is planted under licence from the Department of agriculture.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_114">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_168">Is there a prescription for a private landowner as to what can or cannot be done within this zone? I am coming at this cold. Who decides? Do they decide themselves?</p>
+        </speech>
+        <speech by="#" eId="spk_115">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_169">It is a condition of the forestry licence, down to the species selection regime.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_116">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_170">Are we happy that 55 m in total is the right width? Has this been risk-assessed?</p>
+        </speech>
+        <speech by="#" eId="spk_117">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_171">Yes. A lot of the work ESB Networks has done is supported by international best practice. There are complementary models in Finland, Sweden and the UK, where they use a safety corridor and a border-type model that mirrors our resilience zone. Mr. Whyte is better placed to answer this.</p>
+        </speech>
+        <speech by="#" eId="spk_118">
+          <from> Mr. Declan Whyte<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_172">We are satisfied with 55 m. Internationally, it is a much wider corridor than would normally be used for this voltage level. The tree line that could impact it in terms of height is effectively 27.5 m away. The risk model we are developing, and we have worked with Coillte on this and we intend to engage further with Teagasc, will determine whether we need to intervene and widen the corridor. Typically a tree that is 27 m tall is in the age category of 30 to 50 years old, which is in the prime period for normal harvesting. As Mr. Brady said, we expect to see forest owners clearing it in advance of the ESB needing to intervene. The draft Bill also calls out the advance notification and identifying the risk for the forest owners, enabling them to act first.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_119">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_173">I know it is early but will the compensation framework be ongoing, perhaps involving a yearly compensation payment? How do the witnesses see it working?</p>
+        </speech>
+        <speech by="#" eId="spk_120">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_174">From a framework perspective it will be ongoing. We have yet to commence the compensation workstream. As mentioned earlier, elements of the compensation formula are quite dynamic and change from year to year. The model itself will have to reflect this. This is with regard to elements such as timber yield and land values.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_121">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_175">It will be moving.</p>
+        </speech>
+        <speech by="#" eId="spk_122">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_176">Absolutely.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_123">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_177">Great.<b>
+						</b> Will Coillte, which is a commercial semi-State body, be in the scheme? Would it also get compensation?</p>
+        </speech>
+        <speech by="#" eId="spk_124">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_178">Yes.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_125">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_179">It will be part of the scheme. One arm of the State will be compensating another.</p>
+        </speech>
+        <speech by="#" eId="spk_126">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_180">The theme is that Coillte would also be impacted by the creation of a forestry resilience zone and, potentially, the removal of forestry so it has to be treated equitably along with private landowners.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_127">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_181">I wonder whether one arm of the State compensating another is a good use of resources.</p>
+        </speech>
+        <speech by="#" eId="spk_128">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_182">I understand that.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_129">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_183">I will open it back up to members.</p>
+        </speech>
+        <speech by="#BarryHeneghan" eId="spk_130">
+          <from>Deputy Barry Heneghan<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_184">I thank the witnesses for coming in. My first question goes back to what was said by the Department of Climate, Energy and the Environment in its opening statement, which is that resilience cannot be built solely on responding to damage after it has occurred. I completely agree with this. I thank the witnesses for all of the work that went into the opening statements. Responding to a known risk and not building a different kind of resilience is very important. True resilience means that when the central grid fails - it might fail again and please God we do not have any more storms as they are getting worse - communities are not left without power for long periods. It means people with solar panels can use them, a school or community centre can stay lit, and a farm can keep its equipment running. This Bill has to do with land use and corridors. Is there any element of this Bill or of the Government's private wires Bill that would allow an Irish community to remain powered from local renewable sources when the overhead grid fails?</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_131">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_185">Which Department is this directed towards?</p>
+        </speech>
+        <speech by="#BarryHeneghan" eId="spk_132">
+          <from>Deputy Barry Heneghan<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_186">The Department of climate and energy.</p>
+        </speech>
+        <speech by="#" eId="spk_133">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_187">The question is whether a community may stay powered------</p>
+        </speech>
+        <speech by="#BarryHeneghan" eId="spk_134">
+          <from>Deputy Barry Heneghan<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_188">It is about community-based windfarms or solar panels being used when the grid has failed. Is there any provision in the Bill to allow them to remain operating? During Storm Éowyn people contacted me from outside my constituency who had renewable energy but were cut off.</p>
+        </speech>
+        <speech by="#" eId="spk_135">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_189">With regard to people using home batteries I know that since Storm Éowyn there is guidance now to allow households to use the energy stored in batteries. With regard to the Bill taking into account broader electricity infrastructure being used to keep communities-----</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_136">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_190">There is no specific provision for it.</p>
+        </speech>
+        <speech by="#" eId="spk_137">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_191">Not in the Bill.</p>
+        </speech>
+        <speech by="#BarryHeneghan" eId="spk_138">
+          <from>Deputy Barry Heneghan<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_192">I have been working on my own legislation, with an OPLA stamp, which addresses the 47 recommendations of the pre-legislative scrutiny report on the Government's Bill we have been working on. My Bill does have provisions for this. It provides for clean implementation of the EU directive and gives the CRU powers to regulate it. This is something that should be looked at and I ask the Department to engage on it constructively. Communities throughout Ireland deserve legislation that answers this question with a "yes". They deserve it now and not in an expedited delivery plan with no date attached. I appreciate that the Bill we are dealing with today concerns different legislation but I want to put this on the record.</p>
+          <p eId="para_193"> While we have the Department of climate and energy before us, I have a question on the parallel scheme for private wires that it is progressing. Who is it designed to serve? The general scheme we received from the Department states that microgrids will be considered as part of an expedited delivery plan but this is not in the primary legislation. The legislation focuses on licences for privately owned electricity infrastructure, which is exactly what it should do, but we are missing a beat if community energy sharing is not included. Will the Department confirm whether, in the initial years of operation of the current plan for the Government's private wires regime, the framework will be primarily accessible to large developers, data centres, industrial users and large energy users? This is something we should tackle. Could community energy projects, schools, GAA clubs and housing developments be deferred if this expedited delivery plan has no statutory timeline?</p>
+        </speech>
+        <speech by="#" eId="spk_139">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_194">I thank Deputy Heneghan for this question. This is not an area of policy responsibility with regard to the Bill. I can point to co-ordination between us and the policy teams on private wires with regard to ensuring that ongoing resilience is a key component of that legislation as well. We are also engaged on some of the complementary powers this legislation will provide and that will carry through to the private wires legislation. That legislation is intended to amend a different Act to the Electricity (Supply) Act 1927.</p>
+        </speech>
+        <speech by="#BarryHeneghan" eId="spk_140">
+          <from>Deputy Barry Heneghan<recordedTime time="2026-12-02T13:40:00+00:00"/></from>
+          <p eId="para_195">I understand that but we are talking about the core question this Bill raises, which is what resilience actually means, in the Department's words.</p>
+          <p eId="para_196">If the grid is depending on who can generate and share electricity, that is directly relevant to whether this Bill, in isolation, is insufficient without a parallel community energy-sharing framework.</p>
+        </speech>
+        <speech by="#" eId="spk_141">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_197">I take the point. We will revert to the Deputy on that.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_142">
+          <from>Deputy Naoise Ó Cearúil<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_198">I have two questions. The first is to the ESB. Mr. Brady mentioned that 59% of faults were due to trees or forestry. Is it fair to assume that the majority of the faults relate to one-off rural housing and the wires required to bring electricity to one-off rural housing.</p>
+        </speech>
+        <speech by="#" eId="spk_143">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_199">I thank the Deputy. We have not considered it in that fashion. We have 160,000 km of overhead line feeding the entire country, but that is not just one-off housing. It is villages, towns and communities all over the country. They do not follow the line of the roads. They cross the fields, as the Deputy knows. We are addressing that network and the risk of trees falling on that network, whether a line feeds a town, a village or a rural house.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_144">
+          <from>Deputy Naoise Ó Cearúil<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_200">Would it not be fair enough to assume, if we look at Storm Éowyn, for example, that the majority of the houses that were impacted were one-off rural houses? Would that not be correct?</p>
+        </speech>
+        <speech by="#" eId="spk_145">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_201">I apologise to the Deputy. I am from the west of Ireland, but I passed through plenty of Galway on the nights after Storm Éowyn and places were in blackness, including Athenry, Headford, Ballinasloe. There were large towns, not just villages. We lost 30% of our customers during that storm, which was significant. Our rural network is designed in order that an overhead line is feeding those types of town, including towns.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_146">
+          <from>Deputy Naoise Ó Cearúil<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_202">Where I am going with this is, with the national planning statement, it is likely that we are going to see more one-off rural housing. In terms of our resilience, has that been considered? The next question is probably more appropriate to the Department. Have we considered resilience with the fact that there will be more one-off rural housing in the future? I appreciate the statement from the ESB that it has impacted larger towns and not just one-off rural housing, but it is a fair enough assumption, when we need overhead wires to get to a lot of these one-off rural houses, that this has more of an impact.</p>
+        </speech>
+        <speech by="#" eId="spk_147">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_203">With regard to Mr. Brady's point earlier, the ESB will seek to connect any home and every home that is built, one-off or in a community. The intent of the Bill is to look at this through a resilience lens and ensure, no matter where the customer is located, that they have surety of supply.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_148">
+          <from>Deputy Naoise Ó Cearúil<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_204">Was the national planning statement considered as part of this Bill?</p>
+        </speech>
+        <speech by="#" eId="spk_149">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_205">There was engagement with the Department of housing at early stages. When the focus narrowed in on resilience, it was more around the electricity network.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_150">
+          <from>Deputy Naoise Ó Cearúil<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_206">I get that, but my point is, to be resilient, we need to ensure that power is available to these one-off rural homes in the future. Particularly if we are talking about fallen trees, etc., getting out to these rural homes is going to have an impact. The question was purely about whether we had baked that into the Bill as part of being resilient, but I have my answer.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_151">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_207">We will do a second round, as some members have indicated. Three minutes will be given in round two. I call an Seanadóir Noonan.</p>
+        </speech>
+        <speech by="#MalcolmNoonan" eId="spk_152">
+          <from>Senator Malcolm Noonan<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_208">I want to pull the witnesses up on that question because I asked it previously. When the Minister, Deputy Browne, announced the change in policy around one-off rural housing, had there been no engagement with the Department in relation to that? Regarding the resilience piece and this legislation before us, if there is going to be further proliferation of one-off rural housing in the countryside, is it the case now that there has been no engagement or consideration given to the impact of future storm events on isolated housing in the countryside that is probably more susceptible because it is not in town networks? Is that something that was an arbitrary announcement by the Minister without giving further consideration to the possible impacts around storm damage?</p>
+        </speech>
+        <speech by="#" eId="spk_153">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_209">I thank the Senator for the questions. I understand the context. Again, I would have to point to how this was an effort to ensure resilience of the infrastructure, no matter whether it was into a community or a one-off home, and surety of supply for the customer. From this policy team's perspective, direct engagement around the planning for one-off homes was not a consideration with regard to ensuring overall resilience.</p>
+        </speech>
+        <speech by="#MalcolmNoonan" eId="spk_154">
+          <from>Senator Malcolm Noonan<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_210">My next question is for ESB Networks. Does that put an additional financial burden on ESB Networks, given that we are going to see further proliferation of one-off rural housing and further challenges around trying to reconnect homes after storm events?</p>
+        </speech>
+        <speech by="#" eId="spk_155">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_211">I thank the Senator. Our remit is to treat all customers equally. Whether they are a rural customer or in a village or a town, we treat all equally. Anyone who applies for a connection from us will get connected. Anyone who is without electricity will get reconnected. If it is after a storm, we will not stop until everyone is back. We will just keep going and keep everyone right.</p>
+        </speech>
+        <speech by="#MalcolmNoonan" eId="spk_156">
+          <from>Senator Malcolm Noonan<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_212">I have one final question. I welcome the fact that there has been level 6 training for operators and contractors. The retention of trees, where possible, is a challenging thing to do because the immediate task is to clear up after a storm event and the immediate imperative is to reconnect. Perhaps this question should be directed more at local authorities, but we need to be giving more active consideration to the maintenance of roadside trees more generally and their health. By maintaining them, reducing them and pruning them, they will last longer and be more resilient to storm events.</p>
+        </speech>
+        <speech by="#" eId="spk_157">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_213">To put this in context or balance it, I probably should have said the last time that the vast majority of timber that we address involves trimming and pruning. It is a safety clearance from the network rather than an entire removal of a tree. Senator Higgins talked about language earlier, but in our language, it is diseased and damaged trees only. We do not touch healthy trees. Anything we do with a healthy tree, by and large, is around trimming and pruning where they are adjacent to the network. However, we will take on board the Senator's feedback and review it.</p>
+        </speech>
+        <speech by="#BarryHeneghan" eId="spk_158">
+          <from>Deputy Barry Heneghan<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_214">During Storm Éowyn, tens of thousands of people's homes lost power despite having solar panels on the roof. I understand that the ESB has to operate under the policy and regulations in front of it. I want to put on the record that my dealings with the ESB in my constituency during Storm Éowyn were fantastic. We did not have as many, but if every civil servant and every politician worked as hard as some of the staff whom I was talking to, including Seán Murphy, who gave us a brilliant briefing, it would be brilliant to see. Every single one of those houses that had solar panels on their roofs lost their power the same as everyone else. Under the current regulations that the ESB is abiding by, I understand that anti-islanding protection is needed, but Mr. Brady said that 59% of faults involved fallen trees. The proposed solution is to cut down more trees. How many microgeneration customers lost supply even though they had solar generation capacity on their roofs?</p>
+        </speech>
+        <speech by="#" eId="spk_159">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_215">I thank the Deputy. I might ask Ms McGeough to fill in a bit more detail, if she has it. When it comes to an individual home that has solar panels and-or batteries, I believe that work is ongoing whereby the home could operate in island mode in the storm. Where specifically that is right now, I do not have the information to hand, but Ms McGeough might have more detail.</p>
+        </speech>
+        <speech by="#" eId="spk_160">
+          <from> Ms Karen McGeough<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_216">I do not have the number of microgrid customers that lost power. In terms of the island mode, the requirements are set out in the National Standards Authority of Ireland, NSAI, standards on self-generation and using solar panels to become self-sufficient. In addition, there was a request from the Minister in terms of plug-in solar in May 2026. ESB Networks convened a working group and an options report was submitted. As I understand it, these work streams that have been recommended are now being led by the relevant Government and competent authorities. That is the next step.</p>
+        </speech>
+        <speech by="#BarryHeneghan" eId="spk_161">
+          <from>Deputy Barry Heneghan<recordedTime time="2026-12-02T13:50:00+00:00"/></from>
+          <p eId="para_217">I think so, and I welcome that.</p>
+          <p eId="para_218">To be clear for the committee, are the €990 million of resilience funds from the price review entirely focused on the hardening of the centralised overhead network? Is none of that enabling community-level generation or is some of it being fast-tracked for that? As was said, ESB Networks does not know where the current islanding regulations or smart meters are. Is all of that being committed to the hardening of the centralised overhead network?</p>
+        </speech>
+        <speech by="#" eId="spk_162">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_219">The €990 million number is all about the overhead network and the lines, stations and cables that feed the electricity system. Regarding the islanding system, with the exception of a smart meter, there is very little for us to do. The bulk of the work is in the NSAI standard and in the electronics of the solar panels, the inverter and the kill switch or switchover switch. However, the majority of the changeover is not actually on the electricity network.</p>
+        </speech>
+        <speech by="#BarryHeneghan" eId="spk_163">
+          <from>Deputy Barry Heneghan<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_220">It is important that the committee bears in mind that there might be more than €990 million in the fund, but it is 100% centralised. Is there currently no legislative mechanism that would allow communities to sustain power from local renewable sources during an outage?</p>
+        </speech>
+        <speech by="#" eId="spk_164">
+          <from> Mr. Brian Brady<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_221">The €990 million is not so much a fund. It is actually quite a detailed, structured programme and quite specific. Like a bill of quantities, it is laid out line by line and submitted to the regulator. It is quite specific where that money is being spent, how it is being spent and the business case behind it. That is a fixed programme of work between now and 2030, but it is not to do with anything outside of the network.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_165">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_222">There is one thing that strikes me. We are coming into this session right after our last committee meeting, which dealt with the land use review that we were all waiting years for. That is a different context. One thing I am a little concerned about is the lack of join-up. The key word we were hearing there was “multifunctional”, and for every bit of land, we heard about the multiple different purposes it has to serve in terms of our carbon targets, biodiversity targets, food security and everything else. That joined-up approach to our land is missing. This seems to be almost like we are just talking about these corridors solely from this narrow piece. Even on the question of “affordable” and “low cost” language, “most economically advantageous” is usually the frame in Europe, which is very different from just what is low cost. The Chair highlighted that it does not seem to make sense that we would be compensating Coillte when, just from an economic and effectiveness position, we can require Coillte and other landowners and set parameters regarding activities that can take place within this kind of corridor.</p>
+          <p eId="para_223"> That is not to say it cannot be economic or cannot be other things. It is much like natural heritage areas and other areas of the peatlands. We had a precedent whereby people can continue their ownership and control, but there are certain permitted and non-permitted activities within an area that is identified for national security reasons as a risk. Surely that regulatory piece would be the more effective and cost-effective way.</p>
+          <p eId="para_224"> I do not have time to go into detail on this with the Department. I was concerned that it can just be used with the 20% of broadleaf. Why is that not additional? When we know that LULUCF, land use, land-use change and forestry, is the area where we are about to miss our climate targets, with huge fines for the State, would it not be more effective to look for a compensatory measure, not just from the ESB but rather from the Department, that ensures we have a new plan for what happens in these areas, and if necessary, a new scheme?</p>
+          <p eId="para_225"> I know it is something Deputy Daly mentioned before, maybe on the agriculture piece. The Deputy referred to the situation 40 years ago, but the problem is that those who fell right now are required to replant the same. They are not given an exit into a different kind of scheme. Could there not be a mechanism for those who are felling forestry in these corridors that ensures, if they want to go into a different kind of hedgerow maintenance scheme, that they will be given an exit rather than a replant? It seems there are opportunities for a join-up of what will happen in these corridors.</p>
+          <p eId="para_226"> There is another specific issue and, again, there is a bluntness to it. That is where there is a risk within 36 months. Is there potential to have two tracks within this, first, where there is an immediate risk within the coming six months to a year and, second, where it is happening almost routinely? The Wildlife Act, which deals with habitats, hedgerows and the crucial nesting season, has been suspended. If it is an emergency or urgent, it has to be done. However, if it is something that will be seen down the line and that might have implications in two years' time, why are we suspending the Wildlife Act? Why has it not been done within the allocated six months?</p>
+        </speech>
+        <speech by="#" eId="spk_166">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_227">I will answer on the Wildlife Act and will then ask Mr. Dunne to come in. It is a good point that the Senator raises on inspection within the Wildlife Act. That is particularly in those emergency scenarios, so ESB Network crews will still be able to perform resilient maintenance on those hedgerow trees to ensure security of supply and do it in a safe manner year round. The inspection piece is important as well. It is not just that it is a 36-month rolling inspection. The 3,782 km have been inspected. It has been prioritised and has even been prioritised beyond that for a smaller number of kilometres. There are a lot of inspections, with boots on the ground and drones always looking at the forestry. On the land use side, I will ask Mr. Dunne to come in.</p>
+        </speech>
+        <speech by="#" eId="spk_167">
+          <from> Mr. Seamus Dunne<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_228">As stated earlier, the replanting is at the discretion of the landowner. There is a 20 m zone, and the rest of the forest is at the discretion of the landowner.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_168">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_229">There are schemes that require replanting. How do people get off those schemes and onto another scheme?</p>
+        </speech>
+        <speech by="#" eId="spk_169">
+          <from> Mr. Seamus Dunne<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_230">We have a general policy of replanting. Like most western countries, there are anti-deforestation regulations and laws. We have a general assumption that lands will be replanted, although some lands are not replanted. We have legacy forests, blanket bog and raised bog, and we have schemes for bog restoration. Not all forests are replanted. We also have wind farm initiatives where land is taken out of forestry. In general, however, the trees are replanted.</p>
+          <p eId="para_231"> Regarding the broadleaves and, if you like, requiring landowners in this regard, this will come up in the discussion on the compensation framework. Whatever provisions are there, the landowners – I am not here representing landowners – will look to be fairly compensated for whatever the restrictions are, whether it is bare land or any other requirements.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_170">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_232">At the moment, there do not seem to be any plans for how this land would be used. In this context, the EPA has said that the hedgerows currently sequester 50% more carbon than forestry, and Teagasc shows 1 million tonnes of carbon being stored. This is all adding up on our tally sheet when we are facing fines. Right now, the only compensatory scheme seems to be that the ESB will pay compensation because it went on the land and cut the trees, rather than having a joined-up approach. How will these newly marked forestry areas of concern be approached in a joined-up way, with perhaps central funding to allow a transition to ensure they are developed, for example, as hedgerows or as wider hedgerows, which would be very interesting.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_171">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_233">It is a reasonable point about the way we would approach transitioning in order to have a bit more clarity and flexibility, give the landowner options for moving and not to be so rigid in our approach. I think that is what is needed. The witnesses might take that part of the discussion away with them.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_172">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_234">I have a technical legal question.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_173">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_235">I am out of time.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_174">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_236">It is a single sentence.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_175">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_237">A single sentence, with no punctuation.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_176">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_238">Are there plans within the legislation to put in safeguards that any measures in this Bill are not used as a precedent by private wire or electricity operators? We know that similar safeguards were put in the private wire legislation for CPO, etc. Has there been any kind of legal measure so we do not end up with tension, legally?</p>
+        </speech>
+        <speech by="#" eId="spk_177">
+          <from> Mr. Shane Hennessy<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_239">The position is that the Bill amends the Electricity Supply Act, whereas the private wires Bill was under the Electricity Regulation Act 1999, so they are separate legislative vehicles. The Electricity Supply Act is specific to ESB Networks, not to any private wire or private companies.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_178">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T14:00:00+00:00"/></from>
+          <p eId="para_240">I propose that we publish the opening statements on the committee’s website. Is that agreed? Agreed.</p>
+          <p eId="para_241">On behalf of the committee, I thank all the witnesses for taking part in our meeting as part of the PLS process. I propose that we suspend the meeting for two minutes to allow the witnesses to leave and then go into private session.</p>
+        </speech>
+        <summary eId="sum_6">
+          <i> Cuireadh an suí ar fionraí ar 2.10 p.m. agus cuireadh tús leis arís i seisiún príobháideach ar 2.12 p.m.</i>
+        </summary>
+        <summary eId="sum_7">
+          <i> Sitting suspended at 2.10 p.m. and resumed in private session at 2.12 p.m.</i>
+        </summary>
+        <summary eId="sum_8"> Cuireadh ancomhchoiste ar athló ar 2.13 p.m. go dtí 12.30 p.m., Dé Céadaoin, an 9 Nollaig 2026.</summary>
+        <summary eId="sum_9"> The joint committee adjourned at 2.13 p.m. until 12.30 p.m. on Wednesday, 9 December 2026.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

@@ -1,0 +1,666 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-12-08/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-12-08/debate"/>
+          <FRBRdate date="2026-12-08" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_public_petitions_and_the_ombudsmen"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-12-08/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-12-08/debate/mul@"/>
+          <FRBRdate date="2026-12-08" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-12-08/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-12-08/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-19" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="AubreyMcCarthy" href="/ie/oireachtas/member/id/Aubrey-McCarthy.S.2025-01-29" showAs="Aubrey McCarthy"/>
+        <TLCPerson eId="ChrisAndrews" href="/ie/oireachtas/member/id/Chris-Andrews.D.2007-06-14" showAs="Chris Andrews"/>
+        <TLCPerson eId="DavidMaxwell" href="/ie/oireachtas/member/id/David-Maxwell.D.2024-11-29" showAs="David Maxwell"/>
+        <TLCPerson eId="LouiseOReilly" href="/ie/oireachtas/member/id/Louise-O'Reilly.D.2016-10-03" showAs="Louise O'Reilly"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM ACHAINÍOCHA ÓN BPOBAL AGUS NA HOMBUDSMAIN</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Public Petitions and the Ombudsmen</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-08">Dé Máirt, 08 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-08">Tuesday, 08 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 11:00 a.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 11:00 a.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#EoinHayes">Eoin Hayes</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#ChrisAndrews">Chris Andrews</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#DavidMaxwell">David Maxwell.</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#AubreyMcCarthy">Aubrey McCarthy.</person>
+                </p>
+              </td>
+            </tr>
+          </table>
+          <summary eId="sum_4">
+            <person as="#Chair" refersTo="#LouiseOReilly">Teachta / Deputy Louise O'Reilly sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+        <summary eId="sum_5">
+          <i> Tháinig an comhchoiste le chéile i seisiún príobháideach go dtí 11.32 a.m.</i>
+        </summary>
+        <summary eId="sum_6">
+          <i> The joint committee met in private session until 11.32 a.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="" eId="dbsect_2">
+        <heading>Ombudsman for Children's Annual Report for 2025: Discussion<recordedTime time="2026-12-08T11:30:00+00:00"/></heading>
+        <speech by="#LouiseOReilly" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T11:30:00+00:00"/></from>
+          <p eId="para_7">I welcome everyone to the public session of our meeting this morning. I wish to read some formal notices. I remind members of the constitutional requirement that they must be physically present within the confines of the place where Parliament has chosen to sit, namely, Leinster House, in order to participate in public meetings. I will not permit a member to participate where he or she is not adhering to this constitutional requirement. Therefore, any member who attempts to participate from outside the precincts will be asked to leave the meeting.</p>
+          <p eId="para_8"> Our next business is our engagement with Dr. Niall Muldoon, the Ombudsman for Children, and Dr. Tricia Keilthy, director of policy at the Ombudsman for Children's Office.</p>
+          <p eId="para_9"> Before we start, I have to explain the limitations of parliamentary privilege and the practice of the Houses regarding references witnesses may make to other persons in their evidence. The evidence of witnesses physically present or who give evidence from within the parliamentary precincts is protected pursuant to the Constitution and statute by absolute privilege. Witnesses are again reminded of the long-standing parliamentary practice that they should not criticise or make charges against any person or entity by name or in such a way as to make him, her or it identifiable, or otherwise engage in speech that might be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative they comply with any such direction.</p>
+          <p eId="para_10"> Before we hear from our witness, I propose that we publish the opening statement on the committee's website. Is that agreed? Agreed.</p>
+          <p eId="para_11"> On behalf of the committee, I extend a very warm welcome to our witness, Dr. Niall Muldoon, the Ombudsman for Children. I invite him to read his statement. I am also conscious that this is, I think, his last session with us. We will not wait until the end. On behalf of the committee, we thank Dr. Muldoon for all of the good work he has done. I know that in my own office, we have dealt with constituents who have dealt with his office. We have never received anything but a good report, which, to be fair, is actually quite rare. We are very pleased to have Dr. Muldoon here and we thank him most sincerely for his work. We wish him all the very best. I now invite him to read his opening statement.</p>
+        </speech>
+        <speech by="#" eId="spk_2">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:35:00+00:00"/></from>
+          <p eId="para_12">I thank the Cathaoirleach and members of the committee for the invitation to discuss the Ombudsman for Children’s annual report, Children’s Rights in the Balance. As the committee will be aware, the Ombudsman for Children’s Office, OCO, is an independent statutory body with two main duties, namely, to deal with complaints made by, or on behalf of, children about the actions of public bodies and to promote the rights and welfare of children under 18 living in Ireland.</p>
+          <p eId="para_13"> Last year, our office received 1,778 complaints about children’s public services. As in previous years, education remained the area with the most complaints to our office, making up 31% of all complaints. This was followed by Tusla, comprising 20% of complaints, while children’s health services accounted for 14%. Our 2025 report highlighted the consistent issues around the resourcing of children’s services. We see this every year through the complaints we receive about waiting lists for housing, assessments of needs, children’s disability network team, CDNT, services, primary care services, school places and child and adolescent mental health services, CAMHS. While we cannot direct public bodies on how to use their resources, it is clear these delays in accessing services are having a significant adverse impact on children. We have repeatedly said that budgets are all about choices and, currently, our budget process is not child-centred.</p>
+          <p eId="para_14"> We have heard from parents who are in despair as they know their four-year-old son could communicate with them if only he had speech and language therapy; parents who wonder if their 13-year-old child might have been able to walk better if they had received physiotherapy when they were younger; a 17-year-old autistic boy in residential care because his parents could no longer safely care for him at home due to the lack of services and supports; and parents who have been on six-year waiting lists for respite services. Our office would like to see more open and transparent lines of communication with families that clearly map out pathways to services. A dedicated advocacy service should be established for disabled children to help families navigate these services and advocate on their behalf.</p>
+          <p eId="para_15"> Throughout the year, we advocated for children’s rights in laws and policies. This included providing observations on proposed reforms to the international protection system, youth justice, children in care and guardianship, among other issues.</p>
+          <p eId="para_16"> The year 2025 also saw several welcome improvements on key issues of concern continuously highlighted by the OCO. There was a commitment from the Government to develop a dedicated child and family homelessness action plan. Support for child defendants in the courts was introduced, which was an issue we raised following our work with children at Oberstown Children Detention Campus. Children were also included in the regulatory framework for home care support packages, which will make a significant difference to children with complex healthcare needs and to their families.</p>
+          <p eId="para_17"> Our office engaged with more than 2,500 children directly through our rights education workshops in schools around the country and through outreach work in IPAS centres, CAMHS centres, Oberstown Children Detention Campus and with other unaccompanied minors living in care. This work is important to ensure that as many children as possible know about their rights and understand that their voice matters.</p>
+          <p eId="para_18"> The youth advisory panel, YAP, of the Ombudsman for Children’s Office continues to play an important role in our work, and we are grateful for its hard work and dedication each year. Key highlights from its work in 2025 included a visit to meet the Irish MEPs of the European Parliament in Brussels and a presentation to the Oireachtas Joint Committee on Artificial Intelligence.</p>
+          <p eId="para_19"> Through our survey of secondary school students, we sought the views of young people on extremism, discrimination and gender roles. The findings are stark. Our survey revealed that 63% of young people come across extremist views online, compared with just 6% in real life. A total of 55% of students also feel that boys have more extreme views than girls, and 51% agree that boys are more targeted by people with these views online. The office called on the Government to further explore the growth of extremist views among children and put in place a plan to tackle this problem from an early age. We also recommended that children’s rights have a special focus in regulatory work around AI, given the clear link between the online world and extremism.</p>
+          <p eId="para_20"> Another major piece of work for our office in 2025 was our report, Child Death Review: The Case for a National Statutory Child Death Review Mechanism for the Deaths of Children in Ireland. It called for the establishment of an independent statutory child death review system in Ireland, one that is transparent and places families at its centre. Parents have told us about the battles they have had to fight in order to get information about their child’s death and how this is negatively compounding their grief. We welcome the commitment in the programme for Government to establish such a statutory mechanism. We hope this will provide some solace to the families experiencing the unimaginable pain of losing a child. We welcome proposals to place the national review panel on a statutory footing, as outlined in the Child Care (Amendment) Bill.</p>
+          <p eId="para_21">However, we remain of the view that a statutory national child death review mechanism, with the ability to review all unexpected child deaths in the State and not just for those children in the care of Tusla, also needs to be established.</p>
+          <p eId="para_22"> The title of our 2025 report, Children’s Rights in the Balance, was chosen because we are at a pivotal time for human rights globally. Against the backdrop of a growing shift away from upholding some of the most basic human rights, it seems as though, internationally, children’s rights are hanging on by a thread. We believe that Ireland can be a beacon of light for children’s rights by moving towards the full and direct incorporation of the UN Convention on the Rights of the Child, UNCRC, into Irish law. Our campaign, Follow Through on 42, for the 42 rights in the UNCRC, calls on the State to follow through on its commitment to children when it ratified the UNCRC in 1992 by moving towards full and direct incorporation. We have received the support of nearly 30 children’s organisations for this, and our youth advisory panel has appeared before the children’s committee on the issue of incorporation this year. We will continue to build on this work in the months and years to come.</p>
+          <p eId="para_23"> As mentioned, around one fifth of all complaints to the OCO in 2025 concerned Tusla, including on issues such as special emergency arrangements, special care and residential care. Issues surrounding the care system for children continued to be a focus for my office throughout 2025 and into this year, and we are hopeful that we will see a rights-based alternative care strategy published by Government very soon. This was initially set out to be ready for June 2026 and then November. Now we believe it will be January 2027.</p>
+          <p eId="para_24"> In 2025, the Ombudsman for Children's Office began the Young Lives at Risk project which aims to identify the gaps in supports and services for Ireland's most vulnerable children and young people. This is the most wide-ranging project ever undertaken by my office and at its centre are the voices of 65 young people. The project cumulated last week on 3 December 2026 and the final report was launched by President Catherine Connolly. The Ombudsman for Children's Office looks forward to advancing the recommendations in 2027. The case studies in our annual report serve to highlight not only the issues faced by children and families in their dealings with public services but also the real difference that incorporation would make in these instances. We see this in the case of five- and six-year-old siblings, Rebecca and Paul, whose mother faced long delays in securing repairs through an approved housing body to address mould in their home, which also lacked hot water on regular occasions. Had the UNCRC been part of our legislation, the best interests of Rebecca and Paul would have been paramount from the outset when decisions were being made around these situations.</p>
+          <p eId="para_25"> We need to legislate for thinking about children and their rights at the start of every decision-making process in Government. That means that, whether it is agriculture, roads, housing or health, the best interests of children and the impact on children’s rights will be the first thing considered ahead of anything else. The State has a real chance to demonstrate its commitment to children’s rights by moving to fully and directly incorporating the UNCRC into Irish law, 34 years after its ratification. By doing so in a time of growing cynicism about whether international law matters, where rights are in the balance, and by doing so in a small country on the edge of Europe, it would send a clear message: they matter here.</p>
+          <p eId="para_26"> This will be my final appearance at this committee as the Ombudsman for Children as my final term is coming to an end. I thank this committee and all the other committees I have appeared before for all of their hard work and diligence in support of the children of Ireland. A recruitment process is under way for the new Ombudsman for Children and the committee will be informed in due course of that appointment. I thank members again for their time today. I look forward to the discussion.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T11:40:00+00:00"/></from>
+          <p eId="para_27">I thank Mr. Muldoon. I now invite members to ask questions or make any observations.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_4">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-08T11:40:00+00:00"/></from>
+          <p eId="para_28">I thank Mr. Muldoon and wish him the best of luck in wherever he is off to after this. I am sure he will do just as good a job there as he has done as ombudsman. When I hear about Tusla in relation to children, it is unsettling because it is quite controversial. A fifth of all complaints to the ombudsman in 2025 concerned Tusla. Is that an increase on previous years? If so, why does Mr. Muldoon think that is the case?</p>
+        </speech>
+        <speech by="#" eId="spk_5">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_29">It is roughly the same. The top three are usually always the same. It is usually education followed by Tusla followed by health. From our point of view, there are a small number of children going through Tusla services. It is second after education, which is understandable because that is where every child goes for most of their life. You can understand why education would be at the top. On engagement with Tusla, it is very important for us to be there to push to get better services for children throughout their time with Tusla. I spoke about this last year when we did our report on children in care. Over the years, we have seen underinvestment in Tusla. We have highlighted that the funding Tusla got was only 50% of what it asked for across a five-year period. It was left €500 million short at a time when the population is growing and the number of referrals is growing. It was after the war started in Ukraine. Every time Tusla made an ask of Government over five years, it was undermined. The most it ever got was 53% of what it asked for. Tusla is running to stand still. It should be doing better but it should also be supported to do better. We need to recognise that we need to invest in these children so we do not see the situations we have seen regularly where there is no bed for a child who needs one, for somebody who is in special care and who has been attacked by a group of men and sexually assaulted, or for a young person who is under the thumb of a criminal gang and has been vomiting up drugs he has been carrying. Even the judges are saying the law is being breached but we still do not have a bed. From my point of view, Tusla needs to be supported to make sure these things happen. It is not coming through at this point.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_6">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_30">Tusla is being left significantly short of the funding it requires. When you mention Tusla, people always have concerns about the way it is run, but from what Dr. Muldoon has said, it is clear that the Government is underfunding it by a significant amount.</p>
+        </speech>
+        <speech by="#" eId="spk_7">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_31">That seems to be the case. However, we also want to get to prevention. We want to ensure early intervention. When I look back over my time, I think that we need to have all of the Departments working together. We do not have enough public health nurses. That is an issue for early intervention. It was the jewel in the crown for many years that public health nurses would regularly meet children and families, perhaps every month, three months or six months. They would carry out regular developmental checks. They were able to say that a child needed help for certain things. That is no longer happening. We are now getting it triaged. Parents have to decide themselves whether they need help. That is causing problems. That leads to situations where children are going into early years education and the services are trying to identify things. Speech and language difficulties are not being identified. Occupational therapy is not being supported. These children then end up in situations where they may end up having to go into care because they have not been supported properly. As a State, we need to look at how we are treating our children. That is why we have really pushed hard for the incorporation of the UN Convention on the Rights of the Child. That would mean that every Department would have to look equally hard at what it does for children and how it budgets for them. It is not just Tusla's fault. It is the fault of the Department of education and the Department of Health. As a State, we need to look at whether we are willing to fund that in order to prevent children getting harmed in the long term.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_8">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_32">All of the various Departments that feed into areas affecting children need to make sure that any decisions they are making are determined by what is good for children.</p>
+        </speech>
+        <speech by="#" eId="spk_9">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_33">That is correct. That has to be part of the decisions we make. The whole essence of incorporation would be ensuring that the first question asked is how a given decision would impact children. It might not impact them at all. That is fine but you have asked the question whether it will make a difference. My question would be who in the Department of Finance or wherever got a request from Tusla and said that they believed Tusla could be given 50% of its ask and that this was all it needed. That is a decision that had not been looked at from the perspective of its impact on children's rights. The question of whether it would impact children's rights over the next year should have been asked. I would have thought the answer would be quite clear when this was done five years in a row.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_10">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_34">Dr. Muldoon mentioned one fifth of complaints relating to Tusla. He may not have the figures on him but what does that come to in actual numbers?</p>
+        </speech>
+        <speech by="#" eId="spk_11">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_35">It is a fifth of about 1,800. I will do my mathematics for the Senator. It is over 300. Would that be right? It might be 370 or something like that.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_12">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_36">There is that number of complaints each year.</p>
+        </speech>
+        <speech by="#" eId="spk_13">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_37">It would be in that area.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_14">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_38">What is the profile of those complaints? Will Dr. Muldoon give a brief overview?</p>
+        </speech>
+        <speech by="#" eId="spk_15">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:45:00+00:00"/></from>
+          <p eId="para_39">As I have touched on, these include concerns about special emergency accommodation.</p>
+          <p eId="para_40">We have children who are not being kept in one place to get support while they are in homelessness. They are being moved around the place. There are children in special care. Those beds are very rare. I think there are about 26 beds and only about 13 or 14 are open at the moment. Then there are the children in residential care in the wider sector. Again, there are questions about how they are getting support when they are in residential care. Tusla is also involved through its education support service, which provides home liaison to children falling out of education. Tusla supports them in that way as well.</p>
+          <p eId="para_41"> The other piece is interagency co-operation. We had a case a number of years ago of a child with a disability who was in the care of Tusla. The HSE and Tusla were always arguing over who was going to fund that child. The HSE should have been funding them because of the disability and Tusla should have been funding them because they were in care. The child got nothing in the end and the people kept fighting over which body was going to fund the child. That interagency co-operation has started to improve but it is not quite smooth. It is not child-centred. Instead of agencies saying that between them they will fund this child because they both have a responsibility, there are still discussions over who does that.</p>
+          <p eId="para_42"> That is the profile of the issues that come into us.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_16">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-08T11:50:00+00:00"/></from>
+          <p eId="para_43">After Dr. Muldoon's years in the office, is he more or less optimistic about the future resourcing of children than when he came in?</p>
+        </speech>
+        <speech by="#" eId="spk_17">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:50:00+00:00"/></from>
+          <p eId="para_44">By nature, I am always optimistic but we are starting to miss the point of what community and children are about and how we need to fund them early so that we do not have issues later on. If we look back to 20 years ago, we had plenty of social workers and they were all totally dedicated to doing what was needed and going the extra yard. Now, every service we have has been reduced to the bare minimum because we are hitting the target on funding and budgets all the time as opposed to considering the quality of the service we are providing to these children. We could invest in the quality of the service now and would reap those rewards in ten years' time. If you have a child with special education needs who is looked after well in the first ten years, the social welfare bill will go down later on because they are able to earn a living to support themselves. We are staring to lose the value of that.</p>
+          <p eId="para_45"> My argument this year was that, when the Department of Finance started to punish other Departments because the Department of education overran its budget, that pit people against one another for funding as opposed to looking at what the Department of education overran for. The overrun happened because there was a constitutional obligation to provide for children with special educational needs but that was underfunded for years. We have got to look at it in the round and remind ourselves of that.</p>
+          <p eId="para_46"> I am always optimistic but it may take time to get back to the core belief that children are the heart of our country.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_18">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-08T11:50:00+00:00"/></from>
+          <p eId="para_47">It sounds like early intervention is the key.</p>
+        </speech>
+        <speech by="#" eId="spk_19">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:50:00+00:00"/></from>
+          <p eId="para_48">Of course it is. Our report last week was entitled "Young Lives at Risk: Supporting vulnerable young people and their communities". We see 2,000 children, we think, with multiple vulnerabilities right from the day they are born. They may be born into a difficult situation. There may be addiction, mental health issues or criminality. They might be growing up in an area where criminality becomes normal and all sorts of things are happening, but we know those children. We see them on television when they are 15 or 16 but we knew them when they were six or seven and we did not do enough when they were that age to prevent them ending up on television for the wrong reasons. We have a lot of work to do in that regard.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_20">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-08T11:50:00+00:00"/></from>
+          <p eId="para_49">I thank Dr. Muldoon very much. I wish him the best of luck.</p>
+        </speech>
+        <speech by="#" eId="spk_21">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:50:00+00:00"/></from>
+          <p eId="para_50">I thank the Senator.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_22">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T11:50:00+00:00"/></from>
+          <p eId="para_51">Before I go to our next speaker, I welcome Leo Owens and Morgan Breathnach, who are transition year students in the Public Gallery. I also remind any members who are online to use the raise hand function if they wish to speak.</p>
+          <p eId="para_52"> Deputy Maxwell is our next speaker.</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_23">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T11:50:00+00:00"/></from>
+          <p eId="para_53">I thank Dr. Muldoon for all his work and wish him well in his next chapter. I have two questions. The office published a report, entitled "Child Death Review: The Case for a National Statutory Review Mechanism for the Deaths of Children in Ireland". Dr. Muldoon said that parents and families had told the office that they had had to fight to get information on their children. Was that in respect of, say, cot deaths or a child in hospital who had passed away? Did it relate to the Garda, the hospital officials, the coroner or whatever? Who was not giving that information or what information were the parents looking for? You would think that, when a tragedy happens with a child, parents would be informed, so what is the deficit here?</p>
+        </speech>
+        <speech by="#" eId="spk_24">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:55:00+00:00"/></from>
+          <p eId="para_54">The Deputy has probably explained it exactly right. You think that is what should happen and the parents should be front and foremost. We have five different mechanisms for investigating children's death. Three of them are within the HSE - early years infant medical and two other types. There is also the coroner's court and the national review panel for children who are known to Tusla. Each one of them does it differently and separately. We had one example of a family who came to us where a young boy of 12 or 13 years of age had no real issues with his mental health for a number of years. He went into meet people in CAMHS. After a number of weeks, he was given medication. Within a short time of getting that medication, he committed suicide. The parents were concerned and asked questions. A number of investigations and reports were created but none of them was ever shown to the parents. Bodies create them and say within their own services that they need to investigate a matter and they use that information themselves. Ten years later, the parents were still coming to us looking for answers. It was only when we got involved that they got some sort of answer.</p>
+          <p eId="para_55"> All over Europe, we have figured out that we need to gather this information. We should be asking about every death of a child and then asking whether there are patterns to be learned. How do we create our policies and fix things if we do not ask those questions? It is almost worse if you ask those questions, gather the information, do not tell the parents or interview the parents and then keep it to yourself. That is nearly a double whammy insult to the parents. That is what we are trying to change. There is a commitment within the programme for Government that that will happen. We have spent two years trying to push for it to be done. There is no Department willing to take it on. At this stage, we still have five mechanisms working separately. They are not even using the same plans and there is not even a guarantee that they will chat to parents or share or publish the information. Those matters need to be sorted out quickly so that we can start to gather patterns and understand different systems, as well as where things are going well.</p>
+          <p eId="para_56"> That is the essence of what we are working on. At the moment, it is being led by the Department of the Taoiseach to try to bring the other Departments together to create leadership on it. We have not heard of any Departments taking up the lead on that. At this point, we would be happy if they at least had all the same structures and procedures because you would know what you were going into every time and it would put the family first. Most of the time, and I am sure the Deputy has heard it, parents come to us and say that they just want to make sure it does not happen again to anybody else, and they want to understand why. That is not guaranteed to happen at this moment in time, unfortunately.</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_25">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T11:55:00+00:00"/></from>
+          <p eId="para_57">There is a wee bit of people being in silos and they do not want to-----</p>
+        </speech>
+        <speech by="#" eId="spk_26">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T11:55:00+00:00"/></from>
+          <p eId="para_58">Things like that, yes. Legal people worry about insurance and stuff like that. It needs to be sorted out from our point of view so that we can put the child at the centre. What is the best thing for the child and, in this case, their family subsequent to the death. How do we promote that and make sure that it is followed through on?</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_27">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T11:55:00+00:00"/></from>
+          <p eId="para_59">I want to go to the survey of secondary school students, which revealed that 63% of young people came across extremist views online compared to just 6% in real life. Of students, 55% feel that boys have more extreme views than girls, with 51% agreeing that boys are more targeted by these. If boys are being targeted, is that by the so-called male influencers who are online and targeting young boys with extreme views, including about girls? We see that people around the world have been brought up on this. Is that where it is coming from? We have these male influencers who are using their power and position to indoctrinate young boys in a way that society does not really want.</p>
+        </speech>
+        <speech by="#" eId="spk_28">
+          <from> Dr. Tricia Keilthy<recordedTime time="2026-12-08T11:55:00+00:00"/></from>
+          <p eId="para_60">That is absolutely correct. When we speak to our youth advisory panel, that is something it is really concerned about. Young people want to feel safe online and be given accurate information but at the moment, they are really concerned about how algorithms feed them harmful and inappropriate content and misinformation. For them, they want to see greater obligations on social media companies and other companies to ensure that their products are safe before they are given access to children and young people. They want their rights to be protected as well because while the online space has benefits for young people, there are huge risks out there as well.</p>
+          <p eId="para_61">In relation to some of the content, whether it is re-enforcing negative gender stereotypes, other stereotypes or extreme views, young people are certainly concerned about it and they want adults to act to protect them.</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_29">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:00:00+00:00"/></from>
+          <p eId="para_62">It is okay if Dr. Keilthy does not want to answer the following. There has been talk of a ban on children under a certain age using social media and I see that we are looking at the Australian model. This morning, I heard the news that the UK will ban children under 16 from social media. What is Dr. Keilthy's view on limiting social media usage when it comes to children under a certain age?</p>
+        </speech>
+        <speech by="#" eId="spk_30">
+          <from> Dr. Tricia Keilthy<recordedTime time="2026-12-08T12:00:00+00:00"/></from>
+          <p eId="para_63">Our perspective has been that we need to place the burden on the companies rather than on parents and children to do the work. The EU KIDS Act, which will soon be brought in across Europe, does move us in the right direction in that regard. It can be strengthened in terms of doing a risk assessment on how safe they are for children. Toys have a CE mark that shows companies have adhered to a safety standard before children can have access to those toys. We are saying it should be the same for social media companies, AI companies, chatbots and everything else that pose a risk to children so that children can enjoy it safely, access information and enjoy their rights online.</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_31">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:00:00+00:00"/></from>
+          <p eId="para_64">People search for some inexplicable product on their phone and within five minutes advertisements selling it will appear on their social media feed. It does not wash with me when social media companies say they tried, and that content is coming up and they cannot take it down, yet they can send the marketing stuff within five minutes. Anybody can type in the name of the craziest thing they might never want, and just look to buy it, but the next thing it will all start appearing in the ads in their social media feeds. The social media companies will then hold their hands up and say they are trying their best but cannot do it. That does not wash. The back end must be feeding these algorithms to them to let them know. It is a cop-out by the social media companies. This is something we must tackle going forward because we can see in stark detail in the report how people, especially young boys, are really being targeted.</p>
+        </speech>
+        <speech by="#" eId="spk_32">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:00:00+00:00"/></from>
+          <p eId="para_65">There is a real connection between the two things. Children only meet discrimination and negative extreme views 6% of the time in public and in real life but 63% of the time online. That is what the algorithms do. It escalates that rubbish so that it gets more and more traction and that small percentage of people who are actually doing it are much louder because of the algorithms. As Dr. Keilthy said, we are calling it safe before sale. Social media companies should not have access to the 550 million consumers in Europe unless they can say this is safe, and we can certify this is safe, for whoever the age group is. We can break the age groups down if people want. We do that for food ingredients, medicine and toys. Why would we not do it now? We will look back in ten years' time and say we should have done this quicker. We obviously have to fight the Americans on that and regulation but I think it is time to stand strong on that one.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_33">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:00:00+00:00"/></from>
+          <p eId="para_66">It is not lost on people that there are checks and balances in place if they are buying a hairdryer, which is considerably less dangerous.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_34">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-12-08T12:00:00+00:00"/></from>
+          <p eId="para_67">I thank Dr. Muldoon and Dr. Keilthy for being here today. I also wish Dr. Muldoon the best in his future plans.</p>
+        </speech>
+        <speech by="#" eId="spk_35">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:00:00+00:00"/></from>
+          <p eId="para_68">Thank you.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_36">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-12-08T12:00:00+00:00"/></from>
+          <p eId="para_69">I read the report and have a few questions. A case study was given in the annual report of an 11-year-old child called "Eoin" in regard to waiting lists. While I know that the ombudsman cannot direct public bodies on resources and that, it seems that his complaint was upheld and he was then referred back to the waiting list. I think it was a case of delayed speech and language therapy or whatever. Was that a good outcome for him? The letter went to the wrong address or whatever happened and it all fell apart, but he was waiting and waiting and then his name was put back on the waiting list. In a situation like that, what is a good outcome for the likes of him?</p>
+        </speech>
+        <speech by="#" eId="spk_37">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:00:00+00:00"/></from>
+          <p eId="para_70">In this particular case that would have been the right outcome. One of the questions we ask, when somebody comes and complains to us, is what they are looking for to fix this and what the outcome they are looking for is.</p>
+          <p eId="para_71">Sometimes, people are looking for something we cannot offer but in this situation it worked out correctly. What we want to do, and do in all those situations, which is why it goes into the annual report like that, is ask the organisation if it is changing its system so this never happens again. This is so we get a bigger outcome to make sure there are no other Eoins down the line who drop off the map, for whatever reason. We constantly try to help organisations and public services to improve their systems. The target is to bring people back to where they were before the adverse effect.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_38">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-12-08T12:05:00+00:00"/></from>
+          <p eId="para_72">The lost time cannot be made up.</p>
+        </speech>
+        <speech by="#" eId="spk_39">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:05:00+00:00"/></from>
+          <p eId="para_73">Unfortunately, no.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_40">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-12-08T12:05:00+00:00"/></from>
+          <p eId="para_74">It sounds like the ombudsman has to be an expert in a lot of areas and try to familiarise himself with them all.</p>
+          <p eId="para_75"> I am involved in a homeless charity and an approved housing body. The number of children in homeless accommodation at the moment is unforgivable, especially in 2026. I spoke here ten years ago. It has been said this week that a week is a long time in politics, but a decade is a very long time in politics and the homelessness numbers have more than tripled. At that stage, the Minister for housing gave me an undertaking that by 2020 homelessness would be eradicated. Now we are aiming for 2030, but I am not confident. Does the ombudsman have any view about what the maximum time is that a child should spend in emergency accommodation? We are all taking about the action plan that is due to be rolled out. Will Dr. Muldoon tell me a bit about that?</p>
+        </speech>
+        <speech by="#" eId="spk_41">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:05:00+00:00"/></from>
+          <p eId="para_76">I will let Dr. Keilthy do that.</p>
+        </speech>
+        <speech by="#" eId="spk_42">
+          <from> Dr. Tricia Keilthy<recordedTime time="2026-12-08T12:05:00+00:00"/></from>
+          <p eId="para_77">No child should spend any time in emergency accommodation and that is why we have called for a much stronger emphasis on prevention. We have seen the devastating impact growing up in homelessness can have on young people. In 2019, the office consulted children living in family hubs, who spoke about the lack of space and lack of privacy and their inability to access the rights to play and education. At that time, 3,500 children were growing up in emergency accommodation. Now, we are at almost 6,000 children. The reality is that we need to support children while they are in homeless accommodation and it should be for the shortest time possible. Our office has been recommending there be a child and family homelessness action plan for many years. We welcome that there is a specific plan for children but we need to see it deliver immediately.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_43">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-12-08T12:05:00+00:00"/></from>
+          <p eId="para_78">Where are we on that?</p>
+        </speech>
+        <speech by="#" eId="spk_44">
+          <from> Dr. Tricia Keilthy<recordedTime time="2026-12-08T12:05:00+00:00"/></from>
+          <p eId="para_79">It was published last month and there are good actions in it, which need to be delivered on. We need to see the funding made available for the child and family support workers. They are crucial for minimising as much as possible the impact on children of growing up in homelessness.</p>
+          <p eId="para_80"> However, we need to shift the funding towards prevention services. The big issue is that many families living in private rented accommodation receive the housing assistance payment, HAP, and have to pay top-ups. A review by the Department of housing to look at that is under way to see whether the HAP scheme needs to be adjusted to prevent more families falling into homelessness. We need to prioritise that.</p>
+          <p eId="para_81"> The other issue is that the majority of children growing up in homeless accommodation, 60%, are in one-parent families. We need to see targeted support for those families. Whether they are leaving a situation of domestic violence or have been evicted from the private rental sector, that is where the effort needs to be.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_45">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-12-08T12:05:00+00:00"/></from>
+          <p eId="para_82">Interestingly, we were just at an audiovisual room presentation about women and children in emergency accommodation and it was said that they make up 60% of the 18,000 homeless people.</p>
+          <p eId="para_83"> Dr. Keilthy also mentioned that people are topping up. I have a homeless café called The Lighthouse on Pearse Street in an organisation I run. We have a food bank during the day and we find a lot of people come in because they are topping up the HAP, so they are going without food. That is a huge issue. The cost down the road will be a lot more than financial, especially with children spending three years in emergency accommodation. One family recently came to The Lighthouse. I imagine this will resonate with Dr. Keilthy. They were a mother with two children from the Tallaght area. The father had been drinking so they were evicted because of rent arrears, which were something like €10,000. That is significant and we need to pay rent. They were put in a family hub and they have now been there for two years. The cost of the family hub is a multiple of the rent arrears. There is no joined-up thinking. That is a huge issue.</p>
+          <p eId="para_84"> One of the other case studies, involving Rebecca and Paul, was a long case that ran from November 2024 to June 2025. The family had to get out of their accommodation but were still paying rent. Was that rent refunded? Was the entire schedule of works done? That was with an approved housing body. Is there a model of how to handle such disputes with approved housing bodies? I am involved in one such organisation.</p>
+        </speech>
+        <speech by="#" eId="spk_46">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:10:00+00:00"/></from>
+          <p eId="para_85">My understanding is that there was no refund of rent in that situation. I may stand to be corrected on that. I need to check that out. From our point of view, it was really poor. When the family came to us, they had already been waiting maybe six or seven months to get things done through the normal channels. The promises were made. As the Senator saw, they had to move out on the expectation that over Christmas things would be fixed. The family ended up having to go into an overcrowded situation with relatives, and when the mother went back, she found nothing had changed. That is when we went out to visit the home directly. From there, we linked in with the CEO and even that did not lead to quick progress. That was February, and we did not have change until June. For us, that is still too slow. Again, there is the impact on young Rebecca, who is six years of age and who has asthma, being around a damp, mouldy housing situation with no proper heating and no access to hot water on a regular basis.</p>
+          <p eId="para_86"> We always try to get child-centred complaint services as part of the norm for every organisation we deal with, and we would have done the same with this. We would have given them our guidelines around that. Essentially, that means asking what the child needs immediately. If the child's needs are to the fore, then you start to prioritise your repair system in a different way. From this case, I am not quite sure what engagement we have had with the board-----</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_47">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-12-08T12:10:00+00:00"/></from>
+          <p eId="para_87">Was Dr. Muldoon shocked that, because it was an approved housing body, this would be allowed to happen?</p>
+        </speech>
+        <speech by="#" eId="spk_48">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:10:00+00:00"/></from>
+          <p eId="para_88">I was. In all my time, we have always had lots of complaints about local authorities, but generally, it is never about an approved housing body. Again, that is something we need to start saying. Every organisation, like the one Senator McCarthy is involved with and others like it, are dealing with children on the cutting edge who are vulnerable and really exposed. We need to make sure they can do their job properly, and that they are funded and resourced to do their job properly. Saving money on not repairing something like that is not saving money. All that is doing is hitting a budget. These children, Rebecca and Paul, are going to end up impacted in lots of ways that are going to cost a lot more money.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_49">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-12-08T12:10:00+00:00"/></from>
+          <p eId="para_89">Was there a resolution in the end?</p>
+        </speech>
+        <speech by="#" eId="spk_50">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:10:00+00:00"/></from>
+          <p eId="para_90">There was a resolution.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_51">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-12-08T12:10:00+00:00"/></from>
+          <p eId="para_91">My last question relates to what Deputy Maxwell brought up about the extreme things that are online. The figure that was given was 6% or 7% out of a sample of 626 students in 28 schools. How do we tackle this? What should Coimisiún na Meán do? What should the Department of education do? There is a wonderful initiative in Greystones called It Takes a Village, which was put together by a principal named Rachel Harper. Now, all the schools in the village have really focused on the online targeting of children, and also, smartphones in primary schools are now ruled out of order in Greystones.</p>
+        </speech>
+        <speech by="#" eId="spk_52">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:10:00+00:00"/></from>
+          <p eId="para_92">Again, from our point of view, we would be pushing Coimisiún na Meán. The EU KIDS Act is probably the main thing going forward, but there is also the EU Digital Fairness Act that Commissioner McGrath is pushing. That also looks at how the companies need to behave in front of the consumers.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_53">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-12-08T12:10:00+00:00"/></from>
+          <p eId="para_93">It is like the CE-mark guarantors. I like that. </p>
+        </speech>
+        <speech by="#" eId="spk_54">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:10:00+00:00"/></from>
+          <p eId="para_94">Yes. I think it is that sort of idea. The EU regulation is where we need to go to make sure we are putting the companies to the fore of fixing things as opposed to asking our parents and children to behave differently. Our children enjoy being online. They learn a lot from it, they make a lot of progress online, get a lot of company and intelligence; they do research. They also access forums and friendships come on board online. They are entitled to be online, but they are more entitled to be safe when they are online, and that is the companies' issue, and up to now, we have let them away with murder. We need to move forward in that way, and that EU regulation is going to be crucial. That is where we hope Coimisiún na Meán will be pushing into the future. In the next 12 months, we should be able to say every company needs to provide a safe-before-sale certificate in some format or other that says they cannot give this to a 13-year-old because it is not safe, that they can give it to a 16-year-old because there are different categories, and we go from there. That saves the parents having to create that situation and saves schools having to work on things.</p>
+          <p eId="para_95">It saves individual countries having to do it. We need to provide this support.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_55">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_96">I have a few questions of my own and my first is for Dr. Muldoon. It relates to what Dr. Muldoon said regarding a judge ordering a special care bed for a child in a very vulnerable and quite terrifying, if you will forgive me for using the word, situation. Will Dr. Muldoon give me an idea of this? We hear on the news that a judge has ordered a child to be placed in special care and then Tusla comes in and says it has no beds. What happens to that child? These are children who are, thankfully in small numbers, at the very extreme end of risk, deprivation and harm. What exactly happens when there are no beds?</p>
+        </speech>
+        <speech by="#" eId="spk_56">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_97">It generally depends on where they start from. They could either be still with their family or they could be in special emergency accommodation or residential accommodation. Some of them are connected in that way and they stay in that situation. In the situation I spoke about with regard to the 14-year-old, the abuse was happening while she was in special emergency accommodation. People were inviting her out and there was a series of assaults. My understanding is there was an update this morning and this young person has been moved to England to get a protective bed. That is what happens. They stay where they are essentially, and we are saying we know-----</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_57">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_98">I am sorry to cut across Dr. Muldoon, but the judge says that a child cannot and should not be left where they are, presumably because it is dangerous in one way, shape or form, and the end result is they stay where they are.</p>
+        </speech>
+        <speech by="#" eId="spk_58">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_99">Yes.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_59">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_100">I find this very shocking.</p>
+        </speech>
+        <speech by="#" eId="spk_60">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_101">That is what the judges are very upset about because there could be two or three court orders saying the same thing and they still have not found a bed. There are X number of beds empty because they cannot be staffed. I saw this happening from back in 2016 when we closed high support care, which was an extra layer-----</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_61">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_102">I remember that.</p>
+        </speech>
+        <speech by="#" eId="spk_62">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_103">There were about 20 of those beds around the country. They were closed and they did not keep the beds and they did not keep the professionals. Now we have no options. There used to be three steps, with high support, special care and residential, but now we have only two steps and we have fewer beds and fewer professionals. Now we are sending our young people across to England. We should have been planning for these things so we could provide high-quality and really specialised services. Instead, we are not even providing a bed, never mind the service to go with it. The whole idea of special care is that it interrupts the process so that people can get proper intense therapy and all of these sorts of things. It is very disheartening at times to see this happening.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_63">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_104">I could use words other than disheartening, and Dr. Muldoon possibly could as well, but I am mindful that we are in a public forum.</p>
+        </speech>
+        <speech by="#" eId="spk_64">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_105">Parliamentary language.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_65">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_106">Some of this I know, and some of this I have seen in my constituency office, but when we hear it in these stark terms and when the headline is that a judge orders a child to go to special care but afterwards what happens in some instances is that these poor children have to stay where they are-----</p>
+        </speech>
+        <speech by="#" eId="spk_66">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_107">From our point of view, if we take a look at our Young Lives at Risk report, which we put out last week, these are the children we are talking about. The headlines go to the child who commits a crime but these children are young lives at risk, and we would have known when they were six years of age that they were in a problem situation. Were we supporting their parents enough? Did we give the community enough support? Did we help them when they fell out of education or if they had a learning disability or whatever extra support was needed? Did we do that? Then, all of a sudden, they find themselves in care and then they find themselves exposed to bad actors. We can fix this if we go upstream-----</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_67">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:15:00+00:00"/></from>
+          <p eId="para_108">But it starts at the youngest age. I want to say a word of welcome to the women from the Portlaoise Women's Shed who are all very welcome here this afternoon and I thank them for being at our committee. We are hearing from the Ombudsman for Children on his very important report. We get the chance to ask some questions. As the Chair it is my turn to ask questions now but the other members do also get a turn, just in case they think I monopolise the whole meeting, which I clearly do not.</p>
+          <p eId="para_109"> Dr. Keilthy mentioned the right to play. I absolutely love this. I know other jurisdictions have a play strategy. People think play is not important until we have a ten-minute chat with them about what play actually is, what it does for children and how important it is. As it stands, we do not have a national play strategy.</p>
+          <p eId="para_110">First, is there somewhere they are getting play right? It is not like when I was young play would not have been regarded as important. We now know how important it is. We also see, in particular with children in emergency accommodation, the absence of any time to play. Sometimes for kids, the only time they play is in school. That is a little bit of play but it is not the kind of playing that you do when you are with your mates and where you are learning. In terms of the play strategy, is there somewhere getting it right? Does Dr. Muldoon think we would benefit from having a resourced play strategy?</p>
+        </speech>
+        <speech by="#" eId="spk_68">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_111">I would like to go first and then let Dr. Keilthy in.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_69">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_112">Dr. Keilthy mentioned the right to play, which is a very important right.</p>
+        </speech>
+        <speech by="#" eId="spk_70">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_113">For me again, the Scandinavians do it well. They design their whole environment around leisure – love for the environment and engaging with the environment. Every school has a walking track that has trees, bushes and flowers around it. Classes regularly go walking on that. They also build schools so they have window seats so you can look out into the environment. It is safe for cycling. All those sorts of elements are there. Towns are built in a way that allows play to be part of it. Their buildings are designed that way. Social housing apartments are built around play, as opposed to the other way round – fitting in what is left over. We put a wee scrap of land with two swings and a slide on it and we call it a playground. They think about it-----</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_71">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_114">That usually happens after a massive community campaign to get the playground the community was promised at the start of the development.</p>
+        </speech>
+        <speech by="#" eId="spk_72">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_115">And where the community has probably funded it anyway.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_73">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_116">Yes.</p>
+        </speech>
+        <speech by="#" eId="spk_74">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_117">Again, it is about future planning, forward planning and investing early so that it creates fewer problems in the future and it makes everybody much more able to avail of it.</p>
+          <p eId="para_118"> For people who do not know, the importance of play is that it is where children get to be themselves. That play could be just sitting drawing, it could be running around, it could be climbing a tree, falling over, singing; it is whatever their imagination allows them to do. It is where children grow, and learn who they are and what they like and do not like. It is also where they learn how to work with a team, fall out, fight and make up again. That is what play does. We need to remind ourselves of that when we talk about children being in emergency accommodation. Homeless hubs do not give that opportunity either and it is lost. It is not just the physical development that comes with it; it is the mental and social development that is really lost. That is something that is hard to get back as well. Play therapy-----</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_75">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_119">I do not think they will ever get it back once they hit a certain age.</p>
+        </speech>
+        <speech by="#" eId="spk_76">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_120">It becomes more difficult.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_77">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_121">The damage that is done can sometimes be repaired.</p>
+        </speech>
+        <speech by="#" eId="spk_78">
+          <from> Dr. Tricia Keilthy<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_122">The inequality in access to play is really stark. It is seen as an optional right, but it is a core right for children. It is so important to their developmental well-being for everything. When we speak to children, whether they are living in direct provision, homeless accommodation or in deprived areas, what they want, and it is so critical to them, is to have a safe place to play, grow and develop. As a country we need to rethink how we think about play as a core part of a child's development. The Department now has a consultation on a new play strategy so we will be making a submission and making those points.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_79">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_123">I hope it is a very strong one.</p>
+        </speech>
+        <speech by="#" eId="spk_80">
+          <from> Dr. Tricia Keilthy<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_124">Yes.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_81">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_125">I am sure it will be. We miss a lot when we do not appreciate the value of play.</p>
+        </speech>
+        <speech by="#" eId="spk_82">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_126">I remember chatting to a council architect who was building a playground and on my advice, he went and met children and young people about it. He saved money on the piece of land the council had because he did not take down trees. The kids wanted them and a little stream that was also kept. They looked at it differently and they kept a lot of what was there. That saved the council money because it listened to the voice of the children and what they wanted. That is a message that needs to go out.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_83">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:20:00+00:00"/></from>
+          <p eId="para_127">It will go out from this committee. We are very happy to be part of that.</p>
+          <p eId="para_128"> We mentioned the online space. I am conscious that we have some young people in the Gallery. I hope they understand that this is something that occupies us as legislators. Sometimes we feel we do not really know what to do. We could and should start by talking to young people and, more importantly, listening to them.</p>
+          <p eId="para_129"> In his opening statement Dr. Muldoon says our budget process is not child-centred. We can all agree that is true.</p>
+          <p eId="para_130">I suspect I know the answer, but is there a country or place where they get it right and they have a child-first or child-centred approach to policy development?</p>
+        </speech>
+        <speech by="#" eId="spk_84">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:25:00+00:00"/></from>
+          <p eId="para_131">I might ask Dr. Keilthy to take that question.</p>
+        </speech>
+        <speech by="#" eId="spk_85">
+          <from> Dr. Tricia Keilthy<recordedTime time="2026-12-08T12:25:00+00:00"/></from>
+          <p eId="para_132">Some countries brought through legislation, for example, New Zealand, where its department of finance has to report on child poverty in the annual budget cycle to see where the investment is being made and what difference it makes. Scotland also has a provision in relation to its reporting. For us, first, it is vitally important to understand how Departments spend money on children. We do not have a breakdown for a lot of Departments in terms of what they are currently spending on children. Until we have that as a first step, we cannot do proper child rights impact assessments on our budgetary process. There certainly needs to be a more joined-up approach. As Dr. Muldoon mentioned, budget time is very siloed. Departments are competing against each other. We are not thinking about how the resources we have available can be maximised for the best interests of children. Children are not prioritised as they should be in relation to some of those decisions.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_86">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:25:00+00:00"/></from>
+          <p eId="para_133">In terms of the budgeting for children, it is not disaggregated in that way, so if there is a spend in a Department that might cover children, it does not notify what percentage of that is specifically directed at children. It is just a generalised overall spend.</p>
+        </speech>
+        <speech by="#" eId="spk_87">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:25:00+00:00"/></from>
+          <p eId="para_134">The best example there is in mental health. We all know that 75% of all mental health starts to occur in childhood. At this moment in time, we have one budget for mental health and nobody can define how much is spent on children and adolescents. That is something that should be relatively simple but it has never been done before and we have been pushing for it all along. If you know how much you are spending, then you know what is working, what is improving and what more needs to be invested. Our belief is that probably only about 20% of the health budget is spent on the children's side of things and the rest goes on adults. We are not sure about it but, again, that is a starting point.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_88">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:25:00+00:00"/></from>
+          <p eId="para_135">Dr. Muldoon would have a good sense of it from his vantage point as the Ombudsman for Children.</p>
+          <p eId="para_136"> I warmly welcome the other half of the contingent from the Portlaoise Women's Shed. They are very welcome. We are having a discussion with the Ombudsman for Children, Dr. Niall Muldoon, and his colleague, Dr. Tricia Keilthy. I am abusing my privilege as the Chair because I am over time. I have just one more question.</p>
+          <p eId="para_137"> Dr. Muldoon referenced in his opening statement that a dedicated advocacy service should be established for disabled children. I would like to put that to music and sing it because that is a fantastic idea. Very often what we see in our constituency offices, and I believe Dr. Muldoon sees it in his office too, are parents of a child with a disability who are trying to navigate a lot of different areas. They are dealing with health, education and the Department of Social Protection. There is no joined-up thinking. I would not envy the person the job because, whoever they would be, they would be busy.</p>
+          <p eId="para_138"> I had a discussion with the Minister for Social Protection on this recently. In the North, there is a just-ask service. It is not called a one-stop shop because there are probably plenty of stops but you do not have to keep telling your story over and over again, explaining your child's disability, the limitations or lack thereof, the impact, and talking again about the support that you need. That is an example of good practice. It started off relating specifically to a bereavement. A person with a bereavement has to deal with multiple departments but it comes from the principle of just telling your story once and it will be taken from there. Is that what Dr. Muldoon envisages with the dedicated advocacy service, that there would be one person to do the battle? Battle is probably the wrong word but very often it is a battle.</p>
+        </speech>
+        <speech by="#" eId="spk_89">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:25:00+00:00"/></from>
+          <p eId="para_139">Yes, it is a battle. Certainly, that is the type of approach we need. There are different ways of doing it. We constantly hear Ministers saying they are moving to a no-wrong-door approach. We have no wrong door in mental health. We are now going to have no wrong door in Tusla, but are they the same no wrong door? Do we have no wrong door in the HSE? Again, what we need to do is get an advocacy service in place, like the one described where somebody can tell their story once and they are guided and helped to get through it.</p>
+          <p eId="para_140"> Behind the first door, that system still needs to be more co-operative and smooth for the agency. Again, in the story I told about the child with disability who is in care, highly qualified social workers spend their time fighting for money over X, Y and Z.</p>
+          <p eId="para_141">Instead of a social worker saying a child is going to need a wheelchair and it then being provided so that social worker can spend their time talking to the child, they are left making applications up and down the line and submitting appeals. There are real benefits to be had from smooth operation across Departments. Whether it is a case of just asking once or of there being no wrong door, it has to work at the back end.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_90">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_142">It cannot be multiple no wrong doors.</p>
+        </speech>
+        <speech by="#" eId="spk_91">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_143">That is correct.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_92">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_144">I hear what Dr. Muldoon is saying. I am conscious that I am over time. Deputy Maxwell has a supplementary question.</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_93">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_145">Having reading the report and listening to Dr. Muldoon, am I correct in saying that one of his main asks would be support for Follow Through on 42?</p>
+        </speech>
+        <speech by="#" eId="spk_94">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_146">Yes, absolutely.</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_95">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_147">As a Government backbencher, if I was to take one thing from this report and Dr. Muldoon's appearance here today to try to push through, should it be Follow Through on 42?</p>
+        </speech>
+        <speech by="#" eId="spk_96">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_148">We would love to see that happen. We have deliberately waited to go to the political parties. We have not done that yet but people are already talking about it. The children's committee has already been talking about incorporation. It has had two or three meetings on it. From our point of view, that is the way to smooth all of this stuff out because you then have a legal obligation to think about the child at the very start. The example I keep giving is that, if you have €50,000 left over at the end of the year to tarmac potholes in your country, do you choose to do that outside the school or to do it somewhere else? If you have thought about children and children's rights, it is fine to still decide to do it somewhere else but at least you will have thought about it and the children will have been at the forefront. That is the way forward from our point of view. That would become a legal obligation across all 18 Departments.</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_97">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_149">As a new TD, I wonder why it has taken this long if we ratified the convention in 1992. Is it just that nobody has wanted to push it on?</p>
+        </speech>
+        <speech by="#" eId="spk_98">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_150">The Department will say that we never incorporate these things into law and that we have a dualist system. Two years ago, the Department asked Professor Ursula Kilkelly to find out where the gaps in the legislation are. It says that it can change law as it goes along. We are 34 years on and we still do not have the laws the way we want them. Professor Kilkelly submitted her report on where the gaps are and what needs to be done but it still has not been published.</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_99">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_151">Who did she give that report to?</p>
+        </speech>
+        <speech by="#" eId="spk_100">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_152">She gave it to the Department of children. I hope that, when that comes out, we will know where the gaps are. However, what we are saying is that we could not possibly fill the gaps as we go along. We say that we should create just one law. That was what was done in Scotland. Scotland did this in 2024. We are pushing for us to copy that methodology. Instead of trying to fix each law individually as you go along, there should be just one law and we should obey the UNCRC in its totality.</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_101">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_153">I will bring that up within my party group and with the Tánaiste. If it is in the programme for Government, I will see if we can get some movement on it.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_102">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_154">Although we do not like to reduce everything to a soundbite, the title "Follow Through on 42" lends itself well to a campaign.</p>
+        </speech>
+        <speech by="#" eId="spk_103">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_155">The children chose it. They knew what they were doing.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_104">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:30:00+00:00"/></from>
+          <p eId="para_156">They really did. It is a bit of an earworm once you hear it. Follow Through on 42 makes sense. As Dr. Muldoon has said, by doing that, you are effectively orienting and focusing the whole of government, which is what everybody says you have to do to get something done. These issues cross many Departments and, if every Department is a little bit responsible, no one Department is responsible and situations like those Dr. Muldoon has described arise where disabled children in care fall between every single possible stool when all they need is somebody to step in and say this is what they are entitled to and this is where they can get it. Instead, it is a constant battle. As I know and as Deputy Maxwell will know from his office, people constantly tell you that they would love to help but that you are not at the right place. It may also be the case that you are in the right place but are asking the wrong question.</p>
+          <p eId="para_157"> The parents my office deal with are just wrecked by the time they come to us. I would say it is the same for Deputy Maxwell. They have been through so much. All they want is what is best for their kids. They are never looking for extras. They are not looking for gold-plated swimming pools. They are generally just looking for services. The problem is particularly acute for the parents of kids with disabilities. As I always say, parents all want the same thing for their kids. They just want their kids to have a chance. They want them to be able to thrive. They want whatever it takes to support them in that. I suppose a few people want their kids to grow up to be superstars but most just want their kids to be happy and to have a good chance. That should not be too much to ask.</p>
+        </speech>
+        <speech by="#" eId="spk_105">
+          <from> Dr. Niall Muldoon<recordedTime time="2026-12-08T12:35:00+00:00"/></from>
+          <p eId="para_158">Incorporation would allow parents to go to court in circumstances where that is not happening. People would only need to go to court once or twice before the system would start to change. We have seen that over the years. The system changes because of a fear of lawsuits. We have seen from countries where it has already been incorporated that it does not lead to an increase in lawsuits but it does lead to better results coming out of those suits. The judge says, "You are coming here for little Mary but how is it going to work for the rest of the Marys?"</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_106">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:35:00+00:00"/></from>
+          <p eId="para_159">The judge can then make a ruling and establish precedent in that way. Very often, parents engage in litigation, generally in relation to education or health services, when they do not want to. They follow it all the way up. The Departments then settle on the steps of the courthouse, albeit not literally. That just puts the family through hell. Nobody wants to be going to court. People are forced into that situation and then, at the very last minute, the State comes out with a settlement. I would be very interested to know the total spend. You can sometimes get the information from either the Department of Health or the Department of education. When you add it all up, you discover that the State spends a lot of money fighting parents over services their kids are actually entitled to and which they will get in the end if their parents go through several months or years of hell to get them. We are really not saving any money. Dr. Muldoon and Senator McCarthy cited the example of a person in arrears going into a family hub. The money is getting spent. It is only a question of whether it is spent to keep a child in a house or home where they could be happy and have the chance to play or to keep them in a family hub where their chances in life are going to be limited. We have a lot more work to do.</p>
+          <p eId="para_160"> I thank Dr. Muldoon for the work he has done. I can say without hesitation that he has made a real and meaningful difference in the lives of children. That is important. It is what we all want. I wish the office continued success and I wish Dr. Muldoon continued success in his next endeavour. On behalf of the committee, I offer Dr. Muldoon and Dr. Keilthy our sincere thanks for being with us and for giving so generously of their time. We will now suspend the meeting for a couple of moments to allow our witnesses to take their leave. We will resume in public session in a few minutes.</p>
+        </speech>
+        <summary eId="sum_7">
+          <i> Cuireadh an suí ar fionraí ar 12.37 p.m. agus cuireadh tús leis arís ar 12.42 p.m.</i>
+        </summary>
+        <summary eId="sum_8">
+          <i> Sitting suspended at 12.37 p.m. and resumed at 12.42 p.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_3">
+        <heading>Decisions on Public Petitions Received<recordedTime time="2026-12-08T12:40:00+00:00"/></heading>
+        <speech by="#LouiseOReilly" eId="spk_107">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:40:00+00:00"/></from>
+          <p eId="para_161">I propose that the petitions considered by the committee at this meeting and previous meetings be published, along with the replies from Departments and other bodies. Is that agreed?</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_108">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:40:00+00:00"/></from>
+          <p eId="para_162">Agreed.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_109">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:40:00+00:00"/></from>
+          <p eId="para_163">We have four petitions for consideration today. The first petition is in the name of Mr. Ahmad Al Shanti, and it is entitled “Investigate an Irish-based Company's Alleged Role in Human Rights Violations against Palestinians and Workplace Retaliation”. We have correspondence from the Data Protection Commission, DPC, which I propose we forward to the petitioner for their information. Based on the response from the Data Protection Commission, which states very clearly that while the DPC cannot comment on the detail of any individual complaints notified to it, it can confirm that it has received complaints on behalf of a number of individuals in relation to similar or related issues. The DPC is considering those complaints on the particular issues raised and is engaging with the relevant parties in accordance with its statutory powers and duties. For that reason, I do not believe it is appropriate for us to continue with the petition. I propose that we close this petition and advise the petitioner that we, as a committee, cannot progress this matter. Is that agreed?</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_110">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:40:00+00:00"/></from>
+          <p eId="para_164">Agreed.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_111">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:40:00+00:00"/></from>
+          <p eId="para_165">The next petition is in the name of Mr. Shane Cusack and is entitled "Equality in Domestic Violence Services". We have a response from the petitioner to the response from the Department of Justice, Home Affairs and Migration. I propose that we send that to the Department and await its comment. Is that agreed?</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_112">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:40:00+00:00"/></from>
+          <p eId="para_166">Agreed.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_113">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:40:00+00:00"/></from>
+          <p eId="para_167">The third petition today is entitled "Improve Transparency and Timeliness in Family Visit Visa Processing” and it is in the name of an initiative group of residents in Ireland. We have extensive correspondence on this. I propose that we publish the response from the Department of Justice, Home Affairs and Migration. I also propose, however, that we close this petition on the basis of the response we received, which states:</p>
+          <p class="indent_1" eId="para_168">All visa applicants are advised that the responsibility is on them to provide as much information in support of their applications as they feel is necessary. Guidelines in this regard are posted on our website. Applicants that carefully follow these guidelines have an improved prospect of receiving a positive decision at first instance. </p>
+          <p eId="para_169"> While I propose that we close this petition, I also propose that we write to the Department of Justice, Home Affairs and Migration and alert it to the fact that we have received a number of petitions and they all seem to relate to the same area. I think this is something that TDs are finding in their constituency offices as well.</p>
+          <p eId="para_170">There is a feeling among some applicants that the process is somewhat opaque and that it is tough to get answers. With the agreement of the committee, I think we should write to the Department to outline that issue in order to flag it as a concern. Is that agreed?</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_114">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:45:00+00:00"/></from>
+          <p eId="para_171">Agreed.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_115">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:45:00+00:00"/></from>
+          <p eId="para_172">The final petition is titled "Use the term Palestine when referring to the Palestinian territory". This is in the name of Mr. Des Dowling. We have correspondence from the Department of Foreign Affairs and Trade which states very clearly:</p>
+          <p class="indent_1" eId="para_173">Ireland’s consistent position remains that the only just and sustainable peaceful solution, for both Palestinians and Israelis, is the implementation of a two-State solution, ending the Israeli occupation of Palestinian territory and resulting in a viable, contiguous Palestinian State with East Jerusalem as its capital, based on 1967 borders.</p>
+          <p eId="para_174"> The Department has also said:</p>
+          <p class="indent_1" eId="para_175">All state-funded and public media have full editorial independence from Government. Accordingly, it is not a matter for the Government to direct or prescribe the terminology used in reporting on this issue. </p>
+          <p eId="para_176"> The Department of Foreign Affairs and Trade is very clear that it has no role in directing public bodies in this regard. For that reason, I propose that we close this petition and advise the petitioner that we cannot progress it any further. Is that agreed?</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_116">
+          <from>Deputy David Maxwell<recordedTime time="2026-12-08T12:45:00+00:00"/></from>
+          <p eId="para_177">Agreed.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_117">
+          <from> An Cathaoirleach<recordedTime time="2026-12-08T12:45:00+00:00"/></from>
+          <p eId="para_178">Is there any other business? There being no other business, the committee is adjourned until 6 p.m. on Tuesday, 15 December, when will we meet in private and public session.</p>
+        </speech>
+        <summary eId="sum_9"> Cuireadh an comhchoiste ar athló ar 12.46 p.m. go dtí 6 p.m., Dé Máirt, an 15 Nollaig 2026.</summary>
+        <summary eId="sum_10"> The joint committee adjourned at 12.46 p.m. until 6 p.m. on Tuesday, 15 December 2026.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

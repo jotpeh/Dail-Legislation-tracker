@@ -1,0 +1,1261 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_justice_home_affairs_and_migration/2026-12-01/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_justice_home_affairs_and_migration/2026-12-01/debate"/>
+          <FRBRdate date="2026-12-01" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/select_committee_on_justice_home_affairs_and_migration"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_justice_home_affairs_and_migration/2026-12-01/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_justice_home_affairs_and_migration/2026-12-01/debate/mul@"/>
+          <FRBRdate date="2026-12-01" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_justice_home_affairs_and_migration/2026-12-01/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_justice_home_affairs_and_migration/2026-12-01/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-04" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <analysis source="#source">
+        <parliamentary>
+          <voting eId="vote_1" href="#sum_10" refersTo="#sum_9" outcome="#lost">
+            <count eId="vote_1-count_1" href="#qty_1" value="4" refersTo="#ta"/>
+            <count eId="vote_1-count_2" href="#qty_2" value="4" refersTo="#nil"/>
+          </voting>
+        </parliamentary>
+      </analysis>
+      <references source="#debates">
+        <TLCConcept eId="#lost" href="/ie/oireachtas/ontology#DeclaredLost" showAs="Declared Lost"/>
+        <TLCConcept eId="#carried" href="/ie/oireachtas/ontology#DeclaredCarried" showAs="Declared Carried"/>
+        <TLCConcept eId="#staon" href="/ie/oireachtas/ontology#StaonVote" showAs="Staon Vote"/>
+        <TLCConcept eId="#nil" href="/ie/oireachtas/ontology#NílVote" showAs="Níl Vote"/>
+        <TLCConcept eId="#ta" href="/ie/oireachtas/ontology#TáVote" showAs="Tá Vote"/>
+        <TLCPerson eId="AlanKelly" href="/ie/oireachtas/member/id/Alan-Kelly.S.2007-07-23" showAs="Alan Kelly"/>
+        <TLCPerson eId="AlbertDolan" href="/ie/oireachtas/member/id/Albert-Dolan.D.2024-11-29" showAs="Albert Dolan"/>
+        <TLCPerson eId="GaryGannon" href="/ie/oireachtas/member/id/Gary-Gannon.D.2020-02-08" showAs="Gary Gannon"/>
+        <TLCPerson eId="JimOCallaghan" href="/ie/oireachtas/member/id/Jim-O'Callaghan.D.2016-10-03" showAs="Jim O'Callaghan"/>
+        <TLCPerson eId="MarkWard" href="/ie/oireachtas/member/id/Mark-Ward.D.2019-11-29" showAs="Mark Ward"/>
+        <TLCPerson eId="MattCarthy" href="/ie/oireachtas/member/id/Matt-Carthy.D.2020-02-08" showAs="Matt Carthy"/>
+        <TLCPerson eId="SeanFleming" href="/ie/oireachtas/member/id/Seán-Fleming.D.1997-06-26" showAs="Sean Fleming"/>
+        <TLCPerson eId="ShayBrennan" href="/ie/oireachtas/member/id/Shay-Brennan.D.2024-11-29" showAs="Shay Brennan"/>
+        <TLCRole eId="An_Cathaoirleach_Gníomhach" href="/ie/oireachtas/role/office/an_cathaoirleach_gníomhach" showAs="An Cathaoirleach Gníomhach"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole eId="Minister_for_Justice,_Home_Affairs_and_Migration" href="/ie/oireachtas/role/minister/justice__home_affairs__migration" showAs="Minister for Justice, Home Affairs and Migration"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN ROGHCHOISTE UM DHLÍ AGUS CEART, GNÓTHAÍ BAILE AGUS IMIRCE</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Select Committee on Justice, Home Affairs and Migration</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-01">Dé Máirt, 01 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-01">Tuesday, 01 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Roghchoiste le chéile ag 03:00 p.m.</summary>
+        <summary class="Center" eId="sum_2">The Select Committee met at 03:00 p.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2"/>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#TomBrabazon">Tom Brabazon</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#ShayBrennan">Shay Brennan,*</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#PaulaButterly">Paula Butterly</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#CatherineCallaghan">Catherine Callaghan</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#MattCarthy">Matt Carthy</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#AlbertDolan">Albert Dolan</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#SeanFleming">Sean Fleming,+</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#GaryGannon">Gary Gannon</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#AlanKelly">Alan Kelly</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_12">
+                  <person refersTo="#JimOCallaghan">Jim O'Callaghan. (Ministewr for Home Affairs and Migration)</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">* In éagmais / In the absence of Deputy Pádraig O'Sullivan.</summary>
+          <summary eId="sum_5">+ In éagmais le haghaidh cuid den choiste / In the absence for part of the meeting of Deputy Tom Brabazon.</summary>
+          <summary eId="sum_6">
+            <person as="#Chair" refersTo="#MarkWard">Teachta / Deputy Mark Ward sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Garda Síochána (Powers) Bill 2026: Committee Stage<recordedTime time="2026-12-01T15:00:00+00:00"/></heading>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_1">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T15:00:00+00:00"/></from>
+          <p eId="para_13">I remind members to either turn off their mobile phones or switch them to flight mode. The purpose of this meeting is to take Committee Stage of the Garda Síochána (Powers) Bill 2026. I welcome the Minister, Deputy O'Callaghan, and his officials.</p>
+        </speech>
+        <summary eId="sum_7"> Section 1 agreed to.</summary>
+        <summary eId="sum_8">SECTION 2</summary>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_2">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T15:10:00+00:00"/></from>
+          <p eId="para_14">Amendments Nos. 1, 12 to 15, inclusive, and 17 are related and may be discussed together.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_3">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T15:10:00+00:00"/></from>
+          <p eId="para_15">I move amendment No. 1 .</p>
+          <p class="indent_1" eId="para_16">In page 8, between lines 4 and 5, to insert the following:</p>
+          <p class="indent_2" eId="para_17">“(3) For the purposes of this Act, material shall be treated as being the subject of “<i>section 2(2)(b)</i> privilege” where it is—</p>
+          <p class="indent_4" eId="para_18">(a) journalistic source material, or</p>
+          <p class="indent_4" eId="para_19">(b) parliamentary material,</p>
+          <p class="indent_4" eId="para_20">whether or not the material is in the possession of the person entitled to the privilege concerned.</p>
+          <p class="indent_3" eId="para_21">(4) In this Act—</p>
+          <p class="indent_4" eId="para_22">“Act of 2013” means the Houses of the Oireachtas (Inquiries, Privileges and Procedures) Act 2013;</p>
+          <p class="indent_4" eId="para_23">“journalistic source material” means material, by whomever held, that identifies, or could reasonably be expected to lead to the identification of, a person who has provided information in confidence to a person engaged in journalism, and includes communications between those persons;</p>
+          <p class="indent_4" eId="para_24">“parliamentary material” means—</p>
+          <p class="indent_4" eId="para_25">(a) a private paper or confidential communication within the meaning of Part 10 of the Act of 2013, or</p>
+          <p class="indent_4" eId="para_26">(b) an official document within the meaning of Part 11 of the Act of 2013;</p>
+          <p class="indent_4" eId="para_27">“person entitled to the privilege” means—</p>
+          <p class="indent_4" eId="para_28">(a) in relation to journalistic source material, the person engaged in journalism concerned,</p>
+          <p class="indent_4" eId="para_29">(b) in relation to parliamentary material that is a private paper or confidential communication, the member concerned, and</p>
+          <p class="indent_4" eId="para_30">(c) in relation to parliamentary material that is an official document, the House of the Oireachtas concerned.”.</p>
+          <p eId="para_31"> My amendment sets out definitions for journalistic source material, parliamentary material and persons entitled to privilege, etc. Amendments Nos. 12, 19, 21, 22 and 26 rely on it as they are interconnected.</p>
+          <p eId="para_32"> This amendment makes journalistic source material and the material of Oireachtas Members, whoever happens to hold it, a recognised category of privilege under section 2(2)(b) of the Bill. On Second Stage, the Minister said that the Bill recognised journalistic privilege. If that is the case, why does it not name it? That is the key issue here. It relies on a general definition of other privileges that apply only where the holder is obliged to disclose material when a court so directs. The test does not fit in a case where the material is on someone else's device, such as a source's phone. The protection should follow the material, not the device.</p>
+          <p eId="para_33"> The amendment creates nothing new for Oireachtas Members. It ties the Bill to the protections the Oireachtas has already enacted for Members' private papers, confidential communications and official documents in Parts 10 and 11 of the Houses of the Oireachtas (Inquiries, Privileges and Procedures) Act 2013. The Bill never mentions the Act.</p>
+          <p eId="para_34"> This amendment is critically important. Although the Minister said the Bill recognises journalistic privilege, it never names it and relies on a general definition. This amendment is to address that concern.</p>
+        </speech>
+        <speech by="#MattCarthy" eId="spk_4">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T15:10:00+00:00"/></from>
+          <p eId="para_35">Amendments Nos. 13 to 15, inclusive, and 17 are in my name. They cover the same area as amendment No. 1 and for this reason I support the amendment.</p>
+          <p eId="para_36"> Amendment No. 13 strengthens the essential protections for journalists and publishers. It ensures that when gardaí seek a search warrant for journalistic materials the court must, save in exceptional circumstances, hold an <i>inter partes</i> hearing. This means the journalist or publisher will be able to make submissions on whether journalistic privilege applies. The safeguard is not actually about obstructing investigations. Rather, it is about defending press freedom, preventing fishing expeditions and upholding the public's right to know. By requiring judicial scrutiny and participation from those affected, we reinforce transparency, proportionality and the vital independence of the media in a democratic society.</p>
+          <p eId="para_37"> Amendment No. 14 proposes to insert a new paragraph empowering the District Court to actively consider journalistic privilege when assessing applications for search warrants. It ensures that warrants are refused unless strict requirements are met. This is to ensure the protection of press freedom, prevent overreach and reinforce the hugely important role of independent journalism.</p>
+          <p eId="para_38"> Amendment No. 15 proposes to insert the lines:</p>
+          <p class="indent_1" eId="para_39">Where a journalist or publisher asserts journalistic privilege in respect of material stored on an electronic device, no requirement to provide access credentials shall apply until a court has determined whether the privilege applies.</p>
+          <p eId="para_40"> This amendment ensures that the District Court can assess whether journalistic privilege applies before granting a search warrant. It requires a court to refuse any application unless the strict safeguards are met. Again, this protects press freedom and prevents disproportionate intrusion into journalists' work.</p>
+          <p eId="para_41"> Amendment No. 17 proposes the inclusion of a section on the protection of journalistic sources. This is a critically important amendment. It sets out very clearly in the legislation, so that there is no doubt whatsoever in the eyes of anybody trying to interpret the legislation, that a journalist or publisher shall not be required to disclose the identity of a confidential source, except by order of a court. A court shall only make an order where it is strictly necessary and proportionate for the administration of justice and where the public interest in disclosure substantially outweighs the public interest in the protection of journalistic sources. The amendment sets out very clearly that a court will have to have regard to Article 40.6.1° of the Constitution, the jurisprudence of the European Court of Human Rights and relevant domestic case law. Amendment No. 17, above all, is required to strengthen the protection of journalistic sources by allowing disclosure only through a court order, and only where strictly necessary and proportionate. It requires judges to weigh constitutional rights, jurisprudence and case law to ensure press freedom is upheld and to ensure there is a balance for genuine public interest needs.</p>
+          <p eId="para_42"> It is beyond doubt that the legislation needs to be amended to ensure there are no questions as regards journalistic privilege. The Minister said this is not an issue, but journalists are saying they have serious concerns. In light of that and in order to ensure that those concerns are addressed, I urge the Minister to adopt some, or all, of these amendments. Doing so would ease any concerns that the work of journalists could, at some point in the future, be impeded and they could come under legal pressure to reveal their sources or otherwise.</p>
+        </speech>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_5">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T15:10:00+00:00"/></from>
+          <p eId="para_43">Before I bring in the Minister, I will allow Deputy Kelly to make a brief point.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_6">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T15:10:00+00:00"/></from>
+          <p eId="para_44">I want to address amendment No. 12 as well. This is in relation to telling a judge that it is a journalist's or Member's premises. The amendment provides that a warrant application must state if the place is a journalist's home or workplace or a premises a Member uses for parliamentary work, or if a device there is used for journalism or parliamentary work. This relates to the Emmet Corcoran <i>v</i>. The Commissioner of An Garda Síochána IESC 15 decision from 2023. In this case, the Supreme Court quashed warrants because the District Court judge had not been told they concerned a journalist's home and office. Section 17(5) only requires disclosure where the applicant suspects privileged material is present. This turns on a plain fact. The applicant will usually know, so it is easier to apply. I encourage the Minister to accept the amendment because that is a very important distinction.</p>
+        </speech>
+        <speech by="#JimOCallaghan" as="#Minister_for_Justice,_Home_Affairs_and_Migration" eId="spk_7">
+          <from>Minister for Justice, Home Affairs and Migration (Deputy Jim O'Callaghan)<recordedTime time="2026-12-01T15:10:00+00:00"/></from>
+          <p eId="para_45">I thank Deputies Kelly and Carthy for their amendments. I acknowledge the level of detail and the work they have put into them. The amendments put forward are internally consistent in terms of the proposals they make throughout. The issue we are talking about here concerns journalistic privilege. The issue Deputies Kelly and Carthy are highlighting in their amendments is that they say there should be a specific reference in this Bill to journalism, journalistic activity or journalistic privilege. I want to give consideration to that against the background of what this legislation is about.</p>
+          <p eId="para_46"> A very significant catalyst for this legislation was the Supreme Court decision in the case Emmet Corcoran took against the State, which Deputy Kelly referred to. Emmet Corcoran was a journalist working for <i>The Democrat</i>, based in Roscommon. Gardái sought a search warrant against him because they believed he had some material on his computer relevant to a very serious assault that took place in Strokestown, I think. The gardaí went to the District Court and sought a search warrant, pursuant to section 10 of the Criminal Justice (Miscellaneous Provisions) Act 1997, and were granted it. Commendably - and he deserves to be recognised for this - Emmet Corcoran challenged that decision. He went the whole way to the Supreme Court and the court ultimately held for him. The Supreme Court stated that there is an underlying constitutional frailty with section 10 of the 1997 Act. That is why it is imperative we repeal and amend that legislation. The Supreme Court said that the matter should have been brought to the District Court judge's attention when a warrant was being sought that it was being sought against a person who was a journalist and was being sought for premises that were the office of a newspaper. That had not been brought to the attention of the District Court which granted the warrant.</p>
+          <p eId="para_47"> I think my colleagues recognise that this legislation is trying to correct and perfect the deficiencies within the 1997 Act by providing for broader protection for privilege within the Bill, as drafted at present.</p>
+          <p eId="para_48">Deputies Kelly and Carthy believe I should set out a provision which says specifically what journalistic privilege is. I disagree, and I will give the reasons for it presently. In the Bill at present, there is a reference in section 2(2) to material being privileged being construed as a reference to the material being either the subject of legal professional privilege, in paragraph (2)(a), or, in paragraph (2)(b), "the subject of privilege, other than legal professional privilege, where, under the enactment or rule of law concerned, the holder of the material is obliged to disclose it to another person only where a court has directed such disclosure". That definition in paragraph (b) covers journalistic privilege, parliamentary privilege, to which Deputy Kelly has referred, and other types of privilege which we may not be aware of now. I use the example of counselling notes privilege or privilege that arises in terms of medical communication. If we look at the case law of the European Court of Human Rights and the Court of Justice of the European Union, we see they do not get into defining what is journalism or what is journalistic activity. Obviously, when it comes to legal professional privilege, it can be assessed if somebody is a lawyer. Are they regulated by the Legal Services Regulatory Authority and do they have a licence to practise pursuant to that legislation? When it comes to who and what is a journalist, it is a broader category of group of people. The reason we are not defining it specifically is because, by defining it specifically, you are leaving it very narrow. If you do not come within the specific definitions, you are in difficulty in respect of it. The purpose here is to leave it broad. Journalistic privilege and parliamentary privilege, the latter through Deputy Kelly's former colleague and Deputy Howlin, is recognised in our law. The courts will have a mechanism here to understand that this is a form of privilege that deserves protection under the Act. Therefore, regarding journalistic privilege and amendment No. 1, I do not consider it appropriate to include a statutory definition of journalistic source material. There is no settled definition of "journalist" in Irish law. Looking at the decision in Corcoran and the judgment of Mr. Justice Maurice Collins, we see he favours a functional assessment of journalistic activity as opposed to a definition of what is a journalist.</p>
+          <p eId="para_49"> On parliamentary privilege, the purpose of the Bill is not to restate the substantive law governing parliamentary privilege but to establish a mechanism by which any claim of privilege may be asserted. Questions concerning the existence and scope of parliamentary privilege remain matters to be determined by reference to the relevant underlying law and, where necessary, by the courts. Once the Bill begins explicitly identifying specific categories of privilege, it raises the question of whether other forms of privilege should also be separately addressed. I do not think that is the correct approach. The approach I have here, which gives statutory recognition to privilege other than legal professional privilege, is the appropriate way to go. It clearly includes journalistic privilege, parliamentary privilege, counselling privilege and other forms of privilege of which we are not aware here. We are better off having a broad definition as opposed to defining it.</p>
+          <p eId="para_50"> Regarding amendment No. 12, I do not believe this is necessary as section 17 already requires disclosure of information known to the applicant that may affect the granting of the warrant. Under section 17(5), where an applicant suspects that privileged material may be present at the place to be searched or on an "electronic device or information system", the application must include information relating to that fact. The Bill, therefore, focuses on the presence of potentially privileged material rather than on the occupational status of the person concerned.</p>
+          <p eId="para_51"> I do not know if we are dealing with amendments Nos. 13 and 14 now but Deputy Carthy referred to them and maybe I will reply to them. In respect of amendment No. 13, Deputy Carthy's amendment would require search warrant applications relating to journalists or publishers to proceed by way of an <i>inter partes</i> hearing "save in exceptional circumstances". That is not appropriate. Search warrant applications have traditionally proceeded on an <i>ex parte</i> basis. If somebody is notified that a search warrant will be done and an application will be done between two parties as to whether a premises will be searched, it defeats the purpose, to a large extent, of the surprise element to a search warrant. Advance notice may create a risk of evidence being concealed or destroyed and may prejudice ongoing investigations. However, the Bill also introduces significant new safeguards where potentially privileged material is encountered. They are set out in sections 24 and 25. There is a structured mechanism for the resolution of privileged claims. What will happen now is that if a garda suspects that there is a journalist involved, as was the case with Emmett Corcoran, he must tell the District Court judge about that. If he was not unaware of that and somebody wants to exercise a claim to privilege, there is a mechanism set out in sections 24 and 25 where privilege can be assessed by the High Court. Unless and until the court determines that the material is not privileged, it cannot be examined by investigators, and where privilege is upheld, the material must be returned or deleted.</p>
+          <p eId="para_52"> I will also look at amendment No. 14. The proposed insertion on which this amendments relies is not necessary. The Bill already provides appropriate safeguards in relation to journalistic privilege. Where the search warrant applicant suspects that privileged material may be present, the application must include information relating to this, as I said. That allows the District Court judge make a decision regarding the warrant application. We are trying to strike a balance between safeguarding privilege and ensuring the judicial process can move forward effectively. In the context of journalistic privilege, the Bill specifically addresses the procedural concerns identified by the Supreme Court in the Corcoran decision by ensuring that claims of privilege are independently determined by the court before material is examined.</p>
+          <p eId="para_53"> Regarding amendment No. 15, under section 19(1)(f), a judge issuing a search warrant may authorise gardaí to require a person to provide passwords, PINs or other information necessary to access a device. That is an approach that reflects the recommendation of the Law Reform Commission, which recognised that persons executing search warrants may require assistance from persons present, including assistance in accessing electronic devices and similar material. Importantly, the Bill also takes into account another important decision of the Supreme Court in DPP <i>v.</i> Quirke by expressly allowing a judge to limit the scope of any warrant concerning electronic devices. In Quirke, the Supreme Court ruled that a phone or a computer is a separate space that requires a separate warrant. The proposed amendment would provide that once journalistic privilege is asserted, no requirement to provide access credentials could arise unless and until a court had determined whether the privilege applies. That blanket restriction is not appropriate.</p>
+          <p eId="para_54"> Amendment No. 17 proposes to insert a new section into the Bill, again to cater for the protection of journalistic sources. Again, for the reasons I have set out, I do not think it is appropriate. We do not need to define journalism or journalistic activity within it. The way it is drafted in the Bill is more appropriate. Once we start getting in to defining journalism, we are then going to have a judge looking at the specific statutory definition trying to figure out if a person comes within it. We are better off with the judge knowing that legislation has said there are other forms of privilege, which in our law include journalistic privilege, which is a form of privilege that deserves to be respected and recognised, and that is the mechanism whereby that should be included.</p>
+          <p eId="para_55"> Having thanked the Deputies for their amendments, I cannot accept them because, ultimately, as I have stated, it is preferable we do not get into the business of specifically trying to define a journalist.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_8">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T15:20:00+00:00"/></from>
+          <p eId="para_56">Regarding amendment No. 1, there has been a lot of concern from journalistic sources about this. I am sure the Minister has had them on to him. While taking the logic by which he has outlined why he will not accept the amendments, there is still quite a bit of concern. This is the debate about whether to be very specific in legislation. Concern arises in these very pertinent issues when it comes to privilege when we are not being very specific because it leaves it very much open to interpretation. The reason we ended up with the situation of the case of Corcoran <i>v.</i> The Commissioner of An Garda Síochána was because the 1997 Act was so loose. The Minister acknowledged that in his narrative.</p>
+          <p eId="para_57">I know he is trying to fix that but is he going to fix it because, ultimately, it is not being very specific so that is where the concern is? The Minister's amendment - amendment No. 24 - widens section 29 to devices seized under any enactment or rule of law, so far more devices will come under examination now. That makes clarity about what is protected even more important because we live in a totally different world. I know the debate is about whether the Minister is going to be more or less specific given what he said, but I think in this scenario we will probably end up with legislation that may not be good and proper if we are not going to make the changes that I and other colleagues have outlined because I believe, when it comes to this very important issue, we have to be more specific.</p>
+        </speech>
+        <speech by="#MattCarthy" eId="spk_9">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T15:30:00+00:00"/></from>
+          <p eId="para_58">I reiterate that point. The Minister spoke a lot about the Corcoran <i>v.</i> Attorney General case. In that judgement, Mr. Justice Hogan stated that the protection of sources is integral to a free press and recognised that journalists cannot be reasonably expected to hold Government and public authorities to account if they cannot assure sources of confidentiality. That is probably self evident. The distinction between what the Minister is saying and what our amendments are calling for is that the Minister is saying that the protections of journalistic privilege are inherent in the Bill without being specified. That is a point of difference because we know that it took Emmet Corcoran - a case we cited on a number of occasions - to go the whole way to the Supreme Court in order to have his rights and that principle validated. Unfortunately, journalists themselves are working in a precarious situation and often very few will have the means to be able to pursue that type of case or perhaps even the wherewithal broadly to be able to vindicate their rights in that way, nor would it be a good use of the courts if they had to vindicate rights that should be specified in the law. Either some or all of amendments that have been put forward should be accepted or the Minister should go back to his officials and find a formula of words. Deputy Kelly can speak for himself but I am not precious about the wording, which specific amendment is accepted or if the Department wants to propose the Minister's own amendment. What I want to ensure is that anybody looking at this legislation, whether it be within An Garda Síochána or within any level of the Courts Service, will be under no doubt about the enhanced protections that journalists have by privilege.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_10" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T15:30:00+00:00"/></from>
+          <p eId="para_59">I thank the Deputies for their contributions. It is important that I point out that, no matter what the Oireachtas does in respect of this Bill, journalistic privilege remains in Irish law. It exists today and it will exist after this legislation is enacted. The only way that this legislation would be problematic would be if I or the Oireachtas put something into it that sought to diminish or deny journalistic privilege. The urgency behind this legislation is the fact that the current section 10 is constitutionally frail. That what the Supreme Court has stated. Mr. Justice Collins and Mr. Justice Hogan stated that in their judgments in Corcoran. They said that there is urgency for the Oireachtas to amend it. I will not say we are on the same hymn sheet but we are all on the same journalistic page when it comes to rectifying the problems in section 10.</p>
+          <p eId="para_60"> As Members of the Oireachtas, if we are looking for laws, we want to see it written down where the Act is, but the source of journalistic privilege is Bunreacht na hÉireann and the European Convention on Human Rights, ECHR. It has been recognised by the Supreme Court in Mahon <i>v. </i>Keena and obviously in the Corcoran case. Mr. Justice Hogan gave a decision in Cornec as well that fully recognised it so journalistic privilege is there and is protected.</p>
+          <p eId="para_61"> Deputy Kelly is right. A lot of journalists were concerned. They saw this legislation as being the one that was going to protect journalistic privilege against the overreach that was apparent as a result of the Corcoran case. They assumed that they would see the term "journalistic privilege" in it. We can talk about practical examples. If somebody is leaving Dáil Éireann and is assaulted by somebody, there is something on the person's phone the gardaí want to look at and person says they are a journalist and that they were there, it gets very difficult then for the court to assess. It is very difficult for the Oireachtas to try to distinguish who is a journalist who will get the benefit of protections under this legislation. It cannot just be that someone has to have to have an NUJ card because that would exclude many others who do not want to be members of a union and so it gets very difficult once you try to define it narrowly. If you define it in specific words, people will be able to get themselves within or without it.</p>
+          <p eId="para_62"> Deputy Kelly referred to section 24 about further devices being seized. As the Deputy will appreciate, electronic information is hugely important when it comes to investigating serious crimes. It is essential for the Garda and very many crimes are resolved with people prosecuted and convicted based on information that is derived from legislation. I know that everyone on this committee wants to ensure, as Deputy Kelly said, that we will have good legislation. I believe this is good legislation. To a large extent, it is guided by what the Supreme Court said in Corcoran and indeed in Quirke. When one looks at the fact that our Constitution and the ECHR contain recognition of journalistic privilege and this is giving protection under section 2(2)(b) to privilege other than legal professional privilege, this Bill does the right thing the way it is drafted at present.</p>
+        </speech>
+        <debateSection name="division" eId="dbsect_3">
+          <summary eId="sum_9">Amendment put: </summary>
+          <summary title="division" eId="sum_10">The Committee divided: Tá, <quantity refersTo="#ta" normalized="4" eId="qty_1">4</quantity>; Níl, <quantity refersTo="#nil" normalized="4" eId="qty_2">4</quantity>.</summary>
+          <debateSection name="ta" eId="dbsect_4">
+            <p eId="para_63">Tá</p>
+            <p eId="para_64">
+              <person refersTo="#MattCarthy">Carthy, Matt.</person>
+            </p>
+            <p eId="para_65">
+              <person refersTo="#GaryGannon">Gannon, Gary.</person>
+            </p>
+            <p eId="para_66">
+              <person refersTo="#AlanKelly">Kelly, Alan.</person>
+            </p>
+            <p eId="para_67">
+              <person refersTo="#MarkWard">Ward, Mark.</person>
+            </p>
+          </debateSection>
+          <debateSection name="nil" eId="dbsect_5">
+            <p eId="para_68">Níl</p>
+            <p eId="para_69">
+              <person refersTo="#ShayBrennan">Brennan, Shay.</person>
+            </p>
+            <p eId="para_70">
+              <person refersTo="#AlbertDolan">Dolan, Albert.</person>
+            </p>
+            <p eId="para_71">
+              <person refersTo="#SeanFleming">Fleming, Sean.</person>
+            </p>
+            <p eId="para_72">
+              <person refersTo="#JimOCallaghan">O'Callaghan, Jim.</person>
+            </p>
+          </debateSection>
+          <summary title="tellers" eId="sum_11"/>
+          <summary title="decision" refersTo="#lost" eId="sum_12">Amendment declared lost.</summary>
+        </debateSection>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_11">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T15:40:00+00:00"/></from>
+          <p eId="para_73">Standing Order 117(1) negatives a question when there is an equality of votes.</p>
+        </speech>
+        <summary eId="sum_13"> Amendment declared lost.</summary>
+        <summary eId="sum_14"> Section 2 agreed to.</summary>
+        <summary eId="sum_15"> Section 3 agreed to.</summary>
+        <summary eId="sum_16">NEW SECTION</summary>
+        <speech by="#AlanKelly" eId="spk_12">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T15:40:00+00:00"/></from>
+          <p eId="para_74">I move amendment No. 2:</p>
+          <p class="indent_1" eId="para_75">In page 8, between lines 11 and 12, to insert the following:</p>
+          <p class="indent_2" eId="para_76">
+            <b>“Offences (general)</b>
+          </p>
+          <p class="indent_3" eId="para_77"><b>4.</b>A person who attempts in any way to coerce or intimidate a member, or any other person, in connection with the exercise by the member of powers under this Act shall be guilty of an offence and shall be liable—</p>
+          <p class="indent_4" eId="para_78">(a) on summary conviction, to a class A fine or to imprisonment for a term not exceeding 12 months, or to both, or</p>
+          <p class="indent_4" eId="para_79">(b) on conviction on indictment, to a fine not exceeding €30,000 or to imprisonment for a term not exceeding 5 years, or to both.”.</p>
+          <p eId="para_80"> This is a new section relating to where there is coercion or intimidation of a member. It creates an offence of attempting to coerce or intimidate a garda or anyone else in connection with the use of powers under the Bill. The penalties match the Bill's obstruction offence in section 15. The Bill's offence deals with obstruction and failure to comply. It does not deal with pressure to influence how a power is used - there is a distinction there - whether that is pressure on a garda, a third party such as a witness or the occupiers of premises. The offence covers pressure from any source, including pressure to use a power inappropriately and improperly, as well as pressure not to use it. It shows that our package supports gardaí doing their job properly while we press for rights safeguards.</p>
+          <p eId="para_81"> During the fuel protests in April, the Garda Commissioner spoke of attempts in person and online to threaten and intimidate gardaí. Does the Minister remember that? I remember it quite well. The Minister said that threats against gardaí or their families were particularly reprehensible. We need to ask if the law is adequate. There are gaps. Section 41 of the Criminal Justice Act 1999 protects the families of witnesses, jurists and people assisting an investigation, but not the families of the gardaí themselves. Section 9 of the Non-Fatal Offences against the Person Act 1997 covers intimidation of a family member and watching or besetting a person’s home. However, it applies only where the aim is to compel someone to do or not do something that they have a lawful right to do, which fits awkwardly with a garda carrying out a duty. Besetting them only covers the home of the person being coerced, not parents’ or other relatives’ homes. Harassment requires persistent conduct, so a single picket of a family home may fall outside it.</p>
+          <p eId="para_82"> Amendment No. 2 covers intimidation of any other person in connection with the exercise of powers under the Bill, which would include a garda’s family, but only where the powers are those in this Bill. If the Minister accepts that there is a gap, we would welcome a Government amendment - it does not have to be mine - on Report Stage or in other legislation, if he so indicates, to protect the families of gardaí across all of their functions, including from picketing of their family homes.</p>
+          <p eId="para_83"> I hope that the Minister accepts this issue in the manner in which I am raising it. It was raised with me by a number of gardaí as a result of what happened, not just during the fuel protests, but on other occasions as well.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_13" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_84">I thank-----</p>
+        </speech>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_14">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_85">I apologise for cutting across the Minister. There is a technical delay in getting his officials back in. Does he want to pause?</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_15" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_86">I have no problem. Can they not come back in the door? We will get on with it.</p>
+        </speech>
+        <speech by="#" eId="spk_16">
+          <from> Clerk to the Committee<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_87">It is stuck.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_17" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_88">We will go on without them.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_18">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_89">We are all locked in.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_19" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_90">I hope they do not mind.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_20">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_91">Call a few more votes.</p>
+        </speech>
+        <speech by="#MattCarthy" eId="spk_21">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_92">I just hope the Minister does not get Stockholm syndrome in the middle of it and start accepting Opposition amendments.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_22">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_93">The Opposition has a majority at the moment.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_23" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_94">I am prepared to go on without my officials. I welcome Deputy Kelly's amendment. I hear what he said about intimidation of gardaí and their families, which is totally unacceptable. I will give it further consideration on Report Stage. Officials looked at Deputy Kelly's amendment and pointed out that section 15 of the Bill already provided for specific offences so as to ensure that members could exercise the powers conferred by the Bill, including offences of obstruction and attempted obstruction. That is specifically in section 15.</p>
+          <p eId="para_95"> In terms of the coercive conduct that Deputy Kelly spoke about, there is legislation that deals with that. Section 9 of the Non-Fatal Offences against the Person Act 1997 makes it an offence for a person, wrongfully and without lawful authority, to compel another person to do or abstain from doing an act that that person has a lawful right to do. I know Deputy Kelly referred to that but it is an importantly broad statutory provision.</p>
+          <p eId="para_96"> The advice I have is that no gap in the legislative framework has been identified that would warrant the creation of a further stand-alone offence of attempting to coerce or intimidate a member or any other person - Deputy Kelly clearly referred to the family of a member of An Garda Síochána - in connection with the exercise of powers. I cannot accept the amendment now but I will ask officials to look at it again to see if there is anything that can be done.</p>
+          <p eId="para_97"> Deputy Kelly is talking about a legislative mechanism to protect members of An Garda Síochána. This Bill is about Garda powers. Maybe this matter would rest more comfortably in the Policing, Security and Community Safety Act 2024 but I will have a look at it and revert to the Deputy. If I think it is necessary, I will bring something in on Report Stage. At present, I do not think it is necessary based on the advice I have.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_24">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_98">I thank the Minister. I would appreciate if he would consider it. There is an urgency in relation to this issue. The Minister said that this may not be the right legislation but he is the person who brought in the miscellaneous Bill that covered about 7 million topics, so we will not worry about that.</p>
+          <p eId="para_99"> We have gone through the various pieces of legislation and we think there is a gap. That is the reason we tabled this amendment. We debated whether we were going to put it into this Bill but because of a time limit and how there have been requests from the Garda Representative Association, GRA, and a number of gardaí. I have evidence from when a garda came to me and outlined a story of intimidation that frankly shocked me. I had never heard of it before. Where family members of gardaí are being targeted, we have to do something about it because it is totally unacceptable. There is a case where somebody is considering leaving the force because of it. In that scenario, we need to think about what we need to do. The person is a good garda with family members who are vulnerable, only to be intimidated like that.</p>
+          <p eId="para_100"> We have gone through the various Acts that the Minister referred to and we think that there is a gap in this regard that I want to address. I respectfully hope that the Minister will table something on Report Stage. I will not press the amendment on the basis of what the Minister said but I do want him to address it.</p>
+        </speech>
+        <summary eId="sum_17"> Amendment, by leave, withdrawn.</summary>
+        <summary eId="sum_18"> Sections 4 to 6, inclusive, agreed to.</summary>
+        <summary eId="sum_19">NEW SECTIONS</summary>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_25">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_101">Amendments. Nos. 3 to 6, inclusive, are related and may be taken together.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_26">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_102">I move amendment No. 3:</p>
+          <p class="indent_1" eId="para_103">In page 8, between lines 32 and 33, to insert the following:</p>
+          <p class="center" eId="para_104">“PART 2</p>
+          <p class="center" eId="para_105">PROTECTION OF FUNDAMENTAL RIGHTS</p>
+          <p class="indent_1" eId="para_106">
+            <b>Obligation to respect fundamental rights</b>
+          </p>
+          <p class="indent_2" eId="para_107"><b>7. </b>(1) In exercising powers conferred on them by this Act, members shall act—</p>
+          <p class="indent_3" eId="para_108">(a) with due respect for the fundamental rights of the person or persons in respect of whom the power is being or is to be exercised, and</p>
+          <p class="indent_3" eId="para_109">(b) in accordance with the fundamental principles of fairness and non-discrimination,</p>
+          <p class="indent_2" eId="para_110">while complying with the obligation to act with diligence and determination in the investigation of crime and the protection and vindication of the rights of victims and the protection of the public.</p>
+          <p class="indent_2" eId="para_111">(2) It shall not be lawful to exercise any power provided for under this Act in a manner that amounts to inhuman or degrading treatment.”.</p>
+          <p eId="para_112"> I submitted these amendments all as one but the drafters changed them and put them in under different sections. The amendments insert a new Part on fundamental rights. Amendment No. 3 relates to a general obligation on members to respect fundamental rights, fairness and non-discrimination while acting with diligence in investigating crimes and protecting victims, and a bar on inhuman and degrading treatment.</p>
+          <p eId="para_113"> Amendment No. 4 concerns protections for children, notifying a parent or guardian, recording the use of power, taking protective steps and a rule that a child cannot consent to a power being used without a parent or guardian's consent.</p>
+          <p eId="para_114"> Amendment No. 5 concerns protections for persons with impaired capacity through a mental disorder, intellectual or physical disability or intoxication.</p>
+          <p eId="para_115"> Amendment No. 6 concerns a statutory code of practice prepared by the Commissioner after consulting the Policing and Community Safety Authority, Fiosrú and the Irish Human Rights and Equality Commission, IHREC, approved by the Minister and by resolution of both Houses, with breaches being a disciplinary matter.</p>
+          <p eId="para_116"> The core point is that the Government's own general scheme of June 2021 opened with part 2, headed "Protection of Fundamental Rights", with a general obligation of protections for children and for persons with impaired capacity and codes of practice throughout. The then Minister presented them as new fundamental rights provisions. That is important. All of it has been dropped from the published Bill for some reason. The explanatory memorandum does not say why in any way. These amendments are closely based on the Government's own 2021 proposals. The Bill gives the Garda wider powers, including compelling passwords and biometrics, while dropping the safeguards that were meant to come with them.</p>
+          <p eId="para_117"> Section 58 of the Children Act 2001 only applies when a child is arrested and brought to a Garda station. Most encounters between children and gardaí under the Bill will be on the street, for instance, stop and search, demand for name and address, vehicle search, etc. A child's apparent agreement to a voluntary search should not count as consent. The only provision in the Bill aimed at children is section 35 on waiving the right to a solicitor.</p>
+          <p eId="para_118"> In relation to impaired capacity, the Bill says nothing although these are the people most at risk of unreliable admissions and mistreatment.</p>
+          <p eId="para_119"> In relation to the code of practice, statute cannot give gardaí step-by-step guidance, but a code can. Approval by both Houses gives the Oireachtas real control. A breach does not of itself inflict criminal or civil liability or the admissibility of evidence, so no one can say that this lets criminals off on technicalities, but it is a disciplinary matter that gives the code some teeth.</p>
+          <p eId="para_120"> There is a need to address these issues. I do not understand why, as part of the initial drafting, it was considered appropriate to ensure that they were covered under the 2021 proposals. I really feel that this Bill needs to be strengthened by the inclusion of these amendments, hence why I tabled them.</p>
+        </speech>
+        <speech by="#MattCarthy" eId="spk_27">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_121">I would like to indicate support for the amendments. They are worthy of inclusion either as set out or by an alternative wording that captured their essence.</p>
+          <p eId="para_122"> Amendment No. 3 expressly embeds existing human rights obligations within the Bill, requiring Garda powers to be exercised fairly and without discrimination and prohibiting their use in an inhumane or degrading manner.</p>
+          <p eId="para_123"> Amendment No. 4 provides for additional safeguards for children, as the Deputy said, subject to Garda powers, including parental notification and consent, recording requirements and Garda responsibilities to protect children unable to exercise their rights independently. That is an important provision that strengthens the Bill.</p>
+          <p eId="para_124"> Amendment No. 5 requires gardaí to simply take appropriate steps to protect people with impaired capacity when exercising powers, including those unable perhaps to understand, communicate or make decisions in their own right.</p>
+          <p eId="para_125"> Amendment No. 6 requires a statutory code of practice governing Garda powers, in particular protecting children and people with impaired capacity, and ensuring necessity, proportionality and non-discrimination, with breaches subject to disciplinary proceedings.</p>
+          <p eId="para_126"> I commend Deputy Kelly on his amendments and plan to support them.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_28" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T15:50:00+00:00"/></from>
+          <p eId="para_127">The amendments seek to insert four new sections at the beginning of Part 2 of the Bill, the first being an obligation to respect fundamental rights, the second is about the protection of the rights of children, the third is about the protection of rights of persons with impaired capacity and the fourth is about codes of practice. I am not inclined to accept them for the following reasons. Underlying this whole legislation is how there has to be respect for fundamental rights as set out in the Constitution and in the Policing, Security and Community Safety Act 2024. In terms of rights of children, they are set out in very great detail in the Children Act. On persons with impaired capacity, there is legislation providing protection for them as well.</p>
+          <p eId="para_128">The Bill is about specific, not general, Garda powers. These are very specific particular powers that the Oireachtas is conferring on An Garda Síochána. It has a lot of the powers already through old common law powers or through old statutory provisions. The conditions governing the exercise of powers of entry, search, seizure or detention of property and access to electronic devices are set out expressly in the relevant parts of this Bill. They include, where appropriate, requirements relating to necessity and proportionality, judicial oversight, and provisions concerning privileged material and persons in custody.</p>
+          <p eId="para_129"> I also note that the principles reflected in the proposed provision on fundamental rights are already binding on An Garda Síochána. Members of the Garda are required to exercise their powers in accordance with the Constitution, the European Convention on Human Rights and applicable European Union law. As I said, the Policing, Security and Community Safety Act 2024 similarly places the protection of human rights at the core of the functions of gardaí and those obligations already apply to the exercise of every Garda power, including the powers contained in this Bill.</p>
+          <p eId="para_130"> The amendment from Deputy Kelly is not necessary. We do not need to restate in primary legislation obligations which already arise under the Constitution, under the European Convention on Human Rights, ECHR, and under the 2024 Act.</p>
+          <p eId="para_131"> I also do not consider it necessary to introduce broadly framed provisions relating to children and persons with impaired capacity that would apply across all powers under the Bill. Protections for children and vulnerable persons are already provided for through existing statutory frameworks - I have mentioned the Children Act 2001 and regulations made under the Criminal Justice Act 1984 - as well as Garda operational policies and guidance.</p>
+          <p eId="para_132"> The Bill adopts a targeted approach whereby safeguards are provided in particular contexts. For example, Part 5 contains a range of safeguards relating to persons in custody, including specific protections for children. I also intend to bring forward further provisions on Report Stage to ensure that a member in charge may disregard a person's waiver of access to legal advice where they believe that person to be vulnerable. This reflects the broader approach adopted throughout the Bill of providing specific and enforceable safeguards where particular risks arise rather than relying on broadly framed provisions of general application.</p>
+          <p eId="para_133"> Finally, amendment No. 6 concerns the preparation of a statutory code of practice. The policy reflected in the Bill is that the legal conditions governing the exercise of Garda powers should be set out directly in primary legislation. Where operational or technical matters require further elaboration, these may be addressed through regulations or Garda operational guidance, where appropriate. I do not consider a separate statutory code of practice to be necessary. We had a code of practice under the Garda Síochána (Recording Devices) Act 2023. Unlike that, the powers in the Garda powers Bill are longstanding and well understood. They involve stop-and-search warrants and using material seized for the purpose of investigations. Their scope is reflected extensively in the Statute Book to date and they have been the subject of extensive challenge in the courts. For those reasons, I am afraid I cannot accept Deputy Kelly's amendments.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_29">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_134">It was the Minister's predecessor who proposed this. What has changed in the Department of justice? By the way, the Minister did not always agree with his predecessor. I remember being in the Chamber on quite a number of occasions when the Minister disagreed with his predecessor. It was quite amusing to see the two of them having to bring in legislation together earlier this year. What changed? The Minister said in the Seanad that human rights are embedded in the broader laws, but they are very general background duties. My issue here is that these are for operational purposes. I am seeking to stitch these powers into the Act to create a code and a discipline that has to be adhered to. That is the real difference here. I know all about the legislation - I have the list here - but this proposal brings it into a code and a disciplinary structure that has to be adhered to. Otherwise it is all implied rather than having to be adhered to. If there is a code to follow, that strengthens the legislation and ensures that it and the powers will be used appropriately. That is why I am wondering why there is a <i>volte-face</i> in the Department.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_30" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_135">As the Deputy will be aware, Departments implement ministerial and Government policy. The Department does not have a policy of its own.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_31">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_136">But there has been a change.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_32" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_137">Ministers have the policy. It is not unusual for there to be a change from a general scheme, as published, to the legislation, as drafted and presented to the Oireachtas. My concern with the Deputy's amendments is that fundamental rights are called "fundamental" for a reason. They are fundamental because they are not given to people by the Oireachtas in legislation. They are there in the Constitution. They are there in the European Convention on Human Rights. That is where they are derived from. An Oireachtas cannot take them away from somebody. My own view is that fundamental rights are recognised in the Constitution. If you look at decisions of the superior courts in respect of the types of powers that gardaí have exercised, you will see that the courts have always taken into account fundamental rights without them being included in specific pieces of legislation. If we are going to start, in every piece of legislation, having to say, "Listen, you have to respect fundamental rights," it undermines them, in my view. It is like somebody repeating an apology. It undermines the significance of it.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_33">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_138">But that is not why I am doing it.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_34" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_139">I know, but fundamental rights are fundamental. They are there, no matter what the Oireachtas does. They have to be respected and protected by the State. My concern with introducing measures such as this is not only that they are not necessary but also that every time we introduce a piece of legislation, people will ask where the fundamental rights provision is in the legislation.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_35">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_140">I think the Minister knows he is taking a simplistic view of this. We all understand fundamental rights. We all understand they are core to much legislation, but this is very specific legislation. I am not talking about inserting the obvious, which is the provision of fundamental rights. What I am actualising here, in quite a bit of detail given the length of the amendments, is that these are put through a code that would have to be adhered to. There is an actualisation of it because of the powers conferred in the legislation, which are quite extensive. This does not restate fundamental rights. As the Minister has said, it kind of undermines them if we have to restate them all the time, but that is not what is happening here. What this does is create a code by which they are adhered to, given the powers that are being given to An Garda Síochána. That is the distinction. The Minister has not answered that question. The Minister has gone back and restated the issue of fundamental rights being at the root of everything and all of us having to observe them in all legislation. This actualises it in a code and that is what the Minister has not answered.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_36" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_141">I would be concerned about the substantive impact of the Deputy's amendment No. 4, which relates to the protection of rights of children, on An Garda Síochána. The amendment states:</p>
+          <p class="indent_1" eId="para_142">Where a member is exercising a power conferred by this Act, and he or she knows or suspects that the person ... is a child [that is somebody under the age of 18], the member shall, before exercising the power or as soon as practicable thereafter—</p>
+          <p class="indent_2" eId="para_143">(a) notify an appropriate person ...</p>
+          <p eId="para_144"> Let us look at this in terms of the practicality of what An Garda Síochána is doing. It may be stopping and searching a 17-year-old where there has been the theft of a car or there is a threat. I know that the Deputy's provision says "as soon as practicable thereafter" but-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_37">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_145">It does.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_38" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_146">-----the primary obligation arises before exercising the power. There are a lot of obligations on gardaí already when it comes to the arrest of children but when it comes to stop and search, obviously gardaí have to comply with the legislation that is in place already. I have got to be careful that we do not restrict or restrain them too much by a provision such as this.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_39">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_147">Nothing I have written there is in any way doing so because of what the Minister cited earlier on.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_40" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:00:00+00:00"/></from>
+          <p eId="para_148">I disagree.</p>
+        </speech>
+        <summary eId="sum_20"> Amendment put and declared lost.</summary>
+        <speech by="#AlanKelly" eId="spk_41">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_149">I move amendment No. 4:</p>
+          <p class="indent_1" eId="para_150">In page 8, between lines 32 and 33, to insert the following:</p>
+          <p class="indent_2" eId="para_151">
+            <b>“Protection of rights of children</b>
+          </p>
+          <p class="indent_3" eId="para_152"><b>7.</b>(1) Where a member is exercising a power conferred by this Act, and he or she knows or suspects that the person in respect of whom the power is being, or is to be, exercised is a child, the member shall, before exercising the power or as soon as practicable thereafter—</p>
+          <p class="indent_4" eId="para_153">(a) notify an appropriate person that the power is to be, or has been, exercised in respect of the child,</p>
+          <p class="indent_4" eId="para_154">(b) record the fact that the power has been exercised in respect of a child and the circumstances of the matter, and</p>
+          <p class="indent_4" eId="para_155">(c) take any steps which the member considers to be necessary and appropriate to protect the rights of the child and which the child, owing to his or her age and level of maturity, may not be capable of taking himself or herself.</p>
+          <p class="indent_3" eId="para_156">(2) A child shall not be deemed to have consented to the use of a power conferred by this Act without the consent of a parent or guardian of the child.</p>
+          <p class="indent_3" eId="para_157">(3) In this section, “appropriate person” means a parent or guardian of the child or, where a parent or guardian of the child cannot be contacted, another adult reasonably named by the child.</p>
+          <p class="indent_3" eId="para_158">(4) This section is in addition to and not in substitution for section 58 of the Children Act 2001.”.</p>
+        </speech>
+        <summary eId="sum_21"> Amendment put and declared lost.</summary>
+        <speech by="#AlanKelly" eId="spk_42">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_159">I move amendment No. 5:</p>
+          <p class="indent_1" eId="para_160">In page 8, between lines 32 and 33, to insert the following:</p>
+          <p class="indent_2" eId="para_161">
+            <b>“Protection of rights of persons with impaired capacity</b>
+          </p>
+          <p class="indent_3" eId="para_162"><b>7.</b>(1) Where a member is exercising a power conferred by this Act, and he or she knows or suspects that the person in respect of whom the power is being, or is to be, exercised is a person with impaired capacity, the member shall take any steps which he or she considers to be necessary and appropriate to protect the rights of the person and which the person may not be capable of taking himself or herself.</p>
+          <p class="indent_3" eId="para_163">(2) In this section, “person with impaired capacity” means a person who, at the time at which a power under this Act is being or is to be exercised in relation to him or her—</p>
+          <p class="indent_4" eId="para_164">(a) has a disorder of the mind, intellectual disability or physical disability which renders him or her, at that time—</p>
+          <p class="indent_5" eId="para_165">(i) unable to understand what is happening or to make decisions,</p>
+          <p class="indent_5" eId="para_166">(ii) unable to understand a caution,</p>
+          <p class="indent_5" eId="para_167">(iii) unable to act in his or her own best interests during interview,</p>
+          <p class="indent_5" eId="para_168">(iv) unusually suggestible or compliant, or</p>
+          <p class="indent_5" eId="para_169">(v) unable to communicate effectively with members of An Garda Síochána,</p>
+          <p class="indent_4" eId="para_170">or</p>
+          <p class="indent_4" eId="para_171">(b) is under the influence of any substance which renders him or her, at that time, unable to understand what is happening or to make decisions affecting his or her rights or treatment.”.</p>
+        </speech>
+        <summary eId="sum_22"> Amendment put and declared lost.</summary>
+        <speech by="#AlanKelly" eId="spk_43">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_172">I move amendment No. 6:</p>
+          <p class="indent_1" eId="para_173">In page 8, between lines 32 and 33, to insert the following:</p>
+          <p class="indent_2" eId="para_174">
+            <b>“Code of practice</b>
+          </p>
+          <p class="indent_3" eId="para_175"><b>7.</b>(1) The Commissioner shall, as soon as practicable after the coming into operation of any provision of this Act and following consultation with—</p>
+          <p class="indent_4" eId="para_176">(a) the Policing and Community Safety Authority,</p>
+          <p class="indent_4" eId="para_177">(b) Fiosrú – Oifig an Ombudsman Póilíneachta,</p>
+          <p class="indent_4" eId="para_178">(c) the Irish Human Rights and Equality Commission, and</p>
+          <p class="indent_4" eId="para_179">(d) such other persons as the Commissioner considers appropriate, </p>
+          <p class="indent_3" eId="para_180">prepare and submit to the Minister for his or her approval a draft code of practice for the purposes of providing practical guidance for the exercise by members in accordance with this Part of powers conferred by this Act.</p>
+          <p class="indent_3" eId="para_181">(2) Without prejudice to the generality of subsection (1), a code of practice shall set out—</p>
+          <p class="indent_4" eId="para_182">(a) appropriate steps to be taken in order to identify that a person is a child or has impaired capacity, and</p>
+          <p class="indent_4" eId="para_183">(b) steps that may be necessary and appropriate in order to protect the rights of a child or a person with impaired capacity.</p>
+          <p class="indent_3" eId="para_184">(3) When preparing a code of practice, the Commissioner shall have regard to—</p>
+          <p class="indent_4" eId="para_185">(a) the obligation on members of An Garda Síochána to act with diligence and determination in the investigation of crime and the protection and vindication of the rights of victims and the protection of the public,</p>
+          <p class="indent_4" eId="para_186">(b) the fact that the exercise of a power under this Act may amount to an interference in the person’s right to liberty or privacy,</p>
+          <p class="indent_4" eId="para_187">(c) the exercise of any such power must be necessary and proportionate to the legitimate objectives to be achieved, and</p>
+          <p class="indent_4" eId="para_188">(d) a decision to exercise such a power must be based on fair and objective grounds that do not discriminate between persons on the basis of personal characteristics.</p>
+          <p class="indent_3" eId="para_189">(4) The Minister may approve, or approve subject to modifications, a code of practice submitted to him or her.</p>
+          <p class="indent_3" eId="para_190">(5) The Minister may approve, or approve subject to modifications, an amendment to a code of practice submitted to him or her, or the revocation of a code of practice.</p>
+          <p class="indent_3" eId="para_191">(6) A code of practice, or an amended code of practice, approved by the Minister under this section shall be made publicly available by the Commissioner.</p>
+          <p class="indent_3" eId="para_192">(7) Where the Minister proposes to approve—</p>
+          <p class="indent_4" eId="para_193">(a) a code of practice,</p>
+          <p class="indent_4" eId="para_194">(b) an amendment to a code of practice, or</p>
+          <p class="indent_4" eId="para_195">(c) the revocation of a code of practice,</p>
+          <p class="indent_3" eId="para_196">he or she shall lay a copy of the draft code, draft amendment or draft revocation, as the case may be, before both Houses of the Oireachtas and the Minister shall not approve the draft until it has been approved by resolution of each such House.</p>
+          <p class="indent_3" eId="para_197">(8) A failure on the part of any member or civilian staff of An Garda Síochána to observe a provision of the code of practice shall not of itself render that person liable to any criminal or civil proceedings or of itself affect the admissibility of any evidence thereby obtained.</p>
+          <p class="indent_3" eId="para_198">(9) A failure on the part of any member or civilian staff of An Garda Síochána to observe any provision of the code of practice shall render him or her liable to disciplinary proceedings.”.</p>
+        </speech>
+        <summary eId="sum_23"> Amendment put and declared lost.</summary>
+        <summary eId="sum_24"> Section 7 agreed to.</summary>
+        <summary eId="sum_25">NEW SECTION</summary>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_44">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_199">Amendments Nos. 7, 8, 11 and 31 are related and are being discussed together.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_45" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_200">I move amendment No. 7:</p>
+          <p class="indent_1" eId="para_201">In page 9, between lines 24 and 25, to insert the following:</p>
+          <p class="indent_2" eId="para_202">
+            <b>“Power to require provision of information</b>
+          </p>
+          <p class="indent_3" eId="para_203"><b>8.</b>Where a member who is in—</p>
+          <p class="indent_4" eId="para_204">(a) a public place, or</p>
+          <p class="indent_4" eId="para_205">(b) any other place under a power of entry authorised by law or to which or in which he or she was expressly or impliedly invited or permitted to be,</p>
+          <p class="indent_3" eId="para_206">has reasonable grounds to suspect that a person who is in the place has committed, or is committing, an offence, or is in possession of a relevant article, the member may require the person to provide his or her name, address and date of birth to the member.”.</p>
+          <p eId="para_207"> I will be tabling further amendments on Report Stage. I have always indicated that this Bill would codify the existing law on search warrants and I will be repealing many existing search warrant provisions. We do not want to have these new provisions and old provisions in place, so I have to do a lot of repeals. Work has already commenced on the repeals but as there are many statutes to consider, and to avoid unintended consequences, I have decided not to include the repeals in today's list of amendments, but I will do it on Report Stage.</p>
+          <p eId="para_208"> An important decision was given by the court of appeal recently in the case of DPP <i>v</i>. Davis. It highlighted the lack of authority for accompanying members conducting a search in the absence of the authorised officer. This judgment is the subject of detailed consideration between my Department, the Garda and the Office of Parliamentary Counsel. I will have to table amendments to take into account the decision of DPP <i>v</i>. Davis on Report Stage.</p>
+          <p eId="para_209"> There are also some drafting and technical amendments that I wish to make to provide for the custody officer and the protection of vulnerable persons in Garda interviews. I look forward to engaging with the committee on these matters on Report Stage.</p>
+          <p eId="para_210"> That brings me to amendment No. 7. Section 8 establishes the power for a member to require a person to give their name, address and date of birth where the member has reasonable grounds to suspect the person has committed an offence or is in possession of a relevant article. This amendment confirms that this power can only be exercised in a public place or where a member is lawfully present. It is an amendment that I have tabled based on contributions made in the Seanad, particularly by Senator McDowell, who pointed out that there was an issue in respect of it. I said I would bring forward an amendment because of that, and I am now doing so.</p>
+          <p eId="para_211"> Section 9 empowers a member of the Garda to stop and search a vehicle where the member reasonably suspects that a person is in possession of a relevant article. This power may be exercised in a public place or in any place where the member has a right to be at the time. Amendment No. 8 clarifies that the person concerned must also be in a public place. This amendment has also been tabled as a result of debate in the Seanad.</p>
+          <p eId="para_212"> Amendment No. 11 is a technical amendment to clarify the information that must be recorded in addition to the date and time. The place where the relevant event occurred should also be included as basic identifying information.</p>
+          <p eId="para_213"> Amendment No. 31 is a minor drafting amendment to the Long Title of the Bill necessitated by the change of title for Part 3. It more accurately reflects the scope of Part 3, which is more than a search of place. It also covers the search of electronic devices or information systems.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_46">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_214">The amendments are fine. I welcome the amendments based on Senator McDowell's contributions, which I watched and thought were valid. I am glad the Minister recognised them.</p>
+          <p eId="para_215"> On the repeals of search warrants, the Minister just slipped that comment in there. When will he table those amendments? I know he said it would be on Report Stage, but when will he publish them? They are significant.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_47" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_216">Yes, that is a fair point.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_48">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_217">They are also quite complicated because the manner in which the provisions are repealed will have knock-on effects.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_49" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_218">I know. That is why it is going to take time.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_50">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_219">That is what I am saying. How is that going to affect this Bill?</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_51" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_220">I believe that I will be moving onto Report Stage in the first quarter of next year. I would have liked to have moved faster but officials tell me, and the Deputy obviously agrees with them, which adds to their argument, that it is quite a big task.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_52">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_221">I have helped the Minister's officials.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_53" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_222">They will now be quoting Deputy Kelly in the Department of justice.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_54">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_223">Those amendments will have a massive impact.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_55" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_224">It is not that they will have a massive impact, but there are a lot of them.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_56">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_225">That is what I mean.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_57" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_226">There are a lot of archaic powers on the Statute Book that need to be repealed. We do not want a situation where we set out these new powers, they are commenced and then there are some other statutory powers in place.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_58">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_227">I mean that a massive amount of clean-up will have to happen.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_59" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_228">It is a big task. My officials have told me that, but as I have said, I want to get the Bill back in during the first quarter of next year.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_60">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_229">Just for clarity-----</p>
+        </speech>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_61">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_230">Let us go through the Chair. I want to get Deputy Gannon back in as well.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_62">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_231">I am sorry.</p>
+        </speech>
+        <speech by="#GaryGannon" eId="spk_63">
+          <from>Deputy Gary Gannon<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_232">I ask about the definition of "relevant article" under section 7 because it is an incredibly wide-ranging definition. It can include anything that is stolen, explosive material, a controlled drug, a firearm or a syringe. It also includes, "any article used by the person in possession of it, or intended by the person for use, in the commission of an offence, if possession of that article in such circumstances constitutes an offence." In reality, that means that anything at all on someone's person could be seen as a relevant article.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_64" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_233">I thank Deputy Gannon for his question. I turn first to Deputy Kelly. I am told that there are 65 Acts that will need to be repealed. In terms of "relevant article", was Deputy Gannon referring to paragraph (g), which reads, "any of the following, where used by the person in possession of it, or intended by the person"?</p>
+        </speech>
+        <speech by="#GaryGannon" eId="spk_65">
+          <from>Deputy Gary Gannon<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_234">It is the part where it gives the definition. It is very broad.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_66" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_235">It is a broad definition, but this is about giving gardaí powers to stop and search, so they have to use their discretion in respect of it. These are stop and search powers. It is section 9 that gives invocation to it. That section states that where a garda in a public place or any other place "has reasonable grounds to suspect that a person ["who is in the place" will be put in here] is in possession of a relevant article, the member may" do it. It is broad, but there is nothing there that I would take out of it. If the Deputy looks at paragraphs (a) to (f), I do not think he would have any issue with them. Paragraph (g) mentions a computer programme or device where used by the person in the commission of an offence. Computers and devices are used a lot in the commission of offences and have evidence on them. It is important for An Garda Síochána to have the power to stop and search for possession of a relevant article that contains information, such as on a computer or a device.</p>
+        </speech>
+        <summary eId="sum_26"> Amendment agreed to.</summary>
+        <summary eId="sum_27"> Section 8 deleted.</summary>
+        <summary eId="sum_28">SECTION 9</summary>
+        <speech by="#JimOCallaghan" eId="spk_67" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_236">I move amendment No. 8:</p>
+          <p class="indent_1" eId="para_237">In page 9, line 36, after “person” to insert “who is in the place”.</p>
+        </speech>
+        <summary eId="sum_29"> Amendment agreed to.</summary>
+        <summary eId="sum_30"> Section 9, as amended, agreed to.</summary>
+        <summary eId="sum_31"> Section 10 agreed to.</summary>
+        <summary eId="sum_32">SECTION 11</summary>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_68">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_238">Amendments Nos. 9 and 10 are related and will be discussed together.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_69" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_239">I move amendment No. 9:</p>
+          <p class="indent_1" eId="para_240">In page 11, line 10, to delete “as is necessary” and substitute “as is, in the member’s reasonable opinion, necessary”.</p>
+          <p eId="para_241"> Amendment No. 9 is a technical amendment to clarify that the duration of the requirement to remain in, on or accompanying a vehicle is determined by the member's assessment of what is necessary to complete the search rather than by the individual's own assessment.</p>
+          <p eId="para_242"> Amendment No. 10 is a small amendment. The text at lines 16 to 19 is no longer required because of amendment No. 9.</p>
+        </speech>
+        <summary eId="sum_33"> Amendment agreed to.</summary>
+        <speech by="#JimOCallaghan" eId="spk_70" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_243">I move amendment No. 10:</p>
+          <p class="indent_1" eId="para_244">In page 11, to delete lines 16 to 19.</p>
+        </speech>
+        <summary eId="sum_34"> Amendment agreed to.</summary>
+        <speech by="#GaryGannon" eId="spk_71">
+          <from>Deputy Gary Gannon<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_245">May I come in here?</p>
+        </speech>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_72">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_246">Yes.</p>
+        </speech>
+        <speech by="#GaryGannon" eId="spk_73">
+          <from>Deputy Gary Gannon<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_247">This amendment relates to the requirement for the location of searches to be recorded. Will those locations also be made public? I have had some interesting searches for information about stop and search.</p>
+        </speech>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_74">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_248">Which amendment is the Deputy speaking to?</p>
+        </speech>
+        <speech by="#GaryGannon" eId="spk_75">
+          <from>Deputy Gary Gannon<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_249">I am speaking to amendment No. 11.</p>
+        </speech>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_76">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_250">We have not got to that yet. The Minister has not moved it.</p>
+        </speech>
+        <speech by="#GaryGannon" eId="spk_77">
+          <from>Deputy Gary Gannon<recordedTime time="2026-12-01T16:10:00+00:00"/></from>
+          <p eId="para_251">Okay.</p>
+        </speech>
+        <summary eId="sum_35"> Section 11, as amended, agreed to.</summary>
+        <summary eId="sum_36"> Section 12 agreed to.</summary>
+        <summary eId="sum_37">SECTION 13</summary>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_78">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_252">Amendment No. 11 was already discussed with amendment No. 7 and there cannot be any further discussion. Deputy Gannon can bring forward an amendment on Report Stage if he wants to.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_79" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_253">I move amendment No. 11:</p>
+          <p class="indent_1" eId="para_254">In page 11, line 35, to delete “time” and substitute “time, place”.</p>
+        </speech>
+        <summary eId="sum_38"> Amendment agreed to.</summary>
+        <summary eId="sum_39"> Section 13, as amended, agreed to.</summary>
+        <summary eId="sum_40"> Sections 14 to 16, inclusive, agreed to.</summary>
+        <summary eId="sum_41">SECTION 17</summary>
+        <speech by="#AlanKelly" eId="spk_80">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_255">I move amendment No. 12:</p>
+          <p class="indent_1" eId="para_256">In page 14, between lines 5 and 6, to insert the following:</p>
+          <p class="indent_2" eId="para_257">“(6) Where an applicant knows or suspects that—</p>
+          <p class="indent_3" eId="para_258">(a) the proposed place of search is the home or place of work of a person engaged in journalism, or is a place occupied or used by a member of either House of the Oireachtas for the purposes of his or her functions as such a member, or</p>
+          <p class="indent_3" eId="para_259">(b) any electronic device or information system that may be present at the proposed place of search is used by such a person or member for the purposes of journalism or of those functions, as the case may be,</p>
+          <p class="indent_2" eId="para_260">his or her application shall state that fact and shall include such information as is known to him or her relating to any journalistic source material or parliamentary material that may be present at that place or contained in, or accessible from, any such device or system.”.</p>
+        </speech>
+        <summary eId="sum_42"> Amendment put and declared lost.</summary>
+        <summary eId="sum_43"> Section 17 agreed to.</summary>
+        <summary eId="sum_44">SECTION 18</summary>
+        <speech by="#MattCarthy" eId="spk_81">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_261">I move amendment No. 13:</p>
+          <p class="indent_1" eId="para_262">In page 14, between lines 18 and 19, to insert the following:</p>
+          <p class="indent_2" eId="para_263">“(2) Where an application for a search warrant relates to premises, devices or materials belonging to a journalist or publisher, the court shall, save in exceptional circumstances, conduct an <i>inter partes</i> hearing and invite the journalist or publisher to make submissions on whether journalistic privilege applies.”.</p>
+        </speech>
+        <summary eId="sum_45"> Amendment put and declared lost.</summary>
+        <speech by="#MattCarthy" eId="spk_82">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_264">I move amendment No. 14:</p>
+          <p class="indent_1" eId="para_265">In page 14, between lines 18 and 19, to insert the following:</p>
+          <p class="indent_2" eId="para_266">“(2) In considering an application for a search warrant, the District Court may consider whether journalistic privilege applies and shall refuse the application unless satisfied that the requirements of <i>section 21 </i>have been met.”.</p>
+        </speech>
+        <summary eId="sum_46"> Amendment put and declared lost.</summary>
+        <summary eId="sum_47"> Section 18 agreed to.</summary>
+        <summary eId="sum_48">SECTION 19</summary>
+        <speech by="#MattCarthy" eId="spk_83">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_267">I move amendment No. 15:</p>
+          <p class="indent_1" eId="para_268">In page 16, between lines 5 and 6, to insert the following:</p>
+          <p class="indent_2" eId="para_269">“(2) Where a journalist or publisher asserts journalistic privilege in respect of material stored on an electronic device, no requirement to provide access credentials shall apply until a court has determined whether the privilege applies.”.</p>
+        </speech>
+        <summary eId="sum_49"> Amendment put and declared lost.</summary>
+        <summary eId="sum_50"> Section 19 agreed to.</summary>
+        <summary eId="sum_51">SECTION 20</summary>
+        <speech by="#AlanKelly" eId="spk_84">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_270">I move amendment No. 16</p>
+          <p class="indent_1" eId="para_271">In page 17, between lines 16 and 17, to insert the following:</p>
+          <p class="indent_2" eId="para_272">“(5) In this section, “critical infrastructure” means an asset, facility, network or system, or a part thereof, located in the State which is essential for the maintenance of vital societal functions, the health, safety or security of persons, or the economic or social well-being of persons, and the disruption or destruction of which would have a significant impact in the State as a result of the failure to maintain those functions.”.</p>
+          <p eId="para_273"> This amendment seeks to define "critical infrastructure" for the purposes of section 20, which allows warrant-authorised seizing and examining privileged material where necessary to protect life, personal safety or critical infrastructure. The point I am trying to make here is that an undefined term is a trigger for overriding privilege. It needs a limit so we need some definition. If the Minister would prefer to cross-refer to a definition in the 2026 critical infrastructure Act, we can accept it and he can bring that forward on Report Stage.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_85" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_274">I thank Deputy Kelly very much. I will have a look at it for Report Stage. Obviously section 20 is going to be an exemption to the statutory rules set out as to how privilege is assessed or respected, that is, privilege of the section 2(2)(b) type. It allows somebody to override that privilege where there is a serious risk to the life or personal safety of a person or persons, to critical infrastructure, or both. The Deputy knows what is covered by it but his proposal is that we need to be very specific about defining critical infrastructure.</p>
+          <p eId="para_275"> The Bill does not prescribe a stand-alone definition of "critical infrastructure". Instead the issuing judge must be satisfied on the evidence before the court there is a serious risk to infrastructure of such significance as to justify the exercise of this exceptional power. The decision on whether the seizure or capture, or both, of potentially privileged information is justified ultimately rests with the judge from whom the search warrant is sought. He or she must be satisfied that there is a serious risk to the critical infrastructure concerned and that the seizure or capture and examination of the material is necessary and proportionate in the circumstances. My concern is that adopting a specific statutory definition for the purpose of this provision may have unintended consequences by inadvertently narrowing its application or creating uncertainty as to whether particular infrastructure falls within the definition. I also note that the concept of "critical infrastructure" is addressed in other legislative and policy contexts, including EU legislation.</p>
+          <p eId="para_276"> I will consider it but I am conscious of a judge being asked for immediate access to material that may be privileged because there is a threat to critical infrastructure and it is set out that it is a major power station, port or airport. Obviously that is critical infrastructure but if I or the Oireachtas starts defining it in legislation we will necessarily leave something out.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_86">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_277">I am with the Minister on that but the problem is that the genie is out of the bottle because another arm of the Executive has already defined it. The issue here is that it is contradictory and could become a test case because it is defined in the 2026 Act I referred to. It has to be because it is what that whole Act was for. However, we are not defining it here.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_87" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_278">I will look at it.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_88">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_279">Okay.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_89" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_280">I will look at it because obviously if we have a definition in other legislation I will assess that.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_90">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_281">For clarity, this was not something that jumped out at us immediately. It occurred to us when we started discussing the other legislation. That Act clearly defines "critical infrastructure" so from a consistency point of view it could open the legislation to some challenges and so on.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_91" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_282">Yes but the Deputy knows what I am worried about.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_92">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_283">I do.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_93" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_284">It is about what happens if we say "critical infrastructure" is an airport, a port, a power station or a sewage plant and do not mention something else.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_94">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_285">If the Minister's colleague had not brought in the other legislation I would not be proposing this amendment-----</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_95" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_286">Okay.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_96">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_287">-----but the Government has defined it in the other legislation.</p>
+        </speech>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_97">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_288">Is the amendment being pressed?</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_98">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_289">I will not press it on the basis of what the Minister has said.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_99" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_290">I am told the other legislation does not define what critical infrastructure is but I will look at it.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_100">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_291">I think there are some definitions in it.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_101" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_292">I will have a look and if there is another definition I will consider including it.</p>
+        </speech>
+        <summary eId="sum_52"> Amendment, by leave, withdrawn.</summary>
+        <summary eId="sum_53"> Section 20 agreed to.</summary>
+        <summary eId="sum_54">NEW SECTION</summary>
+        <speech by="#MattCarthy" eId="spk_102">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_293">I move amendment No. 17:</p>
+          <p class="indent_1" eId="para_294">In page 17, between lines 16 and 17, to insert the following:</p>
+          <p class="indent_2" eId="para_295">
+            <b>“Protection of Journalistic Sources</b>
+          </p>
+          <p class="indent_2" eId="para_296"><b>21. </b>(1) A journalist or publisher shall not be required to disclose the identity of a confidential source except by order of a court.</p>
+          <p class="indent_3" eId="para_297">(2) A court shall only make such an order where—</p>
+          <p class="indent_4" eId="para_298">(a) it is strictly necessary and proportionate for the administration of justice, and</p>
+          <p class="indent_4" eId="para_299">(b) the public interest in disclosure substantially outweighs the public interest in the protection of journalistic sources.</p>
+          <p class="indent_3" eId="para_300">(3) In determining an application under this section, the court shall have regard to—</p>
+          <p class="indent_4" eId="para_301">(a) Article 40.6.1 of the Constitution,</p>
+          <p class="indent_4" eId="para_302">(b) the jurisprudence of the European Court of Human Rights, and</p>
+          <p class="indent_4" eId="para_303">(c) relevant domestic case law.”.</p>
+        </speech>
+        <summary eId="sum_55"> Amendment put and declared lost.</summary>
+        <summary eId="sum_56"> Sections 21 to 23, inclusive, agreed to.</summary>
+        <summary eId="sum_57">NEW SECTION</summary>
+        <speech by="#MattCarthy" eId="spk_103">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_304">I move amendment No. 18:</p>
+          <p class="indent_1" eId="para_305">In page 19, between lines 21 and 22, to insert the following:</p>
+          <p class="indent_2" eId="para_306">
+            <b>“Safeguards for retention, access and use of Digital Data</b>
+          </p>
+          <p class="indent_2" eId="para_307"><b>24.</b>(1) Any digital data seized, captured or otherwise obtained under a search warrant issued pursuant to this Act shall be retained only for the minimum period strictly necessary for the investigation of the offence to which the warrant relates.</p>
+          <p class="indent_3" eId="para_308">(2) Digital data that is not, or is no longer, relevant to the investigation or prosecution of an offence shall be securely deleted without delay.</p>
+          <p class="indent_3" eId="para_309">(3) The Garda Commissioner shall ensure that all digital data retained under this Act is subject to:</p>
+          <p class="indent_4" eId="para_310">(a) strict access controls;</p>
+          <p class="indent_4" eId="para_311">(b) comprehensive audit logging;</p>
+          <p class="indent_4" eId="para_312">(c) encryption at rest and in transit;</p>
+          <p class="indent_4" eId="para_313">(d) periodic review to confirm ongoing necessity and proportionality.</p>
+          <p class="indent_3" eId="para_314">(4) Digital data obtained under this Act shall not be used for any purpose other than the investigation of the offence specified in the warrant, unless authorised by a further warrant issued by a judge of the High Court.</p>
+          <p class="indent_3" eId="para_315">(5) Where digital data includes information relating to third parties not suspected of any offence, such information shall not be examined, retained or used except where strictly necessary and proportionate and expressly authorised by a judge.</p>
+          <p class="indent_3" eId="para_316">(6) Nothing in this section shall be construed as permitting the retention or use of digital data in a manner inconsistent with the Constitution, the European Convention on Human Rights, or the Charter of Fundamental Rights of the European Union.”.</p>
+          <p eId="para_317"> This amendment seeks to introduce safeguards for how the Garda retains and handles digital data seized under the warrant. Importantly, it ensures the data is kept only for the minimum time necessary, that it is securely deleted when irrelevant and protected through strict access controls, encryption and audit logs. The amendment also requires periodic reviews to confirm ongoing necessity and prevent any form of so-called mission creep. Crucially, it sets out that the data may only be used for the specific investigation named in the warrant unless a High Court judge authorises broader use. Where third-party information is involved, additional judicial approval and strict proportionality apply. This amendment is important because these safeguards reinforce constitutional and human rights standards in the digital search context. As we know, there is growing public concern about these matters so I urge the Minister to accept this amendment.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_104" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:20:00+00:00"/></from>
+          <p eId="para_318">I thank the Deputy for his amendment, which seeks to include a new section to be titled "Safeguards for retention, access and use of Digital Data". What is contained within section 23 meets the concerns he has and also provides for the issues he has set out in his amendment. Section 23 sets out safeguards governing the handling of material seized under a search warrant. It requires confidential treatment and provides for the return or deletion of material when it is no longer required. It also provides for a post-access notification where appropriate.</p>
+          <p eId="para_319">These notification provisions are consistent with the judgment of the Court of Justice of the EU in Landeck, including the requirement for notification once this can occur without prejudicing the investigation. Notification is not required where doing so would compromise national security, prejudice a criminal investigation or criminal proceedings, or jeopardise the safety of a person. These provisions address the issues of concern that Deputy Carthy has set out in his proposed amendment. A number of the proposed provisions concern detailed operational and technical matters relating to the handling of digital evidence, including requirements relating to its storage and management. I do not consider it necessary or appropriate to prescribe such matters in primary legislation. The appropriate technical safeguards may vary depending on the nature of the material concerned and the manner in which it is obtained, retained and managed for evidential purposes. Such matters are more appropriately addressed through operational procedures and applicable legal obligations rather than being fixed in primary legislation. </p>
+          <p eId="para_320"> While I thank the Deputy for the amendment, I do not propose to accept it. Section 23 sets it out sufficiently enough. His proposed section 24(3) provides that the Commissioner shall ensure that all digital data is subject to strict access control, comprehensive audit logging and so on. All of that happens in terms of the preservation of evidence so, unfortunately, I cannot accept the amendment.</p>
+        </speech>
+        <summary eId="sum_58"><b>
+					</b>Amendment put and declared lost.</summary>
+        <summary eId="sum_59">SECTION 24</summary>
+        <speech by="#MattCarthy" eId="spk_105">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T16:30:00+00:00"/></from>
+          <p eId="para_321">Amendments Nos. 19 to 23, inclusive, are related and may be discussed together.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_106">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:30:00+00:00"/></from>
+          <p eId="para_322">I move amendment No. 19:</p>
+          <p class="indent_1" eId="para_323">In page 20, in line 32, after "material" to insert the following:</p>
+          <p class="indent_2" eId="para_324">“, but the Court shall not give such a direction—</p>
+          <p class="indent_3" eId="para_325">(i) in the case of parliamentary material, unless it is satisfied that the examination is relevant to the investigation of an offence alleged against the member concerned or, in the case of an official document, against a member, or is essential by virtue of an overriding public interest arising in the context of proceedings before a court, tribunal, commission or Part 2 inquiry (within the meaning of the Act of 2013), and the Court shall have regard to the matters specified in section 105(2) or (4) or 114(2), as the case may be, of the Act of 2013, or</p>
+          <p class="indent_3" eId="para_326">(ii) in any other case, unless it is satisfied that—</p>
+          <p class="indent_4" eId="para_327">(I) the examination is justified by an overriding requirement in the public interest,</p>
+          <p class="indent_4" eId="para_328">(II) the information sought cannot reasonably be obtained by other means, and</p>
+          <p class="indent_4" eId="para_329">(III) the examination, and the extent of it, are necessary and proportionate,</p>
+          <p class="indent_2" eId="para_330">and the Court may attach to such a direction such conditions as it considers appropriate, including conditions for the protection of the identity of any person who has provided information in confidence and whose identity is not relevant to the investigation concerned”.</p>
+          <p eId="para_331"> This amendment creates a legal test before privileged material is examined. At present, once the High Court finds material is privileged under section 24(7)(b), it "may" direct that it be examined, with no criteria set out at all. The amendment sets the test for Members' materials and applies to tests the Oireachtas has enacted in sections 105 and 114 of the 2013 Act. For other privileged material, including that of journalists, examination is allowed only where justified by an overriding requirement in the public interest, where the information cannot be reasonably got in another way and where it is necessary and proportionate. The court can then impose conditions to protect sources who are not relevant to the investigation. </p>
+          <p eId="para_332"> The overriding public interest test is the Article 10 standard from Goodwin <i>v</i> The United Kingdom whereby a judge should not be left with an unstructured discretion over journalists' sources. For Members, we are not inventing a test but applying the one in the 2013 Act that the Bill would otherwise cut across. </p>
+          <p eId="para_333"> Amendment No. 20 gives notice of a right to be heard under the 2013 Act. Before a High Court application about journalists' or Members' materials, the person entitled to the privilege must be notified and for Members' material, the Ceann Comhairle or the Cathaoirleach. They may be heard. It also provides that nothing in the Act affects Parts 10 and 11 of the 2013 Act and that the High Court application waits where a Member has asked the Oireachtas committee to decide under section 107 of the 2013 Act whether material is protected. Here, privilege belongs to the person entitled to it and the person should know it is being challenged and be able to argue it. On Members, the 2013 Act gives a committee of the House the question of what is a private paper or a confidential communication. The Bill gives it to the High Court. The amendment reconciles the two rather than letting the latter Act override the earlier one by implication, which the Minister needs to address. </p>
+          <p eId="para_334"> Amendment No. 21 relates to the person entitled to the privilege as a relevant person. It adds the person entitled to the privilege to the definition of relevant person in section 24 so that journalists or Members can apply to the High Court. As drafted, only the person from whom the material was seized or who had the device can apply. If a source's phone holds messages to a journalist, that journalist has no standing. That cannot be right because it is reverse engineering. </p>
+          <p eId="para_335"> Amendment No. 22 provides that there shall be no waiver behind the back of the person entitled. An agreement between An Garda Síochána and the person who had the material that it is not privileged does not bind the journalist or Member unless he or she is party to it. Under section 25, the Garda and the owner of a seized phone can agree the material is not privileged and it is then treated as not privileged for criminal proceedings. Where the owner is not the person entitled to privilege, that lets a third party waive the journalists' or Members' prosecution and surely that needs to be addressed too.</p>
+        </speech>
+        <speech by="#MattCarthy" eId="spk_107">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T16:30:00+00:00"/></from>
+          <p eId="para_336">Amendment No. 23 is in my name and very simply provides journalists and publishers with a very important safeguard, namely a rapid HIgh Court review of any warrant or order that affects them. It ensures that, where needed, a decision can be examined promptly. This goes back to the point I made earlier on the need to recognise the fundamental importance of protecting journalistic sources, preventing undue interference with the media's particular and vital role in our society, and ensuring that there is wider public confidence in this legislation.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_108" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:30:00+00:00"/></from>
+          <p eId="para_337">I thank the Deputies for their amendments. They all contain a reference to journalistic privilege and, in the case of Deputy Kelly's amendments, to parliamentary privilege or parliamentary material. The first set of amendments that were defeated means that we do not have in the definition section a definition of journalistic privilege or journalistic activity because I have said, and the committee agrees with me, that section 2(2)(b) privilege is the way to go rather than getting into the nitty-gritty of trying to define what is journalistic privilege. We have a system in the legislation that is very robust and will provide a statutory mechanism for the protection of privileged material, whether it is journalistic privilege, parliamentary privilege or another type of privilege. Those statutory procedures are set out in sections 24 and 25 and are in response to the Corcoran decision.</p>
+          <p eId="para_338"> Where material is identified as potentially subject to the section 2(2)(b) privilege, it cannot be examined by gardaí, pending agreement under section 25 or a determination by the High Court under section 24. The section 24 process is conducted under the supervision of the High Court which may make interim directions regarding the preservation and handling of material and, where appropriate, appoint an independent legally qualified person to examine the material and report to the court. The court remains the final authority on questions relating to the existence of any claim of privilege. </p>
+          <p eId="para_339"> The Bill deliberately adopts a single framework for the determination of material that is subject to section 2(2)(b) privilege. I consider this preferable to creating separate statutory determination regimes for particular categories of privileged material. While I fully recognise the existence and importance of journalistic privilege and parliamentary privilege, I am not satisfied that the basis has been established for treating those categories of material differently from other forms of section 2(2)(b) privilege. The amendments would require the court to apply additional procedures and statutory criteria that would not apply in relation to other claims of privilege dealt with under the Bill. </p>
+          <p eId="para_340"> Insofar as the amendments concern parliamentary material, the privileges and immunities of the Houses of the Oireachtas are already addressed through specific legislation. I do not consider it necessary or appropriate to import elements of those statutory arrangements into the privilege determination process established by sections 24 and 25. I acknowledge the concerns that underlie the amendments. However, the question is whether separate statutory determination procedures are required where the Bill already provides an independent High Court process for determining claims of privilege. I am satisfied that this High Court process will deal with the issues highlighted by Deputy Kelly. I am also satisfied that the protections contained in sections 24 and 25 are sufficient for that purpose and for that reason, I cannot accept amendments Nos. 19 to 21, inclusive.</p>
+          <p eId="para_341"> That brings me on to amendment No. 22. Again, I understand the concern underlying the amendment, namely that journalistic source material or parliamentary material may, in some circumstances, be held by a person other than the person entitled to assert the relevant privilege. Section 25 does not determine questions of privilege. Rather, it provides a limited and entirely voluntary mechanism by which an authorised member and the relevant person may, during a suspensive period, seek to reach agreement as to whether specified material should be treated as privileged or whether privilege is being asserted in relation to that material.</p>
+          <p eId="para_342">The purpose of the section is to facilitate agreement in appropriate cases and thereby avoid the need for High Court determinations in respect of matters that are not genuinely in dispute. The Bill proceeds on the basis that where agreement cannot be reached or where there is any uncertainty or dispute as to whether material attracts journalistic privilege, parliamentary privilege or any other form of section 2(2)(b) privilege, the matter will be determined by the High Court under section 24. The High Court remains the final authority on matters of privilege.</p>
+          <p eId="para_343"> The Bill already provides a detailed and independent judicial mechanism for the determination of such claims. I am not persuaded that it is necessary to impose additional statutory participation requirements in relation to a voluntary agreement-making process that is intended simply for issues in dispute. Where any person who considers that he or she is entitled to assert privilege disagrees with the position taken during the section 25 process, the matter may proceed to determination by the High Court under section 24 and the protections afforded by that independent judicial process apply regardless of whether the claim concerns journalistic privilege, parliamentary privilege or any other form of section 2(2)(b) privilege. Requiring additional persons to participate in every section 25 process would add complexity to what is intended to be a straightforward and practical mechanism for resolving uncontested matters.</p>
+          <p eId="para_344"> I understand the intention behind Deputy Carthy's amendment No.23. I do not think the amendment is necessary. The Bill already provides a dedicated High Court mechanism for determining claims of privilege, including claims relating to journalistic material. As that framework already governs the handling, preservation and adjudication of privileged material, the proposed additional procedure would substantially duplicate protections that are already expressly provided for. Furthermore, creating an expedited route for journalistic privilege claims would also give preferential treatment to a qualified right over legal professional privilege, which is an absolute right under the Bill. For these reasons, I cannot accept the amendment.</p>
+        </speech>
+        <summary eId="sum_60"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#AlanKelly" eId="spk_109">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_345">I move amendment No. 20:</p>
+          <p class="indent_1" eId="para_346">In page 20, after line 40, to insert the following:</p>
+          <p class="indent_3" eId="para_347">“(9) Where it appears to the authorised member that material to which <i>subsection (1) </i>applies is, or may be, journalistic source material or parliamentary material, he or she shall, as soon as practicable and in any event before making an application under <i>subsection (2)</i>—</p>
+          <p class="indent_4" eId="para_348">(a) notify the person entitled to the privilege, where the identity of that person is known or can reasonably be ascertained, and</p>
+          <p class="indent_4" eId="para_349">(b) in the case of parliamentary material, notify the Ceann Comhairle of Dáil Éireann or the Cathaoirleach of Seanad Éireann, as the case may be,and any person, or House of the Oireachtas, so notified shall be entitled to be heard on any application under this section in relation to the material.</p>
+          <p class="indent_3" eId="para_350">(10) Nothing in this Act shall affect the operation of Part 10 or Part 11 of the Act of 2013 and, where a member has requested a determination under section 107 of that Act as to whether material is a private paper or confidential communication, any application under <i>subsection (2)</i> in relation to that material shall stand adjourned until that determination has been made.”.</p>
+        </speech>
+        <summary eId="sum_61"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#AlanKelly" eId="spk_110">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_351">I move amendment No. 21:</p>
+          <p class="indent_1" eId="para_352">In page 21, between lines 14 and 15, to insert the following:</p>
+          <p class="indent_4" eId="para_353">“(c) where the material is, or may be, journalistic source material or parliamentary material, the person entitled to the privilege concerned.”.</p>
+        </speech>
+        <summary eId="sum_62"> Amendment, by leave, withdrawn.</summary>
+        <summary eId="sum_63"> Section 24 agreed to.</summary>
+        <summary eId="sum_64">SECTION 25</summary>
+        <speech by="#AlanKelly" eId="spk_111">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_354">I move amendment No. 22: </p>
+          <p class="indent_1" eId="para_355">In page 22, between lines 19 and 20, to insert the following:</p>
+          <p class="indent_3" eId="para_356">“(5) An undertaking under subsection (1) or an agreement under subsection (3) shall not have effect in relation to journalistic source material or parliamentary material unless the person entitled to the privilege concerned is a party to it.”.</p>
+        </speech>
+        <summary eId="sum_65"> Amendment put and declared lost.</summary>
+        <summary eId="sum_66"> Section 25 agreed to.</summary>
+        <summary eId="sum_67">NEW SECTION</summary>
+        <speech by="#MattCarthy" eId="spk_112">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_357">I move amendment No. 23:</p>
+          <p class="indent_1" eId="para_358">In page 22, between lines 19 and 20, to insert the following:</p>
+          <p class="indent_1" eId="para_359">
+            <b>“Expedited High Court Review</b>
+          </p>
+          <p class="indent_1" eId="para_360"><b>26.</b>(1) A journalist or publisher affected by a warrant or order under this Act may apply to the High Court for an expedited review of the decision.</p>
+          <p class="indent_2" eId="para_361">(2) The High Court shall determine such applications as soon as practicable, having regard to the importance of protecting journalistic sources.”.</p>
+        </speech>
+        <summary eId="sum_68"> Amendment put and declared lost.</summary>
+        <summary eId="sum_69"> Section 26 agreed to.</summary>
+        <summary eId="sum_70"> Sections 27 and 28 agreed to.</summary>
+        <summary eId="sum_71">SECTION 29</summary>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_113">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_362">Amendments Nos. 24 to 26, inclusive, are related and will be discussed together by agreement.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_114" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_363">I move amendment No. 24:</p>
+          <p class="indent_1" eId="para_364">In page 25, to delete lines 1 to 8 and substitute the following:</p>
+          <p class="indent_3" eId="para_365">“(a) an indictable offence, or</p>
+          <p class="indent_3" eId="para_366">(b) a summary offence under a provision of an enactment specified in <i>Schedule 2</i>,</p>
+          <p class="indent_3" eId="para_367">may be—</p>
+          <p class="indent_4" eId="para_368">(i) contained in, or accessible from, a particular electronic device or information system seized in the performance by a member of his or her functions under any enactment or rule of law, or</p>
+          <p class="indent_4" eId="para_369">(ii) contained in data, contained in or accessible from an electronic device or information system, that has been captured pursuant to a search warrant to which <i>section 19(2)</i> applies.”.</p>
+          <p eId="para_370"> Amendment No. 24 is a minor drafting amendment to section 29(1)(b)(i). It clarifies that the application for access to an electronic device or information system will only arise from an action under Part 2. All access requests under Part 3 will be via a search warrant.</p>
+          <p eId="para_371"> Amendment No. 25 is in the name of Deputy Kelly. I am accepting this amendment. I thank the Deputy for pointing out an issue in respect of the amendment he put forward. I will happily accept his amendment. I commend him on bringing it forward.</p>
+          <p eId="para_372"> Regarding amendment No. 26, the Bill already provides a comprehensive framework for the protection of privileged material, including journalistic source material and parliamentary material, where an applicant knows or suspects that privileged material may be contained in or accessible from an electronic device or information system. Section 29(3) outlines the information to be brought to the attention of the District Court at application stage. The judge may then take that information into account or request further information in determining whether it is necessary and proportionate to grant the authorisation and on what terms. The Bill does not leave questions of privilege to be determined by An Garda Síochána. Sections 24 and 25 provide a dedicated statutory mechanism for determination of claims of privilege, including applications going to the High Court. Where material is identified as potentially privileged, the Bill provides a process through which the claim may be determined by the courts before access to the disputed material may be obtained. Material determined to be privileged may not be accessed and must be returned or deleted in accordance with the Bill. This amendment would require advanced notification at the section 29 application stage in circumstances where the Bill already requires suspected privilege issues to be disclosed to the District Court and provides a separate <i>inter partes</i> process for determining claims of privilege before access to material may occur.</p>
+          <p eId="para_373"> I do not consider it necessary to introduce an additional notification and hearing requirement at an earlier stage of the process. This would duplicate protections already contained in the Bill and risk prejudicing criminal investigations without providing any additional substantive protection. The Bill seeks to strike an appropriate balance between the protection of the privileged material and the effective investigation of serious offences. I am satisfied that this balance is already achieved through sections 24, 25 and 29 and for that reason, I do not think the amendment is necessary.</p>
+        </speech>
+        <summary eId="sum_72"> Amendment agreed to.</summary>
+        <speech by="#AlanKelly" eId="spk_115">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_374">I move amendment No. 25:</p>
+          <p class="indent_1" eId="para_375">In page 25, line 24, to delete “search warrant” and substitute “authorisation”.</p>
+          <p eId="para_376"> The Minister needs this amendment. That is why I moved it.</p>
+        </speech>
+        <summary eId="sum_73"> Amendment agreed to.</summary>
+        <speech by="#AlanKelly" eId="spk_116">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_377">I move amendment No. 26:</p>
+          <p class="indent_1" eId="para_378">In page 25, between lines 24 and 25, to insert the following:</p>
+          <p class="indent_3" eId="para_379">“(4) Where the applicant knows or suspects that journalistic source material or parliamentary material may be contained in, or accessible from, the electronic device or information system the subject of the application, the application shall be made on notice to the person entitled to the privilege concerned and, in the case of parliamentary material, to the Ceann Comhairle of Dáil Éireann or the Cathaoirleach of Seanad Éireann, as the case may be, unless the judge is satisfied that the giving of such notice would be likely to seriously prejudice the investigation concerned or to endanger the life or safety of any person.”.</p>
+          <p eId="para_380"> This amendment provides that where the applicant knows or suspects that a device holds journalistic source material or Members' material, the application to examine it must be on notice to the person entitled or for Members unless notice what seriously prejudice the investigation and endanger somebody. NewsBrands Ireland has said that a privilege claim made only after a device has been seized comes too late. The Minister is shaking his head, and we had this discussion on Second Stage as well. Section 29 applications are heard in private and at present without notice. The Minister's amendment - amendment No. 24 - widens section 29 to devices seized under any enactment or rule of law not just this Bill. The exception for serious prejudice or danger to life answers any operational concern hence the amendment. There is a concern here.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_117" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_381">I read out the substantive reply in respect up of amendment No. 26. The argument was made that assessing privilege after seizure is too late. I think that is incorrect. Say gardaí seize a phone and either they do not know it contains journalistic information or they do not know it is a journalist who owns the phone or the documents that are seized, the District Court judge obviously does not know, a warrant is granted, the Garda gets the phone and then it is brought to their attention that it is a phone belonging to a journalist. At that stage, the journalist is entitled to invoke the procedures under section 24 or section 25.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_118">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_382">What happens if they look at it?</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_119" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_383">They would not have looked at it because the journalist would have told them that they cannot look at it.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_120">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_384">How would it be known that they would not have looked at it?</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_121" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:40:00+00:00"/></from>
+          <p eId="para_385">Somebody has to assert his or her right. In fairness to the Garda, somebody has to assert his or her right. When gardaí are looking for a search warrant, they will have the name of the person whose house they want to search or the place they want to search. They go in there. If they suspect or know that it is a house belonging to a journalist, they have to say that to the District Court judge. There is a requirement under the legislation to identify any privilege that may arise.</p>
+          <p eId="para_386">In the circumstances, a person will find out if their premises or person is searched. Of course they are going to find out and know that. If they believe they have a privilege that is entitled to be protected, they can bring that to the attention of the court and invoke the statutory procedures here. This will enable the High Court to examine it and say there is privileged material and that it should not be-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_122">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_387">I think we have an issue here because, ultimately, and without embellishing anyone, what is to stop somebody out of ignorance getting a search warrant, going in and taking a journalist's, or indeed a Member's, phone and going through it, and then the person finds out and tries to invoke this legislation to protect themselves? One cannot unsee what one has seen. I am not saying it has to be my amendment but I think the Minister really needs to relook at this. This has been stressed to me by many different people. We need some form of belt and braces here to ensure there are not unintended consequences or this is not used in a malign way by certain people, because this is all about timing. In the way this is constructed, the Minister is assuming somebody will have the capacity to intervene and say that he or she needs to exercise the powers under this legislation and that this is privileged, but the timing might not work, so there has to be a belt and braces approach to it. It may not be my amendment but there needs to be something done here. Otherwise I can see this becoming a standard whereby, in certain cases, unfortunately, in some instances members of An Garda Síochána may take a device, and while it can become privileged later on-----</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_123" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_388">They cannot use it then.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_124">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_389">That does not take away from them seeing what is in the device.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_125" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_390">The difficulty here is, first, once a search warrant is issued and the Garda comes to search a person's house, they have to serve it on the person so he or she will know fairly promptly that his or her premises is being searched.</p>
+          <p eId="para_391"> In terms of the timing, what is being proposed is that-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_126">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_392">They can vacate it, of course.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_127" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_393">What is being proposed is that people would be notified in advance of the search. It is very difficult to notify people in advance of a search that is due to take place, because if you notify them, obviously it will defeat the whole purpose of the search. What is contained in the statutory provision we have at present or under this proposed Bill is that if it is brought to the attention of the Garda at any stage by the person that there is privileged material on that device, there is a procedure in place for that to be independently assessed, ultimately by the High Court. If the person is successful, then it is privileged material and cannot be used.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_128">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_394">I get all of that.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_129" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_395">Your concern is that someone could get to see it.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_130">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_396">Yes.</p>
+        </speech>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_131">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_397">Try to keep it through the Chair, lads.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_132" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_398">I beg your pardon, Chair. The Deputy's concern is that somebody will get to see it. I will reflect on this but I do not think that is an issue because a person will be served with the warrant and immediately, if they think their rights are being infringed, that there is journalistic or parliamentary privilege, they can invoke the statutory procedure.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_133">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_399">I do think there is a glaring gap here. I said it on Second Stage and am saying it now. I have brought in an amendment. I think the Minister needs to reflect on it for that situation whereby there is a time lag whereby the person does not have the capacity to instruct under this legislation. Yet An Garda Síochána will be able to view material on somebody's device, devices or whatever we are talking about, and that can relate to other individuals, journalists, Members or whoever, and it cannot be unseen. That is what the concern is here.</p>
+        </speech>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_134">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_400">How stands the amendment, Deputy?</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_135">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_401">I will press it but I would like to hear more from the Minister, if possible.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_136" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_402">I have identified to the Deputy that I think the statutory scheme is rigorous enough. Gardaí sometimes see evidence that subsequently is ruled inadmissible. That happens every day of the week, whether it is through this or another process. They have seen evidence that is inadmissible. It means it cannot be used in the criminal proceedings. It is not relevant and cannot be used for the purpose of the prosecution. That is the protection there. If the Garda does something such as seize material which is subsequently established as being privileged, it cannot rely on it.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_137">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_403">They cannot rely on it but they do know it.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_138" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_404">I know but there are a lot of things the Garda knows that it cannot rely on. Gardaí get access-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_139">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_405">In some cases they rely on something that was not done properly.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_140" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_406">I do not think the scenario the Deputy is pointing out will arise, because if a person has something such as a phone belonging to them seized or a premises searched, he or she will find out instantaneously in respect of this.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_141">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_407">I do not accept that. I will press the amendment. I ask the Minister to examine this.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_142" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_408">I will look at it.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_143">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_409">Not just say he will look at it. I actually think there is a lag here that needs to be addressed.</p>
+        </speech>
+        <summary eId="sum_74"> Amendment put and declared lost.</summary>
+        <summary eId="sum_75"> Section 29, as amended, agreed to.</summary>
+        <summary eId="sum_76"> Sections 30 to 34, inclusive, agreed to.</summary>
+        <summary eId="sum_77">SECTION 35</summary>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_144">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_410">Amendments Nos. 27 and 28 are related and may be discussed together.</p>
+        </speech>
+        <speech by="#MattCarthy" eId="spk_145">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_411">I move amendment No. 27:</p>
+          <p class="indent_1" eId="para_412">In page 31, between lines 8 and 9, to insert the following:</p>
+          <p class="indent_2" eId="para_413">“(h) whether the person expressed a wish under <i>section 31(2)</i> to avail of the services of a legal practitioner,</p>
+          <p class="indent_5" eId="para_414">(i) the date and time at which any such wish was expressed,</p>
+          <p class="indent_5" eId="para_415">(j) the date and time at which a legal practitioner was notified, or an attempt was made to notify a legal practitioner, under <i>section 31(2)</i> or <i>(3)</i>,</p>
+          <p class="indent_5" eId="para_416">(k) whether a consultation under <i>section 32</i> took place and, where it did, the date and time at which the consultation commenced,</p>
+          <p class="indent_5" eId="para_417">(l) whether a legal practitioner representing the person was present at an interview under <i>section 33</i>, and</p>
+          <p class="indent_2" eId="para_418">(m) where an interview proceeded without a legal practitioner being present following the expression by the person of a wish to avail of the services of a legal practitioner, the circumstances in which the interview proceeded without the legal practitioner being present.”.</p>
+          <p eId="para_419"> This amendment arises from the criminal legal aid dispute when we tried to assert what I would have thought to be very basic information, namely, how many Garda interviews had taken place without a solicitor present. I understand from those working within the legal profession that this did occur, including in instances where people had sought a solicitor, and that raises concerns for future prosecutions. When we tried to get detail, which I did through parliamentary questions, the Minister confirmed in his response that the Garda cannot accurately establish how many interviews have taken place without solicitors being present. This amendment simply ensures that such information is actually recorded and therefore will be available for oversight. I do not see any reason the Minister would have any objection to this so I am expecting he will accept this amendment.</p>
+          <p eId="para_420"> Amendment No. 28 relates to the previous amendment and requires Garda records on access to legal representation while in custody to enable anonymised statistics and improved transparency, monitoring and accountability regarding detainees' ability to obtain legal assistance.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_146" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T16:50:00+00:00"/></from>
+          <p eId="para_421">I thank Deputy Carthy for both these amendments. The amendments derive from what is in this part of the legislation which deals with the access to a lawyer that a person who is in custody has. Section 34 deals with the interview of the person in custody. Section 35, which we are discussing now, deals with waiver consent by a person held in custody. It sets out how a person in custody can waive entitlements or consent to an interview without a legal representative.</p>
+          <p eId="para_422"> I can tell Deputy Carthy that what he is seeking to include is already provided for. The Criminal Justice Act, 1984 (Treatment of Persons in Custody in Garda Síochána Stations) Regulations, 1987 provide for the recording of details in relation to a person's detention and interview. I understand the intention of Deputy Carthy's point but the details he has set out in paragraphs (h) to (m) of his amendment are all already recorded in the custody record and are readily available to both the prosecution and defence. I do not believe primary legislation is the appropriate approach as operational details are best addressed in regulations. The intention is to amend the custody regulations post enactment to account for the changes provided for in Part 5, so those custody regulations will be amended if and after the legislation is enacted.</p>
+          <p eId="para_423"> Regarding Deputy Carthy’s amendment No. 28, the custody record is maintained in paper form. As such, it would not be possible to report in the manner proposed in the amendment. However, section 37 of the Bill provides that the custody record may be kept in electronic or paper form. If enacted, this section will permit the Garda to modernise the custody record and to provide for any additional information, including that proposed by Deputy Carthy. In time, it will facilitate reporting along the lines suggested by the amendment. For that reason, I do not think the amendments are necessary, and I cannot support them.</p>
+        </speech>
+        <speech by="#MattCarthy" eId="spk_147">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T17:00:00+00:00"/></from>
+          <p eId="para_424">The points have been made. I do not accept the Minister’s assurance in respect of secondary legislation covering this. It is becoming an increasingly difficult job to ascertain information. As I say, this was information that was previously sought. It would have been useful to this committee and individual TDs in doing their work, but it was not available. I will be pressing the amendment.</p>
+        </speech>
+        <summary eId="sum_78"> Amendment put and declared lost.</summary>
+        <speech by="#MattCarthy" eId="spk_148">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T17:00:00+00:00"/></from>
+          <p eId="para_425">I move amendment No. 28:</p>
+          <p class="indent_1" eId="para_426">In page 31, between lines 8 and 9, to insert the following:</p>
+          <p class="indent_2" eId="para_427">“(9) The Commissioner shall ensure that information recorded under subsection (8) is maintained in a manner that enables anonymised statistical information relating to access to legal representation by persons in custody to be compiled.”.</p>
+        </speech>
+        <summary eId="sum_79"> Amendment put and declared lost.</summary>
+        <summary eId="sum_80"> Section 35 agreed to.</summary>
+        <summary eId="sum_81"> Sections 36 to 41, inclusive, agreed to.</summary>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_149">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T17:00:00+00:00"/></from>
+          <p eId="para_428">Amendment No. 29 has been ruled out of order.</p>
+        </speech>
+        <summary eId="sum_82"> Amendment No. 29 not moved.</summary>
+        <summary eId="sum_83">NEW SECTION</summary>
+        <speech by="#MattCarthy" eId="spk_150">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T17:00:00+00:00"/></from>
+          <p eId="para_429">I move amendment No. 30:</p>
+          <p class="indent_1" eId="para_430">In page 32, after line 37, to insert the following:</p>
+          <p class="indent_2" eId="para_431">“<b>Review of covert human intelligence sources</b></p>
+          <p class="indent_2" eId="para_432"><b>42</b>. (1) The Minister shall, within 12 months of the commencement of this section, prepare and lay before both Houses of the Oireachtas a report on the regulation and oversight of the use by An Garda Síochána of covert human intelligence sources and undercover Garda operations.</p>
+          <p class="indent_2" eId="para_433">(2) The review shall consider, in particular—</p>
+          <p class="indent_3" eId="para_434">(a) the establishment of a statutory framework governing the authorisation and use of covert human intelligence sources,</p>
+          <p class="indent_3" eId="para_435">(b) the circumstances and criteria under which such sources may be authorised,</p>
+          <p class="indent_3" eId="para_436">(c) the provision of independent authorisation and oversight,</p>
+          <p class="indent_3" eId="para_437">(d) safeguards necessary to protect fundamental and human rights,</p>
+          <p class="indent_3" eId="para_438">(e) mechanisms for independent complaints and investigation, and</p>
+          <p class="indent_3" eId="para_439">(f) the publication of a statutory code of practice governing the use and management of covert human intelligence sources.”.</p>
+          <p eId="para_440"> In my view, this is a long overdue insertion in legislation that is badly required. I am asking the Minister to accept it within this Bill. Too many justice Ministers have, in my view, turned a blind eye to the fact that there is no independent oversight of covert intelligence practices. What this amendment seeks to do is put a clear statutory framework in place. To be clear, the amendment asks the Minister to, within 12 months, prepare and lay before the Oireachtas a report on the regulation and oversight of the use of An Garda Síochána’s covert human intelligence sources. These are informers, essentially. In any policing structure, there is the use of informers, and covert human intelligence forms an important part of police work. Equally important, however, is the assurance that this is monitored and assessed and that there is accountability. We have had the case of Shane O'Farrell, and the Minister, the Tánaiste and the Taoiseach have publicly apologised on behalf of the Government for the failings in that case. I have said on the record many times that I believe those failings, in some instances, related to the Garda’s view that an informer had to be protected above other considerations.</p>
+          <p eId="para_441"> We know that this Bill is about putting Garda investigatory powers on a clearer statutory footing. Therefore, this is an opportune time to recognise that the use and management of covert human intelligence sources, as well as undercover gardaí, remain principally governed by Garda policy, rather than the kind of statutory framework and independent oversight that exists in other jurisdictions. That is incredibly difficult to justify when we are legislating so extensively for other intrusive investigatory powers.</p>
+          <p eId="para_442"> As I have said, nobody is disputing the need for covert intelligence in tackling serious crime and for gardaí to have that, but its very nature means that there have to be strong safeguards. There should be clear statutory rules, independent authorisation and oversight, appropriate human rights protections and effective complaints mechanisms. I believe there should be a statutory code of practice. This amendment simply seeks to address the gap that is there and ensure that this type of activity within An Garda Síochána is subject to a transparent and accountable statutory framework. It is not being prescriptive in telling the Minister how this needs to look. It is simply instructing the Minister to come before the Houses within 12 months of the enactment of this Bill with a report on the regulation and oversight of informers, essentially.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_151" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T17:00:00+00:00"/></from>
+          <p eId="para_443">I thank Deputy Carthy for his amendment. He is raising issues about covert human intelligence sources and covert operational activity. They are interesting and necessary aspects of policing. My own views are outside the scope of this Bill. The use of these sources is governed within An Garda Síochána by detailed policy and operational procedures, which provide that operations involving covert human intelligence sources must be conducted in accordance with law and in compliance with constitutional and convention human rights obligations, including the principles of proportionality, legality and accountability. The policy framework also provides for internal Garda oversight and external independent oversight. I get to see that each year because the external independent oversight of covert human intelligence sources, CHIS, comes to me.</p>
+          <p eId="para_444"> The admissibility of evidence obtained during covert operations is ultimately a matter for the courts, including in circumstances where issues relating to entrapment, proportionality or fair procedures are raised. I have no difficulty in discussing it with the Deputy in the future. I am not going to accept the amendment, but no matter what way we look at it, it is essential for policing that gardaí have access to sources. It is difficult to try to put that information into a statutory framework in terms of how it should operate. It becomes a very litigious and litigated part of our legislation if that happens. The most important thing to say to the Deputy is that there is external independent oversight of CHIS, as it is called, and how covert human intelligence sources are used by gardaí.</p>
+        </speech>
+        <speech by="#MattCarthy" eId="spk_152">
+          <from>Deputy Matt Carthy<recordedTime time="2026-12-01T17:00:00+00:00"/></from>
+          <p eId="para_445">The problem is that the theory the Minister has set out is not the actual practice or reality. We have seen this all over the world. I would make two points. First, of course, human intelligence is a critical part of policing. Nobody is disputing that. Second, we have seen where the protection of sources and informers becomes overriding. On this island, we have seen how countless people were killed, murdered or assassinated because of the desire of police and state agencies, particularly in the North, to protect informers. I have cited the Shane O'Farrell case, but there are others where there is a very strong belief, at least, that members of the Garda felt it critically important to protect informers, and that led to all sorts of consequences.</p>
+          <p eId="para_446"> We have had this on a number of occasions when talking about the different powers, different forms of policing and different tools that are available to gardaí. We have very strict controls in place in legislation in respect of the use by gardaí of these extraordinary powers. The one area where we do not have legislation governing them is the use of human beings who, in many cases, are operating in a world of criminality. I believe that is a serious oversight. The Minister will know that I intend to continue to press this issue because I believe it is a glaring gap in our policing legislation that we have to address.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_153">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T17:00:00+00:00"/></from>
+          <p eId="para_447">It is probably not for this Bill, but this is an area that we are going to have to deal with. It is way too open. There are many examples where this gap is evident. We do not have to be too prescriptive, but it needs definition because it is too open to abuse, to be frank.</p>
+          <p eId="para_448"> The second point is the whole issue of surveillance of electronic devices.</p>
+          <p eId="para_449">We have a massive legislative gap in this country.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_154" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T17:10:00+00:00"/></from>
+          <p eId="para_450">I agree with the Deputy.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_155">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T17:10:00+00:00"/></from>
+          <p eId="para_451">The day of going to court to the assigned judge to say we have to tap the phone of X, Y or Z is over because doing that is so limited. It is not just about phones or that form of communication any more. By the way, it is happening in a way that is not even covered by this State. At some stage, a massive case in this country will fall because of this glaring lack of legislation. Technology has moved on. If various police forces or organisations want to get access to mine or the Minister's phone or electronic communications in different formats from outside the State, they can do so right this minute. The question is how we are covered as legislators and as a State with regard to this. The more important and critical question is if that is happening at the moment to gather intelligence and information and to solve crimes? I am not debating the question of if it should be used - that is a separate question - but if it is being used in a vacuum where we do not have the legislation to cover it, that is bloody dangerous territory, and it really needs to be addressed. The Minister has spoken about this before, but it needs to be addressed. I have serious concerns about what is happening in this State in that regard at this moment. It is very serious.</p>
+        </speech>
+        <speech by="#JimOCallaghan" eId="spk_156" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T17:10:00+00:00"/></from>
+          <p eId="para_452">I will respond in respect of what both Deputies have said. I hear what Deputy Carthy says. There are some areas where the Garda needs to be given broad discretion. Getting information from human sources is hugely important for finding out and bringing to justice people who are responsible for activities. Obviously, that is not relied upon, in that the evidence of the source is not necessarily the evidence produced in court, because there is a court process. However, information from a source can lead the Garda on a train of investigation that ultimately gets it evidence to prosecute somebody so that they are convicted. We have to be conscious of the benefits to the public from the covert human intelligence sources, CHIS, system.</p>
+          <p eId="para_453"> I agree with what Deputy Kelly said. The interception of communications Act needs to be updated. That is why I received approval from the Government last year to bring forward a general scheme dealing with the modern technology and communication system that is in place. The legislation in place is outdated. Mr. Justice George Birmingham commented on this in his annual report as the independent examiner under the 2024 Act. It is an area that needs to be modernised from everyone's perspective, but particularly from the point of view of the public. In order to solve crime and protect people, the Garda has to get access to communications between people who are involved in criminal activity.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_157">
+          <from>Deputy Alan Kelly<recordedTime time="2026-12-01T17:10:00+00:00"/></from>
+          <p eId="para_454">The Garda needs to do that legally.</p>
+        </speech>
+        <summary eId="sum_84"> Amendment put and declared lost.</summary>
+        <summary eId="sum_85"> Schedules 1 to 3, inclusive, agreed to.</summary>
+        <summary eId="sum_86">TITLE</summary>
+        <speech by="#JimOCallaghan" eId="spk_158" as="#Minister_for_Justice,_Home_Affairs_and_Migration">
+          <from>Deputy Jim O'Callaghan<recordedTime time="2026-12-01T17:10:00+00:00"/></from>
+          <p eId="para_455">I move amendment No. 31:</p>
+          <p class="indent_1" eId="para_456">In page 5, line 7, to delete “premises” and substitute “places, electronic devices and information systems”.</p>
+        </speech>
+        <summary eId="sum_87"> Amendment agreed to.</summary>
+        <summary eId="sum_88"> Title, as amended, agreed to.</summary>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_159">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T17:10:00+00:00"/></from>
+          <p eId="para_457">Pursuant to Standing Order 194(3), the clerk will report specially to the Dáil that the committee has amended the Title.</p>
+          <p eId="para_458"> On behalf of the committee, I thank the Minister and his officials for attending this meeting.</p>
+        </speech>
+        <summary eId="sum_89"> Bill reported with amendment.</summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_6">
+        <heading>Teachtaireacht chuig an Dáil - Message to Dáil<recordedTime time="2026-12-01T17:10:00+00:00"/></heading>
+        <speech by="#MarkWard" as="#An_Cathaoirleach_Gníomhach" eId="spk_160">
+          <from>An Cathaoirleach Gníomhach (Deputy Mark Ward)<recordedTime time="2026-12-01T17:10:00+00:00"/></from>
+          <p eId="para_459">In accordance with Standing Order 110, the following message will be sent to the Dáil:</p>
+          <p eId="para_460"> The Select Committee on Justice, Home Affairs and Migration has completed its consideration of the Garda Síochána (Powers) Bill 2026, has made amendments thereto and has amended the Title to read as follows:</p>
+          <p class="indent_1" eId="para_461">An Act to make provision in relation to the power of members of An Garda Síochána to stop and search persons and vehicles in specified circumstances; to make provision in relation to the search of places, electronic devices and information systems; to make provision in relation to the treatment of persons in custody; to give further effect to Directive 2013/48/EU of the European Parliament and of the Council of 22 October 2013 on the right of access to a lawyer in criminal proceedings and in European arrest warrant proceedings, and on the right to have a third party informed upon deprivation of liberty and to communicate with third persons and with consular authorities when deprived of liberty; to amend the Criminal Law Act 1976, the Criminal Justice (Miscellaneous Provisions) Act 1997 and the Criminal Justice Act 2007; and to provide for related matters.</p>
+        </speech>
+        <summary eId="sum_90"> Cuireadh an roghchoiste ar athló ar 5.15 p.m. <i>sine die</i>.</summary>
+        <summary eId="sum_91"> The select committee adjourned at 5.15 p.m. <i>sine die</i>.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

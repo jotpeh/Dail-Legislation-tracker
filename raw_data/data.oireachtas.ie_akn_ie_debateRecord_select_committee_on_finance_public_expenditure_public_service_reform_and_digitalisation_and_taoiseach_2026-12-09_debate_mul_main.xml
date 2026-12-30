@@ -1,0 +1,723 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-12-09/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-12-09/debate"/>
+          <FRBRdate date="2026-12-09" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-12-09/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-12-09/debate/mul@"/>
+          <FRBRdate date="2026-12-09" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-12-09/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-12-09/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-11" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <analysis source="#source">
+        <parliamentary>
+          <voting eId="vote_1" href="#sum_21" refersTo="#sum_20" outcome="#lost">
+            <count eId="vote_1-count_1" href="#qty_1" value="4" refersTo="#ta"/>
+            <count eId="vote_1-count_2" href="#qty_2" value="6" refersTo="#nil"/>
+          </voting>
+          <voting eId="vote_2" href="#sum_25" refersTo="#sum_24" outcome="#lost">
+            <count eId="vote_2-count_1" href="#qty_3" value="4" refersTo="#ta"/>
+            <count eId="vote_2-count_2" href="#qty_4" value="6" refersTo="#nil"/>
+          </voting>
+        </parliamentary>
+      </analysis>
+      <references source="#debates">
+        <TLCConcept eId="#lost" href="/ie/oireachtas/ontology#DeclaredLost" showAs="Declared Lost"/>
+        <TLCConcept eId="#carried" href="/ie/oireachtas/ontology#DeclaredCarried" showAs="Declared Carried"/>
+        <TLCConcept eId="#staon" href="/ie/oireachtas/ontology#StaonVote" showAs="Staon Vote"/>
+        <TLCConcept eId="#nil" href="/ie/oireachtas/ontology#NílVote" showAs="Níl Vote"/>
+        <TLCConcept eId="#ta" href="/ie/oireachtas/ontology#TáVote" showAs="Tá Vote"/>
+        <TLCPerson eId="CianOCallaghan" href="/ie/oireachtas/member/id/Cian-O'Callaghan.D.2020-02-08" showAs="Cian O'Callaghan"/>
+        <TLCPerson eId="ColmBurke" href="/ie/oireachtas/member/id/Colm-Burke.S.2011-05-25" showAs="Colm Burke"/>
+        <TLCPerson eId="EdwardTimmins" href="/ie/oireachtas/member/id/Edward-Timmins.D.2024-11-29" showAs="Edward Timmins"/>
+        <TLCPerson eId="ErinMcGreehan" href="/ie/oireachtas/member/id/Erin-McGreehan.S.2020-06-29" showAs="Erin McGreehan"/>
+        <TLCPerson eId="GeraldNash" href="/ie/oireachtas/member/id/Gerald-Nash.D.2011-03-09" showAs="Ged Nash"/>
+        <TLCPerson eId="MaireadFarrell" href="/ie/oireachtas/member/id/Mairéad-Farrell.D.2020-02-08" showAs="Mairéad Farrell"/>
+        <TLCPerson eId="PearseDoherty" href="/ie/oireachtas/member/id/Pearse-Doherty.S.2007-07-23" showAs="Pearse Doherty"/>
+        <TLCPerson eId="RobertTroy" href="/ie/oireachtas/member/id/Robert-Troy.D.2011-03-09" showAs="Robert Troy"/>
+        <TLCPerson eId="RyanOMeara" href="/ie/oireachtas/member/id/Ryan-O'Meara.D.2024-11-29" showAs="Ryan O'Meara"/>
+        <TLCPerson eId="ShayBrennan" href="/ie/oireachtas/member/id/Shay-Brennan.D.2024-11-29" showAs="Shay Brennan"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole eId="Minister_of_State_at_the_Department_of_Finance" href="/ie/oireachtas/role/minister_state/finance" showAs="Minister of State at the Department of Finance"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN ROGHCHOISTE UM AIRGEADAS, CAITEACHAS POIBLÍ, ATHCHÓIRIÚCHÁN SEIRBHÍSE POIBLÍ AGUS DIGITIÚCHÁN, AGUS AN TAOISEACH</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Select Committee on Finance, Public Expenditure, Public Service Reform and Digitalisation, and Taoiseach</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-09">Dé Céadaoin, 09 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-09">Wednesday, 09 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Roghchoiste le chéile ag 06:30 p.m.</summary>
+        <summary class="Center" eId="sum_2">The Select Committee met at 06:30 p.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2"/>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#ShayBrennan">Shay Brennan</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#ColmBurke">Colm Burke</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#PearseDoherty">Pearse Doherty</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#GeraldNash">Ged Nash</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#CianOCallaghan">Cian O'Callaghan</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#RyanOMeara">Ryan O'Meara</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#EdwardTimmins">Edward Timmins</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#RobertTroy">Robert Troy (Minister of State at the Department of Finance).</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">
+            <person as="#Chair" refersTo="#MaireadFarrell">Teachta / Deputy Mairéad Farrell sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Finance (International Financial Institutions) Bill 2026: Committee Stage<recordedTime time="2026-12-09T18:30:00+00:00"/></heading>
+        <speech by="#MaireadFarrell" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T18:30:00+00:00"/></from>
+          <p eId="para_11">Is mian liom na riachtanais bhunreachtúla seo a leanas a mheabhrú do chomhaltaí agus páirt á glacadh acu i gcruinnithe poiblí. Caithfidh comhaltaí a bheith i láthair go fisiciúil laistigh de theorainneacha shuíomh Theach Laighean. Ní cheadóidh mé do chomhaltaí páirt a ghlacadh i gcruinnithe poiblí nuair nach bhfuil siad ag cloí leis an riachtanas bunreachtúil seo. Mar sin, má dhéanann aon chomhalta iarracht páirt a ghlacadh ó lasmuigh den suíomh, iarrfaidh mé orthu an cruinniú a fhágáil. Maidir leis seo, iarraim ar chomhaltaí a dheimhniú go bhfuil siad i láthair laistigh de phurlán Theach Laighean sula ndéanann siad aon ionchur sa chruinniú ar MS Teams.</p>
+          <p eId="para_12"> Fiafraítear de chomhaltaí cleachtadh parlaiminte a urramú nár chóir, más féidir, daoine nó eintiteas a cháineadh ná líomhaintí a dhéanamh ina n-aghaidh ná tuairimí a thabhairt maidir leo ina ainm, ina hainm nó ina n-ainmneacha nó ar shlí a bhféadfaí iad a aithint. Chomh maith leis sin, fiafraítear díobh gan aon rud a rá a d’fhéadfaí breathnú air mar ábhar díobhálach do dhea-chlú aon duine nó eintiteas. Mar sin, dá bhféadfadh a ráitis a bheith clúmhillteach do dhuine nó d'eintiteas aitheanta, ordóidh mé dóibh éirí as an ráiteas láithreach. Tá sé ríthábhachtach go ngéillfidís don ordú sin láithreach.</p>
+          <p eId="para_13"> I advise members of the constitutional requirements that members must be physically present within the confines of the Leinster House complex in order to participate in public meetings. I will not permit a member to participate where they are not adhering to this constitutional requirement. Therefore, a member who attempts to participate from outside the precincts will be asked to leave the meeting. In this regard, I ask any member partaking via MS Teams that, prior to making their contribution to the meeting, they confirm that they are on the grounds of the Leinster House campus.</p>
+          <p eId="para_14"> Members are reminded of long-standing parliamentary practice that they should not criticise or make charges against any person or entity by name or in such a way as to make him, her or it identifiable or otherwise engage in speech that might be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, members will be directed to discontinue their remarks. It is imperative that they comply with any such direction.</p>
+          <p eId="para_15"> The select committee is meeting today to consider Committee Stage of the Finance (International Financial Institutions) Bill 2026. I now invite the Minister of State, Deputy Troy, to make his opening statement.</p>
+        </speech>
+        <speech by="#RobertTroy" as="#Minister_of_State_at_the_Department_of_Finance" eId="spk_2">
+          <from>Minister of State at the Department of Finance (Deputy Robert Troy)<recordedTime time="2026-12-09T18:30:00+00:00"/></from>
+          <p eId="para_16">Again, I regret to have to apologise that the opening statement was not shared in a timely fashion. The only commitment I will give is that the day that I am before the committee discussing legislation that is under my delegated functions, I can confirm that it will be here on time.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T18:30:00+00:00"/></from>
+          <p eId="para_17">We appreciate that and we will look forward to it.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_4" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T18:30:00+00:00"/></from>
+          <p eId="para_18">I thank the committee for making the time to consider this important Bill. Before we consider the Finance (International Financial Institutions) Bill 2026 section by section, I will briefly outline why it matters to Ireland and why it is important to enact this legislation. As a small open economy we depend on international trade and investment. A crisis that begins elsewhere can quickly affect jobs and livelihoods here. I believe we have a moral responsibility, as do all developed countries which have the capacity, to help and assist poorer developing countries. This impact can be multiplied and made far worse in the world's poorest countries which are already struggling with a myriad of challenges such as ongoing poverty, climate change, susceptibility to natural disasters and food shortages, and conflict and violence within and across borders between different ethnic groups. This Bill would enable Ireland to contribute to the resilience and sustainability trust at the IMF. The trust offers low-income and vulnerable middle-income countries very affordable financing to address longer term structural challenges, including climate change and pandemic preparedness. Helping countries prepare for future shocks also supports international financial stability by mitigating the impact on them and reducing the possibility of regional negative spillovers with potential global effects.</p>
+          <p eId="para_19"> I will now begin by setting out the purpose of the Finance (International Financial Institutions) Bill. The Bill provides for Ireland to contribute to the resilience and sustainability trust, RST, at the IMF. The contribution will be 20% of the IMF's special drawing rights, SDRs, allocated by the IMF to Ireland in 2021, and they will be made available to the RST on a long-term loan and deposit by the Central Bank of Ireland. Separately, the State will make a grant contribution from Exchequer resources out of the Central Fund of 2% of the amount the Central Bank will provide to the RST loan account. This amount is expected to be in the region of €13.5 million. Second, the Bill makes technical and administrative updates to the legislation governing a number of international financial institutions, IFIs, or sometimes referred to as multilateral development banks.</p>
+          <p eId="para_20"> There was a good discussion about the Bill and the roll of the IMF on Second Stage on 17 November. I welcome that discussion and particularly the support expressed for the RST by Deputies during the debate. If the Chair will permit, I would like to use this opportunity to briefly address a number of issues that were raised during the course of the Second Stage discussion. First, the length of time it has taken to bring this Bill before the Houses was questioned. In the interests of clarity, I note that, in April 2024, the Government approved a contribution to the RST in principle, but this decision required primary legislation to give effect.</p>
+          <p eId="para_21">In February 2025, following detailed consultation with the Central Bank, the draft general scheme was approved by the Government. In November 2025, drafting of the Bill commenced with the Office of Parliamentary Counsel. This concluded in June 2026. The Department then went on to undertake a mandatory consultation with the European Central Bank, ECB, a process that took six weeks. The Bill was published in October 2026, with a date for the Second Stage debate secured as soon as possible thereafter. It is clear that the Bill has progressed at a reasonable pace against the backdrop of many other legislative priorities in the programme for Government. It covers some complex technical matters that needed to be addressed and has required consultation with the Central Bank and the ECB.</p>
+          <p eId="para_22"> Second, there were questions around Exchequer resources in the context of an SDR contribution. It is important to note the full amount of the SDRs contributed to the RST will be provided on long-term loan and deposit. The amount provided to the loan account in full is for the benefit of the RST borrower countries. The amount provided to the deposit account is used to generate additional reserves and to minimise any residual risks to contributor claims on the RST. The SDRs maintain the reserve asset nature at all times, and Ireland will get them back in time or can request early payment in the event of an emergency. This is the same for other countries lending their SDRs to the IMF. The grant contribution to the reserve account is required of all RST contributor countries as part of the overall contribution package. This account is the RST's principal financial buffer to manage financial risks, protect contributors' claims on the RST and to cover administrative costs. It makes sure that any costs related to the RST will not take away from the important financing being made available to the borrower countries.</p>
+          <p eId="para_23"> Third, I wish to reflect on the issue of conditionality applied to IMF lending, which was raised by several Deputies. As members may be aware, the greater part of day-to-day decision-making at the IMF is entrusted by governors, including Ireland's Minister for Finance, to the fund's board of directors. Ireland's view on conditionality and other matters are conveyed through our permanent alternative executive director and adviser, who are based in Washington DC and represented at the 25-person board by a Canadian executive director who leads our shared constituency, a structure replicated for all member countries. Conditionality has always been an integral part of IMF lending and is intended to achieve two fundamental objectives: solving the member's balance of payment problem without recourse to measures destructive to national or international prosperity; and achieving in the medium-term external viability while fostering sustainable and economic growth.</p>
+          <p eId="para_24"> While conditionality plays an important role in how the funds operate, the Minister for Finance certainly shares the concerns of others regarding an overly rigid application of policy conditions and the importance of adapting conditionality to take account of the circumstances of members, including the causes of their balance of payment problems and their administrative capacity to implement reforms. I confirm that this is an area where the 25 directors of the IMF board, who represent all 191 member countries, have influence. The fund's guide on conditionality is reviewed periodically and is approved by the board of directors. The executive board must endorse all IMF programmes, which means that they have the opportunity to review the policy conditionality and finance package for each and every programme. This is the case for both standard and emergency lending, although in the latter case, the process can be expedited. Ireland works with and through the board on these issues on a regular basis.</p>
+          <p eId="para_25"> In terms of reporting to the House each year on how Ireland's contribution is performing, section 6(8) of the Bill outlines the comprehensive information that will be provided by the Central Bank on its engagement with the RST. The Bill puts that reporting on a statutory basis, and this will be included in the annual report on Ireland's participation in the IMF and World Bank group. The Department is statutorily obliged to lay it before both Houses before 31 March each year.</p>
+          <p eId="para_26"> I thank the Chair, and I propose to stop there.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_5">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T18:40:00+00:00"/></from>
+          <p eId="para_27">We will move through the Bill, then.</p>
+        </speech>
+        <summary eId="sum_5"> Sections 1 to 3, inclusive, agreed to.</summary>
+        <summary eId="sum_6">SECTION 4</summary>
+        <summary eId="sum_7"> Question proposed: "That section 4 stand part of the Bill." </summary>
+        <speech by="#PearseDoherty" eId="spk_6">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T18:40:00+00:00"/></from>
+          <p eId="para_28">The Minister of State addressed some of this in his opening statement, and I would have raised it on Second Stage. The SDRs that we are transfer are assets rather than money, although the IMF can it in the same way. However, I am not clear on why the additional funding is required. The Minister of State talked about risk. The original SDR allocation did not require additional administrative funding when it was dispersed, so €15 million is what we are on the hook for? It is from the Central Fund and is 2% of the value of the SDRs. The Minister of State mentioned that other countries would have to make comparable commitments, so we are talking about €40 billion for all of the SDRs committed to, meaning that roughly 2% of its administrative costs would be something like €800 million. That seems far more than what is needed to cover the costs. Will the Minister of State clarify what other countries are committing to this and what the overall cost of administrating the RST is? That is my first question on this section. I will come in with others.</p>
+        </speech>
+        <summary eId="sum_8">
+          <i> Ghlac an Teachta Edward Timmins an Chathaoir.</i>
+        </summary>
+        <summary eId="sum_9">
+          <i>Deputy Edward Timmins took the Chair.</i>
+        </summary>
+        <speech by="#RobertTroy" eId="spk_7" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T18:40:00+00:00"/></from>
+          <p eId="para_29">A number of countries have already signed up - Belgium, Canada, France, Italy, Lithuania, Luxembourg, Malta, the Netherlands, Spain and the United Kingdom - all with contribution packages and loan resources. The package is made up of three elements, with one element going to the loan account, a percentage going to the deposit account, and 2% for administrative costs, which is the minimum requirement set for all contributing countries. We do not have information on what each country has signed up to, but we know that the minimum is 2%, so they have signed up to 2% at least.</p>
+        </speech>
+        <speech by="#PearseDoherty" eId="spk_8">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T18:40:00+00:00"/></from>
+          <p eId="para_30">That is €800 million at a minimum to administer this fund. That seems excessive. The Minister of State is saying that there is no flexibility here, but has the State queried the structure and cost? Is this money that we can recoup?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_9" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T18:40:00+00:00"/></from>
+          <p eId="para_31">It goes into the reserve account, which is the RST's principal financial buffer to manage financial risks and protect contributors' claims on the RST. It also covers RST administrative costs. The reserve account is available to fund temporary interest and principal arrears and to potentially absorb credit losses and write-offs, if needs be. This is not just exclusively for administrative costs. It will cover those, but it will also act as a buffer in the event of some participating countries not being able to fulfil their obligations to repay borrowings.</p>
+        </speech>
+        <speech by="#PearseDoherty" eId="spk_10">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T18:40:00+00:00"/></from>
+          <p eId="para_32">What if the buffer is not required? Do we get that money back? What if everybody pays back their borrowings? The administrative cost will not be €800 million. At least, one would hope that it would not be.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_11" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T18:50:00+00:00"/></from>
+          <p eId="para_33">That money cannot be moved out of that account. It is there for the purposes of the RST. In the event of the RST being liquidated and a residual balance being left, at that stage we would get our money back. At the moment, as it is signed up to, it is in the form of a grant to provide for administrative costs but also to act as a buffer in the event of non-payment by other countries. In the event of the RST being liquidated, having repaid what was unpaid, if there was a residual balance, it is only then we would get whatever percentage would be left from an Irish perspective.</p>
+        </speech>
+        <speech by="#PearseDoherty" eId="spk_12">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T18:50:00+00:00"/></from>
+          <p eId="para_34">I raised with the Minister of State on Second Stage the conditionality the IMF attaches to much of its lending. We saw it in this State with the acquiescence of government parties at the time. What assessment has the Minister made of the extent to which finance provided through the resilience and sustainability trust comes with economic conditionality? If that trust is as successful and transformative as the Government has claimed it is, why has lending under it been significantly lower than originally projected and why has the IMF revised down its expectations for future lending?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_13" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T18:50:00+00:00"/></from>
+          <p eId="para_35">It is important to note that while there is a requirement that the RST borrowing country have a concurrent upper credit tranche, UCT, programme in order to access RST financing, the RST financing is not in itself part of any UCT programme. It is an additional package of financing made available to the IMF only at the request of the borrowing country. This is essentially Ireland making funding available at a low interest rate to developing countries which choose to avail of it to improve their preparedness for pandemics or climate mitigation measures. It is about Ireland making funding available at much lower lending rates to developing countries. This is not a programme any country is mandated to accept. It is a facility that will be on offer to countries which deem it appropriate to avail of it.</p>
+        </speech>
+        <summary eId="sum_10"> Question put and agreed to.</summary>
+        <summary eId="sum_11">
+          <i> Ghlac an Teachta Mairéad Farrell an Chathaoir arís.</i>
+        </summary>
+        <summary eId="sum_12">
+          <i> Deputy Mairéad Farrell resumed the Chair.</i>
+        </summary>
+        <summary eId="sum_13">SECTION 5</summary>
+        <summary eId="sum_14"> Question proposed: "That section 5 stand part of the Bill."</summary>
+        <speech by="#PearseDoherty" eId="spk_14">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T18:50:00+00:00"/></from>
+          <p eId="para_36">The Minister of State might want to come back in on why there has been a downgrading of our expectation of the drawdown of this, as per the previous question I asked.</p>
+          <p eId="para_37"> Section 5 concerns the agreements the State can enter into with the IMF for the purpose of transferring special drawing rights. Does the legislation limit us to transferring the SDRs to the specific trust? Why do we not provide the power to transfer them to the IMF more generally? When they were transferred the other way, they were just disbursed to all member states. We will see a substantial amount of money in the deposit account. My understanding is it will eventually accrue interest. Why is such a large amount needed if the risk of non-payment is so low? What share of the total SDR transfer will actually reach the countries it is intended to benefit? What is the total amount once we deduct interest payments from it?</p>
+          <p eId="para_38"> Since 2011, Ireland's SDR holdings in reserve position at the IMF have increased. Will the Minister of State provide a detailed breakdown of the reasons for that increase and indicate whether Ireland has acquired SDRs from other IMF member states?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_15" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T18:50:00+00:00"/></from>
+          <p eId="para_39">In terms of the IMF projections on RST lending and demand, at the end of October 2026, 29 RST arrangements had been approved with a commitment of €11 billion at approval. The IMF assessed projected demand for RST arrangements in its annual review of resource adequacy for the IMF trust. This information is publicly available on its website. The most recent review projected demand for RST arrangements to remain in line with recent trends, with five countries expected to request an arrangement in 2026 and several others expressing an interest in the medium term, that being 2027 and 2028. For 2026 to 2028, the IMF projects the number of approved arrangements to be approximately six per year, slightly below trends observed from 2022 to 2025.</p>
+          <p eId="para_40"> With regard to the possible overestimation of RST demand relative to the previous RST adequacy paper, the number of currently projected RSFs is smaller, but this is largely explained by a more precise estimate of the timing of the pipeline of requests, which can take longer to translate into resilience and sustainability, RSF, arrangements. Ireland's contribution provides immediate assistance in terms of admin and other running costs, immediate additionality to allow the RST to generate additional reserves in the deposit account and an immediate commitment to the IMF that Ireland is making the SDR available that can be drawn down to finance disbursement to a borrowing member that has implemented the reforms.</p>
+          <p eId="para_41"> The Deputy asked about SDR fluctuations. The Central Bank's SDR assets can change as a result of IMF lending operations or exchanges of SDR for foreign currency with the IMF itself, other IMF members or other official holders of the SDR. SDR holdings may change as a result of interest payments made by the IMF on the Central Bank's reserve position in the IMF and on the Central Bank's SDR holdings net of the SDR allocations.</p>
+          <p eId="para_42"> The Deputy may have also asked why we cannot provide direct support to low-income countries.</p>
+        </speech>
+        <speech by="#PearseDoherty" eId="spk_16">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T18:50:00+00:00"/></from>
+          <p eId="para_43">Yes, that was the first question.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_17" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T18:50:00+00:00"/></from>
+          <p eId="para_44">The Eurosystem central banks' transactions involving SDRs are subject to strict rules prohibiting monetary financing, which are enshrined in European law. In order to maintain the status of reserve assets, any investment by the Central Bank involving SDRs has to be of a senior status and assured of liquidity and fast return to the Central Bank, should it be required. Ireland's contribution of SDRs to the RST provides direct help to low-income countries. It is also possible for Ireland to contribute SDRs to the poverty reduction and growth trust, PRGT, and the Department may examine this in time. The ECB has determined that a proposed third option, the channelling of SDRs to multilateral development banks, does not comply with EU law. However, the Central Bank does participate in a voluntary trading arrangement with the IMF. The arrangement typically sees higher income countries such as Ireland exchange freely usable currencies for SDRs with lower income countries. This allows lower income countries to make use of SDR allocations as Ireland can provide currency in exchange for the SDRs.</p>
+        </speech>
+        <speech by="#PearseDoherty" eId="spk_18">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_45">Will the Minister of State give his note to the committee even though he has read it into the record?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_19" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_46">Yes, that is no problem.</p>
+        </speech>
+        <speech by="#PearseDoherty" eId="spk_20">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_47">I thank the Minister of State.</p>
+        </speech>
+        <summary eId="sum_15"> Question put and agreed to.</summary>
+        <summary eId="sum_16">SECTION 6</summary>
+        <summary eId="sum_17"> Question proposed: "That section 6 stand part of the Bill."</summary>
+        <speech by="#PearseDoherty" eId="spk_21">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_48">Section 6 deals with the guarantee. The Central Bank sought a guarantee from the State on this. If the Minister had not provided the guarantee, could the Central Bank have blocked it? Where powers were used and where do they lie?</p>
+          <p eId="para_49"> The Central Bank sought this guarantee before supporting the transfers of the SDRs. What specific risk did the Central Bank identify? What is the maximum potential liability for the Irish taxpayer under those guarantees now in this section?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_22" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_50">The guarantee was requested by the Central Bank, as the Deputy quite rightly said. It is a safeguard for the Central Bank in an extreme tail-risk default scenario. Providing guarantee to the Central Bank does not mean that a loss is anticipated. However, it does mean that the State assumes the exposure covered by the guarantee.</p>
+          <p eId="para_51"> The explanatory note provided to the committee by the Central Bank outlined its clear risk base rationale for this approach and highlighted that the guarantee is a prudent measure to protect its balance sheet while facilitating the contribution to the RST. The Department notes that the State guarantee to the Central Bank is not unusual. A similar provision was put in place as part of the Bretton Woods Agreements (Amendment) Act 2022 to facilitate the State’s participation in the IMF’s new arrangements-to-borrow facility. Similar State guarantees are in place in a number of other European countries that are participating in the RST.</p>
+          <p eId="para_52"> The decisions on the requirement or not for a Central Bank guarantee are made at the independent member state level. The Department has ceded to the request by the Central Bank. As the Deputy will know, under legislation, the Central Bank has a role to manage our reserve assets or special drawing rights. If the bank had said that it would not have supported this without a guarantee, then it could have prevented us from doing that.</p>
+          <p eId="para_53"> The approximate value of the SDR contribution is €800 million. However, the amount can change daily. In a very unlikely scenario, that is the full extent of the guarantee.</p>
+        </speech>
+        <summary eId="sum_18"> Question put and agreed to.</summary>
+        <summary eId="sum_19">NEW SECTIONS</summary>
+        <speech by="#MaireadFarrell" eId="spk_23">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_54">Amendments Nos. 1 and 2 are related and may be discussed together. Both amendments are in the name of Deputy O’Callaghan.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_24">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_55">I move amendment No. 1:</p>
+          <p class="indent_1" eId="para_56">In page 8, between lines 15 and 16, to insert the following:</p>
+          <p class="indent_2" eId="para_57">
+            <b>“Report on conditionality attached to Resilience and Sustainability Trust lending</b>
+          </p>
+          <p class="indent_2" eId="para_58"><b>7.</b>The Minister shall, within six months of the passing of this Act, lay before both Houses of the Oireachtas a report on the policy conditions attached to arrangements financed by the Resilience and Sustainability Trust, including the requirement that borrowing countries have a concurrent IMF-supported programme, and on the impact of those conditions on public spending, public sector employment, electricity and energy prices, low-income households and gender equality in borrowing countries.”.</p>
+          <p eId="para_59"> It is very impressive that my two amendments were grouped together.</p>
+          <p eId="para_60"> Amendment No. 1 requires the Minister to report to both Houses within six months of the passing of the Bill on the conditions to resilience and sustainability trust lending. That would cover the rule that borrowing countries must also have an IMF programme running at the same time and would set out what those conditions mean for “public spending, public sector employment, electricity and energy prices, low-income households and gender equality".</p>
+          <p eId="para_61"> As it stands, the only reporting requirement will be from the Central Bank to the Minister. Is it the case that the Oireachtas will not get any information about who borrows the money, on what terms and what strings are attached?</p>
+          <p eId="para_62"> I will discuss my next amendment after my questions have been addressed, please.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_25" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_63">Are the amendments grouped together?</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_26">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_64">Yes, they are.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_27">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_65">I would be grateful if I could first have a specific question on this amendment. Is it the case that the Oireachtas will not get the information about who borrows the money, on what terms and what strings are attached?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_28" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_66">The Deputy requests that the Minister lay before the House a report on the policy condition attached to arrangements financed by the RST. This information is included in each country’s IMF Article IV assessment and is publicly available on the IMF’s website. Examples include Costa Rica, Barbados and Jamaica in June of this year.</p>
+          <p eId="para_67"> While there is a requirement that the RST borrowing country have a concurrent IMF-supported programme in order to assess RST finance, that RST financing is not, in itself, part of the UCT programme. It is an additional package of financing made available by the IMF only at the request of the borrowing country.</p>
+          <p eId="para_68"> I think the information the Deputy is seeking is part of what is published annually and made available by the IMF on its website.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_29">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_69">Is the information on the Irish reserves that are being made available clearly available on the IMF’s website?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_30" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_70">Our money is made available to the IMF. The IMF will make a decision on countries looking to avail of that money and will report to the Central Bank. Information on who has sought access to the facility is made available through the Irish fund, but it is the IMF that will make the decision on the lending of that money.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_31">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_71">In terms of the Irish reserves, the IMF make the decision, that is reported to the Central Bank and the Central Bank reports to the Minister, but the Oireachtas will never get any sight of that. Is that the case? In the context of what we are talking about here, we will never know who was lent to, the terms and what strings are attached. That is what I am asking about.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_32" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_72">I want to get clarity so that I am 100% accurate in my reply to the Deputy.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_33">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:00:00+00:00"/></from>
+          <p eId="para_73">Yes.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_34" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_74">Section 8 of this Bill puts the annual reporting by the Central Bank on its interaction with the RST under this legend on a statutory basis. I understand it must submit the report by 1 March every year.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_35">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_75">To the Minister, is it? How is the report done?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_36" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_76">This report from the Central Bank is to be incorporated into the annual report on Ireland's participation in the IMF and World Bank Group, which is laid before the House by the Minister for Finance by 31 March each year, in accordance with section 10 of the Bretton Woods Agreement. An annual report by the Central Bank is required. It has to report to the Department of Finance by 1 March every year, and that report in relation to the interaction with the RST is then formed and will be incorporated into the annual report on Ireland's participation in the IMF and World Bank, which is required to be laid before the Houses of the Oireachtas by the Minister for Finance by 31 March every year.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_37">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_77">I thank the Minister of State.</p>
+          <p eId="para_78"> On the other part of that question, in terms of the information regarding the money loaned, will that report contain information about the terms or strings attached by the IMF? Will we get insight on that? We are talking about €800 million in public reserves. That is a significant amount of money and how it is lent out and the associated terms and conditions are very significant.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_38" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_79">It is very important that the conditions are favourable and meet the needs and requirements of the participating countries. While the terms and conditions set out by a standard IMF programme, to use layman's terms, are published each year by the IMF on its website, as I referenced to Costa Rica, Barbados, and Jamaica earlier this year, member states that participate in the RST programme are doing so by choice. They do not have to participate. Maybe I am wrong but I think the Deputy is trying to project the terms and conditions as unfavourable and that they will be foisted upon them and they may not really want to participate-----</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_39">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_80">I am only asking. The Minister of State does not have to put words in my mouth. Those are not my words. </p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_40" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_81">Okay. Member states or the countries participating in this are doing so out of choice, not out of mandatory requirement. What this is about is ensuring that the IMF has capacity to lend at much more favourable rates than these countries could access for particular projects relating to pandemic preparedness and, as I said earlier, environmental mitigation measures. These countries are doing so out of choice, not out of any mandatory requirement.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_41">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_82">I do not particularly want to get into another discussion about countries and debt finance. The Minister of State is putting forward that they do so by choice, not a mandatory requirement, and of course there is no mandatory requirement, but plenty of countries end up taking on debt as they feel they do not have much of a choice or other options given the practicalities of running their country and getting the finance needed for projects. They may have no choice on the terms and conditions imposed, and those terms and conditions can be damaging. That is what I am really trying to find out about. Will we have information on the terms and conditions imposed with this finance that is coming from Irish public reserves? Will we be able to see that? Will we know what terms and conditions or strings come with that €800 million? That is what I am trying to get clarity on. It is an important point.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_42">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_83">It is the crucial point that we need to know about in relation to this piece of legislation because we have our own experience of the IMF. It is crucial that we know.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_43" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_84">This is going to be a pool of resources. It will not be fully known where exactly every euro of Irish funding is going. It is a pooled resource of money that is being made available through the RST fund to participating countries that voluntarily avail of it. </p>
+          <p eId="para_85"> Regarding conditionality, I repeat that one of the conditionalities is that measures undertaken must be climate mitigation or pandemic preparedness measures. Other conditionalities set out will be considered by the IMF executive board and agreed through negotiation with participating countries. Ireland feeds in its observations and opinions in relation to the conditionalities set to such programmes through our alternate member. We are currently represented on the board by the Canadian representative, with whom we work closely and are closely aligned in terms of our views on conditionality. All conditions are subsequently published.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_44">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:10:00+00:00"/></from>
+          <p eId="para_86">This is a pooled resource so we will not know where every euro goes. Is it the case that we will not know where the €800 million goes because it just goes into a pooled pot? We will not have any sight on where that €800 million goes in terms of particular countries and what the conditions attached to it will be because it will just go into a general pot. Is that the case? Is my summation a correct understanding of what the Minister of State is saying?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_45" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_87">My understanding is that while there are pooled resources, when a country is availing of the credit facility, the IMF can advise the participant country or lending country that has made a request, and the Central Bank has the power to veto such a request if it feels that the conditionalities do not meet our objectives.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_46">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_88">That is a very useful piece of information. Will the Minister explain how a decision would be made on that? Does the Central Bank make that decision on its own? Does it consult with the Minister? What information becomes available? What information will the Central Bank consider in making that decision? Is the Minister involved in the decision? What information will the Minister consider while making that decision?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_47" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_89">There was no framework for a mandatory consultation. The expectation was that the Central Bank would consult with the Department of Finance, but there is no framework as part of this legislation that would be mandatory.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_48">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_90">Countries looking for this funding may desperately need it when building up their climate resilience and climate adaptation. If there are problems with the conditions being attached to that, it is not necessarily a good outcome if the Central Bank simply vetoes it and the country does not get the support it needs. Where there are problems with the conditionality, it would be a good outcome if Ireland is able to challenge that and improve the conditionality. Is that an option here? Can that happen through the process, or is it just a simple flat veto?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_49" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_91">We have an influence on the conditionality of any programme through the existing structures, and I would reference the representation at the executive board. We are an alternate member. While we are not sitting on the board at present, we are represented by Canada, and we use that position to influence conditionality. The expectation is that we would be working well in advance through the existing frameworks to ensure that the conditions are favourable and meet the agreement of the countries seeking a facility. The Deputy has made his point, but these are countries that are voluntarily participating in this through specific work programmes relating to climate change and pandemic preparedness. One of the biggest conditionalities to avail of access to this credit is that that is the work they are doing. Obviously, there are terms and conditions relating to the interest rate on the loans, but the fact that this money is becoming available ensures that these countries are accessing much-needed finance at considerably lower interest rates than they would be able to achieve on the international market.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_50">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_92">The lower interest rates are a positive, but there are also issues around debt. Effectively, this Bill is lending money into the worst debt crisis that the developing world has ever seen. There are issues around that.</p>
+          <p eId="para_93"> I have three more questions that relate to the two amendments. Before asking them, I draw the Minister of State's attention to research published in June of this year by Action Aid. It looked at 29 IMF documents across 11 countries, particularly countries where Irish Aid is active. Despite claims by the IMF that it has changed its approach, the research found that the IMF still pushes public sector pay cuts and freezes, favours narrowly targeted social protection over universal services and promotes regressive taxation. That is of particular interest because it cuts across what Ireland is trying to do through our international aid, where we support hiring teachers and nurses, and building up health systems and social protection systems. We do not want one part of the Irish State doing very progressive work in funding schools and clinics and building capacity within countries, while another part of the State is involved in something that might be undercutting that with conditions.</p>
+          <p eId="para_94"> I will move to my final three questions. Has Ireland ever challenged restrictive IMF conditions at the executive board level of the IMF? Will the Minister of State give us information about that?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_51" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_95">I will have to come back to the Deputy on that.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_52">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_96">The Minister of State indicated in the last answer that this happens at the board level through our representative or through the alternative representative, who, as the Minister of State said, shares a lot of our values. That is what he was indicating. Will he clarify that? The crux of what the Minister of State was saying is that the way we influence the conditionality is at a board level. I think it is a fair question to ask whether we have ever challenged the conditionality at a board level. The Minister of State introduced the discussion regarding the board level, not me. It is a fair follow-up question.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_53" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_97">If the Deputy is looking for a specific example, what I was clearly saying to him is that I do not have one.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_54">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_98">I am just asking whether we have ever done that.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_55" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:20:00+00:00"/></from>
+          <p eId="para_99">I will gladly follow up and come back to the Deputy. What I can say in terms of how we work to influence issues at the IMF is that we share a consistency at the IMF with ten countries from the global south, meaning that challenges facing low-income, small and vulnerable states are central to our engagement with the fund. Through our representation on the IMF executive board, Ireland consistently advocates on behalf of these countries and seeks to ensure that their perspectives are reflected in IMF policy and decision-making. In IMF governance discussions, Ireland has repeatedly argued that quota reform should better reflect members' positions in the global economy while protecting the voice and representation of the poorest and smallest countries. We have also highlighted the challenges posed by climate debt and advocated for greater recognition of climate vulnerability and resilience-building efforts within the funds policy framework, rather than treating climate-related fiscal pressures in the same way as other forms of debt deterioration. We have consistently supported the recent review of the low-income country debt sustainability framework, which aims to identify debt vulnerabilities at an early stage, reduce the risk of debt crises and help countries assess financing on more favourable terms while preserving debt sustainability.</p>
+          <p eId="para_100"> Beyond lending, the fund provides independent assessments of macroeconomic risks and supports countries in strengthening economic management and institutions through Article 4 consultations and capacity development. Ireland has strongly supported efforts to ensure the advice is more tailored to country-specific circumstances, particularly for low-income countries, fragile states and small developing states. While physical adjustments may be necessary in some cases, Ireland has stressed that programmes must protect growth and social spending and deliver sustainable long-term economic stability rather than simply short-term stabilisation. </p>
+          <p eId="para_101"> Where there is scope to improve the operation of the IMF, Ireland uses its voice at the fund to advocate for reforms that make IMF governance and surveillance, debt sustainability assessments and programme conditionality more responsive to the needs of developing, vulnerable and climate-exposed countries.</p>
+          <p eId="para_102"> On sovereign debt restructuring, Ireland plays a very active role at the Paris Club, where we work with 21 other official creditor countries to ensure the sustainability of repayments from debtor countries and fair sovereign debt restructuring processes. I note also Ireland's input into the G20 priority workstream on enhancing debt sustainability and addressing liquidity challenges during the 2025 South African presidency, where we worked with colleagues to accelerate the implementation of the common framework for debt treatments and advocated for the need for innovative instruments, such as climate resilient debt clauses. We will continue our work in that area during the UK presidency. We have been very active in this area. We have used the existing frameworks to advocate for fair and proportionate conditions to support developing countries. What we are doing with this legislation is a positive development.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_56">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_103">I welcome the Minister of State's answer and the detailed information he provided, which is what I was looking for. I still want to ask a question, though. Has Ireland ever challenged restrictive IMF conditions at IMF board level?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_57" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_104">I will go back to my first point because the Deputy was quite specific in his request, and I was very direct in my answer. I cannot answer that, but I will find out and come back to the Deputy on it. What I outlined subsequently in general terms is that we have advocated on a variety of issues, including conditionality and terms and conditions. We have spoken out against short-term gains and in favour of more sustainable restructuring and supporting economic growth. I cannot give the Deputy the specific example he has asked for, and I am being quite direct about that, but I commit to come back to him on it.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_58">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_105">I accept that the Minister of State will come back to me on it.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_59">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_106">Deputy Brennan wishes to come in.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_60">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_107">I have one last question on the amendments. We have heard that the Central Bank will be able to exercise a veto. It is envisaged that the Central Bank will consult the Department. Has the Department ever done an assessment or does it plan to do one on how IMF conditions affect public services, poverty and gender equality, particularly in the countries where Ireland has major development programmes? I am thinking of countries such as Malawi, Ethiopia, Tanzania, Kenya, Zambia, Sierra Leone, Mozambique and Liberia. If the Department is potentially going to be consulted by the Central Bank, has there been an assessment of that or will there be one that can help to inform the consultation and engagement?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_61" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_108">No. We would need to consult other Departments, such as the Department of foreign affairs, to see if it has conducted any official analysis. What I do know is that our embassies on the ground in the countries where we are operating Irish Aid programmes are in regular consultation with the parent Department regarding how the programmes they are funding are being rolled out and how the money is being used.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_62">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_109">That is a very helpful answer. I am trying to get an understanding of this part of the legislation. If there is a proposal for a drawdown, the IMF makes the decision on that or manages it. That then goes to the Central Bank, which, potentially, consults the Minister and the Department on it. At that stage, given that the Department has not done its own assessment of the effect of conditionality, particularly in the countries Ireland is most involved in supporting, is there then engagement with other Departments and the embassies on the ground to get their views? Are they asked about the conditionality? The embassies on the ground do tremendous work. The are really engaged with NGOs on the ground and have huge knowledge. Is that knowledge being tapped into? Is a check done to see if this aligns with the really good work being done, often by Irish NGOs funded by our embassies on the ground? Does the IMF conditionality align with the other objectives that Ireland is pursuing? That is really what I am getting at. I want to ensure that one part of the Irish State is not pulling against the other, effectively.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_63" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_110">It comes back to our participation at the executive board level. We use our voice there to advocate for the values we hold dear. We work to ensure our values are enshrined in the programmes the IMF implements and, as the Deputy said, that they align with and do not contradict the good work we are doing through Irish Aid programmes in the many developing countries he referred to.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_64">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_111">I will not labour the point, but I want to get clarity. There is what is done at the board level, through Irish representation. Presumably, at a board level, Ireland does not always get what it advocates for. When we try to influence things outside the board level and this significant sum of €800 million goes to the Central Bank for sign-off, which is when a veto can be exercised, is a check done as to whether the conditionality applied to a portion of the €800 million actually fits in with what we are funding on the ground and working towards in those countries? That is what I am asking about. I appreciate what is being done at a board level, but is that other element being done? I am just checking.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_65" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_112">I think we can all agree, although I do not want to be accused of putting words in the Deputy's mouth, that this is for being global pandemic ready and doing climate resilience measures. That objective, which is what this money is being used for, is the fundamental condition for availing of this money.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_66">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_113">Sure, but-----</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_67" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_114">That is the fundamental condition of availing of this money. That does align-----</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_68">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_115">It is the other conditions that I am concerned about.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_69" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_116">I am referring to the fundamental condition. The Deputy is talking about meeting our objectives and values and not being contradictory to the work we are doing through Irish Aid. The fundamental principle is that this funding is available for climate mitigation measures and global pandemic readiness in some of the poorest countries in the world. I am not putting words in the Deputy's mouth, but that is the objective. That meets our values. Other conditions are another matter, but I do not believe that the policy objective here contradicts the good work Irish Aid is doing in developing countries. The main conditionality is the work that has to be carried out.</p>
+        </speech>
+        <speech by="#ShayBrennan" eId="spk_70">
+          <from>Deputy Shay Brennan<recordedTime time="2026-12-09T19:30:00+00:00"/></from>
+          <p eId="para_117">I welcome the Minister of State's clarification that we have input into the trust at board level. I am sure we will use it wisely, as he outlined.</p>
+          <p eId="para_118">Is that proportional to our stake in the trust or is it one member, one vote? It is just to get clarity on that.</p>
+          <p eId="para_119"> There is a second issue I want to check with the Minister of State. We talked about the opt-out. If Ireland decides it does not like a particular loan and if we opt out, do we then have an opportunity to lend further or is that us withdrawing from further lending from the trust?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_71" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_120">To clarify, there are 25 board members of the IMF. We are an alternative member and we are represented on the board by Canada. We work through that framework. They are the people who make the decisions in relation to conditionality of programmes.</p>
+          <p eId="para_121"> If the Central Bank opted not to participate in a programme, that would not necessarily mean we could not participate in a future programme. It would be opting not to participate in that programme. I do not envisage that happening because Ireland would be using the existing frameworks to advocate our positions in relation to our values and priorities in relation to developing countries.</p>
+        </speech>
+        <speech by="#ShayBrennan" eId="spk_72">
+          <from>Deputy Shay Brennan<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_122">It is great we have the opportunity to do that.</p>
+          <p eId="para_123"> When the Minister of State talks about a programme, and I might be getting a little confused on this, is the €800 million one programme? I understand our funding is pooled and the loans come out of that pool? The Central Bank would not have the opportunity <i>per se</i> to opt out or veto a loan. It would be leaving that programme and waiting to take part in a future programme.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_73" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_124">The programme we are participating in is the RST programme. At the outset of the meeting, I named the countries that have already signed up to participate in that. That is the common pool of fund.</p>
+          <p eId="para_125"> On a particular request by a country, to give an example, Paraguay sought approval in the RST programme in December 2023. It got approval of €302 million and it has drawn down €231.6 million from that programme. The question I was asked earlier on, and Deputy Brennan can correct me if I am wrong, is that if a particular country put in a request that we did not wish to participate in, it would be referred to the Central Bank. That request would come in to the Central Bank. Under this legislation, there would be no framework for the Central Bank to refer to the Department of Finance but the expectation would be that there would be, and if a decision were to be made by the Central Bank not to participate or lend to that country, that could be made but that would not necessarily mean that we would be opting out of the programme.</p>
+        </speech>
+        <speech by="#ShayBrennan" eId="spk_74">
+          <from>Deputy Shay Brennan<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_126">Operationally, in a pooled environment, how would that work?</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_75" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_127">It is a pooled commitment, so the IMF does not draw down our money until the commitment is made to a particular country. That is when it would be referred to the Central Bank.</p>
+        </speech>
+        <speech by="#ShayBrennan" eId="spk_76">
+          <from>Deputy Shay Brennan<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_128">I thank the Minister of State.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_77">
+          <from>Deputy Edward Timmins<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_129">Three or four weeks ago, we spoke about climate finance, which this covers. The Minister of State will be aware, that Ireland last year gave €225 million to climate finance. It went up from €88 million four or five years ago. We had Dr. Waris here. She made the point that a recent report from the Comptroller and Auditor General said oversight of that money needs strengthening. I want to make that point generally about how important it is that we track this money, what it is spent on and how it is used. It is not a question as such. It is just a point I am making.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_78" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_130">The €800 million does not account for climate financing.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_79">
+          <from>Deputy Edward Timmins<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_131">It is a separate fund.</p>
+        </speech>
+        <speech by="#RobertTroy" eId="spk_80" as="#Minister_of_State_at_the_Department_of_Finance">
+          <from>Deputy Robert Troy<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_132">It retains its reserve status. From that perspective, it is not. I understand what the Deputy is saying. He is making an observation that we need to ensure better accountability where the money is spent.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_81">
+          <from>Deputy Edward Timmins<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_133">There are already questions being asked about how the €225 million we spent last year has been tracked. I wanted to make the same point as regards this fund.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_82">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_134">Unless we have something urgent, I am concerned that maybe we will clash with a vote in the Chamber. Is the amendment being pressed?</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_83">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:40:00+00:00"/></from>
+          <p eId="para_135">Yes.</p>
+        </speech>
+        <debateSection name="division" eId="dbsect_3">
+          <summary eId="sum_20">Amendment put: </summary>
+          <summary title="division" eId="sum_21">The Committee divided: Tá, <quantity refersTo="#ta" normalized="4" eId="qty_1">4</quantity>; Níl, <quantity refersTo="#nil" normalized="6" eId="qty_2">6</quantity>.</summary>
+          <debateSection name="ta" eId="dbsect_4">
+            <p eId="para_136">Tá</p>
+            <p eId="para_137">
+              <person refersTo="#PearseDoherty">Doherty, Pearse.</person>
+            </p>
+            <p eId="para_138">
+              <person refersTo="#MaireadFarrell">Farrell, Mairéad.</person>
+            </p>
+            <p eId="para_139">
+              <person refersTo="#GeraldNash">Nash, Ged.</person>
+            </p>
+            <p eId="para_140">
+              <person refersTo="#CianOCallaghan">O'Callaghan, Cian.</person>
+            </p>
+          </debateSection>
+          <debateSection name="nil" eId="dbsect_5">
+            <p eId="para_141">Níl</p>
+            <p eId="para_142">
+              <person refersTo="#ShayBrennan">Brennan, Shay.</person>
+            </p>
+            <p eId="para_143">
+              <person refersTo="#ColmBurke">Burke, Colm.</person>
+            </p>
+            <p eId="para_144">
+              <person refersTo="#ErinMcGreehan">McGreehan, Erin.</person>
+            </p>
+            <p eId="para_145">
+              <person refersTo="#RyanOMeara">O'Meara, Ryan.</person>
+            </p>
+            <p eId="para_146">
+              <person refersTo="#EdwardTimmins">Timmins, Edward.</person>
+            </p>
+            <p eId="para_147">
+              <person refersTo="#RobertTroy">Troy, Robert.</person>
+            </p>
+          </debateSection>
+          <summary title="tellers" eId="sum_22"/>
+          <summary title="decision" refersTo="#lost" eId="sum_23">Amendment declared lost.</summary>
+        </debateSection>
+        <speech by="#CianOCallaghan" eId="spk_84">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-12-09T19:50:00+00:00"/></from>
+          <p eId="para_148">I move amendment No. 2:</p>
+          <p class="indent_1" eId="para_149">In page 8, between lines 15 and 16, to insert the following:</p>
+          <p class="indent_2" eId="para_150">
+            <b>"Report on sovereign debt</b>
+          </p>
+          <p class="indent_3" eId="para_151"><b>7.</b>The Minister shall, within six months of the passing of this Act, lay before both Houses of the Oireachtas a report on the debt situation of countries eligible to borrow from the Resilience and Sustainability Trust, including the share of public revenue spent on debt service compared with health and education, and on the steps the State will take to support debt cancellation and a fair and independent sovereign debt restructuring process, including a United Nations Framework Convention on Sovereign Debt.".</p>
+        </speech>
+        <debateSection name="division" eId="dbsect_6">
+          <summary eId="sum_24">Amendment put: </summary>
+          <summary title="division" eId="sum_25">The Committee divided: Tá, <quantity refersTo="#ta" normalized="4" eId="qty_3">4</quantity>; Níl, <quantity refersTo="#nil" normalized="6" eId="qty_4">6</quantity>.</summary>
+          <debateSection name="ta" eId="dbsect_7">
+            <p eId="para_152">Tá</p>
+            <p eId="para_153">
+              <person refersTo="#PearseDoherty">Doherty, Pearse.</person>
+            </p>
+            <p eId="para_154">
+              <person refersTo="#MaireadFarrell">Farrell, Mairéad.</person>
+            </p>
+            <p eId="para_155">
+              <person refersTo="#GeraldNash">Nash, Ged.</person>
+            </p>
+            <p eId="para_156">
+              <person refersTo="#CianOCallaghan">O'Callaghan, Cian.</person>
+            </p>
+          </debateSection>
+          <debateSection name="nil" eId="dbsect_8">
+            <p eId="para_157">Níl</p>
+            <p eId="para_158">
+              <person refersTo="#ShayBrennan">Brennan, Shay.</person>
+            </p>
+            <p eId="para_159">
+              <person refersTo="#ColmBurke">Burke, Colm.</person>
+            </p>
+            <p eId="para_160">
+              <person refersTo="#ErinMcGreehan">McGreehan, Erin.</person>
+            </p>
+            <p eId="para_161">
+              <person refersTo="#RyanOMeara">O'Meara, Ryan.</person>
+            </p>
+            <p eId="para_162">
+              <person refersTo="#EdwardTimmins">Timmins, Edward.</person>
+            </p>
+            <p eId="para_163">
+              <person refersTo="#RobertTroy">Troy, Robert.</person>
+            </p>
+          </debateSection>
+          <summary title="tellers" eId="sum_26"/>
+          <summary title="decision" refersTo="#lost" eId="sum_27">Amendment declared lost.</summary>
+        </debateSection>
+        <summary eId="sum_28"> Section 7 agreed to.</summary>
+        <summary eId="sum_29"> Sections 8 to 11, inclusive, agreed to.</summary>
+        <summary eId="sum_30">SECTION 12</summary>
+        <summary eId="sum_31"> Question proposed: "That section 12 stand part of the Bill."</summary>
+        <speech by="#PearseDoherty" eId="spk_85">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T19:50:00+00:00"/></from>
+          <p eId="para_164">Why are we deleting the definition of the Bank of International Settlements in the legislation? What is the rationale behind it?</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_86">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T19:50:00+00:00"/></from>
+          <p eId="para_165">There is a vótáil in the Dáil.</p>
+        </speech>
+        <speech by="#PearseDoherty" eId="spk_87">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T19:50:00+00:00"/></from>
+          <p eId="para_166">The Minister of State can provide a note to the committee before Report Stage. Is that okay?</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_88">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T19:50:00+00:00"/></from>
+          <p eId="para_167">That would be fantastic.</p>
+        </speech>
+        <speech by="#PearseDoherty" eId="spk_89">
+          <from>Deputy Pearse Doherty<recordedTime time="2026-12-09T19:50:00+00:00"/></from>
+          <p eId="para_168">That is fine.</p>
+        </speech>
+        <summary eId="sum_32"> Question put and agreed to.</summary>
+        <summary eId="sum_33"> Sections 13 to 15, inclusive, agreed to.</summary>
+        <summary eId="sum_34"> Schedules 1 to 5, inclusive, agreed to.</summary>
+        <summary eId="sum_35"> Title agreed to.</summary>
+        <summary eId="sum_36"> Bill reported without amendment.</summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_9">
+        <heading>Teachtaireacht chuig an Dáil - Message to Dáil<recordedTime time="2026-12-09T19:50:00+00:00"/></heading>
+        <speech by="#MaireadFarrell" eId="spk_90">
+          <from> An Cathaoirleach<recordedTime time="2026-12-09T19:50:00+00:00"/></from>
+          <p eId="para_169">In accordance with Standing Order 102, the following message will be sent to the Clerk of the Dáil:</p>
+          <p class="indent_1" eId="para_170">Tá an Roghchoiste um Airgeadas, Caiteachas Poiblí, Athchóiriúchán Seirbhíse Poiblí agus Digitiúchán, agus an Taoiseach tar éis a bhreithniú ar an mBille Airgeadais (Forais Idirnáisiúnta Airgeadais) 2026 a chríochnú agus níl leasuithe déanta aige air.</p>
+          <p class="indent_1" eId="para_171">The Select Committee on Finance, Public Expenditure, Public Service Reform and Digitalisation, and Taoiseach has completed its consideration of the Finance (International Financial Institutions) Bill 2026 and has no made amendments thereto.</p>
+          <p class="indent_1" eId="para_172">Under Standing Order 102(1), this message is deemed to be the report of the committee.</p>
+        </speech>
+        <summary eId="sum_37"> Cuireadh an roghchoiste ar athló ar 7.57 p.m. <i>sine die.</i></summary>
+        <summary eId="sum_38"> The select committee adjourned at 7.57 p.m. <i>sine die.</i></summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

@@ -1,0 +1,790 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_social_protection_rural_and_community_development/2026-12-02/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_social_protection_rural_and_community_development/2026-12-02/debate"/>
+          <FRBRdate date="2026-12-02" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/select_committee_on_social_protection_rural_and_community_development"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_social_protection_rural_and_community_development/2026-12-02/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_social_protection_rural_and_community_development/2026-12-02/debate/mul@"/>
+          <FRBRdate date="2026-12-02" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_social_protection_rural_and_community_development/2026-12-02/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_social_protection_rural_and_community_development/2026-12-02/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-17" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="ConorDMcGuinness" href="/ie/oireachtas/member/id/Conor-D-McGuinness.D.2024-11-29" showAs="Conor D. McGuinness"/>
+        <TLCPerson eId="DaraCalleary" href="/ie/oireachtas/member/id/Dara-Calleary.D.2007-06-14" showAs="Dara Calleary"/>
+        <TLCPerson eId="EoinHayes" href="/ie/oireachtas/member/id/Eoin-Hayes.D.2024-11-29" showAs="Eoin Hayes"/>
+        <TLCPerson eId="JohnnyGuirke" href="/ie/oireachtas/member/id/Johnny-Guirke.D.2020-02-08" showAs="Johnny Guirke"/>
+        <TLCPerson eId="JohnPaulOShea" href="/ie/oireachtas/member/id/John-Paul-O'Shea.D.2024-11-29" showAs="John Paul O'Shea"/>
+        <TLCPerson eId="LouiseOReilly" href="/ie/oireachtas/member/id/Louise-O'Reilly.D.2016-10-03" showAs="Louise O'Reilly"/>
+        <TLCPerson eId="MarkWall" href="/ie/oireachtas/member/id/Mark-Wall.S.2020-03-30" showAs="Mark Wall"/>
+        <TLCPerson eId="PatTheCopeGallagher" href="/ie/oireachtas/member/id/Pat-the-Cope-Gallagher.D.1981-06-30" showAs="Pat the Cope Gallagher"/>
+        <TLCPerson eId="TomBrabazon" href="/ie/oireachtas/member/id/Tom-Brabazon.D.2024-11-29" showAs="Tom Brabazon"/>
+        <TLCPerson eId="WilliamAird" href="/ie/oireachtas/member/id/William-Aird.D.2024-11-29" showAs="William Aird"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole eId="Minister_for_Rural_and_Community_Development_and_the_Gaeltacht" href="/ie/oireachtas/role/minister/rural__community_development__gaeltacht" showAs="Minister for Rural and Community Development and the Gaeltacht"/>
+        <TLCRole eId="Minister_for_Social_Protection" href="/ie/oireachtas/role/minister/social_protection" showAs="Minister for Social Protection"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN ROGHCHOISTE UM CHOIMIRCE SHÓISIALACH, FORBAIRT TUAITHE AGUS POBAIL</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Select Committee on Social Protection, Rural and Community Development</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-02">Dé Céadaoin, 02 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-02">Wednesday, 02 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Roghchoiste le chéile ag 09:30 a.m.</summary>
+        <summary class="Center" eId="sum_2">The Select Committee met at 09:30 a.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2"/>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#WilliamAird">William Aird</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#TomBrabazon">Tom Brabazon</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#DaraCalleary">Dara Calleary (Minister for Social Protection and for Rural and Community Development and the Gaeltacht)</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#PatTheCopeGallagher">Pat the Cope Gallagher</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#JohnnyGuirke">Johnny Guirke</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#EoinHayes">Eoin Hayes</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#ConorDMcGuinness">Conor D. McGuinness,+</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#LouiseOReilly">Louise O'Reilly</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#MarkWall">Mark Wall.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">+ In éagmais le haghaidh cuid den choiste / In the absence for part of the meeting of Deputy Louise O'Reilly.</summary>
+          <summary eId="sum_5">
+            <person as="#Chair" refersTo="#JohnPaulOShea">Teachta / Deputy John Paul O'Shea sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Estimates for Public Services 2026<recordedTime time="2026-12-02T09:30:00+00:00"/></heading>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_3">
+        <heading>Vote 37 - Social Protection (Supplementary)<recordedTime time="2026-12-02T09:30:00+00:00"/></heading>
+        <speech by="#JohnPaulOShea" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T09:30:00+00:00"/></from>
+          <p eId="para_12">There are no apologies. Witnesses and members are reminded of the long-standing parliamentary practice that they should not criticise or make charges against any person or entity by name or in such a way as to make him, her or it identifiable or otherwise engage in speech that would be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative that they comply with any such direction.</p>
+          <p eId="para_13"> Members attending remotely are reminded of the constitutional requirement that to participate in public meetings, members must be physically present within the confines of the Leinster House complex. This is due to the constitutional requirement that to participate in public meetings, members must be physically present within the confines of the place where the Parliament has chosen to sit. In this regard, I ask any members participating via Microsoft Teams to confirm that they are on the grounds of the Leinster House complex if they wish to contribute to the meeting. I remind all those in attendance to make sure that their mobile phones are switched off or placed on silent mode.</p>
+          <p eId="para_14"> The first matter on the agenda is the consideration of the Supplementary Estimate for public services 2026, Vote 37 - Social Protection. I welcome the Minister, Deputy Calleary, and his officials to the meeting. While the committee has no role in approving the Estimate, it is an ongoing opportunity for the committee to examine the departmental expenditure, to make the budgetary process more transparent and to engage in a meaningful way on the relevant performance issues.</p>
+          <p eId="para_15"> The Supplementary Estimate for Vote 37 - Social Protection was presented to the Dáil on 17 November 2026. The social protection Vote is significant in terms of the overall expenditure and the important functions, roles and responsibilities bestowed on the Department are reflected in this budgetary allocation. The examination of the allocation, impacts, outputs and, critically, the outcome of the key metrics is something that this committee takes seriously and it will engage with the Department in terms of improving performance budgeting.</p>
+          <p eId="para_16"> I call the Minister to give some brief opening remarks.</p>
+        </speech>
+        <speech by="#DaraCalleary" as="#Minister_for_Social_Protection" eId="spk_2">
+          <from>Minister for Social Protection (Deputy Dara Calleary)<recordedTime time="2026-12-02T09:30:00+00:00"/></from>
+          <p eId="para_17">Gabhaim buíochas le baill, foireann agus cléireach an choiste as an deis na Meastacháin Bhreise le haghaidh na Roinne Coimirce Sóisialaía chur ós a gcomhair inniu.</p>
+          <p eId="para_18"> I thank the Chair, members, clerk and team for the opportunity to present our Supplementary Estimate for the Department for 2026. I thank the team that are with me as well as our 7,000 colleagues around the country who ensure that this money is invested in people, families and communities. I thank them for their ongoing work.</p>
+          <p eId="para_19"> I am seeking a Supplementary Estimate of €240 million for 2026. The purpose of this Supplementary Estimate is primarily to fund the so-called Christmas bonus, which will be paid next week. The Supplementary Estimate will also fund the four-week extension of the fuel allowance season, which occurred earlier this year.</p>
+          <p eId="para_20"> On budget day, I was pleased to announce that the Christmas bonus would again be paid at a rate of 100%. As the Deputies will be aware, this payment recognises the needs of people who are long-term financially dependent on their social welfare payments for all or most of their income. This includes pensioners, disabled people, carers and lone parents. Overall, the Christmas bonus costs €380 million. This is broken down into €152 million for Vote 37 social assistance recipients and €228 million for social insurance recipients. The cost of the Christmas bonus is not usually included in the original Estimates for the Department. Therefore, a Supplementary Estimate is required. As there is a surplus in the Social Insurance Fund, the Christmas bonus paid to those on social insurance schemes is being funded entirely from the Social Insurance Fund. I am sure we all agree that this will be a welcome contribution to the nearly 1.4 million people who will receive it in the run up to Christmas, and it will ensure a significant boost to local economies all over the country.</p>
+          <p eId="para_21"> We will discuss the impact of the fuel allowance. It is a means-tested payment to help with these costs. It is generally paid from September to April each year. As a temporary and targeted measure to help those most vulnerable to rising energy costs, the Government approved the extension of the 2025-26 fuel season by four weeks. The estimated cost of the four-week extension was €70.8 million. This is broken down into €40.9 million on Vote 37 schemes and €29.9 million on social insurance schemes. This measure provided an additional €152 to almost 470,000 households each, representing over a quarter of all households across the State.</p>
+          <p eId="para_22"> The Vote 37 expenditure on this fuel support and the Christmas bonus is included in table 4 of the briefing document provided to the committee. Also provided was the outturn position on Vote 37 schemes, excluding these measures. This makes it easier to compare between the original Estimate and the Supplementary Estimate.</p>
+          <p eId="para_23"> I will turn now to the Social Insurance Fund. Projected PRSI income in 2026 is estimated at €20.1 billion. This will be €276 million, or 1.4%, ahead of the 2026 Revised Estimate. It is €1.6 billion, or 8.8%, ahead of the position in 2025. This is due mainly to the higher PRSI receipts from the record number of people at work and incremental increases in rates as set out in the PRSI roadmap. Expenditure on Social Insurance Fund schemes and administration is expected to cost approximately €15.1 billion. This is €381.6 million, or 2.6%, above profile, of which €258 million is due to the payment of the Christmas bonus and the extension of the fuel season. Even with these additional payments, the operating surplus of income over expenditure in the fund during 2026 is expected to be almost €5 billion.</p>
+          <p eId="para_24">By the end of the year, the accumulated surplus in the fund that will carry forward into 2027 is estimated to reach €18.7 billion. This healthy position is welcome. However, we must remember that the changing economic conditions and increasing demographic pressures we are going through can quickly exhaust this surplus. The Social Insurance Fund will have its five-year actuarial review during 2027. That process is getting under way. That will give us the basis for informed debate and discussion in 2028.</p>
+          <p eId="para_25"> Overall expenditure on the Department’s schemes, services and administration is projected to be €29.6 billion in 2026. This is €625 million over what was provided for in the Revised Estimate for 2026. Some €451.1 million of this is due to the Christmas bonus and the extension of the fuel season. As noted, the Social Insurance Fund surplus means that no Exchequer subvention is required to pay the additional €381.6 million in respect of social insurance schemes. However, €240.2 million of a Supplementary Estimate is required to meet the shortfall on Vote 37 schemes. Of this additional voted expenditure, €193 million is due to payment of the Christmas bonus and the extension of the fuel season for recipients of Vote 37 schemes. Some €47 million is required to meet a net overspend on Vote 37 schemes and services delivered by my Department. This is primarily due to the demand-led nature of the Department’s schemes and services. Excluding the Christmas bonus and the extra fuel measure, this is just 0.3% ahead of profile on the original Vote 37 Revised Estimate of €14.07 billion. </p>
+          <p eId="para_26"> This is my third week in a row to come before the committee. As of now, I believe it will be my last appearance before it in 2026, pending any unforeseen issue. I will therefore take the chance to thank the Cathaoirleach, committee members, the clerk to the committee and the team for their ongoing engagement and for our engagements throughout 2027. I have sought to give the committee a pretty clear overview of the Department’s expenditure in 2026 and the reasons we have to come to the committee with a Supplementary Estimate. I look forward to continuing our good working relationship during 2027.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_27">We will now take questions from members. I remind any of them participating remotely to use the raise hand feature and to cancel it when they have spoken.</p>
+        </speech>
+        <speech by="#JohnnyGuirke" eId="spk_4">
+          <from>Deputy Johnny Guirke<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_28">I thank the Minister and his staff for coming in. I have a couple of questions. The bonus has been 100% for several years. Has the Department considered making it a permanent statutory payment instead of relying on an annual Supplementary Estimate, taking into account the significant increase in the cost of living, particularly in the winter months and at Christmastime?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_5" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_29">We have not looked at making it a permanent payment. It is very difficult to plan that level of expenditure that far out. We have to make room for uncertainty. However, during my time as Minister, we have always paid it. There have only been a small number of years in which it was not paid. I say we have not looked at it but it is something we are always considering. In my time as Minister, I have always made sure there would be money for it.</p>
+        </speech>
+        <speech by="#JohnnyGuirke" eId="spk_6">
+          <from>Deputy Johnny Guirke<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_30">Energy costs remain extremely high and are unaffordable for thousands of Irish people. Does the Department have any plans to extend the fuel allowance season again or is this a once-off measure?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_7" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_31">Rather than providing a temporary extension, I have decided to increase the numbers eligible for fuel allowance. In budget 2026, we increased the number eligible for the fuel allowance by 50,000 people, those being the people on the working family payment. For 2027, we are extending the means test threshold for single or widowed pensioners over the age of 66. We estimate that this will take an extra 10,000 or so people into the fuel allowance net. We have also increased the rate by €5. These people will receive the payment for the first time in 2027. They will never lose eligibility for it. That is in place of a temporary increase. We continue to monitor energy prices. We have had good engagement with Deputy O'Reilly to continue to ensure that our community welfare services around the country are attuned to demands related to energy costs, particularly the pressure on people who are on on-demand electricity tariffs. We are monitoring the energy situation very closely. My preference is to give a long-term commitment on fuel allowance eligibility.</p>
+        </speech>
+        <speech by="#JohnnyGuirke" eId="spk_8">
+          <from>Deputy Johnny Guirke<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_32">The Social Insurance Fund is in a strong position with projected PRSI income of €20.1 billion and expenditure of €15.1 billion, which represents an operating surplus of €5 billion in 2026. Its accumulated surplus is €18.7 billion in 2026. The Christmas bonus and fuel extension for social protection scheme recipients are being met entirely from the fund with no Exchequer subvention. Given this healthy position, why is the Government not using more of the surplus to permanently improve rates or extend supports rather than relying on one-off supplementary payments?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_9" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_33">To be clear, the bonus and fuel allowance extension are not the only items of expenditure being met from the Social Insurance Fund. Those who are on benefits are getting money from the fund. We are not spending all of the money from the fund on the bonus and fuel allowance extension. The fund is very healthy but I have been in these Houses long enough to remember a time when it was not healthy. It can change very quickly. Our demographics are also changing a lot. We currently have four workers for every person over the age of 66. By the time 2050 comes, which is not that far away, we will have two workers for every such person. That is just 24 years away. We have to be cognisant of that and of the pressures it will put on our budgets at that time. We need to build up the Social Insurance Fund. As I have said, in 2027, we will have the five-year actuarial view. This will be a very methodical review of the fund and a preview of what is ahead. That will give us informed commentary and information, allowing us to make decisions on the fund. I will only fund from the Social Insurance Fund those schemes people have paid into to get access to.</p>
+        </speech>
+        <speech by="#JohnnyGuirke" eId="spk_10">
+          <from>Deputy Johnny Guirke<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_34">Projects under the community recognition fund are being completed faster than expected, creating a shortfall of €13 million this year. Why was the original €19 million estimate so far off? Will communities face-----</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_11">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_35">That question relates to rural and community development. We will wait for that one. This discussion is on the social protection Vote.</p>
+        </speech>
+        <speech by="#JohnnyGuirke" eId="spk_12">
+          <from>Deputy Johnny Guirke<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_36">That is okay. The social inclusion and community activation programme has an underspend of €1 million due to slower programme expansion at a time of-----</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_13">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_37">That is the same Vote.</p>
+        </speech>
+        <speech by="#JohnnyGuirke" eId="spk_14">
+          <from>Deputy Johnny Guirke<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_38">I will leave my questions for now.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_15" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_39">I now know all the questions the Deputy will ask later.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_16">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_40">I thank the Minister and the people who are with him - I was going to say "the people who do the actual work" but the Minister knows what I mean - for preparing the Supplementary Estimates and giving information to us this morning. </p>
+          <p eId="para_41"> I have a question on the fuel allowance. As a rule, I do not play the lottery or gamble. I also do not think I can see the future. However, energy costs remain stubbornly high. People in this State consistently pay the highest rates for their electricity and gas. On that basis, those who are on a fixed income in particular will find themselves really struggling in the winter. I understand the Minister has expanded eligibility for the fuel allowance. I am not making a political point but, in real terms, it will be €12 less than it was this year. This Supplementary Estimate relates to the additional four weeks. Does he not think it would be prudent to budget that in given that energy prices remain high? Does he think he is going to be back here with another Supplementary Estimate at this time next year looking for the same thing, that is, to extend the fuel allowance season?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_17" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_42">On the fuel allowance, the extension for last year was a temporary one introduced in response to the outbreak of the war in Iran and the very unexpected spike it drove. What I want to do with fuel allowance is to expand eligibility, which is what we did in 2026. We gave it to workers for the first time. We gave those on low incomes who were working a chance to access the payment. It was the first time eligibility had been expanded to that cohort of people. This year, my focus was on giving access to the fuel allowance to older people, particularly pensioners who are single or widowed.</p>
+          <p eId="para_43">That means that on 1 January 2027, 60,000 people will have access to a fuel allowance payment who did not have it on 1 January 2025. Those figures are variable. For all of those who are currently on fuel allowance, an increase in the payment will kick in on 1 January. There will be an increase in respect of the ongoing increase in energy costs. We are keeping a very close eye on energy costs. We are working with colleagues in the Department of energy on energy poverty. The targeted manner of the fuel allowance, with the increase in permanent eligibility rather than temporary measures, is a more permanent way to assist fuel poverty. I assure the Deputy that we are constantly monitoring the fuel and energy situation generally with a view to trying to assist people in as sustainable a way as possible.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_18">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_44">I will just reiterate my contention that the Minister will be back here looking for additional money. The Supplementary Estiamte is not sufficient to meet the demands people will have to face this winter. </p>
+          <p eId="para_45"> On the working family payment, an additional €44.6 million is required. This links with what the ESRI, the CCPC and others are saying about in-work poverty. We have the supplemental for this year. Is it anticipated that this increased demand is going to continue into 2027 and beyond? In that case, would it not be better to stack in the additional funding?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_19" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_46">I am not being glib; I genuinely hope it continues. One of the challenges of the working family payment that is regularly raised in parliamentary questions is that people may not be aware they are entitled to it. We have done a lot of work this year to try to increase the availability of information around it. It is complex. It is definitely driving the demand. We are going to continue to promote that scheme and indeed all of our schemes throughout the year. We have also increased the income thresholds and, as I said, we have increased eligibility for the working family payment for the fuel allowance. Once we opened up fuel allowance to those on the working family payment, that opened up an awareness about the working family payment that had not been previously there. We have made forecasts for 2027 based on 2026 demand figures, and based on that growth in demand. I am confident we have the appropriate budget there. I am open to suggestions in the sense that we need to get information to working families in particular that the Department is there to support those on low incomes with a number of schemes that we have.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_20">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_47">With the higher rates of in-work poverty, the supports are in place but people are now working harder and longer than ever before and still requiring a supplement at the end of the week just to make ends meet. That is of concern, not just for the Department but for the whole of the Government. On page 18, under subhead A23, disability allowance, there is €16 million less funding required, primarily due to a slightly lower than average payment value. Can the Minister explain that, please?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_21" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_48">I will come back to the Deputy on that.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_22">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_49">That is fine. If there is anything that requires a follow-up in writing, we would be happy to receive that.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_23" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_50">I have it here. I will come back to the Deputy as to why there is a lower average payment than we estimated. When we did 2026 figures, we thought there would be a higher number of applications. Recipient numbers have increased and a lot more people are on disability allowance, DA, now. We will come back to the committee with a specific as to the difference in the claim amounts.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_24">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_51">We will get that in writing after. It is just literally to find out. I was somewhat taken aback by the fact that there was a lower than average payout. I am just trying to understand the reasons for that.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_25" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_52">I will try to assist and will provide all of this to the clerk of the committee in a note. Some 26,077 new DA applications were received by us up to the end of October, which is a 6.47% increase compared to 2025. There are currently 178,874 people in receipt of DA. There are associated increases of 14,569 qualified adults and 44,231 qualified children.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_26">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_53">On the hot school meals scheme and the reduction due to fewer schools being onboarded, is there a reason for that? I know it falls between the Department and the Department of Education and Youth.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_27" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_54">The lead-in time for procurement has been challenging in some areas. In most areas, it has gone very well. We had put an estimate in for every school to be on board for a full year. That lead-in time was shorter. While I thank all the other Departments for their work, we are the lead Department on this and I especially want to thank the team that deals with school meals. They have put a huge amount of work into onboarding schools this year and supporting them to get through the process. I really want to thank the school communities who are making sure this gets rolled out.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_28">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_55">Absolutely. There is an additional €17.9 million for payments to jobseekers. Unemployment rates overall remain relatively stable, bar youth unemployment, which is rising. Is that additional figure focused or centred on young persons or is it evenly distributed? Again, if there is a need to send a note on afterwards, I will be quite happy with that.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_29" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_56">It is evenly distributed across a number of schemes. We make projections. This was the first full year of jobseeker's pay-related benefit and we are learning from that every year and doing quite a bit of work to try to understand the trends. It is evenly distributed. As the Deputy knows, we the published pathways to work strategy for the next four years last Thursday. We will provide a full breakdown.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_30">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_57">If it is evenly distributed, that is a bit worrying. I would have thought it was due to the slightly rising rate of youth unemployment, given that unemployment rates are relatively stable.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_31" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_58">They are stable. We always take the approach in the Department that we have to plan for any kind of sudden change. As we plan our budgets around jobseekers, we need to be very much cognisant that there can be change and we have to be ready for it. That is why we have put so much work into the new pathways to work strategy for the next four years, so our employment service partners such as Intreo are always going to be ready to respond.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_32">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_59">Despite all that work, the Minister still missed the mark by €17.9 million this year.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_33">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_60">I thank the Minister and his officials for coming in. I know it takes a lot of effort to prepare these documents and give us an understanding. I appreciate their transparency in doing so. I will start with a compliment, in that it is very hard to predict demand. For a demand-driven Department like this, there is a 2% variance or, excluding the Christmas bonus, a 0.7% variance. It is incredible that the Department has been able to predict it that way. It is less in absolute terms than the Department of Health, as I noted from the Supplementary Estimates. </p>
+          <p eId="para_61"> I welcome the increase to the working family payment. I could not agree with the Minister more about people knowing about it, being aware of it and engaging with the programme. As we have discussed previously, we believe approximately 50,000 families are eligible but are not taking it up. I am really glad to see that dynamic in it. Although they were announced months ago, I also welcome the fuel allowance extension of eligibility and payments that will happen this year. Like Deputy O'Reilly, I urge the Minister to consider what other measures could be possible in 2027 as the energy crisis persists. </p>
+          <p eId="para_62"> I have a few follow-questions which I will give to him all at once. The auto-enrolment contributions are about 17% less than projected. From the notes I have, the earnings were lower than anticipated but there were also fees that had an effect on the contributions to NAERSA. I would like to hear a little about how auto-enrolment is going versus how it had been projected to go. Second, another point of decrease is in the payments given to beneficiaries of temporary protection. I would like to understand some of the dynamics. There is a €5.5 million decrease in what was allocated to the Tús scheme. It is a really important scheme across the country and workplace activation is really important. I would love to understand that dynamic. The Minister alluded to the 26,000 new applications for disability allowance, which is a 6.4% increase on 2025.</p>
+          <p eId="para_63">I also note carer's allowance was perhaps higher than projected. I would like to hear a little bit about that.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_34" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_64">I thank the Deputy for his kind remarks. Automatic enrolment will be below the Revised Estimate. That is mainly due to the earnings of participants being lower than we originally modelled. To a lesser extent, the forecast assumed a full-year of State contribution. The first few weeks in January had no investment occurring because the funds received from the start of January needed time to clear with banks. The State contribution was added once the various contributions were cleared. I was in Letterkenny on Friday. I think we have about 840,000 people now in enrolled in My Future Fund. This time last year, we were all very much on edge awaiting the start of it. This was the week where various portals opened. I thank the team in the Department who worked incredibly hard to get this transformative programme up and running and everybody else associated with it.</p>
+          <p eId="para_65"> In relation to beneficiaries of temporary protection, the numbers coming into the country have fallen throughout 2026. Also, many of those who are here are working and are no longer in need of social assistance and social protection payments. Many are contributing to the Social Insurance Fund. Payments have gone down in line with the numbers.</p>
+          <p eId="para_66"> The Tús underspend is just an underspend in relation to Estimates. Tús is an employment activation programme. When we are at full employment, all of our employment activation programmes are challenged to get participants. We are working closely on that in terms of community employment. We made changes to the rural social scheme. I am looking at Tús and we have made some changes as regards getting people back onto it more quickly.</p>
+          <p eId="para_67"> On carers, there has been a big increase in the number of people accessing carer's allowance and the number of applications. However, we are doing work on this. This increase is due to a much greater focus on carer's allowance. It reflects the fact that our population is growing but also ageing. Thankfully, a lot of people are living into older age. That means there is a bigger demand for caring and, in the context of where we are going with Sláintecare, for caring at home. Income disregards have increased by 84% over the last two budgets and 246% since June 2022. At the end of 2022, there were 92,175 recipients of carer's allowance. At the end of October just gone, there were 113,085, an increase of 23%. There will be further threshold changes next July. The payment rates have increased by €61 per week over the past six budgets. As we expand eligibility and as we all get older, this scheme will grow. Our team is doing a good bit of work on that. We will share that work with the committee when we have it completed during 2027.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_35">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_68">Those are all my questions for now. I might ask a supplementary question later.</p>
+        </speech>
+        <speech by="#MarkWall" eId="spk_36">
+          <from>Deputy Mark Wall<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_69">I thank the Minister for coming in this morning. I think he mentioned when I was on the way in the 7,000 public servants working in the service day in, day out. I thank them. They do a great job providing a service that is even more necessary at the moment. I also welcome that 840,000 people are enrolled in My Future Fund. It is a very positive start for such an important fund.</p>
+          <p eId="para_70"> I will concentrate on the fuel allowance. The Minister will not be surprised by me starting off with that. I welcome that single pensioners have seen an increase in the means test threshold but married couples continue to miss out. I dealt with two married couples this week who are less than €10 above the threshold and have missed out on the fuel allowance. What plans does the Minister have to address that? There is a knock-on effect in that these people, who are struggling in a fuel crisis, as other members said, are applying to the community welfare service for assistance. That is an ongoing trend I am seeing.</p>
+          <p eId="para_71"> I also mention the heat supplement, as part of that discussion. Does the Minister have a figure for how many people are in receipt of the heat supplement through the community welfare service? Those married couples who do not qualify for the fuel allowance are losing out, not alone on the fuel allowance but also on secondary payments like the €9,000 for solar panels which the Minister has rightly brought in. That is an issue for them as well, that they do not qualify for that.</p>
+          <p eId="para_72"> I have previously mentioned those losing out because a son or daughter comes back to live with them due to the housing crisis. They account for a growing number of people coming to my office. I have raised this issue with the Minister and given examples. Will he comment on those examples?</p>
+          <p eId="para_73"> On the carer's allowance, I raise an issue that I have raised previously with the Minister on the floor of the Dáil. Thankfully, the Government has provided that carer's allowance will be a qualifying payment for fuel allowance. The figures I have received show that less than 25% of those on carer's allowance are in receipt of fuel allowance. Will the Minister comment on that? I think we could all agree-----</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_37" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_74">Will the Deputy say that again?</p>
+        </speech>
+        <speech by="#MarkWall" eId="spk_38">
+          <from>Deputy Mark Wall<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_75">Less than 25% of those on carer's allowance are in receipt of fuel allowance. That figure is from the response to a recent parliamentary question I tabled. I think we can all agree the importance of fuel allowance for carers given the job they do day in, day out. Will the Minister comment on that?</p>
+          <p eId="para_76"> I have also raised the domiciliary care allowance with the Minister. Has the Department considered raising the age from which is no longer paid from 16 to 18? I know there is ongoing work being done on that, which I think the committee is due to discuss next week.</p>
+          <p eId="para_77"> Some 25,000 pensioners have transferred from invalidity pension or disability allowance to a State pension. They will lose out on the cost-of-disability payment. What plans does the Minister have to assist those people who will lose out on that payment?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_39" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_78">On the fuel allowance, 26% of households currently qualify. It is a very substantial payment. The weekly income threshold in 2027 for a couple over 66 will be €1,088 a week. The weekly threshold for a single person will be €653. I hate to see that people are going to lose out but I have to have a budget and an ability to plan. We constantly keep the fuel allowance under review. That also speaks to carers. Two years ago, the previous Government decided to bring carers into the fuel allowance. In my first two budgets - I have three more to go - I expanded eligibility for the fuel allowance to a further 60,000 people, potentially, 50,000 working family payment-----</p>
+        </speech>
+        <speech by="#MarkWall" eId="spk_40">
+          <from>Deputy Mark Wall<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_79">Is the Minister worried about the fact that less than 25% of carers are receiving it?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_41" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_80">I am constantly looking at the fuel allowance and how we can make it more relevant to people. Definitely, that is a sector and a group who use a huge amount of energy and expensive electricity, in particular those caring for people who are very ill, using tumble dryers, etc. I am always looking at it to see how we can assist. We are doing a lot of work to expand carer's allowance eligibility. I also try to keep an eye on those currently in receipt of carer's allowance. That is why we increased the carer's allowance but it is something I am very aware of.</p>
+          <p eId="para_81"> In relation to pensioners and the cost-of-disability payment, my first priority for this budget was to establish the payment on a permanent basis. We are beginning the co-design process. Somebody moving from disability allowance to a pension will get an increase of about €30 a week. As of now, our priority is to establish the payment and to get the proper design of the payment agreed. As I said to the committee last week, the lump sum is not what we want but we are working to get the proper design agreed in 2027. Expansion of the payment will be budgetary matter for the future.</p>
+          <p eId="para_82"> Also on carers, a lot of people on disability allowance are entitled to fuel allowance. I will give the figures for how many people on disability allowance get fuel allowance as well. My focus with the fuel allowance is on expanding it on a long-term basis, rather than short-term measures.</p>
+        </speech>
+        <speech by="#MarkWall" eId="spk_42">
+          <from>Deputy Mark Wall<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_83">On the domiciliary care payment continuing to be paid until 18 years of age, is the Minister continuing to look at that possibility?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_43" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_84">We are looking at it and we looked at it before. It is very complex. I would like to engage with the committee on it, perhaps in 2027. It is definitely something I want to engage with.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_44">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_85">I welcome the Minister and thank the officials for the good work they have done. I welcome the increases in the budget. I thank the Minister for bringing more people into the fuel allowance. I know a lot of people are also left out it.</p>
+          <p eId="para_86"> I thank the Minister for the work he has done on the carer's allowance. Carers are the most important people in our community. They are keeping people at home and allowing people to stay where they want to stay in their own environment. It works out better for everybody and takes pressure off beds in nursing homes and so forth. We need those people in our community and they are doing great work.</p>
+          <p eId="para_87"> I ask about the rent-a-room scheme. Someone renting a room can still qualify for the fuel allowance. However, someone whose adult son or daughter comes back to live at home, possibly owing to a marriage or relationship breakdown, is then excluded, which puts huge pressure on public representatives like me and my colleagues. It is very difficult to justify that someone can rent a room to somebody else but cannot have their own adult son or daughter there. I ask the Minister to comment on that.</p>
+          <p eId="para_88"> I have some general questions. What specific pressures have necessitated the additional funding? Can the Minister give us assurance that the increased expenditure will deliver measurable improvements in the service?</p>
+          <p eId="para_89"> The Department is receiving an additional €625 million in 2026. How much relates to increased demand? How much is for one-off payments? How much reflects shortcomings in the original budgetary projections?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_45" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_90">As I have said, the supplementary amount is going to the Christmas bonus, which I am sure the Deputy will agree will make a big difference in households around the country. It will also get reinvested in local economies around the country. We always make the point that the money that the Department of Social Protection distributes and invests in people gets invested back in communities in a way that a lot of other Government money does not. The return from our budgets every year for the country both socially and economically far outweighs that of many other budgets.</p>
+          <p eId="para_91"> This extra money will be for the Christmas bonus. The extra money is also for the expansion of the fuel allowance by four weeks, which occurred last April and brought the fuel allowance into the summer season for the first time. That definitely made a difference to communities and families around the country. Some €380 million goes to the Christmas bonus and €70.8 million for the fuel allowance one-off. The remaining €173.9 million is to reflect that with some schemes, such as carer's allowance and working family payment, we estimated a certain demand and demand was higher. Ours is a demand-led Department where we make an estimate and some schemes will be higher and some schemes will be lower. As I emphasised at the beginning, our overall Department budget is on profile. That is due to the fact that, as the Deputy has acknowledged, we have a super team in estimating expenditure, and we work very much within the budget heads.</p>
+          <p eId="para_92"> The Deputy asked about the rent-a-room scheme and fuel allowance. Unfortunately, there are always challenges with the fuel allowance. Fuel allowance is a targeted payment. If an adult household member who is not reliant on long-term social welfare payment is disregarded, it reduces my ability to have a targeted scheme. It can be difficult to make a distinction between households where adult children are there temporarily or where they are always there. In exceptional cases, additional needs payments are available for people who are under pressure. My focus on fuel allowance is to expand the long-term eligibility and to ensure more people qualify for it.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_46">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_93">We all accept that, but the Government is encouraging a person to rent a room on the one hand while on the other excluding the household from the fuel allowance scheme when a person, who may have become homeless, comes back to live with their mother and father in the house. I think it is a no-brainer. I am asking for the officials to look at it.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_47" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_94">There have been many good suggestions on fuel allowance today. We will look at them all in the context of budget 2028. There will not be any changes now but we will look at them all in that context.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_48">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_95">What proportion of the Supplementary Estimate funding will support pensioners? Will the Minister consider further targeted measures for those on fixed incomes?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_49" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_96">I am very happy that 2027 will be the first year when the contributory State pension will be over €300 a week - it will be €308. The majority of the Christmas bonus portion of the Supplementary Estimate will go towards pensioners. Some 42% of the Department's budget in 2026 went towards various pension schemes. That gives a sense of the profile of the Department. It will also give a sense of the challenges we face. Going back to the earlier question about the Social Insurance Fund, we are all getting older. We will all be dependent on that Social Insurance Fund for our own pensions. We have to carefully manage it and the expenditure around it, particularly in these years.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_50">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_97">What additional resources are being provided to support people moving from social welfare into employment, especially those facing barriers due to disability, caring responsibilities or rural isolation?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_51" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_98">We have a lot of supports. I have put huge emphasis on those supports since my appointment. Somebody moving from disability allowance, DA, to employment can retain their fuel allowance for five years. In order to assist people to make that leap, we have systems in place in the Department such that somebody who moves from DA to a job can get straight back onto the DA without any inordinate delay if that job does not work out for whatever reason. Just yesterday, we launched a campaign to bring employers on board. I have made a lot of changes to the wage subsidy scheme and the workplace assistance scheme to assist employers to employ people with disabilities and to give opportunities to people with disabilities, but most importantly to allow people to use their available talents for their organisations. We have one of the worst disability employment gaps in the European Union. I am determined to change that and we have put a lot of supports in place for that.</p>
+        </speech>
+        <speech by="#PatTheCopeGallagher" eId="spk_52">
+          <from>Deputy Pat the Cope Gallagher<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_99">I welcome the Minister and his officials. I have said this before but I will say it again. When I came in here first, the parliamentary questions were that deep. Now, as a result of whoever took the decision in the Department of Social Welfare, now the Department of Social Protection, to open up the lines of communication to the offices in Longford, Sligo, Letterkenny and Buncrana to deal with questions on payments and appeals, it has saved the Department and the country a fortune. Every single one of them is very helpful and will respond quickly. They might not respond with the response we would like to hear, but at least we get it back.</p>
+          <p eId="para_100"> Getting free fuel is a major advantage when it comes to wraparound or the Sustainable Energy Authority of Ireland, SEAI. I know of some people who are just over the limit. I know there has to be a cut off. However, if someone is over the limit by €20 and they decide that they will not accept the living alone allowance, that would bring them under the limit. Is that a circuitous way to try to get around it? Would it be acceptable?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_53" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_101">I thank the Deputy for his remarks in relation to the Oireachtas lines. Even before I came to this Ministry, the Oireachtas lines were always fantastic. I might need to bow to the Deputy's experience on this, but I think it might have been Dr. Michael Woods who brought in that change. Every day, all of us in the Department of Social Protection seek to be helpful. As the Deputy said, it might not be the news people want to hear, but it is delivered with empathy and with support, and people to go that extra mile.</p>
+          <p eId="para_102"> Eligibility for SEAI schemes is a matter for the Minister, Deputy O'Brien - the other Darragh. We will always assist the Department of Climate, Energy and the Environment in relation to SEAI or whatever with our payments. As I have said throughout the morning, my focus is on expanding the eligibility for fuel allowance on a sustainable basis to ensure that it continues to be a targeted payment. We will certainly engage with the Minister, Deputy O'Brien, and his officials in relation to accountability for the warmer homes scheme and other supports under the SEAI.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_54">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_103">This is a positive day with regard to the Christmas bonus. It is an annual event at this stage that is well looked after. It will be paid next week and the overall expenditure on the Christmas bonus is welcome. It will be distributed in our communities and is definitely worthwhile. I thank the Minister for addressing that. Likewise, the fuel allowance extension last year for four weeks was a good move by the Government. It helped a number of people get over that hump with the overall cost of fuel and heating the house for that period.</p>
+          <p eId="para_104"> I have a couple of questions on the comments the Minister made. First, with regard to carer's allowance and the significant increase of 23% in the number of people who qualify for it, it seems that the disregards that have been put in place for the past number of years are working and more people are coming into the net for the allowance. What are the projections for 2027 for the overall number of people in receipt of carer's allowance? Does he know, as of now, whether it will increase by a certain percentage again?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_55" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_105">I thank the Chair for his remarks. On carers, the disregards are one element. There is no doubt about that. However, we are getting older, and I do not want to sound like a broken record coming back to that. There is a demographic issue driving demand here as well. We have found in recent years that, in preparing, we have a general issue around our demographics, which I will provide to the committee later. With regard to demand, I expect similar increases during 2027.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_56">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_106">The Minister has mentioned getting older a few times, so-----</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_57" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_107">As I look around this room, there are a lot of people for whom age does not seem to matter but equally, under the law, my Department is responsible for paying out a lot of money, and it matters for our budgeting processes. It is important that we have a serious discussion on demographics and social protection because we are changing and that is why auto-enrolment is so important and transformative. We now have 840,000-odd people who this time last year had no retirement savings plan in place. They now do because of My Future Fund. The discussion cannot end there. We have to have some serious conversations, and the review will give us a chance-----</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_58">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_108">The building has to be evacuated. I will have to suspend the meeting.</p>
+        </speech>
+        <summary eId="sum_6">
+          <i>Sitting suspended at 10.23 a.m. and resumed at 10.44 a.m.</i>
+        </summary>
+        <summary eId="sum_7">
+          <i> Cuireadh an suí ar fionraí ar 10.23 a.m. agus cuireadh tús leis arís ar 10.44 a.m.</i>
+        </summary>
+        <speech by="#JohnPaulOShea" eId="spk_59">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_109">Apologies for that interruption. We were talking about carer's allowance and the number of increases. There was a 23% increase in the number of people receiving carer's allowance. The Minister was explaining the disregards, and there are further disregards due for July 2027. Maybe the Minister could give some commentary on the profiling for next year.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_60" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_110">As I said before we were interrupted, we will provide the committee with that information. We anticipate similar demand and similar increases again in 2027 versus 2026. The disregards are one part of that, but also the fact that our demographics are changing and that the number of people in need of caring at home, outside of the hospital setting or the formal setting, is increasing as well. We are doing some work in that space and we will share that work with the committee during 2027.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_61">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_111">It is welcome that an extra four weeks of fuel allowance were given in 2026, given the cost of fuel at the time, and having a revised budget now to pay for that is welcome. The Minister mentioned that 26% of all households are now receiving the fuel allowance. That is a significant number of households. From my own experience in the past number of weeks, while I know there are changes due in January, the Department, particularly its fuel allowance section, has been helpful to a number of people who have applied. They might be over the threshold now, but it is holding on to the application, it will be looked at again come January and they need not reapply. All credit is due to the staff in that Department for assisting people who are applying.</p>
+          <p eId="para_112"> I have two other comments. The overall projections this year have been 0.3% ahead of profile. How is that done with regard to the demands for each of the schemes for 2027? Could the Minister give us some brief information on that?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_62" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_113">We spend a lot of time in preparation for budget talks looking at our schemes and where they are. Each scheme has a different profile of potential applicant, and we try to match the overall profile of the applicants to the scheme and see where the economic conditions of the country are. At the moment, we technically have full employment, so that allows us to focus on other schemes. The profile of the Department this year is one where the majority of our expenditure is on carers, disability payments and working-age payments, while jobseekers and so on is a small part of our Department. Carers will increase in 2027. We know that from the demographics. Pensioners will increase. We have a lot more control over that information as we anticipate those demographics. We have CSO data that we use, and we also look at various economic forecasts in that space too.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_63">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_114">Finally, on cybersecurity, I know the Department for Work and Pensions in England had a cybersecurity attack or something similar recently. How important is the ongoing work on cybersecurity for the Minister's Department?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_64" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_115">It is hugely important. Our technical team in the Department spends a huge amount of time and effort to ensure that our systems are updated and that they are aware of all threats. You cannot take it for granted, but I can assure the Chair that they put extraordinary work into protecting and defending people's data and the information we hold. I have confidence in their work and especially in their commitment to that protection mission.</p>
+        </speech>
+        <speech by="#MarkWall" eId="spk_65">
+          <from>Deputy Mark Wall<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_116">I want to raise with the Minister the half-rate carer's allowance among pensioners, which is an issue we have been following for a while. According to a recent parliamentary question reply I got, there has been a huge rise in those applying for and receiving half-rate carer's allowance, from 4,837 in 2016 to more than 12,000 now. They are on the State contributory pension. Is the Department tracking this? This fits into the whole fuel allowance and cost-of-disability payment issue as well. Many older people are coming to me now saying their partner needs to be cared for and they are applying for carer's allowance. There are two questions: is the Department seeing that trend of increasing numbers of recipients of half-rate carer's allowance? There was a commitment by the Government about paying full-rate carer's allowance to pensioners. Is that still a commitment from the Government?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_66" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_117">We have discussed carers a lot today. The numbers have been increasing, particularly over the ten-year period from 2016 onwards, as the Deputy said, because people are getting older, and, more importantly, they are staying at home. The half-rate carer's allowance was brought in exactly for that reason, in recognition that if one person in a couple is caring for the other, they need the backup to do that.</p>
+          <p eId="para_118">It goes to the Deputy's point earlier about the fuel allowance and how those couples face extra expenses. I acknowledge the work that the half-rate carers are doing and I acknowledge that they are on a pension.</p>
+          <p eId="para_119"> We are definitely tracking this. We are doing work at the moment in relation to the entire demographics around carers. There are about 113,000 people getting carer's allowance at the moment, and about 17,900 of those are on the half rate. They get a State pension. It is a big group but it is not the majority group. We will be sharing, during 2027, the work we are doing on carers and we want to engage with the various groups around that space first.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_67">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_120">My question to the Minister is to do with a person with a disability. If they get a job and their payment goes up, it is added to what they were getting for their disability. They might stop the disability payment and go on full-time employment, even though they have been on a disability payment. They are then taking off the housing list of whatever local authority it is. I think that is very unfair. When the Minister has cross-departmental meetings with the Department of housing, maybe he might discuss that. It happened recently to a person who was on the housing list and had been clearly identified to get a specially adapted apartment. She got a job for herself. It took this particular person a good few years to get through university because of her disability. She eventually got there and got a job, and then she was taken off Laois County Council's housing list. If the Minister is having cross-departmental talks, he should engage on that.</p>
+          <p eId="para_121"> Second, we are always encouraging employers to employ people with disabilities. They only get very short-term employment; it might be two hours a day or something like that. I would like the Minister to discuss with the Department of housing that there should be no increase in their rent when they are in a local authority housing situation.</p>
+          <p eId="para_122"> Third, I talk to an increasing number of people who come to my clinic or ring me who are on the old-age pension and who have now got a letter from the Department stating that if they have ten, 15 or 20 acres of land, the Department is valuing the land. When the value of the land is taken into account, that will immediately cut you off the pension. There are a few little things like that. I ask the Minister and especially his officials to ensure that when they are having talks with other Departments, they ensure these people in our society are protected and looked after. We give all our time encouraging people to employ people with disabilities. There is a huge grey area there.</p>
+          <p eId="para_123"> Where I live, I see two people with Down's syndrome going to work every morning and they are so happy. They are smiling. I talk to them, because I know them, when they are going to work. We cannot, on one hand, ask, encourage and give incentives to employers to employ these people and, on the other hand, penalise people who have a disability when they go to work. That is all I would like to ask. I know the answers are not for here. The Minister and his officials talk to other Departments to make sure the best possible way forward for people with disabilities is protected. That is all I would like to say.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_68" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_124">We will discuss the issues around housing. We have a social inclusion steering group that the Department of housing is represented on, and we will bring those issues to its attention.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_69">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_125">These are real issues I am bringing forward, Chairman.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_70" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_126">We will do that.</p>
+        </speech>
+        <speech by="#TomBrabazon" eId="spk_71">
+          <from>Deputy Tom Brabazon<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_127">There is obviously a lot of work we can do, for example to get the carer's allowance further down the road towards the target in the programme for Government. There are other circumstances I would see. When one person in the couple dies, the survivor - the widow or widower - maintains the house on their own with less income because one pension is gone. That creates hardships and difficulties for people. There are things that I would like to see happen in such circumstances.</p>
+          <p eId="para_128"> I listened to a recent statement by the Irish Fiscal Advisory Council that spoke about a Jenga effect when we build permanent schemes on an at-risk revenue base. Is that something that concerns the Minister and the Department?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_72" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_129">On the first issue around pensions, we have a budget measure that would extend, for pensioners, their receipt of a pension after the death of a spouse or partner. We have a budget measure that will, I hope, be approved this evening in the Social Welfare Bill to extend that for another four weeks at a 50% rate. I am conscious that it is a cliff edge at that point. It is a very difficult time for people and we want to try to make it as easy as possible.</p>
+          <p eId="para_130"> Second, it is important that we take on board the advice of the fiscal council and that we, in the Department of Social Protection, make our requests within the budgetary parameters that are set for us by the Department of public expenditure. We have very robust discussions with the Department of public expenditure that are constructive at all times. The point I make in relation to our expenditure is that it gets spent back into the economy. Social protection recipients spend money; they have to. For the majority of them, it is the only income they get. That fixed income gets spent not just in the broader economy; it is spent in the local economies. We use the post office network for many people receiving their payment. That means this money is being spent in communities the length and breadth of the country. Social protection, for me, is an investment. It is an investment in society, people and the economy. We make that point clearly ahead of every budget. The Christmas bonus we are discussing here at the moment will be spent back across the economy when it is paid out from next week.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_73">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_131">I want to follow up very quickly on that one. It reminded me that I recently received an email from a constituent - a disabled person - who needs to take 40 minutes to get to their local post office to pick up their social protection payment, or walk an hour. In the context of post office closures across the country, I think there is a bit of an issue with regard to people being able to access their payments, particularly in rural areas. I would encourage the Minister to consider that for the future.</p>
+          <p eId="para_132"> As a supplementary, I welcome the Christmas bonus and the Cabinet's decision to approve it. However, the Irish Fiscal Advisory Council had some choice words yesterday on the Government's approach to budgeting. It said there is a structural deficit of about €11 billion or €12 billion. It was particularly critical of the lack of budgeting for the Christmas bonus every year. We spoke about this about a year ago. The Minister told me it has been funded every year since 2011 or 2012, but it has never actually been budgeted for. We have these Supplementary Estimates every year to approve it.</p>
+          <p eId="para_133"> In the context of allowances, there is a Supplementary Estimate here of €240 million. If you take the Christmas bonus out of it, it would be €90 million. I want to understand whether the Minister will change that forecasting and budgeting approach in 2027. Does he intend to include the Christmas bonus budget in future Estimates for the Department of Social Protection?</p>
+          <p eId="para_134"> I would like to understand something specific with regard to the Christmas bonus. I note that in the Social Insurance Fund, there is about €228 million allocated for the Christmas bonus, and under allowances, it is €150 million. I would like to understand why it is bigger coming out of the Social Insurance Fund.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_74" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_135">In regard to the Deputy's question about payments, they can be paid directly into people's bank accounts as well. That option is there. A majority of people get their payment directly into their account. The Department is open to doing that. We have a very good relationship with post offices and we try to work on that relationship constantly. We renewed the contract with An Post earlier this year for the next number of years, so there are options available to people to avoid them having to travel long distances.</p>
+          <p eId="para_136"> Second, in relation to the bonus, it is €152 million for what we call Vote 37, the social assistance and non-benefit schemes, and €228 million for the social insurance recipients under the benefit schemes. The latter group includes contributory pensioners, for instance. People have paid into the Social Insurance Fund through their PRSI contributions over many years. When their payments come out, they are effectively getting back the money that has been invested for their retirement. That is why it comes from the Social Insurance Fund. It is not a question of a majority of it coming; it is just that the recipient's profile is made up that way.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_75">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_137">Are they typically higher earners or is it a higher level of payment?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_76" as="#Minister_for_Social_Protection">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_138">It depends on their work and contribution history. There will be people who might qualify for social protection payments, social insurance and the contributory pension. Non-contributory pensioners are covered under Vote 37. It depends on their contribution history, work history and, basically, the stamp history.</p>
+          <p eId="para_139"> In the context of the ongoing budgeting process, it has not always been paid. It was abolished in 2009 as part of the supplementary budget in April of that year. That is a good example. There was visibility in April 2009 of where the finances were going and it was abolished at that point. It was partially reinstated five years later. There was a five-year period during which it was not paid. The way in which it is paid now gives flexibility. It is a very important payment. As I said, it is money that goes straight into people’s pockets and back out again into the local economy. When it comes to prudent budgeting, the way we do it at the moment is probably the best way to do it.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_77">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_140">The Irish Fiscal Advisory Council, IFAC, disagrees. It has not been budgeted for in the past 15 years, but it has been paid. It would be prudent financial management to say that it is likely that it is going to continue to be paid. Of course, there is always the option to not pay it and make Supplementary Estimates to reduce payments but, from the perspective of IFAC and proper fiscal management, it is important to budget for it on an ongoing basis.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_78">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_141">I thank members and the Minister for their contributions. I also thank the Minister's officials for providing briefing material in advance of the meeting. We will suspend for five minutes before the committee considers the Supplementary Estimate for the Department of Rural and Community Development and the Gaeltacht.</p>
+        </speech>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_4">
+        <heading>Teachtaireacht chuig an Dáil - Message to Dáil<recordedTime time="2026-12-02T11:00:00+00:00"/></heading>
+        <speech by="#JohnPaulOShea" eId="spk_79">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_142">In accordance with Standing Order 110, the clerk will send the following message to the Clerk of the Dáil:</p>
+          <p class="indent_1" eId="para_143">The Select Committee on Social Protection, Rural and Community Development has completed its consideration of the Supplementary Estimate for public services for the year ending 31 December 2026: Vote 37 - Social Protection.</p>
+          <p eId="para_144"> Under Standing Order 110, this message is deemed to be the report of the committee.</p>
+        </speech>
+        <summary eId="sum_8">
+          <i>Cuireadh an suí ar fionraí ar 11.02 a.m. agus cuireadh tús leis arís ar 11.05 a.m.</i>
+        </summary>
+        <summary eId="sum_9">
+          <i> Sitting suspended at 11.02 a.m. and resumed at 11.05 a.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_5">
+        <heading>Estimates for Public Services 2026<recordedTime time="2026-12-02T11:00:00+00:00"/></heading>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_6">
+        <heading>Vote 42 - Rural and Community Development and the Gaeltacht (Supplementary)<recordedTime time="2026-12-02T11:00:00+00:00"/></heading>
+        <speech by="#JohnPaulOShea" eId="spk_80">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_145">Witnesses and members are reminded of the long-standing parliamentary practice that they should not criticise or make charges against any person or entity by name or in such a way as to make him, her or it identifiable, or otherwise engage in speech that might be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative they comply with any such direction.</p>
+          <p eId="para_146"> Members attending remotely are reminded of the constitutional requirement that in order to participate in public meetings, members must be physically present within the confines of the Leinster House complex. This is due to the constitutional requirement that, in order to participate in public meetings, members must be physically present within the confines of the place where Parliament has chosen to sit. In this regard, I ask any members participating via Microsoft Teams to confirm that they are on the grounds of the Leinster House campus if they wish to contribute to the meeting. I remind all those in attendance to make sure their mobile phones are switched off or on silent mode.</p>
+          <p eId="para_147"> The second item on our agenda is our consideration of the Supplementary Estimate for the public services 2026: Vote 42 – Rural and Community Development and the Gaeltacht. I welcome the Minister, Deputy Dara Calleary, and his officials. While the committee has no role in approving the Estimates, this is an ongoing opportunity for it to examine departmental expenditure, make the budgetary process more transparent and engage in a meaningful way on relevant performance issues. The Supplementary Estimate was presented to the Dáil on 17 November 2026. I call the Minister to give his opening remarks.</p>
+        </speech>
+        <speech by="#DaraCalleary" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht" eId="spk_81">
+          <from>Minister for Rural and Community Development and the Gaeltacht (Deputy Dara Calleary)<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_148">Gabhaim buíochas leis an gCathaoirleach, le baill an roghchoiste agus le cléireach agus foireann an choiste as an deis a bheith anseo ar maidin chun an Meastachán breise seo a phlé don Roinn Forbartha Tuaithe agus Pobail agus Gaeltachta. Bhí mé os comhair Roghchoiste na Gaeilge, Gaeltachta agus Phobal Labhartha na Gaeilge an mhí seo chaite agus phléigh muid an Meastachán mar a bhaineann sé le cúrsaí Gaeilge, cúrsaí teanga agus cúrsaí na n-oileán.</p>
+          <p eId="para_149"> The request covers two substantive Supplementary Estimates and a number of technical Supplementary Estimates in order to utilise identified savings to address core areas of additional demand across my Department’s programme areas. The Supplementary Estimates being considered today relate to all funding movements across rural, community, Gaeltacht and islands subheads. The substantive Supplementary Estimate<b>
+						</b>being considered consists of additional funding for the community recognition fund and funding to address an unexpected shortfall in appropriations-in-aid receipts.</p>
+          <p eId="para_150"> As committee members will be aware, the Government approved projects worth €100 million under the community recognition fund. By the end of last year, my Department had spent €57 million under the fund. This year, €19 million was made available for this area in the Revised Estimate. Due to projects completing faster than envisaged, it is expected that there will be spend of €32 million under the fund this year. In order to address the €13 million gap in required funding this year, it is intended to use some savings from within other areas of my Department. However, a substantive Supplementary Estimate of €6 million is also required in order to meet the additional funding requirement in 2026.</p>
+          <p eId="para_151"> A shortfall in appropriations-in-aid has arisen, largely due to delayed receipts from PEACEPLUS and the European Social Fund Plus, ESF+, which are both EU programmes. These receipts from the EU will now be received in 2027, rather than in 2026. As a result, my Department is seeking a substantive Supplementary Estimate of €4.484 million to address the shortfall in appropriations-in-aid in 2026. This is purely a timing issue. It has no overall impact on the Department’s expenditure of the Exchequer.</p>
+          <p eId="para_152"> With regard to the technical Supplementary Estimate requests, these relate to funding movements across both capital and current funding to utilise savings to address areas of additional demand. My Department is seeking capital-to-capital technical supplementary funding movements of €19.46 million. Under subhead A6, the rural regeneration and development fund, RRDF, while we have a strong pipeline of RRDF projects in place, due to the nature of these large-scale capital projects and timing issues, savings of €2 million are available under this subhead.</p>
+          <p eId="para_153">Within subhead B10, libraries development, savings of €360,000 are available.</p>
+          <p eId="para_154"> Total savings of €17.1 million have arisen within the Gaeltacht programme due to slower-than-anticipated progress on two projects approved under the revised national development plan. The movement of these funds have been considered and approved by the Committee on the Irish Language, Gaeltacht and Irish-speaking Community. This money will be spent on these projects in the years ahead.</p>
+          <p eId="para_155"> In summary, of the €17.1 million, there is a saving of €5 million under subhead C3, Gaeltacht support schemes, owing to a delay in the commencement of an ionad oideachais agus óige in Indreabhán. It was expected that this would start in 2026, but it will now commence in 2027. There is a saving of €10.9 million under subhead C4, Irish language support schemes, due to delays in the construction work for the redevelopment of Conradh na Gaeilge’s headquarters at 6 Harcourt Street and its redevelopment into an Irish language culture centre for the city of Dublin. There is a saving of €1.2 million under subhead C9, cross-Border co-operation, due to the time taken to identify new project possibilities for this funding envelope.</p>
+          <p eId="para_156"> The above savings amount to €19.46 million. We propose to reallocate these savings as follows: additional funding of €300,000 is required under subhead A4, rural and regional supports, given the pace of project delivery under the CLÁR programme. An additional €2 million is required under subhead A5, LEADER, again due to stronger delivery than projected for 2026. Under subhead B11, community enhancement programme, an additional €7 million in funding is required to meet demand under the community centre investment fund. Under subhead B14, Ukraine supports, an additional €13 million is anticipated to be required for the community recognition fund in 2026. My Department has an allocation of €19 million for the community recognition fund this year. Due to a high level of demand and progression of projects as the community recognition fund draws to a close, expenditure of €32 million is now expected in 2026. As I already outlined, €6 million of this required additional funding is being sought by way of substantive Supplementary Estimate. The remaining €7 million comes from savings within the Department’s subheads. Under subhead B15, the Charities Regulatory Authority requires an additional €250,000 in capital funding for costs relating to an ongoing investment in its ICT system. An additional €3 million is required within subhead C12, Islands, for the Inis Oírr pier project, given the very strong pace of delivery on that project.</p>
+          <p eId="para_157"> My Department is also seeking a number of current-to-current funding movements of €6.4 million. Savings have emerged in the following areas. There are savings of €4.89 million under subhead A4, rural supports. These savings are due to measures to be progressed as part of Our Rural Future II not being possible to deliver in 2026. These actions will be progressed in 2027. Under subhead B4, social inclusion and community activation programme, SICAP, and other local supports, savings of €1 million have arisen due to lower-than-anticipated expenditure associated with planned programme expansion. Savings of €100,000 have emerged in the subhead of An Coimisinéir Teanga relating mainly to payroll savings arising from some vacant positions, which have been filled. Savings of €500,000 have also been identified in subhead C11, public service initiatives, due to ongoing preparatory work required for the implementation of actions noted in the Action Plan for Irish Language Public Services 2026-2028 published earlier this year. It is intended that these savings, totalling €6.4 million, will be used to meet additional demands under the local enhancement programme, community services programme and the scheme to support national organisations.</p>
+          <p eId="para_158"> An additional €600,000 is required under subhead B3, community and voluntary supports, to address funding requirements under the scheme to support national organisations. Some €2 million in current funding is required under subhead B11, community enhancement programme, for the local enhancement programme. Up to now, the programme has been a capital-only scheme. However, the Minister of State, Deputy Buttimer, and I secured agreement as part of budget negotiations that €2 million in current would be provided in 2027. This provision will allow current funding supports to commence within the next iteration of the scheme.</p>
+          <p eId="para_159"> Under subhead C12, community services programme, additional funding is required to address continued pressures related to ongoing increases in the minimum wage. The Minister of State, Deputy Buttimer, and I sought to ensure that community services programme funding kept pace with these pressures. This additional funding will ensure continued strong support for community services programme organisations.</p>
+          <p eId="para_160"> An additional €600,000 is also required under subhead C3, Gaeltacht support schemes, to address demand for funding in relation to the DEIS Gaeltachta programme, the Gaeltacht summer camps scheme and the teaching assistants scheme. This was approved by the relevant committee.</p>
+          <p eId="para_161"> My Department also notes a technical Supplementary for the movement of €2 million in capital funding to current funding within subhead B6, supports for disadvantaged communities, relating to the north-east inner city. The use of this funding is decided on by an independent board. The final approvals differed from the Estimate for 2026 made over a year ago.</p>
+          <p eId="para_162"> Overall, 2026 has seen another year of very strong delivery by the Department. I thank all of the officials in the Department across the country for their considerable work and engagement on our programme. The funding movements outlined will allow the Department to put its resources to best use in supporting communities across the country.</p>
+          <p eId="para_163"> Gabhaim buíochas leis na baill agus le cléireach an roghchoiste as an deis chun é seo a phlé inniu.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_82">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_164">I will now take questions from members on the Supplementary Estimate for Vote 42 - Rural and Community Development and the Gaeltacht. I remind members participating remotely to use the raise-hand feature and to cancel it when they have spoken. I call Deputy Guirke.</p>
+        </speech>
+        <speech by="#JohnnyGuirke" eId="spk_83">
+          <from>Deputy Johnny Guirke<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_165">I thank the Minister and his staff for coming in today. I want to ask about the rural regeneration and development fund. Oldcastle is in line for a project. It is a great project. We have serious issues around the town with parking and so on. A lot could be addressed if we were successful with the RRDF. There was a public realm done for the town a couple of years ago, so this project is ready to go. I thank Meath County Council and Tidy Towns for bringing it this far. Will the Minister and his staff look favourably on this project? I hope that he will come to Oldcastle and kick-start this project in the not-too-distant future. Does the Minister have any idea when the funding might be announced?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_84" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_166">I thank the Deputy for his ongoing advocacy in relation to that particular project. The RRDF 1 call closed on 28 April. We had 52 applications, which are currently being assessed by my Department's officials. I hope to be in a position to announce details of the successful applications in the spring of 2027. I have noted the Deputy's ongoing representation. I acknowledge Meath County Council as an RRDF partner. We have had a very good relationship with it. We had very good engagement with it during the summer. As I said, the assessment process will be completed during the spring.</p>
+        </speech>
+        <speech by="#ConorDMcGuinness" eId="spk_85">
+          <from>Deputy Conor D. McGuinness<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_167">Gabhaim buíochas leis an Aire as ucht a bheith inár dteannta. Tá a fhios agam gurb é seo an tríú set do na revisions seo atá déanta aige.</p>
+          <p eId="para_168"> The appropriations-in-aid primarily relating to European Social Fund Plus and PEACEPLUS amount to about €4.5 million. I understand that the delays relate to moneys being drawn down from the European Union. Is that correct? What is the nature of the delays? How long are they? What is the outlook for those moneys coming into the Exchequer?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_86" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_169">They delays are predominantly technical. I assure the Deputy that we are not concerned about them. It is purely a timing issue. It is not going to make any difference in relation to expenditure on the programme, which is the most important thing, or in relation to our overall Exchequer spend.</p>
+        </speech>
+        <speech by="#ConorDMcGuinness" eId="spk_87">
+          <from>Deputy Conor D. McGuinness<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_170">On the savings or €1.2 million on cross-Border co-operation, is that money that has not been spent, will not be spent or cannot be spent? Is there detail on how that has arisen?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_88" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_171">We had hoped to progress more cross-Border projects during 2026. There were delays in progressing them but we are confident that we can progress them in 2027. I have looked at some draft proposals. I think we will be in a position to make investments in cross-Border projects in 2027.</p>
+        </speech>
+        <speech by="#ConorDMcGuinness" eId="spk_89">
+          <from>Deputy Conor D. McGuinness<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_172">It is good to see additional money, albeit money that has not been spent in other areas, going into the LEADER programme. Is that to fund shovel-ready projects, such as applications that have been received and approved but for which there is not sufficient funding? What is the outlook for the next LEADER programme? As the Minister knows, others and I have signalled concerns about the direction of travel and mood music in Europe. The term "mood music" might be a polite way of putting it, but in terms of the overall agricultural funding there and the impact that will have on rural development funding here, what is the longer term outlook in the Minister's estimation?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_90" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_173">In relation to the future of LEADER, as the Deputy knows, there are detailed discussions under way under the multi-annual financial framework, MFF. We have worked very hard in our Department to ensure that the interests of LEADER are very much to the heart of that negotiation. It is 35 years since LEADER was founded by the then Commissioner Ray MacSharry, and it has made an enormous difference. We want to ensure that it continues to do so. We hosted a European conference as part of the Presidency in Naas a number of weeks back and we had LEADER groups from all over Europe at it, and we emphasised to them the importance of them lobbying their national governments in this space too. I think that they possibly did not understand the pressure that LEADER might be under. I have also worked very closely with the Minister, Deputy Heydon, the Minister of State, Deputy Thomas Byrne, and the Taoiseach in relation to this programme as well.</p>
+          <p eId="para_174"> Regarding the funding for 2027, it does not change the overall expenditure on LEADER for the five-year period. As the Deputy knows, given that he has had a long involvement in this, local action groups, LAGs, and various local development companies tend to ramp up their activity and spending on projects as the LEADER period goes on. We anticipate that there will be a significant ramp-up of capital expenditure during 2027 as the capital LEADER projects go to ground or construction, etc. The expenditure profile for 2027 reflects that. Across all of our capital schemes, including LEADER and the RRDF, we are putting massive pressure on delivery partners, local authorities in particular, during 2027 - the same applies to the community recognition fund - to spend the money, deliver the projects and get them in on time. That work is leading to increased expenditure. I assure the Deputy that all of the money allocated over the LEADER lifetime will be drawn down, spent and invested in local communities.</p>
+        </speech>
+        <speech by="#ConorDMcGuinness" eId="spk_91">
+          <from>Deputy Conor D. McGuinness<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_175">I thank the Minister for that. It is really heartening to hear.</p>
+          <p eId="para_176"> I note that there is an additional €7 million being allocated to the community centre investment fund heading. Is that for shovel-ready projects that have already applied and require that money for delivery, or is it to bolster the fund? To what extent would that facilitate the delivery of new community centres? As the Minister knows, given that we have discussed the matter many times, there are towns across the State, with Dungarvan in my area a prime example, that do not have a community centre, a family resource centre or any focal point for community development work or community organisations. It is critical that funding for community centres be prioritised. There is a lot of work to do on existing facilities in terms of improvements, extensions and replacing part of the fabric, but building new centres where they do not exist has to be seen as a priority.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_92" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_177">Absolutely. There are a number of different streams to the community centre investment fund. There is obviously refurbishment. We were in a position to award funding earlier this year for equipment and small-scale refurbishment. We are currently in the assessment process as regards applications received in 2026 for investments up to €100,000. It is my intention at this point that we will open a window in late 2027 for new builds in areas that do not have community centres. The extra money that we are allocating at the moment is to allow the 2024 new builds programme to proceed. Many of those - I believe ten or 12 - are now on site and many of them are progressing rapidly towards conclusion. During 2027, we will be in a position to open a number of new builds around the country. That should progress rapidly during 2027. However, I am with the Deputy on the need for new builds. We we are focused on that, but we are looking at late 2027 for windows to open. They will be for what we call shovel-ready projects, so groups should make sure that they have everything ready, including permissions. There is no point in sending in an application for a project that may not happen. Applications are welcome for projects that will happen. We have had a lot of learning from the new build programme that we are currently in. We will run workshops during 2027 to share those learnings with potential applicants so that they can be ready, but if the Deputy is advising any group, tell them to make sure that everything is ready in terms of planning permission, legals and title.</p>
+          <p eId="para_178"> This year, we spent €3.27 million under the community centres investment fund, CCIF, to acquire 124 mobile emergency generators that can be used across the country in the event of a storm event. There are four per local authority. They are on trailers so that they can be moved into areas where they are needed. We have also supported the installation of switch equipment into community centres to allow for the safe and effective use of those generators. The CCIF has been very important in terms of refurbishment, resilience and new builds.</p>
+        </speech>
+        <speech by="#ConorDMcGuinness" eId="spk_93">
+          <from>Deputy Conor D. McGuinness<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_179">That is really good news in terms of the window opening late next year for a new build programme for community centres. The Minister and I will discuss that a lot more in the coming weeks and months, and I will certainly bring that message back to Dungarvan where there is a very active group looking at all of that to ensure that it is ready for that application process.</p>
+          <p eId="para_180"> My final question relates to the pier at Inis Oírr. I see that an additional €3 million is required to complete that. Is that due to increased costs of completion, a timing issue or a bit of both?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_94" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_181">I encourage the group in Dungarvan to visit any of the groups that are currently in the new build process. I am sure that it would be worth its while to go and visit them and walk through things with those groups. The Chair and I were dealing with a particular case in his constituency where unanticipated challenges came up, but I am pretty sure that for any group looking at a new build under the CCIF, it would be worth its while to engage with one of the groups involved in the current programme.</p>
+          <p eId="para_182"> Regarding the pier at Inis Oírr, we found that the weather in 2026 allowed for a far greater amount of work to be done than anticipated. Gabhaim buíochas le Comhairle Chontae na Gaillimhe freisin as a cuid bainistíochta ar an tógáil sin. I thank Galway County Council for its very proactive management of the project. I visited it during July. It was fantastic to see. As I said at the Irish language committee, I have confidence in the capital programmes in the Gaeltacht because once Inis Oírr started, it moved very quickly. That is allowing us to fund Galway County Council's fantastic management of this. Costs are still very much under control, and we are monitoring those costs all the time.</p>
+        </speech>
+        <speech by="#ConorDMcGuinness" eId="spk_95">
+          <from>Deputy Conor D. McGuinness<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_183">Gabhaim buíochas leis an Aire as sin.</p>
+        </speech>
+        <speech by="#MarkWall" eId="spk_96">
+          <from>Deputy Mark Wall<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_184">I welcome the Minister and his officials to this important conversation. I want to start with the CLÁR programme, which the Minister recently announced funding for. There is a region in my area, Ballitore, where five projects have received €327,000. I welcome that and thank the Minister and his Department. This funding can be transformative. Ballitore is a great village. There has not been that much investment over the last number of years, but these five projects can transform that village. It is a great programme and a great project to do. Will the Minister give me some timelines on when that money has to be spent? A number of groups have been in contact with me. They obviously welcome the good news but have asked when they need to get all the paperwork in by. The CLÁR programme is something that will be transformative for that village.</p>
+          <p eId="para_185"> On the community centre investment fund and subhead B11, the Minister is putting more money into that. When does the Minister expect those grants up to €100,000 to be announced? A number of groups in my area have put in applications and are anxious to see if they have been successful regarding that particular grant.</p>
+          <p eId="para_186"> On the issue of community centres, I have two points to discuss. I am coming across a lot of community centres that are struggling with overhead costs. Is this something that the Department has come across? I have dealt with two particular community groups in the last month, and they are really struggling with overhead costs. I have approached Kildare County Council. It is saying that, unfortunately, it does not have any facility to help. I know that the Department provided equipment grants previously, but is there something there for overhead costs, given the rising cost of electricity and the importance of these community centres to local areas? Is there something that the Minister can look at there?</p>
+          <p eId="para_187">It would be very welcome.</p>
+          <p eId="para_188"> I want to talk about community centres and libraries repurposing derelict buildings that I have spoken to the Minister about before and how we bring them back into use in public life. I am talking about my town of Athy and other towns where there are derelict buildings on the main streets that could be transformed into community buildings for various groups. I will give one example, namely the Óglaigh Náisiúnta na hÉireann , ONE, group in Athy, which, unfortunately, has to vacate the premises it is in at the moment. This group does tremendous work throughout the year in supporting parades and former members of the Defence Forces. Unfortunately, it is going to be without a home because that premises in which it has been operating is being sold. Like everywhere else, there are some derelict buildings in Athy. Will the Department look into this?</p>
+          <p eId="para_189"> The senior alert scheme is brilliant. I have raised with the Minister previously the idea of having house alarms for people in rural areas, given the importance put by gardaí on house alarms in protecting homes against burglars. The Department should look at the pilot scheme operated by Kildare County Council.</p>
+          <p eId="para_190"> The local improvement scheme, LIS, is great. I have raised it with the Minister before. When will it be open again?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_97" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_191">There were a lot of questions there. The Kildare applications relating to CLÁR stood out for me. We announced 205 projects this year. Kildare County Council deserves credit, because it focused its applications in one area as opposed to spreading them around randomly. It is good for us as politicians to spread things around, but what the council did stood out when I was looking at the applications. I will be really intrigued to see to the difference it will make to Ballitore. It normally takes 18 to 24 months from announcement and approval to delivery. The quicker it can be done, the better. We do not want to be coming back here with Revised Estimates. Kildare County Council will be in touch with the various groups.</p>
+          <p eId="para_192"> Regarding overheads, we are totally with the Deputy regarding community centres. One of the reasons the former Minister, Heather Humphreys, came up with the CCIF was that going back to the 1970s and 1980s, energy costs were not really an issue. What we have found so far with the various iterations of the CCIF is that some community centres are reporting an increase in usage of 90%. That is because they have made them more attractive and warmer. I hope we will have decisions on the CCIF by the end of January. The focus is on supporting communities with energy refurbishment. I would also draw the Deputy's attention to the SEAI schemes that are available to do that.</p>
+          <p eId="para_193"> As the Deputy knows, to date, the local enhancement programme has been a capital programme by means of which groups can get funding for small-scale capital projects. The Minister of State, Deputy Buttimer, and I have been really focused on the overhead issue for voluntary groups in general. There will be an allocation of €2 million for current funding in the LEP for 2027. We will be providing details of allocations to each local authority over the next couple of weeks in order that they will be able to get their stuff together early in 2027 and open up an application process through the LCDC network.</p>
+          <p eId="para_194"> Regarding derelict buildings, the Deputy has mentioned Athy many times. I mentioned Athy as one of the high points in the context of the RRDF. The Shackleton Experience is an extraordinary example of what can be done. Every time I hear the ads encouraging people to go, I cite it everywhere. We are also investing in a food hub in Athy. The town is one of the poster children for what can be done through the RRDF when it comes to infrastructure enhancement and dereliction remediation, social employment and tourism. We fund town regeneration officers in each county council, and they are working on projects. The application window is now open for the town and village renewal scheme. We are focused on what we can do. Under that scheme, we have the building and land acquisition measure. Many councils have taken the opportunity available via the scheme to acquire derelict buildings and transform them into community spaces.</p>
+          <p eId="para_195"> Regarding the LIS, if I had the entire €650 million budget of the Department, I still would not have enough for it. I would like to spend it all on the LIS, but my officials will not let me. We have spent €17 million and we have €17 million for 2027. This year there was huge demand in our capital programmes. Where we have capital savings we prioritise it for LIS. We were not in a position to do that for 2026, but I intend to make a major investment in LIS for budget 2028.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_98">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_196">Regarding the LIS, prior to the budget I asked the Minister for Finance if he could give the Minister's Department money for LIS. It is the one area throughout the country with which there are huge delays. We have a massive backlog in County Laois. I said this when I was a councillor as well. We have people who are paying the household charge year in and year out. What are they getting for that when roads are not taken in charge and when they have applied for the LIS and have been waiting for seven or eight years? It is very disingenuous. They are paying the household charge but they are not reaping any benefits. Where a road is taken in charge, it will be maintained. In very rural areas, there will not be lights or anything. I am delighted to hear that the Minister will have a look at putting additional funding into the LIS. When I started out as a public representative, local improvement schemes usually related to lanes where there were two or three farmers and maybe one house. That has changed. There can be roads now with five or more dwellings on them that are not taken in charge. All those people are paying the household charge and are getting zero benefit for doing so. I am really vocal about this, because I know people in my area who have been and who are getting very frustrated. They are getting very cross with people like me as a result of the fact that we are not in a position to get extra funding. That is because when the budget is introduced each year, the local authority has to refer it back to the Minister stating that it did not get funding so it cannot do the local improvement scheme. I would like the Minister to concentrate on this matter.</p>
+          <p eId="para_197"> I thank the Minister for the various projects that we have got down through the years. Every county has benefited greatly from the work of his Department. There is no question about that. We have huge projects in County Laois, and I want to acknowledge.</p>
+          <p eId="para_198"> I am delighted the Minister will be opening the programme for new builds in the middle of 2027.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_99" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_199">It will be late 2027. </p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_100">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_200">If the Department has got extra funding, it might come a little earlier than that. Clough in County Laois has all its ducks in a row with planning permission and everything. People there are waiting for that to open.</p>
+          <p eId="para_201"> I also thank the Minister for the town and village renewal scheme, which has been fantastic. Every county has benefited. My county of Laois has really benefited from the scheme. From that point of view, it is very good.</p>
+          <p eId="para_202"> Given that €21.8 million in capital funding was carried forward from 2025, what assurances can the Minister give that this money will be spent in the current financial year and that there will be no further delays in project delivery?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_101" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_203">I totally agree with the Deputy regarding the LIS. We have spent €201 million on the scheme since 2017, when the Minister at the time, Michael Ring, reintroduced it. If I could spend €201 million in one year on it, I would. If the Deputy can have a word with his boss, I will have a word with my boss and we will try to get extra money for it in 2028.</p>
+          <p eId="para_204"> Regarding community halls, we had a great evening with the Deputy in Durrow last September at the opening of the new community hall. It was an amazing night. There were hundreds of people present. It gave me a sense of the buy-in from the community in respect of that project. We are very lucky that we have a super Department, with super teams working at every level. The most important partners we have are communities that engage with and deliver our funding programmes, working in conjunction with local authorities. That is a very good scheme. We spend every cent we get. We reallocate and re-profile money, because we depend on community partners, local authorities, etc.</p>
+          <p eId="para_205">We do not send any money back to the Department of public expenditure and that is what today is about. It is re-allocating money to where we need to spend it and giving the chance to keep the money within different subheads of the Department. We spend every single cent. I can give the Deputy a guarantee on that.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_102">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_206">On my own behalf, I thank the Minister for his engagement today. In terms of the community recognition fund, significant pressure has been put on local authorities to finalise and it has come to fruition now given the fact that we need supplementary funding. Does the Minister reckon that most of this will be spent between this year and next year to close out that fund? In terms of community recognition, €57 million has been spent to date and there will be €32 million, which brings the total funding to €89 million. It has been mentioned that a further €11 million remains. Does the Minister expect that that will be spent in 2027 and 2028?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_103" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_207">Yes, Chair, we are confident that it will spent. As you have said, we have put huge pressure on local authorities. We have €5 million left for 2027 and we have put massive pressure on local authorities and on partners to do that. We will continue that pressure. The most representations I get from colleagues in this space is to give local authorities a chance. No offence, but they have had a long time to do these projects and we need to get them done.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_104">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_208">Thank you. Deputy Wall has a supplementary question.</p>
+        </speech>
+        <speech by="#MarkWall" eId="spk_105">
+          <from>Deputy Mark Wall<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_209">I want to share with the Minister the good news that 35,000 people have attended the Shackleton museum since it opened. It is absolutely unbelievable what has been done with that building and we are very proud of all that goes on with that in Athy. The original forecast was fewer than 20,000 visitors. It shows what can be done with the funding mentioned by the Minister.</p>
+          <p eId="para_210"> Recently, I met with the town regeneration officer for Kildare County Council. The scheme is another great one and people are doing great work. Will the Minister confirm that Kildare County Council, in this case, or any local authority can acquire a derelict building for a community space and that it is part of a grant available through his Department?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_106" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_211">Yes. We have, under the town and village renewal scheme, the building and land acquisition measure, BLAM. We normally open that window every springtime. It is a competitive process so they need to make a very strong and tight case and ensure it is ready to roll. The more it aligns with a town plan and the more it has the support of that town regeneration officer rather than being some sort of random building, the stronger it will score. It is a limited budget and the amount of demand always exceeds the budget.</p>
+        </speech>
+        <speech by="#MarkWall" eId="spk_107">
+          <from>Deputy Mark Wall<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_212">I thank the Minister.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_108">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_213">Something that comes up the whole time with local authorities is that they cannot get money to buy land. I am talking about a piece of land for a park for an area of a town where thousands of houses have been built without park facilities. The Department of housing tells us that we must build so many houses over the next couple of years and house building must be ramped up, and rightly so. On the other hand, all those people will be paying household charges, and I just make that point. Can a local authority apply under this fund to purchase a couple of acres of land?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_109" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_214">First, a group can apply under a building and land acquisition measure to buy land or a building that is important for the development of a community or a town. Second, under the town and village renewal scheme, we have funded projects that developed playgrounds and community facilities.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_110">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_215">I know. If a local authority does not have the land to do that, can it get a grant-----</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_111" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_216">I will have to check that detail.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_112">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_217">Please.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_113" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_218">As part of the town and village renewal scheme, the option is called a building and land acquisition measure.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_114">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_219">Exactly, and I have argued that point.</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_115" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_220">Rather than give the Deputy a wrong steer, I will send him the exact details of the scheme.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_116">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_221">Will you, please?</p>
+        </speech>
+        <speech by="#DaraCalleary" eId="spk_117" as="#Minister_for_Rural_and_Community_Development_and_the_Gaeltacht">
+          <from>Deputy Dara Calleary<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_222">Yes.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_118">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_223">Thank you.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_119">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_224">On my own behalf, the land acquisition additional measure this year, and it was just building acquisition up to now, has been very successful. We had a very successful application in Ballinagree in Cork North-West where we purchased land with the help of the Minister's Department, in collaboration with the community and Cork County Council, to build a community centre. The scheme has worked really well. I think that the acquisition measure was introduced very early in the year and the acquisition has been completed since October, which shows a great turnaround time. It is good to see that the land acquisition element has been included. It certainly is of benefit to the entire communities around the country and I thank the Minister.</p>
+          <p eId="para_225"> I thank the Minister and his officials, and members for their contributions. I also thank the Minister and his officials for providing the committee with the briefing in advance of the meeting. The select committee will stand adjourned <i>sine die</i>.</p>
+        </speech>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_7">
+        <heading>Teachtaireacht chuig an Dáil - Message to Dáil<recordedTime time="2026-12-02T11:40:00+00:00"/></heading>
+        <speech by="#JohnPaulOShea" eId="spk_120">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:40:00+00:00"/></from>
+          <p eId="para_226">In accordance with Standing Order 110, the following message will be sent to the Dáil:</p>
+          <p class="indent_1" eId="para_227">The Select Committee on Social Protection, Rural and Community Development has completed its consideration of the Supplementary Estimate for public services for the year ending 31 December 2026: Vote 42 - Rural and Community Development and the Gaeltacht.</p>
+          <p eId="para_228"> Under Standing Order 110, the message is deemed to be the report of the committee.</p>
+        </speech>
+        <summary eId="sum_10"> Cuireadh an roghchoiste ar athló ar 11.45 a.m. <i>sine die</i>.</summary>
+        <summary eId="sum_11"> The select committee adjourned at 11.45 a.m. <i>sine die.</i></summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

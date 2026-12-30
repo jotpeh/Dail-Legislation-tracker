@@ -1,0 +1,746 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_artificial_intelligence/2026-12-01/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_artificial_intelligence/2026-12-01/debate"/>
+          <FRBRdate date="2026-12-01" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_artificial_intelligence"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_artificial_intelligence/2026-12-01/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_artificial_intelligence/2026-12-01/debate/mul@"/>
+          <FRBRdate date="2026-12-01" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_artificial_intelligence/2026-12-01/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_artificial_intelligence/2026-12-01/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-17" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="AliceMaryHiggins" href="/ie/oireachtas/member/id/Alice-Mary-Higgins.S.2016-04-25" showAs="Alice-Mary Higgins"/>
+        <TLCPerson eId="DarrenORourke" href="/ie/oireachtas/member/id/Darren-O'Rourke.D.2020-02-08" showAs="Darren O'Rourke"/>
+        <TLCPerson eId="DeeRyan" href="/ie/oireachtas/member/id/Dee-Ryan.S.2025-01-29" showAs="Dee Ryan"/>
+        <TLCPerson eId="JamesGeogheganFG" href="/ie/oireachtas/member/id/James-Geoghegan.D.2024-11-29" showAs="James Geoghegan"/>
+        <TLCPerson eId="JohnnyMythen" href="/ie/oireachtas/member/id/Johnny-Mythen.D.2020-02-08" showAs="Johnny Mythen"/>
+        <TLCPerson eId="KeiraKeogh" href="/ie/oireachtas/member/id/Keira-Keogh.D.2024-11-29" showAs="Keira Keogh"/>
+        <TLCPerson eId="NaoiseOCearuil" href="/ie/oireachtas/member/id/Naoise-Ó-Cearúil.D.2024-11-29" showAs="Naoise Ó Cearúil"/>
+        <TLCPerson eId="SineadGibney" href="/ie/oireachtas/member/id/Sinéad-Gibney.D.2024-11-29" showAs="Sinéad Gibney"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM INTLEACHT SHAORGA</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Artificial Intelligence</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-01">Dé Máirt, 01 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-01">Tuesday, 01 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 11:00 a.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 11:00 a.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#JamesGeogheganFG">James Geoghegan</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#AliceMaryHiggins">Alice-Mary Higgins,*</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#SineadGibney">Sinéad Gibney</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#DeeRyan">Dee Ryan</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#KeiraKeogh">Keira Keogh</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#GarethScahill">Gareth Scahill.</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#PaulMurphy">Paul Murphy</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#JohnnyMythen">Johnny Mythen</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#DarrenORourke">Darren O'Rourke.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">* In éagmais / In the absence of Senator Lynn Ruane.</summary>
+          <summary eId="sum_5">
+            <person as="#Chair" refersTo="#NaoiseOCearuil">Teachta / Deputy Naoise Ó Cearúil sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>AI and the Creative Industries: Discussion (Resumed)<recordedTime time="2026-12-01T11:00:00+00:00"/></heading>
+        <speech by="#NaoiseOCearuil" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T11:00:00+00:00"/></from>
+          <p eId="para_12">I advise members of the constitutional requirement that they must be physically present within the confines of the Leinster House complex in order to participate in public meetings. Members are also reminded of the long-standing parliamentary practice to the effect that they should not comment on, criticise or make charges against a person outside the Houses or an official either by name or in such a way as to make him or her identifiable.</p>
+          <p eId="para_13"> The evidence of witnesses physically present or who give evidence from within the parliamentary precincts is protected by absolute privilege in respect of the presentations they make to this committee. However, they are expected not to abuse this privilege, and it is my duty as Chair to ensure that it is not abused. If their statements are potentially defamatory in relation to an identifiable person or entity, I will direct them to discontinue their remarks. It is imperative that they comply with any such direction.</p>
+          <p eId="para_14"> The purpose of today's session is to continue our discussion on AI and the creative industries. This is the third meeting on this topic. We have had some very interesting engagements with our witnesses to date. I am sure that will also be the case today.</p>
+          <p eId="para_15"> The witnesses today are from Screen Producers Ireland, the Writers Guild of Ireland and Animation Ireland. Céad míle fáilte. We are pleased to be joined by the representatives of Screen Producers Ireland: Mr. Anthony Muldoon, director of strategic policy; Ms Edel Brosnan, policy executive; and Mr. James Hickey, board member. From the Writers Guild of Ireland, we welcome: Mr. Ciarán Hayden, executive director; and Ms Jennifer Davidson, chair of the International Affiliation of Writers Guilds, who joins us online.</p>
+          <p eId="para_16">From Animation Ireland we welcome Mr. Ronan McCabe, CEO, and Ms Moe Honan, chair of Animation Ireland and owner-producer at Moetion Films in Galway. I thank them for joining us and I ask Mr. Muldoon to give an opening statement on behalf of Screen Producers Ireland.</p>
+        </speech>
+        <speech by="#" eId="spk_2">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T11:05:00+00:00"/></from>
+          <p eId="para_17">I thank the Chair and the committee for the invitation to discuss AI and the creative industries. I also extend thanks to the Chair and committee members who attended our recent audiovisual room briefing organised by Deputy Malcolm Byrne. I am the direct of strategic policy for SPI and I am also the president of the European Independent Producers Association, CEPI, which represents 3,800 producers across Europe and Canada. I am joined by my colleague, Ms Edel Brosnan, SPI policy executive and our lead on AI policy development who sits on the CEPI AI subcommittee, and Mr. James Hickey, SPI board member, who is also general counsel for the European Producers Club, EPC.</p>
+          <p eId="para_18"> Both CEPI and the EPC are engaged on an ongoing basis in responding to consultations published by the EU Commission on AI, copyright and the creative industries. I mention these interventions because of the importance of EU legislation on the regulation of AI use across Europe and to emphasise how important engagement is at that level. SPI is the national representative organisation of independent film, television, animation, and digital production companies. With over 250 independent production company members, we are recognised as the voice of independent screen production in Ireland. Our members have produced acclaimed films like "Kneecap" and "An Cailín Ciúin", documentaries such as "The Blue Road" and "Try", dramas like "Kin", "The Dry" and "Video Nasty", and entertainment shows like "Ireland’s Fittest Family" and "The Traitors".</p>
+          <p eId="para_19"> The screen industry is a significant cultural asset and an engine for economic growth and job creation across the island. Our industry currently supports 16,000 full-time equivalents. Copyright and original IP are an integral, mission-critical component of our sector’s value chain, and the creation and retention of Irish-owned IP is an essential part of growing a resilient and future-proofed local screen ecosystem in Ireland. This committee is at the forefront of the debate on AI in Ireland. It has had many meetings with various stakeholders, and I look forward to today’s discussion. We do not see this as an endpoint, but as a start, and we look forward to constant engagement as policies and tools develop. We also look forward to RTÉ, TG4, Coimisiún na Meán and Screen Ireland coming before the committee to share their viewpoints on the evolution of the guardrails for AI in our industry.</p>
+          <p eId="para_20"> AI-assistive technologies have existed for a long time. In the screen industry, they have long played a role in post-production and visual effects, which are areas where Ireland has a reputation for excellence and innovation. Recent advances in computing power and algorithms have rapidly expanded the range and capacity of AI tools available. These newer generative tools are potentially the biggest engine of change in our sector for years and they create significant new challenges for copyright and IP. AI is a new frontier for all of us, and the risks it poses are not traditional risks, but risks that are evolving at an unprecedented rate. It is a highly unregulated area that poses significant risks to the future of creativity and the ecosystem underpinning it. In the national debate on AI, we are looking for clarity on use and regulation. In the past 12 months we at SPI have attended training and information events on practical and ethical use of AI, and events on AI and sustainability. We have joined our colleagues from the Writers Guild, Screen Composers Guild, Animation Ireland, Irish Equity and other creative bodies to support Deputy Ó Snodaigh’s Private Members' motion on creativity and copyright in the era of AI that was agreed by the Dáil in July. We attended the EU Presidency event at the IFI on copyright, AI and creativity in October. We recently held an online training event with over 50 producers attending from SPI and Animation Ireland. We have conducted a survey of our members on AI use, which we will happily speak to later in this meeting. We have also recently published interim AI responsible use guidelines for our members, which we have circulated to the committee and are happy to speak to throughout the meeting.</p>
+          <p eId="para_21"> As the representative organisation for producers on the island of Ireland, SPI works closely with industry stakeholders.</p>
+          <p eId="para_22">For example, we worked with Animation Ireland, Irish Equity, the Screen Composers Guild of Ireland, the Writers Guild of Ireland and Screen Directors Guild Ireland to create the interim guidelines for implementing the European copyright directive. That was the first time a voluntary code had been introduced by any European member state. It was a bit of a moment for the sector as a whole. Most recently, we attended a meeting specifically on AI with these stakeholders to discuss updates from Screen Ireland and its policy positions. I understand that Screen Ireland has submitted a written submission to this committee in advance of today's meeting.</p>
+          <p eId="para_23"> We are looking for the following: a strong proactive protection for copyright and IP, as mandated by the EU AI Act, the EU copyright directive and the AVMSD; a seat at the table for the screen industry when it comes to AI policy, with the Department of enterprise, Enterprise Ireland and the AI Office of Ireland; inclusion of copyright and IP rights in all Government-funded or Government-endorsed AI literacy materials and training, including the obligation to comply with the EU AI Act and copyright directive; and clarity on the legal, regulatory and governance framework for AI in the screen industry. Our principal concern is that if we get the regulation of AI wrong, the entire creative value chain is at risk, which would be devastating for Ireland’s creative sector and for Irish culture. We look forward to speaking more.</p>
+        </speech>
+        <speech by="#" eId="spk_3">
+          <from> Ms Jennifer Davidson<recordedTime time="2026-12-01T11:10:00+00:00"/></from>
+          <p eId="para_24">I thank the committee members for giving us the opportunity to speak with them today. I am the Chair of the Writers Guild of Ireland, WGI, as well as the chair of the International Affiliation of Writers Guilds, IAWG. I am joined by my colleague Mr. Ciarán Hayden, our executive director. As well as our work with the writers’ guild, we are both working screenwriters in our own right. WGI is a representative organisation with some 800 members, representing screenwriters and playwrights on the island of Ireland. My apologies that I cannot be there in person today. I am in Geneva this week attending WIPO’s Standing Committee on Copyright and Related Rights to represent the IAWG on the use of artificial intelligence and its impact on copyright law.</p>
+          <p eId="para_25"> When writers hear about trillion-dollar valuations for an AI company, we do not rub our hands together thinking about our stock portfolios, economic growth or how to train an agent to steal from our colleagues. We directly equate it with an unfair transfer of value in, and control of, our life's work from us to a handful of new billionaires and the tech industry. Despite the headlines members will have seen about record boom years for the Irish screen industry, the truth is that most Irish writers do not earn anything close to a living wage from their writing income. The only way to earn a reasonable income from your craft is to write on a long-running show. Anyone who pays attention to what is happening in the world of public service television will know that soaps – as low-budget, audience-friendly shows - are facing severe cuts. They are either being axed or having their number of episodes drastically reduced, as we have seen in the UK, or facing being outsourced to the independent sector with no guarantees of ongoing contracts for freelance staff like writers. When people say that prestige shows will never be written by AI, they are probably right. If broadcasters think they can use AI tech to replace a team of 30 writers on a soap and come in under budget, however, of course they are going to be tempted, but that saving comes at a massive cost to creativity and to culture. The reality is that the reason AI might be capable of doing that is because it is already stealing our work. I do not use that word lightly.</p>
+          <p eId="para_26"> It is no secret that our members and writers worldwide reject opt-out approaches as a solution to the non-consensual use of our works by AI companies to train their models. When we talk about consent as a principle in all aspects of life, we understand that it must be sought repeatedly and enthusiastically. It cannot just be assumed. To be asked, and to have the ability to refuse, is central to this debate. It is clear that writers have not given our repeated and enthusiastic consent for the theft of our work, yet we continue to be told we can opt out as though that is a solution.</p>
+          <p eId="para_27">We urge the committee to ensure that affirmative consent must be acquired for the use of our intellectual property in AI development. That use has to be compensated with payment. We also have to make sure there is real global transparency in an industry where writers and producers work across multiple jurisdictions on a single project. If my work is protected under Irish or EU legislation, what happens if it is used by an AI developer in Japan? There is no point in having national contractual limitations if they are rendered meaningless in other countries with legislated exceptions. The AI industry is already well funded and highly influential. Major international tech companies are invested in AI companies and AI tech. These companies have the capacity and resources to treat creators fairly but they will not do so on their own. It is unacceptable to allow a powerful industry to steal our work so that it can enjoy immense profits while creative workers get nothing.</p>
+          <p eId="para_28"> One of our huge concerns is the abuse of text and data-mining exceptions, the exploitation of fair dealing legislation and the attempts by tech companies to use them as a back door to get around copyright legislation. Those limitations and exceptions were designed to support cultural institutions that otherwise could not afford access to copyrighted materials. Tech companies are now investing in those institutions. They are claiming that exceptions which were never designed for them now apply and give them <i>carte blanche </i>to ignore copyright law. The truth is they can well afford to pay for copyright; they just do not want to.</p>
+          <p eId="para_29"> We also cannot ignore the threat generative AI poses to diversity of expression. The voices of writers and artists are in danger of being lost in a deluge of derivative AI-generated outputs which require endless prompting to create anything that even remotely qualifies as human authorship. We already know of a case where writers from the Traveller community were told by a producer they could be replaced on a film in their capacity as creative consultants because the producer was confident they could use ChatGPT to translate from English into Cant. One can be sure many other writers of different diverse groups are hearing the same - that they are considered replaceable by AI.</p>
+          <p eId="para_30"> We are at a pivotal moment in history. In this moment comes the time to act to protect culture and creative works for decades to come. If we get this wrong now, we will have absolutely failed in our role to protect and promote our Irish storytelling tradition, our culture and the artists who create it.</p>
+        </speech>
+        <speech by="#" eId="spk_4">
+          <from> Mr. Ronan McCabe<recordedTime time="2026-12-01T11:15:00+00:00"/></from>
+          <p eId="para_31">I thank the Chair and members of the committee for the opportunity to appear before them today. Animation Ireland is in the unfortunate and embarrassing position of sharing the same initials as artificial intelligence but we will move on from that.</p>
+        </speech>
+        <speech by="#" eId="spk_5">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T11:15:00+00:00"/></from>
+          <p eId="para_32">We were there first.</p>
+        </speech>
+        <speech by="#" eId="spk_6">
+          <from> Mr. Ronan McCabe<recordedTime time="2026-12-01T11:15:00+00:00"/></from>
+          <p eId="para_33">We were there first. It used to be even more embarrassing but anyway.</p>
+          <p eId="para_34"> I am the CEO of Animation Ireland. I am joined by my colleague Moe Honan, chair of Animation Ireland and owner-producer at Moetion Films in Galway. Animation Ireland is the trade body for the animation industry on the island of Ireland. We represent 50 leading animation studios that collectively employ around 2,500 professionals in high-value, highly skilled careers.</p>
+          <p eId="para_35"> Animation is the cornerstone of Ireland's €1 billion audiovisual sector, contributing more than €200 million annually to the Irish economy. It is an export-focused industry that creates sustainable, high-value employment while generating inward investment, building Irish-owned intellectual property and strengthening Ireland's position as a global leader in creative production. Animation sits at the intersection of creativity, technology and innovation. It contributes directly to Ireland's digital economy through advanced production pipelines, cutting-edge technologies and highly specialised creative skills. Animation is also one of Ireland's most powerful cultural exports. Irish screen content shapes how Ireland is seen around the world, projecting our creativity, values and identity while ensuring Irish audiences continue to see their own stories, languages and experiences reflected on screen.</p>
+          <p eId="para_36"> The sector is under severe pressure and this is not a normal cycle. Global commissions of children's television fell by 18% in the year to March 2026 and streamer commissions for children's content have now fallen for four years in a row. Public broadcasters across Europe are cutting budgets and still deciding between linear and digital.</p>
+          <p eId="para_37">Funders at home and abroad face their own cuts, while asking more of producers. Studios are expected to deliver more at higher quality for less money and with fewer rights. Service work has fallen sharply. It is harder than ever to finance original IP and well-known studios in Europe have gone into liquidation. This is the context in which Irish studios must decide how to operate.</p>
+          <p eId="para_38"> Artificial intelligence as a factor in this new cycle presents both significant challenges and real opportunities for the cultural and creative industries. Much of the current debate focuses on technological advancement, productivity and economic opportunity. However, we believe insufficient attention is being paid to the consequences for human creativity, intellectual property, employment and the long-term sustainability of our creative industries.</p>
+          <p eId="para_39"> Animation Ireland has developed and adopted its own artificial intelligence policy. The policy, published in June 2025, is founded on five principles, namely sustainability, transparency, fairness, accountability and data privacy. Irish studios cannot ignore AI. Many studios already use it at some level. Used ethically and transparently, with licensed tools and human oversight, AI can potentially make production more efficient. Those gains can help Irish studios to stay competitive, keep work in Ireland rather than lose it to lower cost territories and reinvest in original IP and our people. We want Irish studios to lead on responsible use and not to fall behind.</p>
+          <p eId="para_40"> There are five issues we particularly want to bring to the committee's attention. First is copyright and intellectual property. Irish creative businesses invest years developing original stories, characters, designs and productions. The use of copyrighted works to train AI systems raises fundamental questions about consent, transparency, licensing and remuneration. Creators and rights holders must be able to understand how their work is being used and have meaningful mechanisms to protect their rights and participate in the economic value generated.</p>
+          <p eId="para_41"> Second is the distribution of economic value. We must ask who benefits financially from AI and who bears the cost. If European intellectual property and creative contributions are used to develop AI systems, we must ensure that the resulting value is not systematically transferred away from creators and independent businesses towards global technology providers.</p>
+          <p eId="para_42"> Third is employment and the future talent pipeline. Animation is centred around learning on the job. Artists, animators, designers and future creative leaders develop their skills through junior roles, experience, mentorship and collaboration. If AI automates the tasks through which people traditionally enter the industry, we risk removing the very opportunities through which future talent develops. We cannot pursue short-term productivity gains without considering the long-term consequences for employment, skills and the sustainability of the industry. Used responsibly, AI can take on repetitive tasks and free up time for training and mentoring. The aim should be to evolve entry-level roles rather than to remove them.</p>
+          <p eId="para_43"> Fourth is responsible adoption and accountability. Creative SMEs need practical support to understand the implications of AI, including copyright, data protection, confidentiality, contractual obligations and the EU AI Act. They may also need help to adopt it: access to licensed, rights-cleared tools and training through programmes such as those in Skillnet’s cultural and creative industries network. We need transparency about where AI is being used in production, meaningful human oversight and safeguards against bias in recruitment, portfolio assessment and other decisions affecting people's careers. Article 50 of the EU AI Act already requires some AI-generated content to be labelled. Practical guidance on how it applies to animation would help studios to comply.</p>
+          <p eId="para_44"> Finally, there are wider economic and societal consequences. We need to honestly measure, through cost analyses, the potential productivity gains against the implications for employment, energy consumption, infrastructure and public expenditure. If jobs are displaced, who funds retraining? If productivity increases, who captures the benefits? We believe those gains should stay with Irish studios and their workers and be reinvested in jobs, skills and original IP. Costs and benefits must be considered together.</p>
+          <p eId="para_45"> Our message to the committee is that if citizens are being encouraged to adopt AI, protecting human creativity must go hand in hand with this. The question is not whether Irish studios adopt AI, but how they do it.</p>
+          <p eId="para_46">It is what kind of creative economy we are building, who benefits from it long term, who bears its cost long term and whether it will provide sustainable opportunities for the next generation.</p>
+          <p eId="para_47"> I thank the members for their time and I look forward to the conversation today.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_7">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T11:25:00+00:00"/></from>
+          <p eId="para_48">Gabhaim buíochas, Ronan, agus gabhaim buíochas uilig. I thank everybody. I now invite members to ask questions according to the speaking rota and they have five minutes each. The first on the rota is Senator Dee Ryan.</p>
+        </speech>
+        <speech by="#DeeRyan" eId="spk_8">
+          <from>Senator Dee Ryan<recordedTime time="2026-12-01T11:25:00+00:00"/></from>
+          <p eId="para_49">Good morning to everyone and I thank them for their time. I have listened intently to the opening statements. I also had the benefit of attending the briefing session in the audiovisual room organised by Deputy Malcolm Byrne a number of months. The briefing was illuminating. It shed an initial light on this area and all of the potential impacts that AI could have on the industry and, where my worry lies, on stifling young people from choosing creativity as a career path, vocation or an area they are going dedicate their productive lives to into the future. I will start with that question, and I will come to Mr. McCabe, if I may, because he touched on it in his third point about employment and the future talent pipeline. Is it too early to see if there has been an impact yet on choices that individuals are making in terms of where to put their creative efforts or to focus their work efforts?</p>
+        </speech>
+        <speech by="#" eId="spk_9">
+          <from> Mr. Ronan McCabe<recordedTime time="2026-12-01T11:25:00+00:00"/></from>
+          <p eId="para_50">Yes, it is probably too early too say, in relation to people's choices, about what area of creativity they are going to get into. In Animation Ireland we run an organisation called the national talent academy for animation. One thing that we have been very conscious of there are pathways into the industry. We have been evolving new programmes and keeping an eye on this but any information that I have to date is just anecdotal.</p>
+        </speech>
+        <speech by="#DeeRyan" eId="spk_10">
+          <from>Senator Dee Ryan<recordedTime time="2026-12-01T11:25:00+00:00"/></from>
+          <p eId="para_51">Is Animation Ireland incorporating AI training into some of the new training it is doing?</p>
+        </speech>
+        <speech by="#" eId="spk_11">
+          <from> Mr. Ronan McCabe<recordedTime time="2026-12-01T11:25:00+00:00"/></from>
+          <p eId="para_52">We are more training people on how to deal with AI and on its ethical use. We are not doing any AI training. It is funny because we go to various markets and festivals, and I was at Annecy earlier this year. Young people generally seem to be very anti-AI. I have been at a number of screenings of films, and if it is mentioned that AI was used in the film, sometimes it gets booed. It is a bit more black and white where we are trying to be a bit nuanced about it when we can.</p>
+        </speech>
+        <speech by="#DeeRyan" eId="spk_12">
+          <from>Senator Dee Ryan<recordedTime time="2026-12-01T11:25:00+00:00"/></from>
+          <p eId="para_53">It is nice to hear that the difference is recognised by audiences, albeit more informed audiences.</p>
+        </speech>
+        <speech by="#" eId="spk_13">
+          <from> Mr. Ronan McCabe<recordedTime time="2026-12-01T11:25:00+00:00"/></from>
+          <p eId="para_54">Yes.</p>
+        </speech>
+        <speech by="#DeeRyan" eId="spk_14">
+          <from>Senator Dee Ryan<recordedTime time="2026-12-01T11:25:00+00:00"/></from>
+          <p eId="para_55">Certainly the younger people in my life, where they hear it, seem to be able to recognise an AI-generated track, whereas I would not recognise it or hear it on Spotify. They are able to recognise it more easily, although we would expect that, with AI improvements over time, that will become less and less obvious, even to an attuned ear.</p>
+          <p eId="para_56"> My background is in business, and in talking to members of the business community about AI, because it is impacting on every sector, the consensus seems to be in the private sector that AI will not take your job but the person who is skilled, tooled and able to use AI productively could take your job. Is there a balance to be struck? Do the witnesses see a future where AI is of support within the sector, or do they feel that their sector is particularly vulnerable? We see in their sector, which we do not see in all other sectors, this learning happening and this generation of new works in the style of-----</p>
+        </speech>
+        <speech by="#" eId="spk_15">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T11:25:00+00:00"/></from>
+          <p eId="para_57">It is a really challenging climate. A lot of training was done on cultural works. If an AI company has used millions of different cultural works, it is not one person who has been taken away; it is the entire cast, crew and creatives. It is everybody involved in that project who has been affected by that stealing, as Ms Davidson said.</p>
+          <p eId="para_58"> I will give an example, related to what Mr. McCabe just said there, because the Senator was asking about the impact on the industry. One of the issues, and Ms Brosnan would know this, is AI the predictive tool.</p>
+          <p eId="para_59">It is not new, it is taking the old and recycling it. I was at a festival in Rome in October and there were 14 or 15 different pitching competitions, where emerging producers were pitching to funders for development or production funding. One of the pieces of feedback was that, because some of the producers and creators had used AI in a limited capacity on their pitching decks, either in their mood trailer or on their pitch deck, they all looked the exact same. It was actually quite a negative impact on that piece of work because it was taking away the creativity in pursuit of streamlining a process, I suppose. I have to do all these things so I will do it this way. One of the challenges is going to be how funders regulate the use of AI and how we regulate the use of AI at European Union level and globally. If we do not properly stop it in its tracks and allow for IP and copyright protection, we are going to be in that cycle with things looking exactly the same. It is a massive challenge.</p>
+        </speech>
+        <speech by="#" eId="spk_16">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T11:30:00+00:00"/></from>
+          <p eId="para_60">I would add one thing. There are two sides to this question. One is in relation to the employment, which was what the Senator addressed. I think there is a vulnerability there if we do not get this right. People who have certain skill sets can be more competitive in the workplace, but if we look at the cultural and storytelling piece, I cannot see that somebody with higher tech skills can tell a better story. There are two strands in how this industry feels particularly sensitive to how we guardrail this and set it up for society. It is about the human endeavour, human creativity and desire to tell a story that connects with audiences and can move us. We all remember them and look forward to them throughout our lives. They did not come about because somebody was particularly good at AI or another technical skill. It makes up part of that package but it is not the core storytelling desire. Inside that is the human piece, the human heart and human imperfection that cracks something and makes us respond. That is the bit we need to protect.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_17">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T11:30:00+00:00"/></from>
+          <p eId="para_61">I thank everyone for being here. I have met some of the witnesses separately. I thank them for their time and their work in this area. They are all business. They are all employers or representatives of employers' bodies. Sometimes that seems to be lost where we talk about AI, the private sector and jobs in that area. We talk about the creative sector but people fail to recognise the amount of work and labour the witnesses maintain and that we have to discuss as part of this labour question. I do not believe we are necessarily talking honestly yet about AI and labour displacement. I believe AI will replace roles and to consistently say that we just need to reskill people, that people with AI skills will replace roles, is just head-in-the-sand stuff at this stage. I do not believe it myself. I really welcome the input today and the really interesting opening statements.</p>
+          <p eId="para_62"> Animation Ireland has a particular acute issue in respect of the loss of skills. It is an industry that is particularly susceptible to AI. I am interested to hear Ms Honan's thoughts. As art is plundered or extracted and used to train models, in the 2-D space, that is going to be lost to a degree. People will not train now in 2-D, and they might be quicker to train in 3-D. Are we going to see that people will stop entering and developing those skills at entry level because AI has taken that over? They know there is not paid work there. Is that a risk? I would like to hear about that angle.</p>
+        </speech>
+        <speech by="#" eId="spk_18">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T11:30:00+00:00"/></from>
+          <p eId="para_63">Even within 3-D, there are also 2-D drawings going on, and design departments. They are a little bit intermingled.</p>
+          <p eId="para_64">I take the Deputy's point that 3-D also has a software and technology department to it which is possibly more complex and expanded than a 2-D pipeline but, at the same time, there is a lot of crossover. In every project one would have a need to design and build character and visuals. Of course, there is a concern if AI is plundering - to use the Deputy's word - then that becomes a homogenous process and in the end, to Mr. Muldoon's point, everything starts to look the same. There will be a balancing to that in the human desire, to which I alluded, to create something original but we need to protect it and to preserve that pathway for someone into 2-D.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_19">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T11:35:00+00:00"/></from>
+          <p eId="para_65">A similar example in the opening statement and something that I find really upsetting is that of the Traveller community being told that they could be replaced as creative consultants with ChatGPT. The idea that people's genuine human experience, particularly of such a marginalised community, could be replaced is deeply worrying. Is AI hype playing into this devaluing and misunderstanding of what the role of a creative is and what human input means? I invite Ms Davidson to talk a little about that. Was that her example?</p>
+        </speech>
+        <speech by="#" eId="spk_20">
+          <from> Ms Jennifer Davidson<recordedTime time="2026-12-01T11:35:00+00:00"/></from>
+          <p eId="para_66">Yes it was. There is a real and valid fear among our members that writers are being seen as replaceable, particularly writers from diverse communities, minority voices and people who feel less protected and less secure in the industry. We have to remember that most writers are working in isolation. They are not part of a team and so they do not have that collective sense - which is why the guild is so important - of having colleagues that they can turn to and speak to. We are hearing these cases among ourselves in Ireland and among our colleagues internationally. In an era when we are trying to promote a much more diverse industry and much more diverse storytelling, we are really running the risk of making that even harder.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_21">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T11:35:00+00:00"/></from>
+          <p eId="para_67">Is the sense that if there is one voice from a diverse community, that is all that is needed? The model can train on that and basically represent that entire part of society. Is that the thinking on it?</p>
+        </speech>
+        <speech by="#" eId="spk_22">
+          <from> Ms Jennifer Davidson<recordedTime time="2026-12-01T11:35:00+00:00"/></from>
+          <p eId="para_68">It is hard to know exactly what the thinking is but we have seen that element of tokenism for as long as we have been trying to have a more diverse industry. There would be the token female writer, black writer or working-class writer in the writers' room and a sense that that is all that is needed to tick that box and to cover that element of diversity in storytelling. Now, it is seen, both in terms of finance and efficiency, that if technology can then be used to replace that and amplify it-----</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_23">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T11:35:00+00:00"/></from>
+          <p eId="para_69">It is seen to be easier to do that.</p>
+        </speech>
+        <speech by="#JohnnyMythen" eId="spk_24">
+          <from>Deputy Johnny Mythen<recordedTime time="2026-12-01T11:35:00+00:00"/></from>
+          <p eId="para_70">I thank all of the witnesses for coming. Their industry is more exposed to AI than many other industries. We understand that. My first question is for the Writers Guild of Ireland. As an organisation, what is its vulnerability regarding AI? What can be done to make sure the guild's members and their rights are protected?</p>
+        </speech>
+        <speech by="#" eId="spk_25">
+          <from> Mr. Ciarán Hayden<recordedTime time="2026-12-01T11:35:00+00:00"/></from>
+          <p eId="para_71">One of the things we always say is that no writer got into the industry to take shortcuts. The struggle is the work. Putting one's heart and soul on a page is the work, so there is never going to be an instance where a writer will wilfully want to use AI, and writers should never be forced to use AI. One of the things that we are very concerned about is that there are certain elements creeping in. For example, writers are being given AI treatments. A treatment is like a blocking-out of a story that one follows and one writes a script based on that. We know that members are being given treatments that have been generated by AI. We know that notes have been given that have been generated by AI. The writer's script was fed into a model which then produced some notes. We want humans to be judging the work all of the time. There is no use for AI in the editorial process. This should be all human.</p>
+          <p eId="para_72">We educate our members quite a lot on the dangers of using work when there is no way of proving the chain of title and when there are questions about where the idea came from. If it cannot be proved where it came from - and the producers would agree with this - it is unsafe and it cannot be used. It is a breach of copyright, even if it is unintentional, and that is still wrong. That is one of the things we do in terms of education.</p>
+          <p eId="para_73"> We are also looking at software that might render scripts illegible by AI, so they cannot be mined or they cannot be given notes back by some bot. These are the things we are trying to do. We are working with international colleagues to work out the best safeguards. I welcome the fact that best practices are being developed by producers. This is hugely important because we all coexist in the industry and we are all reliant on these robust, respectful relationships of trust. That is the only way we will survive. It is important that we can work together on things like that, while acknowledging that at the moment we are seeing problematic behaviours where AI is being used either carelessly or deliberately to cut costs.</p>
+        </speech>
+        <speech by="#JohnnyMythen" eId="spk_26">
+          <from>Deputy Johnny Mythen<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_74">What problems does Screen Producers Ireland envisage down the line and what does it mean when it says SPI needs clarity on the legal and regulation governance framework for AI? Is the system letting the organisation down?</p>
+        </speech>
+        <speech by="#" eId="spk_27">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_75">To put it simply, tomorrow, 2 December, is the official date for the start of Article 50 of the EU AI Act which relates to labelling for programming. This means that under certain circumstances any programme that uses generative or assistive AI in the making of the programme has to have a label devised by the EU. However, with the implementation of the AI Act in Ireland, the labelling piece is not with the AI office but with Coimisiún na Meán. The latter has not yet provided the guidance as to how the labelling will operate.</p>
+          <p eId="para_76"> The second piece is that we need the funders to give us the guidance on how they are allowing AI to operate on their productions.</p>
+          <p eId="para_77"> The third piece will be it bedding in how it all works. For example, someone is watching "Fair City" and at some point in the development of the story if an idea was fed into a system, there is a question of how the label will be shown. We do not know yet if it will be an Irish label or a European label. The unknowns here are very wide. The concern is about clarity. We do not know when someone is going to go on the wrong side of it, as Mr. Hayden said, by accident and out of carelessness, as opposed to intentionally.</p>
+        </speech>
+        <speech by="#JohnnyMythen" eId="spk_28">
+          <from>Deputy Johnny Mythen<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_78">This is my last question. Should specific guidelines apply to broadcasters such as RTÉ and TG4?</p>
+        </speech>
+        <speech by="#" eId="spk_29">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_79">Under the AI Act, broadcasters have to create their own guidelines. We understand, for instance, that RTÉ has created editorial guidelines for AI use, which it released in July. However, we do not know if they are production guidelines as well. They may work for factual programming but we are not sure if they will work for TV drama. Essentially, this comes back to the opening statement. We need to have conversations about how all of this will impact everything.</p>
+        </speech>
+        <speech by="#" eId="spk_30">
+          <from> Ms Edel Brosnan<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_80">We wrote our interim guidelines because our members were looking to us for advice and there was very little out there, either in Ireland or in the EU. I worked very closely with my colleagues in SPI to find out what was going on in other jurisdictions. Our guidelines are based on best practice in Ireland and the EU at the moment, as we understand it. However, I started writing them in March and by July I had to throw them away and start again. Then I had a draft ready in September and I had to throw it away and start again. The technology and the legal framework are moving very fast and we are just trying to keep up. I understand that Screen Ireland is working on guidelines, which should help a lot.</p>
+        </speech>
+        <speech by="#JamesGeogheganFG" eId="spk_31">
+          <from>Deputy James Geoghegan<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_81">Normally we end this committee with some sort of existential discussion about AI, so apologies for bringing that question up during the middle of it. I hope the witnesses do not mind me saying this, but one thing that gives me some comfort between this hearing and our previous hearing with creatives is that there is a common thread between all of the witnesses, that is, that the reader, the viewer or the user does not like AI-created content, for the most part. They want human-led content. Ultimately, the survival of creativity is based, to a large extent, on how humans are responding to the witnesses' creativity.</p>
+          <p eId="para_82">I ask all of the witnesses if they view AI as a threat to their art form and, if they do, how they would characterise that threat. I might go round the houses.</p>
+        </speech>
+        <speech by="#" eId="spk_32">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T11:45:00+00:00"/></from>
+          <p eId="para_83">From our point of view it is both an opportunity and a threat. The challenge is to mix it. As Mr. Muldoon said earlier, our response to this has to be nuanced because the technology is here and it has been used. As mentioned in our opening statement, visual effects have been using AI for a considerable time already. It is very much part of a normal system of how you create and edit works. AI is with us. We have to manage it and at the same time we have to be able to address the threats.</p>
+          <p eId="para_84"> To come back to the threats for a second, copyright law is utterly important from the point of view of the creative industries and dealing with AI. The challenges in copyright law and its enforcement and management are hugely important to us as an industry. In this, the writers, producers, directors and everybody involved need to make sure copyright is fully and effectively protected. Copyright exists in AI terms in relation to inputs, because our works are being used by generative AI service providers to trawl so we are victims at one end of the scale. We are also at the output end of the scale because for us to be able to make money out of the works we create, which is for the benefit of everybody, incidentally, because if we do not make money the writers do not make money, the actors do not make money and nobody makes money out of this, we have to be able to generate revenues to make money, so at the output stage it is essential as well.</p>
+        </speech>
+        <speech by="#JamesGeogheganFG" eId="spk_33">
+          <from>Deputy James Geoghegan<recordedTime time="2026-12-01T11:45:00+00:00"/></from>
+          <p eId="para_85">I do not expect witnesses to be experts on the EU copyright directive, and I certainly am not, but does anybody care to offer their perspective on the current legislative framework as it operates in Europe, the direction of travel in Europe and where they would like to see it go in terms of substantial changes that might assist their industries?</p>
+        </speech>
+        <speech by="#" eId="spk_34">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T11:45:00+00:00"/></from>
+          <p eId="para_86">Yes, the copyright directive does present very significant challenges. Article 4 is the relevant section of the copyright directive. It allows text and data mining on the part of commercial organisations while at the same time allowing rights holders to opt out. This is a complicated construct and there are difficulties on both ends. This is the transparency of those generative AT services which are using our works This is because there is a specific provision in the EU AI Act which says that generative AI service providers must disclose the details of what they are trawling to deliver their AI services. In our view, the transparency is insufficient and the exception, which is the copyright exception, is unclear. Both of them need to be improved and clarified, and this is very much a part of regulation and why it is so important for us to be here with the committee, because the members are the politicians, the legislators and the people who focus on the regulation of these things. We feel there are challenges to be addressed in relation to Article 4 of the copyright directive and Article 53 of the AI Act, which is also of concern.</p>
+        </speech>
+        <speech by="#JamesGeogheganFG" eId="spk_35">
+          <from>Deputy James Geoghegan<recordedTime time="2026-12-01T11:45:00+00:00"/></from>
+          <p eId="para_87">Does Mr. Hickey think the points he is raising now are being heard at a European level or even at a domestic level here in Ireland?</p>
+        </speech>
+        <speech by="#" eId="spk_36">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T11:45:00+00:00"/></from>
+          <p eId="para_88">They are certainly being heard at a European level because we are working very closely with European organisations on that. It is a constant ongoing discussion and people like Ms Davidson are there, for example, currently in Geneva. We are all involved in dealings with Brussels through CEPI and through the European Producers Club. All of these things are happening.</p>
+          <p eId="para_89"> At an Irish level, we really have to develop a clearer and better understanding, particularly of the importance of copyright law. I do feel sometimes that we struggle to get clear people's understanding of copyright law and its enforcement in Ireland.</p>
+        </speech>
+        <speech by="#JamesGeogheganFG" eId="spk_37">
+          <from>Deputy James Geoghegan<recordedTime time="2026-12-01T11:45:00+00:00"/></from>
+          <p eId="para_90">It would be fair to say that even though we sort of associate the creative industries with the Department of culture, ultimately copyright has to come from the Department of enterprise. Is that correct?</p>
+        </speech>
+        <speech by="#" eId="spk_38">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T11:45:00+00:00"/></from>
+          <p eId="para_91">That is one of the complications which is unfortunate in all of this. There needs to be a closer working relationship between both Departments in respect of the way in which these things are managed. It is really important for us that copyright law is recognised for the central role it plays.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_39">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-01T11:45:00+00:00"/></from>
+          <p eId="para_92">On copyright, I am interested in the inadequacies of the opt-out versus the idea of an opt-in. We know GDPR is consent based and that means consent for each use and each kind of use, versus that idea of at some point one has opted out and anything goes, perhaps.</p>
+          <p eId="para_93">I would like the witnesses to talk about the opt-in opt-out and the copyright side. In the United States, for example, there was a class action taken against Anthropic and others, for example, but the difficulty is that we do not have class action mechanisms here in Ireland. Will the witnesses comment on the balance of power when it comes to asserting copyright and how that may be bolstered? I am conscious that one of the areas where we see a lot of AI is legal letters. We know how the threat of coming up against a very well-resourced legal set of mechanisms - perhaps even themselves automated - might make it hard for individuals to assert copyright. How could that balance be shifted by the State or addressed?</p>
+          <p eId="para_94"> I would like to hear a little more on sameification. I think it is really interesting from an individual storytelling perspective, and we have talked about that, but also because the <i>exception culturelle</i> is a principle in EU law. Film will be very familiar with it. I know that those in the film industry are very aware of how that has been asserted in requirements for certain kinds of stories to be told in broadcasting. What are the dangers of us trampling on that <i>exception culturelle</i> principle, particularly with the power dynamics. It is a different thing. It is like the stage Irish. If you were an English writer using the stage Irish character, that was a particular thing. It resonates when I hear about the Traveller voice being used. A quick example of that sameification is that I spoke to somebody who talked about it in a school. Somebody produced artwork for a school project and then had a teacher put it through AI because they wanted the same effect and the certain standard they wanted to get.</p>
+          <p eId="para_95"> For the animation industry, regarding the issue of tokens, we are moving from a lot of free models that flooded the sector towards you having to buy in and leasehold certain models. Does that change the dynamic? Does that result in, for example, us having bought into a particular model which may have its particular biases and which perhaps is not going to keep responding, but we are stuck with that now because that is what we have invested in? How does the fluidity and, potentially, sameification intensify in that leaseholder model of certain AI?</p>
+        </speech>
+        <speech by="#" eId="spk_40">
+          <from> Mr. Ciarán Hayden<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_96">I might say something very briefly about opting in. One of the main services we provide for writers is contract advice. We see an awful lot of contracts and they could be anything. They could be a Frankenstein of some old AI-written contract here or there. Oftentimes, writers will sign contracts and are not fully familiar with what is in there. They do not fully understand it. One of our roles is that we very much encourage our members to send these contracts to us. Sometimes they will be completely unaware that they have opted into something they do not know. The Senator might not be aware but, in order for us to get something made as a writer, we need to assign rights to a producer. That is where the element of trust really comes in. What is really important to us is to understand that assigning rights to a producer to make something does not assign the rights for it to be fed into any AI models or anything like that. That is something that is really important to us, and active consent is just vital. It is the basis of everything.</p>
+        </speech>
+        <speech by="#" eId="spk_41">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_97">To come back to that, at both individual contract level and collective bargaining level, and this is where collective bargaining is really important and something we in Screen Producers Ireland very strongly support, it is really important that the power dynamic has to be a reasonably equal one. If the writers, composers, directors and actors are represented collectively, you have a much better situation with regard to the capacity of both sides to come to proper arrangements that involve consent and proper remuneration for all the people involved. Unfortunately, in Ireland, we are a small country with limited resources in regard to what is available to us, Animation Ireland, the Writers Guild of Ireland, the Screen Directors Guild of Ireland, etc. We need to look at focusing more resources on facilitating that kind of collective bargaining so that we can all arrive at arrangements that fully remunerate everybody involved, including the producers, directors, writers, composers and everybody else. This is something we have to focus on. It is really important.</p>
+        </speech>
+        <speech by="#" eId="spk_42">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_98">On the text and data mining, TDM, piece and the opt-in opt-out, one of the challenges is that, at European Parliament level, you have two different approaches right now. There is an MEP called Axel Voss who is leading out on a particular TDM opt-out basis, where you have a register and you have to sign up to the register. Then you are expecting the commercial provider to look at the register of who has opted out and then take them out of their training models. Then there is a Portuguese MEP called Hélder Sousa Silva, from a different committee, who is leading out on a whole different version of AI governance, opt-out, opt-in, registries and so on and so forth.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_43">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T11:55:00+00:00"/></from>
+          <p eId="para_99">We are over time. Will you finish your point?</p>
+        </speech>
+        <speech by="#" eId="spk_44">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T11:55:00+00:00"/></from>
+          <p eId="para_100">It is basically that we need joined-up thinking on it. Mr. Hickey and I, for EPC and CEPI, respectively, have done two consultations on the EU AI Act and copyright specifically. We can share information on those with the committee in order to give further guidance.</p>
+        </speech>
+        <speech by="#KeiraKeogh" eId="spk_45">
+          <from>Deputy Keira Keogh<recordedTime time="2026-12-01T11:55:00+00:00"/></from>
+          <p eId="para_101">On Ms Davidson's point on the displacement of diverse screenwriters, I was listening online but I think I am correct in stating that she was talking about a director or producer who had told a Traveller screenwriter that his services might no longer be required and that they could use ChatGPT. I am also a member of the Joint Committee on Disability Matters. I am alarmed by the fact that these AI models have been trained with data that is already prejudiced. Are we further amplifying the prejudice that we see already in society? Is there a risk that we are going to reverse progress for underrepresented screenwriters? Ms Davidson might want to expand further on her earlier comments.</p>
+        </speech>
+        <speech by="#" eId="spk_46">
+          <from> Ms Jennifer Davidson<recordedTime time="2026-12-01T11:55:00+00:00"/></from>
+          <p eId="para_102">That is absolutely the fear, and it is a valid fear. Unfortunately, we have been slipping backwards, if we look at the statistics on equality, diversity of voices and the people who are getting to tell their stories. Obviously, there are wider global financial issues in the film and television industry. Giving it the benefit of the doubt, I suspect that it is producers and financiers trying to find more cost-effective and easier ways of adding diversity to their projects and believing, wrongly, that technology is the answer. Unfortunately, as the Deputy says, that is homogenising diversity. It means that those writers are not getting the opportunity to tell those stories, and certainly not to tell those stories at the budget level they deserve.</p>
+        </speech>
+        <speech by="#KeiraKeogh" eId="spk_47">
+          <from>Deputy Keira Keogh<recordedTime time="2026-12-01T11:55:00+00:00"/></from>
+          <p eId="para_103">I might ask the representatives of the other organisations if they have seen any evidence of that in their work.</p>
+        </speech>
+        <speech by="#" eId="spk_48">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T11:55:00+00:00"/></from>
+          <p eId="para_104">It is an important point for all of us, because the AI bias, as we call it, is a real threat to society in all our institutions and how we operate. Any advancement that we have made on policy in relation to diversity is potentially undermined by everything that we are discussing here, because people cannot tell that they are receiving bias. Just to highlight it, the area of AI literacy is key for us collectively. We are interdependent on each other in terms of copyright and somebody saying what they have, or just being aware of that, but people’s household interaction with AI is also potentially putting them into this dangerous space without them even knowing it. For our industries, it is crucial that we focus on this, but for society, it is crucial as well.</p>
+        </speech>
+        <speech by="#" eId="spk_49">
+          <from> Ms Edel Brosnan<recordedTime time="2026-12-01T11:55:00+00:00"/></from>
+          <p eId="para_105">I would concur with that. We have been doing quite a lot of work on AI literacy. We had our first webinar for our members recently. It is important that people do not just learn how to use the tools, but that they know how to use them ethically and that they learn where the pain points and the dangers are. As everybody here has alluded to, the in-built bias in the AI tools is acknowledged. That is why it is important that it is a creator tool, but not a creative tool, if members see the difference. It should be an assistant, but not at the heart of the process. Also, if you are using these tools, you should be aware of the implications and of the shortcomings so that you can take remedial action within your company. I know that SPI and our members are committed to meaningful equality and diversity across all protected characteristics, and that is something we remain fully committed to.</p>
+          <p eId="para_106"> In terms of AI literacy, we are still sort of on the nursery slopes. We have been working very hard with our colleagues in Europe to find out where the pain points are. I will say that one of the things we are really concerned about is free ChatGPT, because we think that you have a lot less protection there, both for your own work and from the work of third parties.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_50">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_107">It now falls to me to ask a few questions. First, I thank all of the witnesses for being here today. It has been extremely insightful.</p>
+          <p eId="para_108"> Second, as I think we all know, we are a nation of storytellers. If we look at a beautiful peace of music, a poem, a piece of animation or a story we see on screen, what makes that unique is the experience behind it and the story that is being told. We are very fortunate in Ireland to have actors, producers and animators to bring those stories to life. I would like to think that that will never be replaced, but we do need to ensure that protections are there for those storytellers and people like the witnesses who allow storytellers to give us their stories and to enjoy them.</p>
+          <p eId="para_109"> It is important to state, from what Ms Davidson has said, that it is completely unacceptable that a member of the Traveller community was treated in such a way. That message must be conveyed strongly by this committee.</p>
+          <p eId="para_110"> I will now ask some questions and my first question is on AI labelling. Ms Brosnan spoke about the difficulty in trying to get certainty around AI labelling, even looking across Europe. From the perspective of the witnesses, how best would that labelling work? For example, at the beginning of a show should a screen display for two or five seconds a message that says some of this content has been AI generated? Recently, I thought of the following. When people watch a football match in the pub, Sky Sports has a little pint glass on the bottom of the screen. What if there were something similar that said AI or something like that so people could know that it was AI generated? I think Mr. Muldoon has ideas around that obviously.</p>
+        </speech>
+        <speech by="#" eId="spk_51">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_111">The EU AI Act has provisions about how that should be shown. The difficulty is that there is no clarity on how that actually will work. For instance, there would be grades as to how the AI was used. Is it assistive or generative to what number of seconds? In one interpretation of the Act it could be that the AI logo flashes up for two seconds every time it is used or, as the Cathaoirleach has just said, consistent, or at either the end or at the start but, unfortunately, right now there is no clarity. As the labelling only kicks in tomorrow and only for new commissions, it will take time for it to bed in. The really important thing, and we have not really spoken about it yet, is that the last thing we want to do is create a situation where audiences are put off programming features.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_52">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_112">In fairness, there is a distinction between assisted AI around editorial pieces that helps you do their job and something that has been completely created, like a piece of AI slop that we see on YouTube, for example. I think with animation we see it in particular where there are dancing bunnies and crazy stuff. In that instance, would you agree that maybe we should have a permanent logo on the bottom right-hand corner and that should put pressure on the likes of YouTube and online platforms for that to be enabled?</p>
+        </speech>
+        <speech by="#" eId="spk_53">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_113">Let us consider labelling. Tidal just took off 27 million AI-generated tracks from its service and went completely AI free because that is what the consumer paying the Tidal subscription wanted. There is also the consumer want here.</p>
+          <p eId="para_114"> Again, in terms of labelling, where the line between what is and is not acceptable generative AI use on a production is not quite clear yet. I am not trying to be unhelpful but it is that clarity that we are all seeking, because otherwise we are in a bit of a dark-----</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_54">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_115">And that is throughout Europe?</p>
+        </speech>
+        <speech by="#" eId="spk_55">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_116">Yes.</p>
+        </speech>
+        <speech by="#" eId="spk_56">
+          <from> Ms Edel Brosnan<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_117">Yes.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_57">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_118">It is not just here in Ireland.</p>
+        </speech>
+        <speech by="#" eId="spk_58">
+          <from> Ms Edel Brosnan<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_119">I reached out to my colleagues to find out what was going on when I was writing our guidelines. What I asked the question what is going on, the response I got back from, I think, 24 or 27 countries was "What is going on?"</p>
+        </speech>
+        <speech by="#" eId="spk_59">
+          <from> Mr. Ronan McCabe<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_120">It is worth making the distinction between assistive AI and generative AI. On the digital pipeline of animation, lots of studios would be using AI to assist in the pipeline. I do not know whether that needs labelling or not. I think we would be in favour of labelling. I and Ms Honan are going over to ANIMAR, which is a European policy conference that is on in Lille next week, and we will be discussing with our European colleagues what is industry best practice and what is the best standard. We will be in a better position next week. I just know, because we do a lot of children's content, that it definitely will not be a pint glass.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_60">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_121">That is the difficulty. There is the importance of the original story, the animation, the production and the song in comparison with something that has been created.</p>
+          <p eId="para_122"> Unfortunately, I am over time. There will be a second round of questions. I will let Deputy Darren O'Rourke in as part of the first round. The Deputy has five minutes.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_61">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_123">I will continue along a similar line. There is certainly a feel of what is going on generally in this space. To some degree, whether it is at European level or national level, it feels like those in the sector are scrambling, to a significant degree, to cope with a technology that is years ahead of where they are. What do the witnesses think good engagement would look like? do they have proposals? Have they had positive or negative experiences in relation to that? We hear a lot about co-design. Even in terms of the regulatory piece, how are their voices heard? I presume this stuff is helpful.</p>
+        </speech>
+        <speech by="#" eId="spk_62">
+          <from> Mr. Ciarán Hayden<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_124">One of the slight worries I would have is because we often hear it said that AI is changing all the time. It is developing at this huge pace. For me, that is quite dangerous. We should have some principle-based things. AI is here. What if it gets really good? What if it suddenly makes amazing stuff? As we have all said, nobody really has an appetite for the content that is being produced using AI at the moment. What if it gets better, however? What if it becomes acceptable? What if we let it in and suddenly it becomes the norm? That is a real fear. The more we talk to stakeholders, whether it is broadcasters, producers, organisations or anyone else, we have to look at the principle behind AI and what it is regardless of how good it gets.</p>
+          <p eId="para_125"> It is really important to state that writers in general do not have an appetite to use it whatsoever. In a way, our mission as writers is quite simple. We are at the very beginning of the process. When we talk about IP or copyright, we sometimes forget that we are talking about an idea. It is something that a human dreamed up somewhere or it is an experience they went through. The business side of things is incredibly important, but the fact that this is an idea which came from somebody else is of vital importance. My worry would certainly be that we might take our eye off the ball and suddenly things start creeping in, either accidentally or on purpose.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_63">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_126">Are there areas in which there should just be prohibitions? Should there be general prohibitions? There has been pushback in relation to that argument, and we have heard it repeatedly, is that this generates stuff that is really good and that is almost indistinguishable. We heard from people who said that they listen to audiobooks and that the discovered that a particular chapter was generated by AI.</p>
+        </speech>
+        <speech by="#" eId="spk_64">
+          <from> Mr. Ciarán Hayden<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_127">Yes.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_65">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_128">That raises the question as to whether we allow it at all.</p>
+        </speech>
+        <speech by="#" eId="spk_66">
+          <from> Mr. Ciarán Hayden<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_129">Many of the most successful films and TV shows that we have seen recently that have done huge numbers and received amazing feedback were based on incredibly original ideas. Some of the more generic, let us say, IP-based superhero films are not doing great because they have all got the same structure and rhythm. They could have been written by AI anyway. The strength of unique voices and the way something is produced, the way it looks, the way it is directed and the way the music score is put together are still incredibly important. We all know the tricks of how to make a film. I could structure a film in five minutes and tell someone to go off and write the script. However, there is always the human element. That is what makes me feel slightly secure and confident that we will not be replaced, but I still think it will be tried. That is always the fear.</p>
+        </speech>
+        <speech by="#" eId="spk_67">
+          <from> Mr. Ronan McCabe<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_130">You cannot get away from the copyright element. If they are generating particular content, the question that arises is where it came from originally.</p>
+        </speech>
+        <speech by="#" eId="spk_68">
+          <from> Mr. Ciarán Hayden<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_131">Absolutely.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_69">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_132">Yes.</p>
+        </speech>
+        <speech by="#" eId="spk_70">
+          <from> Mr. Ronan McCabe<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_133">That is one aspect. What is a little undermining for all of us FOMO - the fear of missing out. With a lot of the studios that I would talked to, even a year or 18 months ago they would have given the blanket reply of having no interest. However, I can see that those studios are being undermined because they are afraid they will get left behind. That is why we should not be afraid to robustly defend European values and European content. If we have to regulate, we should just do it.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_71">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-12-01T12:05:00+00:00"/></from>
+          <p eId="para_134">Yes. There were some discussions on copyright at European level.</p>
+          <p eId="para_135">There is an argument that existing provisions are not being robustly enforced. How do we improve on that?</p>
+        </speech>
+        <speech by="#" eId="spk_72">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_136">The relevant section is Article 53 of the EU AI Act 2024 which basically says that copyright law should be enforced in the European Union. It then says there should be guidelines on how it is enforced and there should be transparency disclosure by generative AI service providers. That section is hugely important. It lands on top of the copyright directive, Article 4. There are concerns about Article 4 of the copyright directive because it went back to 2019. It was probably formulated at a time when these things were not quite as well understood. It probably needs to be looked at more carefully. As Mr. Muldoon said, there are consultations going on, with a whole list of suggestions about how things might be changed or improved, all of which is very good.</p>
+          <p eId="para_137"> What is really important in an Irish context is that we also engage in all this regulation. We have to work with Coimisiún na Meán and with regulators here, but what is important is regulation which works, is effective and is enforced. That is where the committee members as legislators have a hugely important role in all of this. That is something I would like to make sure we constantly come back to. I would particularly like to make sure that copyright legislation is constantly discussed at Dáil, Seanad and Oireachtas level. It is essential.</p>
+        </speech>
+        <speech by="#DeeRyan" eId="spk_73">
+          <from>Senator Dee Ryan<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_138">I thank everyone for their contributions. It has been an interesting discussion. Certainly, they have given us a lot to consider. We have a unique opportunity with the Minister for enterprise also currently wearing the Minister for culture hat and the Minister of State with responsibility for AI being under the Minister for enterprise. I would ask respectfully if it might be an opportune time to get any requests on those two areas and the work that needs to be done across Departments to us in order that we can make representations to the Minister for his prioritisation.</p>
+          <p eId="para_139"> I note Mr. Hickey's acknowledgement that AI provides opportunities as well. As he said, special effects have made good use of technology for many decades to the thrill of audiences. Likewise, Ms Brosnan made the point that it should be a creator tool, not a creative tool, and within AI literacy there are opportunities to use it. Anecdotally, I can tell them on the visual art side of things, being the daughter of an artist, I am aware of some artists who are still creating their own original works but will then take that and will ask AI for feedback. It is up to them whether they incorporate those suggested enhancements. It is still very much a human decision. In that instance, all of the literature and analysis of what makes a Picasso great or what makes a piece of artwork successful is being offered to the artist in a way for them to choose whether to incorporate it, which is the point I would make.</p>
+          <p eId="para_140"> I am very interested in the copyright discussion and I thank Mr. Hickey for highlighting it so well today. It is about the potential that-----</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_74">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_141">The Senator may want to leave time for an answer.</p>
+        </speech>
+        <speech by="#DeeRyan" eId="spk_75">
+          <from>Senator Dee Ryan<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_142">-----the early stage creative process could be impacted, that scripts being fed into generative AI for notes on them end up being used to train and, similarly, that pitch ideas are being used in a different way than was originally intended. Apologies, if they do not have time to contribute. I am merely thanking them.</p>
+        </speech>
+        <speech by="#" eId="spk_76">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_143">The user, when they do that and ask for feedback, is also accepting the rights, terms and conditions of the app they have just asked and they are providing more material for training. It is just to highlight that.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_77">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_144">Sometimes unaware.</p>
+        </speech>
+        <speech by="#" eId="spk_78">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_145">Yes.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_79">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_146">Apologies, I had to pop out for a minute. Picking up on what Mr. Hickey said about the opportunities and threats, he gave an example of AI being used in a positive way in the effects area as opposed to the more extractive way we have been describing. I am curious. I feel we are at a stage of the debate where perhaps we need to start distinguishing between types of AI because it is an unhelpful term right now, where it is being blanketed. When people ask if you use AI and we say we do, they say that is grand and they do not refer to the more sinister elements of AI. I am keen to hear what the witnesses think about that and how could we approach that.</p>
+          <p eId="para_147"> On their reference to the EU level, we spoke about this last week with some contributors, also from the creative sector. We spoke about deregulation being a very dominant agenda right now in Europe. Is that serving their industries? That is to everyone.</p>
+        </speech>
+        <speech by="#" eId="spk_80">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_148">On the EU piece, I was just saying to Mr. Hickey that this simplification agenda is 100% impacting what we need as an industry.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_81">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_149">Does Mr. Muldoon understand that to mean deregulation?</p>
+        </speech>
+        <speech by="#" eId="spk_82">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_150">I understand it to mean more of less, effectively. For example, the copyright directive is up for revision and all the feedback we are getting from Brussels is they are not going to open it. They are going to leave it, because of the simplification agenda. However, as Mr. Hickey pointed out, the directive has been in since 2019. We brought it in in 2021 or 2022 in a statutory instrument. Everything has changed significantly since then. Even only on an AI basis, it has changed significantly since then.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_83">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_151">Is that because of the digital omnibus? Was that partially because of that?</p>
+        </speech>
+        <speech by="#" eId="spk_84">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_152">No. The simplification agenda is coming out of that desire from the Commission President and the current Commission that they want to make everything simpler for business.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_85">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_153">The digital omnibus, to me, was a vehicle by which simplification was being achieved. They said that. They said that, basically, they wanted to hollow out - they did not use the term "hollow out", which I would use - some of the AI Act and some of the general data protection regulation, GDPR, on the basis of simplification. I understand that some small tech companies need simplification. There is duplication but, for me, it has been hijacked by big tech to simply deregulate.</p>
+        </speech>
+        <speech by="#" eId="spk_86">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_154">If you look at what the Commission is doing with copyright consultation, specifically, on AI copyright, it is carving it out themselves. That is a challenge. As Senator Ryan said, it is a part of what we are doing and to carve it out separately to everything else suggests there is a carve-out. There is not a carve out. It is all built in together, is it not?</p>
+        </speech>
+        <speech by="#" eId="spk_87">
+          <from> Mr. Ronan McCabe<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_155">When Deputy Gibney stepped out there, we made the point on animation that there is a distinction between assistive AI and generative AI. Even some of the software that some of the studies are incorporating AI as well. That is something else we need to be aware of. It cannot just be a blanket ban. You need to be subtle about it.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_88">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_156">Does Mr. Hickey want to add anything?</p>
+        </speech>
+        <speech by="#" eId="spk_89">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_157">In terms of the EU AI Act, it was positive in the sense that it was an intervention and regulation, which was what was needed in the circumstances. It also recognised different levels of AI impact, so the principle of how the thing is going forward is making sense.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_90">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_158">Agreed.</p>
+        </speech>
+        <speech by="#" eId="spk_91">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_159">The detail, as always, is the problem. The devil is in the detail in terms of both copyright and how AI is regulated overall. Going back to one thing-----</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_92">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_160">We do not have time. Sorry, Mr. Hickey.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_93">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_161">We will talk to Mr. Hickey again. I thank him.</p>
+        </speech>
+        <speech by="#KeiraKeogh" eId="spk_94">
+          <from>Deputy Keira Keogh<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_162">I will go back to the Writers Guild of Ireland. They said that anybody who is paying attention knows that soaps, as low-budget, audience-friendly shows, are facing severe cuts, etc., and that they offer more security in terms of contracts. We are seeing a slowdown on public service TV in terms of soaps, but to my inexperienced eyes, I am seeing an explosion in the commercial streaming services. Are our writers getting the opportunity to engage with the likes of Netflix and Disney? Are those contracts not secure? I seek a better understanding because that is a big statement.</p>
+        </speech>
+        <speech by="#" eId="spk_95">
+          <from> Mr. Ciarán Hayden<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_163">I might let my chairperson answer that one. She is in the best position to do so.</p>
+        </speech>
+        <speech by="#" eId="spk_96">
+          <from> Ms Jennifer Davidson<recordedTime time="2026-12-01T12:15:00+00:00"/></from>
+          <p eId="para_164">I am happy to talk to that. The reality is that when it comes to those big streamers and those big international productions, very few of those are written by Irish writers. They tend to be written by international writers - US writers or UK-based writers. Occasionally, there will be one or two Irish writers on a team, but we are certainly not seeing that work going to our members. We do a survey every year to see how our members are feeling about the industry and, crucially, to see what they are earning.</p>
+          <p eId="para_165">The only writers who are able to earn anything close to a consistent living are those on "Fair City", and we all know the level of instability there, what with the financial impact on public service broadcasters globally at the moment. It would be foolish to think that RTÉ is not looking at ways of cost saving.</p>
+        </speech>
+        <speech by="#KeiraKeogh" eId="spk_97">
+          <from>Deputy Keira Keogh<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_166">In the interest of the time, we spoke earlier about needing to further resource Skillnet in terms of teaching young writers coming in on how to best use AI. Is more support needed there as well in terms of supporting our Irish writers to get a piece of the pie on the international stage? We cannot necessarily keep "Fair City" going for the next century, but how do ensure the future for our writers?</p>
+        </speech>
+        <speech by="#" eId="spk_98">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_167">I will quickly-----</p>
+        </speech>
+        <speech by="#" eId="spk_99">
+          <from> Ms Jennifer Davidson<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_168">There are a lot of trading opportunities for writers already. Irish writers are particularly well served when it comes to training and mentorship. Where we are less well served is in opportunities to build on that craft and to get those bigger budget and higher value gigs. That is where the emphasis needs to go. There are things like section 481 relief, which has trainee provisions in various categories, but because most of those provisions only kick in at production stage, the writing has already happened, so there are not necessarily mandated opportunities for Irish writers to be involved.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_100">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_169">My apologies, but I will stop Ms Davidson there. I will let Ms Honan in.</p>
+        </speech>
+        <speech by="#" eId="spk_101">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_170">To move away from the "Fair City" versus the international model discussion, there is a significant piece in between, which is where Irish production companies, including our own in animation, will develop IP, co-produce with European partners and, through the funding opportunity that Government agencies allow us to access, form writing teams and give the jobs to Irish writers who contribute into the international space that way around. I wanted to say that just so it did not get lost.</p>
+        </speech>
+        <speech by="#JohnnyMythen" eId="spk_102">
+          <from>Deputy Johnny Mythen<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_171">Collective bargaining was mentioned, and I agree that it is important. Ms Davidson raised the issue of writers and producers working across different jurisdictions and gave the example of Japan. How does she think it is possible to control this? I know it is a tough question.</p>
+        </speech>
+        <speech by="#" eId="spk_103">
+          <from> Ms Jennifer Davidson<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_172">That is where global organisations like the World Intellectual Property Organization, WIPO, and initiatives UNESCO's 2005 convention are important in terms of governments and politicians coming together to look at how we can have robust global legislation to make sure that all writers and creators in any part of the world, whether it is the global north or south, are treated equally and fairly. I am not a copyright lawyer. Some of this is certainly beyond my expertise, but the global conversation is important.</p>
+        </speech>
+        <speech by="#JohnnyMythen" eId="spk_104">
+          <from>Deputy Johnny Mythen<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_173">Regarding what we can do domestically, when taxpayers' money is used to sponsor production companies and studios that use generative AI to replace human writers, should a binding protection for writers and performers be a condition on the use of public money?</p>
+        </speech>
+        <speech by="#" eId="spk_105">
+          <from> Mr. Ciarán Hayden<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_174">That is an interesting question. We know of other territories where that exact thing happens. I think it is in New Zealand, and Ms Davidson will correct me if I am wrong, where no publicly funded show can have AI. It will get its funding pulled if AI is used. I believe it is generative AI and I am sure about assistive or analytical AI, but that is certainly something that should be looked into. I know that a lot of writers and producers' lives are spent applying for funding. That is their life; they are doing applications. One of the worrying things for us is that funding bodies such as Screen Ireland and the Arts Council are seeing a lot of applications being done by AI. We are very against that because a lot of this is about communicating your vision for a project. If someone is feeding something into a machine and using AI to produce the themes, cultural identity or overarching emotion that they want an audience to feel, how are they going to get that movie made and communicate its power? The use of it in funding is a real worry, and it also means that it is oversaturated in general.</p>
+          <p eId="para_175">Screen Ireland is not able to deal with the number of applications being submitted, and we suspect it is because AI is being used in a lot of them.</p>
+        </speech>
+        <speech by="#" eId="spk_106">
+          <from> Mr. Ronan McCabe<recordedTime time="2026-12-01T12:25:00+00:00"/></from>
+          <p eId="para_176">To show how far we have to travel, some of the funders ask applicants to declare whether they used AI in their application, yet it says on the form that it will not affect whether they get the funding. We do not know what the implications for that are, but there needs to be consequences as well.</p>
+        </speech>
+        <speech by="#" eId="spk_107">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:25:00+00:00"/></from>
+          <p eId="para_177">This goes back to the issues of clarity and regulation. We need the funders to tell people what their boundaries are. At EU commission level, Creative Media Europe puts its funding applications through an AI checker, because while people are supposed to declare it, there is also a checker it can be put through because it gets thousands of applications, so it is totally legitimate.</p>
+        </speech>
+        <speech by="#JamesGeogheganFG" eId="spk_108">
+          <from>Deputy James Geoghegan<recordedTime time="2026-12-01T12:25:00+00:00"/></from>
+          <p eId="para_178">This has been a really interesting discussion, and I acknowledge all of the work the witnesses are doing, not just at a national but at a European level too. It sounds like they are all presidents of their relevant organisations, which is really impressive, encouraging and great for the arts in Ireland. I want to take up Mr. Hickey's point and Senator Ryan's strategic observation that the current Minister is across two Departments, at least temporarily. As a recommendation for our committee, what would that closer alignment between these two Departments as it relates to the function of copyright issues look like?</p>
+        </speech>
+        <speech by="#" eId="spk_109">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T12:25:00+00:00"/></from>
+          <p eId="para_179">In the short term, it is inputting into the way EU legislation is being developed at this time. The copyright directive is up for discussion at EU level. There are lots of proposals and suggestions about how it might be improved and changed, and that is where the Department can engage both with us, as people involved in the sector, and with the European Union because Irish support of strong copyright legislation is part of what Ireland should be doing at EU level in this as well.</p>
+        </speech>
+        <speech by="#JamesGeogheganFG" eId="spk_110">
+          <from>Deputy James Geoghegan<recordedTime time="2026-12-01T12:25:00+00:00"/></from>
+          <p eId="para_180">I think that the creative industries have enormous support among the Irish public on any matters that support and defend Irish art. It is perhaps at the same level of our food, and maybe more so. In terms of our exports, there is nothing that we are prouder of as Irish people than our artists and art works that we produce. Is Mr. Hickey dissatisfied with the level of engagement at an Irish level on the copyright directive? How would he characterise that? Mr. Hickey mentioned that it might help if the Department of culture were involved. What did he mean by that? The other witnesses should also feel free to offer their observations as we file our report and make recommendations.</p>
+        </speech>
+        <speech by="#" eId="spk_111">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T12:25:00+00:00"/></from>
+          <p eId="para_181">It is a difficult challenge because, as the Department of culture will point out, it has been under the remit of the Department of Enterprise, Tourism and Employment for a long time. In fairness to the civil servants, this is something that historically has been left in two spaces at the same time, but we encourage a greater level of cross-departmental participation in these things, and as the Senator pointed out, the fact that the one Minister is currently in charge of both Departments is a strange but wonderful opportunity. Coming back to copyright law at EU level, that is something where the changes are going to happen in the short to medium term, as they are with the EU AI Act in terms of its impact on copyright, so that is where the focus should be. However, it should then come back to this Parliament and be something that is discussed, and not as a statutory instrument, which is the way the original copyright directive was implemented and something I would complain about. The original copyright directive was implemented by a statutory instrument, and TDs and Senators were not given the opportunity to discuss it, which is what should have happened.</p>
+        </speech>
+        <speech by="#JamesGeogheganFG" eId="spk_112">
+          <from>Deputy James Geoghegan<recordedTime time="2026-12-01T12:25:00+00:00"/></from>
+          <p eId="para_182">Through the Chair, we can perhaps identify the relevant officials who have responsibilities in this area and who are engaging at a Council level, and perhaps we can hear from them at an online or offline briefing.</p>
+        </speech>
+        <speech by="#" eId="spk_113">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:25:00+00:00"/></from>
+          <p eId="para_183">Before the statutory instrument came in, there was a prolonged consultation period on various articles of the directive, and in the EU version of the directive, there were possible carve-outs for specific industries. At the time, we made the argument that because of how the audiovisual sector works, it needs a carve-out, and it was not listened to. It meant that we, as a voluntary group of bodies, had to get together to devise interim guidelines to implement the carve-out that we thought needed to happen in the first place. As Mr. Hickey said, that conversation needs to happen.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_114">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:25:00+00:00"/></from>
+          <p eId="para_184">The last few minutes are mine. This is a question for Animation Ireland. Are many Irish animators in receipt of the creator funds from the likes of YouTube or other online platforms?</p>
+          <p eId="para_185">Let us say YouTube, for example.</p>
+        </speech>
+        <speech by="#" eId="spk_115">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_186">Any of us could be. We would not be dealing with individual animators on that level.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_116">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_187">The reason I asked is that sometimes it is hard to quantify the financial impact. However, an example might be something like "Peppa Pig". Brown Bag Films was initially involved with "Peppa Pig", was it not? </p>
+        </speech>
+        <speech by="#" eId="spk_117">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_188">I am not sure.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_118">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_189">Those creators might not be getting the same revenues as they were before AI slop started going up. I am trying to get to a point where we can prove that there are financial implications to AI slop appearing on the likes of YouTube.</p>
+        </speech>
+        <speech by="#" eId="spk_119">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_190">The issue the Cathaoirleach is raising cuts across a separate piece of European law. The audiovisual media services directive, AVMSD, which is the regulation at a European level for broadcasting and streaming, is being revised and one of the issues is whether YouTube should be classified as a broadcaster under the directive, which relates to what the Cathaoirleach just said. It would be forced to start sharing revenue and to invest in European content.</p>
+        </speech>
+        <speech by="#" eId="spk_120">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_191">Taking YouTube as an example and not singling it out, but let us just look at it-----</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_121">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_192">We can also say TikTok to expand it-----</p>
+        </speech>
+        <speech by="#" eId="spk_122">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_193">Yes, or whatever. There is no meaningful remuneration for any such IP holder or any content provider because it is not classified as a broadcaster.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_123">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_194">It is hard sometimes to find the exact evidence that artists have been hard done by, or that their work has financially rewarded somebody or something else. We could use that as an example, and I am sure there are other examples where we can say, "This was a revenue stream, and it's no longer a revenue stream or not to the same extent."</p>
+        </speech>
+        <speech by="#" eId="spk_124">
+          <from> Mr. Anthony Muldoon<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_195">It is more about the models that are active right now as opposed to AI specifically. Apart from the algorithm, the model of YouTube is to take someone else's work and profit off it. That is the model. It will say that it has pumped €8.6 billion into the European creative economy in the last year and supported 200,000 jobs, but it is not doing that; other people are doing it, and it is benefiting from the distribution model it created. It cuts across different fields. So far today, we have talked about the EU AI Act, the copyright directive and the AVMSD because they are all connected right now, and AI is almost fastening that together.</p>
+        </speech>
+        <speech by="#" eId="spk_125">
+          <from> Ms Moe Honan<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_196">Algorithms are obviously influencing that piece the Cathaoirleach outlined regarding what is being most watched, and that is not something we can penetrate.</p>
+        </speech>
+        <speech by="#" eId="spk_126">
+          <from> Mr. James Hickey<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_197">I want to briefly come back to the AVMSD, which Mr. Muldoon referred to. It also provides for opportunities whereby those organisations that are taking revenues out of jurisdictions can contribute back through so-called levies and investment obligations. This is a way in which the members, as legislators, can help us by making sure there is a balance between what the likes of Netflix, Amazon, Disney and Sky are taking out of Ireland, on the one hand, and what can be put back into Irish culture and storytelling by writers. Screen Producers Ireland is absolutely committed to supporting Irish writers developing Irish works in Ireland so that we can go onto the international stage.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_127">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:30:00+00:00"/></from>
+          <p eId="para_198">Hear, hear. That is a nice note to leave today's meeting on. I thank all of our witnesses for being here today and Ms Davidson for attending online. I know that she has a busy day in Geneva, and we appreciate her attending online, as we do all our witnesses who came into Leinster House. We also appreciate the insights they shared with us. It has been an eye-opening session, similar to all of the sessions we have had on AI and the creative industry thus far, and we will continue in that vein.</p>
+          <p eId="para_199"> We are going to suspend for a moment before we go into private session.</p>
+        </speech>
+        <summary eId="sum_6">
+          <i> Cuireadh an suí ar fionraí ar 12.34 p.m. agus cuireadh tús leis arís i seisiúin príobháideach ar 12.36 p.m.</i>
+        </summary>
+        <summary eId="sum_7">
+          <i> Sitting suspended at 12.34 p.m. and resumed in private session at 12.36 p.m.</i>
+        </summary>
+        <summary eId="sum_8">
+				</summary>
+        <summary eId="sum_9"> Cuireadh an comhchoiste ar athló ar 1.11 p.m. go dtí 11 a.m., Dé Máirt, 15 Nollaig 2026.</summary>
+        <summary eId="sum_10"> The joint committee adjourned at 1.11 p.m. until 11 a.m. on Tuesday, 15 December 2026.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

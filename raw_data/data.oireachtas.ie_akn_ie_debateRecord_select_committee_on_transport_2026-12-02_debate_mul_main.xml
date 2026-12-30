@@ -1,0 +1,1057 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_transport/2026-12-02/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_transport/2026-12-02/debate"/>
+          <FRBRdate date="2026-12-02" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/select_committee_on_transport"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_transport/2026-12-02/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_transport/2026-12-02/debate/mul@"/>
+          <FRBRdate date="2026-12-02" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_transport/2026-12-02/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_transport/2026-12-02/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-18" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="CathalCrowe" href="/ie/oireachtas/member/id/Cathal-Crowe.D.2020-02-08" showAs="Cathal Crowe"/>
+        <TLCPerson eId="DarraghOBrien" href="/ie/oireachtas/member/id/Darragh-O'Brien.D.2007-06-14" showAs="Darragh O'Brien"/>
+        <TLCPerson eId="EmerCurrie" href="/ie/oireachtas/member/id/Emer-Currie.S.2020-06-29" showAs="Emer Currie"/>
+        <TLCPerson eId="GraceBoland" href="/ie/oireachtas/member/id/Grace-Boland.D.2024-11-29" showAs="Grace Boland"/>
+        <TLCPerson eId="LouisOHara" href="/ie/oireachtas/member/id/Louis-O'Hara.D.2024-11-29" showAs="Louis O'Hara"/>
+        <TLCPerson eId="MichaelCollins2016" href="/ie/oireachtas/member/id/Michael-Collins.D.2016-10-03" showAs="Michael Collins"/>
+        <TLCPerson eId="MichaelMurphy" href="/ie/oireachtas/member/id/Michael-Murphy.D.2024-11-29" showAs="Michael Murphy"/>
+        <TLCPerson eId="PaDaly" href="/ie/oireachtas/member/id/Pa-Daly.D.2020-02-08" showAs="Pa Daly"/>
+        <TLCPerson eId="RodericOGorman" href="/ie/oireachtas/member/id/Roderic-O'Gorman.D.2020-02-08" showAs="Roderic O'Gorman"/>
+        <TLCPerson eId="ShaneMoynihan" href="/ie/oireachtas/member/id/Shane-Moynihan.D.2024-11-29" showAs="Shane Moynihan"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole eId="Minister_for_Transport" href="/ie/oireachtas/role/minister/transport" showAs="Minister for Transport"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN ROGHCHOISTE UM LOMPAR</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Select Committee on Transport</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-02">Dé Céadaoin, 02 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-02">Wednesday, 02 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Roghchoiste le chéile ag 09:30 a.m.</summary>
+        <summary class="Center" eId="sum_2">The Select Committee met at 09:30 a.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2"/>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#GraceBoland">Grace Boland</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#MichaelCollins2016">Michael Collins</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#CathalCrowe">Cathal Crowe</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#EmerCurrie">Emer Currie</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#PaDaly">Pa Daly</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#ShaneMoynihan">Shane Moynihan</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#DarraghOBrien">Darragh O'Brien (Minister for Transport)</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#RodericOGorman">Roderic O'Gorman</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#LouisOHara">Louis O'Hara.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">
+            <person as="#Chair" refersTo="#MichaelMurphy">Teachta / Deputy Michael Murphy sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Estimates for Public Services 2026<recordedTime time="2026-12-02T09:30:00+00:00"/></heading>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_3">
+        <heading>Vote 31 - Transport (Supplementary)<recordedTime time="2026-12-02T09:30:00+00:00"/></heading>
+        <speech by="#MichaelMurphy" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T09:30:00+00:00"/></from>
+          <p eId="para_12">We do not have any apologies. This meeting has been convened to consider the 2026 Supplementary Estimates for Vote 31, Transport.</p>
+          <p eId="para_13"> Members are reminded of the long-standing parliamentary practice to the effect that they should not comment on, criticise or make charges against a person outside the House or an official, either by name or in such a way as to make him or her identifiable.</p>
+          <p eId="para_14"> I thank the Minister, Deputy Darragh O'Brien, and his officials for attending and assisting our consideration of the Estimates. I also thank them for the provision of the information related to the Estimates. I propose that the Minster would make some brief opening remarks, after which I will invite members to contribute. Is that agreed? Agreed.</p>
+        </speech>
+        <speech by="#DarraghOBrien" as="#Minister_for_Transport" eId="spk_2">
+          <from>Minister for Transport (Deputy Darragh O'Brien)<recordedTime time="2026-12-02T09:30:00+00:00"/></from>
+          <p eId="para_15">Táim buíoch den choiste as an gcuireadh bheith anseo ar maidin. I am pleased to have the opportunity to discuss the 2026 Supplementary Estimate for the Department of Transport. The Supplementary Estimate is in two parts, a substantive Estimate voting additional funds to the Department, as well as a technical Estimate. In total, €307 million in additional funds will be allocated to the Vote.</p>
+          <p eId="para_16"> Taking the substantive supplementary first, €222 million in capital funding will be allocated to MetroLink. When the national development plan, NDP, was announced in summer 2025, an indicative €150 million was allocated to progress MetroLink in 2026. However, as members know, An Coimisiún Pleanála then approved the railway order, and only one judicial review application was initiated. Thankfully that was mediated out, and it was achieved within three months. I thank Transport Infrastructure Ireland, TII, for the work it did on that. With that mediation, the case was withdrawn in the High Court in January of this year. The withdrawal of the legal challenge was a welcome development, and having an operative railway order has resulted in the need to reschedule some of those costs. We are basically ahead of where we thought we might be. It essentially brought forward €222 million, which was previously expected to be spent in future years. This funding will facilitate the progression of advance and enabling works ahead of the main construction phase, including site clearance, utility diversions and archaeological investigations. On the archaeological side, we awarded the contract on that just last week. Procurement on the numerous contracts is ongoing, particularly for advance and enabling works, which are so important in de-risking the overall programme. As these activities progress, the commencement of MetroLink-related works will become increasingly visible right across Dublin. As Ireland's largest public transport infrastructure project, MetroLink will play a central role in delivering an integrated, high-capacity public transport network for the greater Dublin area.</p>
+          <p eId="para_17"> Some €25 million in capital funding is needed to fund road repairs following Storm Chandra. As the Cathaoirleach knows, we had a lot of engagement from the committee through committee members with regard to the need for additional funding. The protection and maintenance of our regional and local roads is vital for the safety of all road users, as well as supporting the people and businesses who rely on our road network. That funding will enable our local authorities to carry out the much-needed remediation of storm damage. We have done that after each of the major storms. I thank our local authorities for the submissions they sent in. On top of that, an internal reallocation of funding will enable the Department to allocate €40 million in total to local authorities to assist with these essential repairs.</p>
+          <p eId="para_18"> A sum of €7 million is needed to address a shortfall in land transport services. This supplementary allocation reflects the Government’s commitment to ensuring that public transport services can continue to operate reliably and sustainably in the face of growing passenger demand and increased operational costs. These measures help ensure that public transport remains accessible and affordable for families, students, and young workers across the country. The Department and the National Transport Authority, NTA, continue to review service needs and deployment to support this growth, and my Department will continue to maintain robust oversight and performance monitoring of this additional investment. I expect us to make announcements in the coming weeks with regard to the new services for 2027.</p>
+          <p eId="para_19"> Some €45 million is required to fund the extension of the road transport support scheme, RTSS, for a further two months. The extension of the scheme recognises the challenges facing haulage and passenger transport operators. It also recognises their critical role in supporting the supply chain, which means that every day they help keep shelves stocked, businesses supplied, exports moving, and people connected to work, education and vital services. The RTSS has been a critical support across the transport sector while prices have remained elevated.</p>
+          <p eId="para_20"> A total of €5.5million is required to fund a shortfall on the Department’s digital hub. Ongoing inflationary pressures continue to present an increased cost across a range of expenditure categories, including ICT licensing, software support, infrastructure hosting, postal services and other contracted operational supports. Some €1.9 million is required to meet additional costs in respect of the Department’s pay bill. That funding will be used to meet the additional costs associated with the 1% local bargaining PCW arrears back to 2025, while €600,000 will be used to fund shortfalls across the Department’s non-pay administration subheads.</p>
+          <p eId="para_21"> Turning to the technical Supplementary Estimate, the Department will reallocate €10 million in additional funding from subhead C7.1, support for low-emission vehicle, LEV, transition, to subhead C3.2, capital investment asset protection and renewal, to meet costs associated with continued investment in our road infrastructure. As colleagues know, through TII, the Government is delivering a nationwide, reliable charging network at pace, prioritising regional balance, high-speed hubs, and practical access for everyday drivers. This will ensure that no community is left behind in the transition to cleaner transport. The reduction in EV infrastructure expenditure in 2026 results primarily from minor delays in the delivery and completion of a number of light-duty vehicle charging infrastructure projects, such as delays in planning consent, grid connections and energisation. The reallocation to other areas of the Department allows us to utilise the funding where there are significant spending pressures. The funding associated with these EV infrastructure projects will be reallocated in full to the relevant infrastructure programmes in 2027.</p>
+          <p eId="para_22"> Finally, the movement of €203,000 from subhead E3 to subhead C9 is to enable the Department to meet costs associated with the set-up and establishment of the vehicle adaptation scheme, which I and the Minister of State, Deputy Canney, have spoken about at the committee. Improving mobility and access to transport is a key priority for the Government. To support this objective, my Department is developing a new vehicle adaptation scheme, which will provide financial assistance towards the cost of adapting vehicles for drivers and passengers who require support to enter, exit, or operate a vehicle. Over the past year, officials in my Department have worked closely with stakeholders to develop the scheme and put the necessary arrangements in place for its launch.</p>
+          <p eId="para_23">Good progress has been made. Subject to Government approval and the completion of the remaining preparatory work, applications are expected to open for the vehicle adaptation scheme in early 2027.</p>
+          <p eId="para_24"> I thank the Chair and members for their time. I commend the Supplementary Estimate to the committee. I thank my team: Ms Cunningham, Ms Brady and Mr. Kissane. I am happy to address any questions that members may have.</p>
+        </speech>
+        <speech by="#MichaelMurphy" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_25">I thank the Minister for his opening statement and for his presence here today. I acknowledge the Minister's officials as well.</p>
+          <p eId="para_26"> The Supplementary Estimate of €307 million is substantial. It reflects the acceleration of major infrastructure projects in this country but also, let us acknowledge, the financial pressures across the transport sector. Additional investment is welcome, but the committee has a role that this additional expenditure delivers value for money, targeted outcomes and regional balance.</p>
+          <p eId="para_27"> I propose that we give each member ten minutes. Based on the speaking order, Deputy Currie will be first. She will be followed by Deputy Daly.</p>
+        </speech>
+        <speech by="#EmerCurrie" eId="spk_4">
+          <from>Deputy Emer Currie<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_28">I welcome the Minister and his team. I agree with the Chair that there is a lot of work happening in the area of transport. That is good to see, particularly in the context of major infrastructure projects.</p>
+          <p eId="para_29"> There is a lot of pressure on the services at present. There is overcrowding on rail lines. The situation has improved on buses, but it is still there. We need to talk about capacity in the here and now. Under subhead B3, there is €7 million for public transport services. How much of that funding is already being used? Will any of it go towards the 140 new or improved public transport services that we have discussed for 2027? We talked about that in October or November. Where is the Minister with the list of those services? How is that going with the National Transport Authority, NTA? Is the N8 on that list? Are there any services for the Tyrrelstown-Hollystown area? What is the position regarding the introduction of BusConnects for the B spine?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_5" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_30">I have said right the way through the past 12 months that this year was a stabilisation year. We got a big increase in the public service obligation, PSO. As the Deputy will be aware, I am talking about 2026. On the €7 million, we were able to provide five new services across the country. There were small additional capacity pieces. In the context of the negotiations for budget 2027 - the Deputy and I have discussed this matter previously at the committee - we received a significant uplift in PSO. For the first time, that latter is over €1 billion. With the fare determination brought forward from the NTA, we will now be able to roll out approximately 140 services across the country.</p>
+          <p eId="para_31"> The Deputy asked where that is at. I met with Anne Shaw three weeks ago to go through the feedback that I received from members of the committee and Government Members about the pressure points within the public transport system, because there are capacity issues, particularly in growth areas. In the next week or so, I expect to receive the draft service plan from the NTA. I will go through that in detail with the authority. In the context of many of the routes, including the one the Deputy talked about, I cannot confirm any additions at this stage. However, I can confirm that we will have the largest increase in capacity through amendments and improvements to existing routes and through new routes, many of which were approved previously but which had not been funded. I expect to make an announcement in the week beginning 14 December in order that there will be clarity. As part of that, I want to be clear with people which quarter each of the services will be rolling out from. They will not all start to be rolled out from 1 January, but they will all commence next year.</p>
+          <p eId="para_32"> The Deputy can take it that priority will be given to services that were approved previously but not funded. I am familiar with the Dublin 15 area. It is a major growth area in which this Government and that which preceded it have delivered significant additional housing. We need to ensure that we get the capacity up.</p>
+          <p eId="para_33"> There will be improvements to rail service frequency as well. There will also be improvements to the Luas service.</p>
+          <p eId="para_34"> On regional balance, which the Chair mentioned, the committee will see increases across urban and rural services. We will see further new services for rural link as well. I want to make sure that the balance is correct. That is why I will be sitting down with the chair of the NTA and I expect to announce these services on or about 14 December, subject to our being content with the service plan. We are in a good position, and that will just be the start.</p>
+          <p eId="para_35"> I will quickly answer the other element of the Deputy's question in relation to rail. In the second half of next year, the first new railcars will be added to the northern line. We have purchased 285 of these cars. We already have the first 95 that were tested. The application has gone in to the European rail safety authority for approval. All going well, which I expect it to, they will be on the line in the second half of next year. On foot of that, we will be able to reallocate other railcars right the way across the country. This is the start of the roll-out of the new train services. That will make a big difference insofar as physical capacity and space for passengers are concerned. These will be trains are also fully accessible.</p>
+        </speech>
+        <speech by="#EmerCurrie" eId="spk_6">
+          <from>Deputy Emer Currie<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_36">Following the allocation of the 95 battery-electric carriages, other carriages will be redeployed to various lines. When can we expect a breakdown of where those carriages will be going? We should have a plan which shows transparently where those carriages will be going. In 2019, there was a commitment from the NTA that there would be a 34% uplift in services across the Maynooth, Kildare and the northern lines as a result of the bringing into service of the 41 InterCity railcar, ICR, carriages that were expected. However, data in that regard is hard to obtain. There was an increase in the number of eight-carriage trains on the Maynooth line last year. That was because I asked for them and, thanks to the Minister and the NTA, they were provided. When I talk to the NTA, it says that it gets reports from drivers and station staff about overcrowding. I am concerned that we do not have more robust evidence-based reporting on overcrowding and capacity issues. The Minister might clarify the position. In the context of bus services, last year I worked with the NTA, which started to use Leap cards to identify overcrowding and capacity issues. That certainly helped and resulted in more bus services coming to Dublin West. When will the carriages to which I refer be redeployed? How are they are going to benefit the Maynooth line? How do we improve the data and transparency around capacity issues?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_7" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_37">The initial thing is to get the first 90 railcars out on the rail lines. There will then be a plan for where the other railcars will go. There will be transparency around that. I do not yet have the plan as to where they will go. What I can say, on foot of my meetings with the NTA, is that priority will be given to areas where there are major capacity issues. That speaks to the other point the Deputy made-----</p>
+        </speech>
+        <speech by="#EmerCurrie" eId="spk_8">
+          <from>Deputy Emer Currie<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_38">How do you identify them?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_9" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:40:00+00:00"/></from>
+          <p eId="para_39">-----around data. That is improving. That is being done through physical counts, by using, as the Deputy mentioned, Leap cards and other means. We know which routes are the busiest. We know the routes that are under pressure from a capacity point of view. We have had valid complaints from passengers, who are customers, about there only being four railcars instead of eight in certain areas. We have made some improvements during the course of this year.</p>
+          <p eId="para_40">This is the first time we will have a major uplift in physical capacity in the context of new railcars to go on various lines. I am expecting that in the end of quarter 2 or beginning of quarter 3, subject to the approval of the European rail safety authority which has to approve them. I have done a lot of work with it. When that comes through, we will have the new railcars on the northern line. The others will then be decanted as part of that. I give a commitment to the committee that this will be done when we have the planned reallocation of existing railcars to other places. That is important for customers too. Some of these are battery-electric railcars, and then we have DART replacement carriages. Some of the carriages will be used to replace DART carriages, but next year we are looking at the battery-electric railcars. That is additional capacity. Some of our DART carriages are over 40 years old. They have never been replaced. There is a real opportunity to get more onto commuter and intercity lines as well. I will provide the committee with detail in that regard.</p>
+          <p eId="para_41"> Data collection is very important. It is being done in a much more scientific way now. We know where the pinch points are. We know which lines are under pressure.</p>
+        </speech>
+        <speech by="#EmerCurrie" eId="spk_10">
+          <from>Deputy Emer Currie<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_42">How?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_11" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_43">Through using passenger data on use and matching it with data relating to services and capacity. For example, we have good statistics and data on usage at peak hours in particular. That is where the focus will be.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_12">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_44">I thank the Minister for his opening statement. I also thank him and his official for coming in. He stated that the sum of €7 million to which he referred is important in order that "public transport services can continue to operate reliably and sustainably”. If the €50 million write-down from Iarnród Éireann had not been wasted, it would be easier on the budget. If the Minister had an extra €50 million, he would not have to be coming in here seeking sums of €25 million and €7 million. Does he agree?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_13" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_45">I would agree completely that where the national train control centre, NTCC, has ended up is not at all where we wanted it to be. I was not there when the contracts were signed. I am not abdicating responsibility, but there have obviously been significant issues with the delivery of the system. The building for the NTCC was delivered on time and on budget. I do not think there was enough direct oversight of the project. What I can say in a positive sense, if we get to it, is that we are on track with the roll-out of the next-generation ticketing. That will make a big difference, and it speaks to Deputy Currie’s point about data because we will be able to carry data across the different modes. We have been well supported in the context of our financial ask with this Supplementary Estimate. We will be able to roll out significant additional services next year, but-----</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_14">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_46">In relation to what the Minister said about continuing to operate reliably and sustainably, he will have heard about the overcrowding on trains, he knows about the delays with, for example, the N3 bus corridor and he also knows that the Foynes railway line has been completed but that there is no provision at all for any passenger services ever to be on that line the way it has been constructed. In addition, there has been a dramatic slowdown in the deliver of Connecting Ireland. New or enhanced services fell from 65 in 2023 to 45 in 2024 to 36 in 2025. The number this year is very small number. Does the Minister know how many there were this year?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_15" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_47">About five.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_16">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_48">Can the Minister explain that?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_17" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_49">Sure.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_18">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_50">Will any of the Supplementary Estimate be used to address that?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_19" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_51">Our focus is on new services for next year. I have said over the course of the past 12 months that 2026 was a stabilisation year. There have been some improvements to services by way of frequency and signalling on rail, but I did say in the Dáil earlier in the year, particularly in the week before the introduction of the budget, that we would roll out 140 new and improved services throughout the country across road and rail, including Rural Link. That will be done. I have outlined to the committee that I expect to make an announcement in this regard on or around 14 December. It will be one of the biggest uplifts we have ever had. I have seen an initial draft of what that will involve. The Deputy can rest assured that there will be a significant increase in Local Link and Rural Link services as part of that. They are badly needed.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_20">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_52">There were five this year.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_21" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_53">In or around five.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_22">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_54">Obviously, there were some planned for this year that did not go ahead because of a lack of money. Is that it? That is what the providers are saying anyway. Does the Minister know how many will be provided now that is extra funding?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_23" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_55">I said that there will be approximately 140 in 2027, which is a significant uplift and which will make a big difference. That is in relation to the operation of services. In other words, it relates to improvements to existing services and the provision of new services across road and rail. That is across bus, rail and the Luas.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_24">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_56">When will they come into operation.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_25" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_57">Next year - 2027.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_26">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_58">How many of the ones that were planned for 2026 are now going to go ahead?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_27" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_59">I do not have the exact figure, but we can provide clarity in that regard when the announcement is made. There were some services, as I said to Deputy Currie, that were approved but that were not funded. We have to make sure that the operating expenditure keeps pace with capital investment. There is major capital investment happening right the way across the country. We have started the enabling works already on DART+ West. Deputy Currie was there with me in respect of that. Deputy O’Gorman has been an advocate for it as well. That is happening. MetroLink is happening. Cork commuter rail phase 1 will be finished and phase 2 will be starting. There are other significant pieces in the NTA service plan, particularly around park-and-ride facilities, which we will see. Some things were not delivered previously, but we will be able to deliver the now. There will be full clarity and transparency around that. I expect the announcement to be made in the week of 14 December. It might be one or two days either side of that.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_28">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_60">The Minister mentioned Cork commuter rail. Is he making sure that there will be a spur available for public transport, or a Cork Luas line, up to the airport in the years to come?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_29" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_61">That will not be not part of what we will be doing on 14 December, obviously.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_30">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_62">No, but is the Department making plans to make sure that will be maintained in order that it will be available into the future, because, as the Minister knows, there is no rail line to the airport.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_31" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_63">I understand that. I have been in Cork Airport on a number of occasions. One of its big asks at the moment is for an early bus service to Cork Airport. I want that delivered.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_32">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_64">And the road up to the airport to be widened.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_33" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_65">I cannot do everything, but that will have to be done as part of it. The most recent numbers I have indicate that about 3.24 million passengers went through Cork Airport. It is growing. It has a €200 million investment, as the Deputy knowns. It is a fine airport and it is being used. We need to ensure that the transport services actually meet the times when people need to get there.</p>
+          <p eId="para_66"> On Cork Luas, as the Deputy will know, the preferred route has been publicised. It is there, and that is important-----</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_34">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_67">Is the Minister looking to the future to ensure that the line will be extended to the airport? </p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_35" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_68">That will probably be part of the planning of the route.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_36">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_69">On the metro, the Minister mentioned the judicial review. When will the main construction phase commence?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_37" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_70">We will turn the sod at Northwood, which is in Santry, in January or February. Next year, there will be major enabling works. We have moved to approval gate 2 of the business case, and the final tender documents will be issued at the start of next year. Contracts will be awarded next year. There will be three main contracts. To answer the question directly, the main construction work for delivery of the metro will start in 2028, but significant enabling works will be under way from the start of next year. I think the work at Northwood will start in January or February.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_38">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_71">The Minister is looking for Supplementary Estimates for MetroLink. The whole thrust of his opening statement is about dealing with growing passenger demand. Does he not accept that studies show that hiking up fares by 15% will reduce the number of passengers or will put a certain number of people off using public transport. He has chosen, quite deliberately, to increase fares, and he has not come in here to seek extra money to keep fares at the level at which they have been.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_39" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T09:50:00+00:00"/></from>
+          <p eId="para_72">The NTA makes the fare determination. I do not. I also submitted to the committee - I did so in the Dáil as well - that the average increase for adult fares only, and not across the country, is 15%.</p>
+          <p eId="para_73">We have kept the 50% discount for students and a further 30% for young adults. There are still about 1.5 million people in the country who can rightly travel for free across our public transport network. That is important to note.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_40">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_74">Does the Minister accept that fewer people will use public transport because-----</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_41" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_75">No, I do not.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_42">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_76">-----of the fare increases.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_43" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_77">I actually do not. That is called elasticity. The NTA came in-----</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_44">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_78">The NTA said that fare increases will reduce public transport usage.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_45" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_79">I will say very clearly now that I do not agree.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_46">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_80">The Minister does not agree with the NTA.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_47" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_81">No, I do not. I have said so to the NTA. I will tell the Deputy why. Deputy O'Gorman can scoff all he likes, but the numbers will bear this out. There were 363.5 million public passenger journeys in 2025. Our projections for this year are for an increase on that. I will not give the percentage because I do not have the final figure. What was not addressed when the NTA presented to the committee is the fact that we have a growing population and new housing developments, many of which are built on a transport-oriented development model. I do not accept what was said to the committee at all.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_48">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_82">Does the Minister accept that increasing fares could affect emissions targets?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_49" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_83">No. Over the course of the past couple of years, what constituents of mine and passengers across the country have been saying is that they want more services, more frequency and additionality.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_50">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_84">How many of the EV charging points that were supposed to be delivered this year were not delivered? Is there a number?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_51" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_85">I will get the Deputy that figure. It is a very small number. That basically came down to planning.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_52">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_86">The EV scrappage scheme that the Minister introduced in July, which was predicted-----</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_53" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_87">That was an unbridled success.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_54">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_88">Yes, but if it was such a success, why has the Minister not continued with it?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_55" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_89">It is because we do not have infinite amounts of money.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_56">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_90">Why did the Minister not put more money into the Supplementary Estimates?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_57" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_91">As part of the EV scrappage scheme, 2,000 cars that were 14 years old or older were taken off the road in 70 minutes.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_58">
+          <from>Deputy Pa Daly<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_92">The Minister gave €10 million or so to it. That is a tiny amount. The evidence shows that over three quarters of claims were for vehicles costing over €40,000 and two thirds were for vehicles costing over €45,000. If you really want a tiered system, would you not be better off targeting people who are buying the cheaper cars?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_59" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_93">I cannot answer that. It is a fair point. However, what the Deputy has neglected to say is that I changed the existing grant structure. I reduced from €60,000 to €50,000 the value of cars for which people can get the normal grant of €3,500. I had to maintain that grant during the course of the year. I want to do that this year. EVs are the number one car of choice for people to purchase. Three of the cheapest cars on the market now are EVs. I will obviously keep the introduction of further incentives during the course of this year as an option.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_60">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_94">On the increased allocation for MetroLink, the Minister mentioned that there was a judicial review and that a mediated settlement was arrived at. Will he remind us of the basis for that judicial review?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_61" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_95">It related to Charlemont Square.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_62">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_96">It was about the protection of property rights.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_63" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_97">The judicial review that was taken was published because it was lodged in the High Court. Basically, residents had different views as to how they perceived their quality of life or how their property might be affected by the construction of the metro.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_64">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_98">There was a settlement reached.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_65" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_99">There was, yes.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_66">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_100">There was a financial element to that. How much was that?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_67" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_101">That was dealt with by Lorcan O'Connor of TII. I do not have details of the payments per house, but I can get them to the Deputy.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_68">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_102">Does the Minister know what the overall payment was?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_69" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_103">I am not going to hazard a guess. I will get the figure for the Deputy before the committee-----</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_70">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_104">Would the Minister's officials know?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_71" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_105">I will get the figure before the meeting concludes. It will be published. It was a matter of public discussion. I will get the figure for the Deputy. I will come back to him.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_72">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_106">Is the extra €220 million in part to cover the cost of the-----</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_73" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_107">It is a good question. No, it is not. Only yesterday, we looked at how it may be necessary to purchase some homes on a voluntary basis during the course of the delivery of the metro. We have an allocation for that. I approved that going into next year to-----</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_74">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_108">There is an allocation for compulsory purchase orders. Did the Minister have-----</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_75" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_109">I do not mean to cut across the Deputy, but it is not an allocation for CPOs. What happened in respect of Charlemont Square was a mediated settlement. It was not a CPO. An agreement was reached.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_76">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_110">The €220 million does not cover the Charlemont settlement. The Minister will get me the cost of that. Across a number of transport projects, judicial reviews seeking to protect property rights have been a significant issue. I think of DART+ West, where there was a judicial review and then a settlement. In the case of the Finglas Luas line, there was a judicial review and a settlement. BusConnects Blanchardstown also faced a judicial review aimed at protecting property rights. That actually went all the way to a court decision. I see the Minister's colleague the Minister, Deputy Jack Chambers, putting a lot of focus on limiting judicial reviews when it comes to climate and environmental issues. Legislation was passed this year that limits potential climate-based litigation but, in public transport, the litigation that causes these delays at a fiscal cost to the Exchequer seems to be based on property rights. Has the Minister's Department engaged with the Department of public expenditure on limiting judicial reviews taken on the basis of property rights?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_77" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_111">As the Deputy knows, judicial reviews are taken for a variety of reasons. Without actually having, for example, details of the judicial review that was taken in respect of Dartmouth Square here with me, I do not know whether elements of it related to environmental considerations. My understanding is that it was mainly due to-----</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_78">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_112">It was about private property.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_79" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_113">We have seen a reduction in the number of judicial reviews, although there are still a significant number. The previous Government, which the Deputy and I were members of, agreed the Planning and Development Act and got it through. That made sure that access to justice was maintained and that the special role NGOs play was also maintained, as is right. The Planning and Development Act we operate under now, most of which has been fully commenced, is fully Aarhus compliant in relation to access to justice. If a person or group wants to take a judicial review, they can do so. What we have been doing on the transport side, where we can, is to take a logical approach and to try to reach mediated settlements. Another thing that has helped - I will be very quick on this - is the establishment of the environmental division of the High Court. We can now see cases being taken much more quickly.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_80">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_114">Is the bringing forward of this €220 million going to result in an earlier completion date for MetroLink? What is the Minister's current estimate for a completion date for MetroLink?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_81" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_115">My current estimate for the full completion of MetroLink is between 2036 and 2038. This money means that we have been able to do the enabling works sooner. I do not know whether the Deputy was here for the very start of the meeting but, this week or late last week, we awarded the contract for the archaeological work.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_82">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_116">Yes, the Minister said that earlier.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_83" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_117">We have been able to bring those types of things forward.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_84">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_118">We have spoken before about the importance of people feeling safe on public transport. That is why the proposal for a transport security force is really important. When I raised this last year, the Minister said it was his desire to have it up and running in 2027. In advance of this year's budget, I asked whether there would be a budget line for this transport security force. There obviously is no such budget line in the budget or in today's Supplementary Estimate, so it is not going to happen in 2027. The question is then whether it is going to happen in 2028. We still have not seen the legislation. Is the Minister going to look for a budget line for the transport security force in next year's budget? When does he expect this committee to see pre-legislative scrutiny for the transport security force legislation?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_85" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_119">The Deputy should go back and check the record because I did not say the force would be established and operating in 2027. I said it would take a year.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_86">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_120">I can send the Minister the link.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_87" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_121">That is absolutely fine but I said it would take a year to get the legislation through. We are absolutely committed to it. I want to have it established and up and running in 2028. I will tell the Deputy what has happened up to now. We have had nine meetings of the stakeholders group. We have had to deal with the existing operators, unions, workers' representatives and An Garda Síochána. We are very close to reaching agreement as to the structure of the force. I will be bringing forward legislation this year. A consolidation of by-laws needs to be carried out. There are a significant number of by-laws, particularly around authorised officers and the powers that private security or others------</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_88">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_122">When the Minister refers to this year, does he mean he is bringing forward legislation in 2026?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_89" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:00:00+00:00"/></from>
+          <p eId="para_123">I am sorry. We are in December. It will be next year - 2027. What I am saying is that a consolidation of by-laws needs to be done and primary legislation needs to be done. We have done a lot of the preparatory work. The fundamental thing was getting agreement across our operators and the unions. The status of those workers is a very important issue for the unions. I agree with them on that.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_90">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_124">Does the Minister have a final agreement on that?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_91" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_125">We are very close. It will be done before the end of this year.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_92">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_126">When does the Minister expect this-----</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_93" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_127">I have attended pretty much all of those meetings, by the way.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_94">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_128">When does he expect this committee to have a draft Bill before it for pre-legislative scrutiny?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_95" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_129">Next year.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_96">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_130">When next year? In January?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_97" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_131">I cannot tell the Deputy what quarter yet because the final agreement on the construct of the force will determine what type of legislation we need to bring forward.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_98">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_132">My concern is that if legislation is not passed next year, the Department of public expenditure is going to be really reluctant to put a budget line in for the following budget and then we might not have any budget provision for it in 2028. I am-----</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_99" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_133">I am aiming to-----</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_100">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_134">This week marks the second anniversary of the general election. This was a priority for Fianna Fáil and it is a policy that I actually agree with but if I look back at the answers that the Minister has been giving me, and I keep asking the question, they are not really evolving. I accept that there have been nine meetings. That is good and agreement has almost been achieved but if we look at the increase in attacks on Dublin Bus workers and Bus Éireann drivers over 2025, we see that this is necessary. Staff and passengers feel unsafe and I am concerned that this is starting to drag on. There are lots of moving parts in this. There is a budgetary element as well as a legislative element and I am not hearing the kind of certainty that I would like. I am worried that this will not be delivered in the lifetime of this Government at this point.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_101" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_135">I hear the Deputy but it will be delivered and I assure him of that. The discussions were good. As I said, we had at least nine meetings on it. We discussed where the force will sit, how it will operate with An Garda Síochána and the status of the people employed in the force. I wanted to make sure that they are public sector workers, which they will be. Those types of things need to be worked through with the unions. Basically, we will have legislation in front of the committee next year. I want it passed next year so that we can actually start employing people and have the force up and running in 2028. It is my absolute desire to do it and we are not that far away-----</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_102">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_136">Up and running in 2028 is the plan.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_103" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_137">Yes, I am saying that to the Deputy now and I will write that down. I have always said, and I said in the Dáil in response to parliamentary questions and elsewhere, that it would take us the guts of a year to get legislation passed, both primary but also the secondary legislation that is required to underpin it.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_104">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_138">I have one final question. The Minister probably saw last week that the NTA announced the ending of automatic top-ups on Leap cards. New customers will not be able to sign up for automatic top-ups and anyone who has it and who changes bank account or loses a card will not be able to do it anymore. I use my Leap card every day and I find it really handy to have the automatic top-up and I know it is really handy for lots of other people. Does the Minister understand why the NTA has taken this decision? Next generation ticketing is coming but it is still a distance away and this decision is making life harder for commuters. It is a mistake. Does he think it is a good call? Will he ask the NTA to reconsider it and allow that facility to be there for passengers who are using it?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_105" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_139">Existing customers who currently use the automatic top-up can continue to use the service, so-----</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_106">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_140">They can, unless they lose their card or change their bank account. It happens.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_107" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_141">It does but only a tiny proportion of people use the automatic top-up. That is a legacy issue. I cannot tell the Deputy why that is the case but the big focus now is on next generation ticketing.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_108">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_142">That is a distance away.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_109" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_143">No, actually, it is not. It will go into live testing in 2027. We are on track to do that. I said that to the Deputy previously. Basically, what we have to do when that comes out is operate both Leap and next generation ticketing in parallel, as we are phasing one out.</p>
+        </speech>
+        <speech by="#RodericOGorman" eId="spk_110">
+          <from>Deputy Roderic O'Gorman<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_144">The automatic top-up is so handy. It just seems like such an own goal-----</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_111" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_145">The direct answer is that the NTA made the decision and it is not going to be reversed. The big focus is on next generation ticketing. A tiny proportion of people use the automatic top-up. If people use it already, they can continue to use the automatic top-up but new Leap card customers will not have that option. Our focus is, rightly, on next generation ticketing which is what all of us want.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_112">
+          <from>Deputy Shane Moynihan<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_146">I welcome the Minister and thank him for coming in this morning. I apologise for being a little late. I welcome the fact that the emerging preferred route for Lucan Luas will be announced on Monday. I am very much looking forward to that. I ask the Minister to give me a sense of the timeframe to get that to the railway order stage. Lucan is a high growth area and this is something that has been promised for a long time. It is also something that I have engaged with him directly on. In terms of the Department of Transport and TII's projections, could we be looking at a railway order by the start of 2029?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_113" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_147">That is the desire. The preferred route will be announced on Monday. Then we will need public consultation around that too but it is a significant step forward in the provision of additional transport services in the Lucan area. I do not want to predict but if I look at what we have been able to do with other schemes and if we get this out for preferred route in 2027, we could get a railway order by 2029, with a fair wind. However, it very much depends on the response to the preferred route. As I said, the non-statutory public consultation on it will start pretty much straight away. That is going to be an important phase. </p>
+          <p eId="para_148"> The Deputy has been a very strong advocate of Luas Lucan and it is a priority project. What we are seeing right the way across the country is that many of these projects that have been spoken about for quite some time are coming to delivery, including DART+ West and DART+ South West. As the Deputy knows, we started the enabling works on DART+ West and DART+ South West. They will be brought forward together and it is very important that is understood. It is something the Deputy has been calling for, as have others.</p>
+          <p eId="para_149"> On the preferred route, I do not want to give a dateline prediction on that. It very much depends on the public consultation and how people respond to the emerging preferred route. Once that is cleared up, we can go in for a railway order.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_114">
+          <from>Deputy Shane Moynihan<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_150">Just to be clear, would the public consultation have to express general support or-----</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_115" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_151">It could. I do not know-----</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_116">
+          <from>Deputy Shane Moynihan<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_152">What would slow it down? That is what I am asking.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_117" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_153">I will use the example of Luas Cork. The people of Cork want Luas Cork. The preferred route was published and there has been a lot of engagement on certain areas of the route. There might be some changes required based on feedback we received from the public. </p>
+          <p eId="para_154"> It is not that the route itself is an issue. It is mainly understood by people in the Lucan area as to where it is going to go but it is the more detailed elements of that. That is the issue but there will be no delays from our side. Public consultation is a real part of the process and all of us are very open to that. Our proposals as they are tabled are not always perfect in the first instance and that is why public engagement is really important. Does that bring about some potential changes to the route? Possibly and if that happens, further design work would have to be done before we lodge a planning application or an application for a railway order.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_118">
+          <from>Deputy Shane Moynihan<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_155">With a fair wind, we could get that by 2029.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_119" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_156">Yes.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_120">
+          <from>Deputy Shane Moynihan<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_157">That is great. I thank the Minister for his engagement on DART+ South West. I ask him to talk me through the immediate next steps for bringing that project forward. It is obviously a high priority project for people in Lucan, Adamstown, Clondalkin, and Clonburris. We know the stories of the pressure on trains and this is a key infrastructural investment. What is the Minister's thinking on the next steps for that over the coming weeks and months?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_121" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_158">I am expecting Cabinet approval gate 2, AG 2, for both projects. As I mentioned in reply to Deputy Currie, we have started the DART+ West enabling work. We have started the compulsory purchase order, CPO, process and have funded the CPOs along both routes. There is the matter of the depot, which will require separate planning, which is fine. I expect the board to approve both projects, including the civils. I want to be very clear that there are different contracts for that. Effectively, once that is done it goes up to the Department for our approval. I intend to bring both to Cabinet and get them approved and noted. Basically, it is the TII board first, then the Department and then the Cabinet. That will be done in the next few weeks and if at all possible, in December. Then it will be a case of off we go. </p>
+          <p eId="para_159"> There has been a lot of commentary suggesting that we were going to delay DART+ South West but we are not. Both projects are interlinked and we are going to do them together. We are going to tender for them together as well. If I could turn quickly to Luas Finglas, it has been suggested that it was, in some way, being delayed but in the previous NDP Luas Finglas was earmarked for the mid-2030s. We are bringing that forward now. We have already gone out for pre-qualification on that as well. That is a project that we are bringing forward by years. </p>
+          <p eId="para_160"> In response to the Deputy's original question, that is where we are at. We are looking at December, hopefully.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_122">
+          <from>Deputy Shane Moynihan<recordedTime time="2026-12-02T10:10:00+00:00"/></from>
+          <p eId="para_161">Great stuff. I thank the Minister for that information and for his engagement on it. I am grateful for it. I will move to the 140 additional bus services around the country that will be announced on either 14 or 15 December next. Will those services be nationwide and will they involve new services or enhancements of existing services? We will both agree that there is a demand for both.</p>
+          <p eId="para_162">Will they be involved in new services or in enhancements of existing services as well? We both agree there is a demand for both.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_123" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_163">Both. They will include enhancements to existing services and brand new services. I met the chief executive of the NTA about three weeks ago. I assure Deputies as well that we have a very good handle on matters that have been raised in the House and in the committee around specific services. What I wanted to make sure is that the NTA draft service plan for the approximately 140 new and improved services matches as best it can to the feedback we have been getting from constituencies and counties right across the country. Every county in the Republic will receive new and improved services. I am aiming to announce them on or about 14 December. With that announcement, we will also show clearly which quarter these services are coming in. Deputy O'Gorman asked a valid question earlier as to whether they are all for 2027. Yes, they are.<b>
+						</b> I want to be able to show people if it is service A or service B and what quarter of the year they are going to be rolled out so there is full transparency for the travelling public and the customers because they are customers of our bus and rail network and they should be central to everything we do.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_124">
+          <from>Deputy Shane Moynihan<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_164">That is super. As part of that, I am looking forward to additional pressure being put on the Adamstown and Clonburris bus routes and phase 8 of BusConnects. It is imperative that it gets rolled out, especially for communities in Rathcoole and Newcastle. One of the unsung heroes of the BusConnects programmes has been the local routes. I am thinking in particular of the likes of the L54 in my constituency, which has got a whole generation of schoolgoing children using public transport from the get-go. It would be great if we could provide additional capacity on that.</p>
+          <p eId="para_165"> I will turn then if I can to road safety. We are looking forward to engaging with the Minister on the report the committee published recently. What is top of mind for the Minister regarding road safety for the next 12 months in terms of immediate priorities and driving forward the agenda to ensure that we reduce the number of people in serious accidents on roads?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_125" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_166">I thank the committee for the work it has done on the road safety report. I am going through it, as is the Minister of State, Deputy Canney. I note the recommendations within it. We have a job of work to do together. While Ireland still has one of the lowest rates of road deaths <i>per capita</i> in Europe, unfortunately, we have seen an increase in road deaths in recent years. That is a trend we need to reverse. When I talk about statistics, I am conscious that behind every number is a person and a family. We have some very important legislation coming forward, relating to the national vehicle and driver file, which contains elements around Garda pursuit in particular. We want to deal with the anomaly that is there. Gardaí have been charged with road traffic offences while carrying out their duty, but not necessarily prosecuted under it. There has been one prosecution. That is nonsense and I want to deal with it. It will be dealt with. We have other issues relating to the sharing of data, which is critically important, on the location of accident black spots, and those types of things.</p>
+          <p eId="para_167"> Fundamentally, we need to do a better job, as does the RSA, with regard to the whole area of not just education but awareness. Like most members, I drive around the country a lot and I see that some of the driver behaviour is absolutely outrageous - really bad. Enforcement is a major part of that, but so also is personal responsibility. When someone gets behind the wheel of a car, he or she has a responsibility to other road users as well. One particular area I was very interested in seeing, without going through the report in detail, was the need for-----</p>
+        </speech>
+        <speech by="#MichaelMurphy" eId="spk_126">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T10:20:00+00:00"/></from>
+          <p eId="para_168">I must suspend the meeting. We need to evacuate the building immediately.</p>
+        </speech>
+        <summary eId="sum_5">
+          <i> Cuireadh an suí ar fionraí ar 10.24 a.m. agus cuireadh tús leis arís ar 10.47 a.m.</i>
+        </summary>
+        <summary eId="sum_6">
+          <i> Sitting suspended at 10.24 a.m. and resumed at 10.47 a.m.</i>
+        </summary>
+        <speech by="#LouisOHara" eId="spk_127">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_169">I want to start with the new public transport provision. I ask the Minister if we are still on track for quarter 2 of 2027 to deliver the additional carriages and for the redeployment of existing carriages, specifically for the regional routes. The Minister mentioned that priority would be given to the areas where there were major capacity issues. As I have raised with him many times, there are serious capacity issues on train services in and out of Galway. The NTA has given commitments that certain services there will be prioritised, but we need to see that as quickly as possible. When will we have this plan for redeployment and when will we see those carriages being redeployed?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_128" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_170">This is contingent on the deployment of the new rail carriages on the northern line, which is planned for around the second half of next year, that is, the end of quarter two or early in quarter three. As part of that, there will be a redeployment of carriages from that line to other areas and to the regions. We are looking at the second half of next year. The only thing we are waiting for is the full approval from the European rail safety authority in relation to the new carriages. Once that is received, they will be deployed. They have all been tested. There will be a plan for redeployment. As I said in response to one of the Deputy’s colleagues, I will be fully transparent as to when that will be. I cannot give the exact timeframe at the moment, although I know it is urgent. For the first time, it will give an increase in physical rail car capacity, which is important. As I have said publicly, the deployment of the new carriages will be in the second half of next year. After they are deployed, there will be the redeployment of rail cars to other lines.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_129">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T10:40:00+00:00"/></from>
+          <p eId="para_171">The carriages are one aspect of it. The other issue with the rail service in and out of Galway is the infrastructure.</p>
+          <p eId="para_172">We have a single track between Athenry and Galway. A route capacity study on the Galway-Dublin line is being undertaken by consultants. Does the Minister know when that will be completed? Is it likely to contain a recommendation for the double-tracking of Athenry to Galway specifically? Is it something that he would like to see progressed? It is critical to meet current demand, including demand into the future, given the discussion around the reopening of the western rail corridor. The Minister's officials were before the infrastructure committee recently and gave a very non-committal response around double-tracking. They suggested that it would happen some time between 2030 and 2040. This needs to be treated with urgency if we are to have regular and reliable rail services between Athenry and Galway in order to meet the demand that is there.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_130" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_173">I do not have a timeframe for the completion of that report. The Deputy will know that the western rail corridor, in particular the Athenry to Claremorris section, was recommended as part of the all-Ireland rail review. It is identified as a major rail prioritisation project.</p>
+          <p eId="para_174"> Regarding double-tracking the Athenry-Galway line, I do not have details on that right now but I will get them for the Deputy. Our priority is increasing capacity on the heavily used parts of our rail line and that is what we intend to do. We are investing in the rail network like we have never done before and there is a lot of demand. The point on that particular line has been well made. When we have details, we will supply them.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_131">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_175">I ask the Minister to look at that because it is critical that capacity be increased there.</p>
+          <p eId="para_176"> Regarding the western rail corridor, there was an announcement this week that the early stages of the procurement process were under way. Is the Minister able to give a timeline as to when the design will be completed and construction will get under way?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_132" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_177">Which element?</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_133">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_178">The western rail corridor between Athenry and Claremorris. There was an announcement this week about the early stages of the procurement process. Do we have timelines around design, construction and public consultation for residents and landowners who will be affected by the works and the reopening of the line?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_134" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_179">As the Deputy said, the design work is at an early stage. I cannot give him exact timeframes. I will certainly speak to colleagues in here and Iarnród Éireann in that regard. The importance of the line is agreed by all of us. We have done some early work on parts of it regarding clearing vegetation and that type of thing. Iarnród Éireann has also appointed a multidisciplinary consultant to prepare the appraisal documents required for the scheme. The project has started, but I cannot give the Deputy a timeframe for it. As he knows, the procurement process has been launched, but I cannot give him a timeframe for when that will conclude and what changes will come from that. I will get that information for the Deputy.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_135">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_180">The Minister mentioned that the NTA plan for new services was due to be published shortly and said that priority would be given to services that were previously approved but not funded. Can we take it that the Athenry to Galway bus service, which I have raised with the Minister many times, will be a priority? A PSO was put in place for the service two years ago but has not been funded to date. Can we take it that it will be a priority in the plan?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_136" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_181">I will look at the plan in the round. As I said earlier, I met the chief executive of the NTA about three weeks ago to go through a lot of the feedback we had received from Government and Opposition Deputies, including the Chair of this committee, and make sure that was fed into the 140 new and improved services we will announce on or about 14 December. Those routes that have been previously approved but were not funded will be a priority. We have to make sure that there is a good spread across the country and good regional balance. There will be increases across rail. We have seen improvements in rail times and additional services across bus and Luas services. They will be announced as an overall package. I want to give absolute clarity to people as to what quarter of the year next year they will be launched. They will be launched with a timeframe.</p>
+          <p eId="para_182"> For argument's sake, regarding the services the Deputy regularly references and that his constituency colleague, Deputy Dolan, has also referenced, the feedback we received from members was important, in particular for projects that were approved but not funded. I will not be specific because I have to meet the NTA before I give final approval. I want to make sure that I am content with what is being brought forward.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_137">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_183">That is fair enough. I noted in the Estimates that an additional €5.5 million was being allocated for the Department's digital hub. I want to understand where the additional funding is going. A lot of money has been spent on different IT projects. The Iarnród Éireann traffic management system, TMS, was mentioned and a large amount of money was wasted. Is it possible for the Minister to give an outline and full breakdown of where the funding is going and what it is being used for?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_138" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_184">It does not relate to a specific system. I mentioned in my opening statement that much of this related to inflation and increased costs for existing services. The money is to cover the cost of existing ICT. It does not relate to the National Train Control Centre.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_139">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_185">Why have those costs increased by so much? A figure of €5.5 million is quite significant.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_140" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_186">It is. It is because of inflation.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_141">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_187">Inflation alone is covering that.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_142" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_188">Pretty much, yes. Inflationary costs are something that all Departments are managing with increased budgets. We have to live in the real world where we are in an inflationary environment for services, and that includes ICT.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_143">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_189">I want to ask the Minister about an issue raised with me by disability advocates. Many people with disabilities are entitled to free travel, but when they try to book services, they have to pay a booking fee. It is operated by the Department of Social Protection, but many operators, including Irish Rail, fall under the Minister's remit. Is this something he is aware of? Has he engaged with operators on this? Free travel should mean free travel. If people are being asked to pay a booking fee to secure a seat, that defeats the purpose of the scheme in some ways.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_144" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_190">A booking fee when booking under the free travel scheme is not something that is required. This came up in questions when I last took them and I gave a detailed answer to Deputy Daly, who is transport spokesperson. It is not a requirement that a booking fee be paid when one has to book a seat. I am looking into that. There has been engagement with operators. It appears to be a small percentage of cases. About 1.5 million people in the country can now travel for free, which is good. That includes senior citizens, children under the age of nine-----</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_145">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_191">I have limited time. Would the Minister consider making it a requirement that operators not charge a booking fee for free travel pass holders?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_146" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_192">The issue was raised with me on the last questions I had and I gave a commitment that we would look into it, and we are doing so.</p>
+        </speech>
+        <speech by="#MichaelMurphy" eId="spk_147">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T10:50:00+00:00"/></from>
+          <p eId="para_193">I thank the Minister. I want to zone in on the additional €222 million for MetroLink. It is important to put on the record that it has more to do with an acceleration of expenditure and is not an overall increase in the project costs. The Minister said that in his opening remarks. In terms of my engagement with constituents at a local level and citizens around the country, while nobody doubts the importance of MetroLink as a major infrastructural project, the cost is an issue. The projected cost in 2022 was around €9.5 billion. We now have a more up-to-date set of estimates. The central estimate is somewhere around €15.5 billion and the upper estimate is around €17.5 billion. There is a certain amount of risk and inflation built into that estimated cost. The contract for consultancy is €550 million. We do not have a definitive cost for the project.</p>
+          <p eId="para_194"> As I said, I want to reflect the concerns I am hearing at a local level in south Tipperary. I suspect people around the country feel the same. They want to know what lessons have been learned from previous major capital projects. What safeguards are in place to prevent a repeat of cost overruns associated with other major projects?</p>
+          <p eId="para_195">More importantly, and I am struggling on this question, who is ultimately accountable for cost control on, and the delivery within budget of, MetroLink?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_148" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_196">On MetroLink, the Cathaoirleach will see that legislation very soon. It is a very valid question. We brought forward the detailed business case and there is a range there from €14.4 billion to €17.49 billion. That builds in contingency and inflation. The biggest additional cost driver within that range will be time. The Supplementary Estimate I have brought forward today allows for an acceleration of the delivery of MetroLink because we are able to do work sooner than we thought on account of dispensing with the judicial review. A final decision on cost will not be made until the procurement is completed. Under the pre-qualification process, we have selected across the three main contracts and they are going out for procurement at the start of next year. At that stage, when we select operators, they will come back with definitive costs, but there will be a cost range.</p>
+          <p eId="para_197"> On the management of it, this is pretty much the largest transport project ever done in the State and it is a very significant one. While it is based in the Dublin area, it is a project of national importance because it will link to our largest international airport. It will also open up housing lands for approximately 72,000 homes initially and upwards of that as we go onward. In relation to cost containment, a pre-legislative scrutiny waiver has been granted on the metro governance proposals. We will have a separate governance committee and a separate governance structure. I am doing that because TII has lots of major projects right across the country, which we have discussed here, and I want a specific focus on the metro governance proposals, which I brought to the Cabinet yesterday. I want there to be a particular focus on value for money and delivery on this project, and this project alone. A new chief executive will be announced in the coming days and there will be a new board, underpinned by the legislation, which we will be dealing with here.</p>
+        </speech>
+        <speech by="#MichaelMurphy" eId="spk_149">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_198">It is really important that certain financial risks of construction should be borne by the contractors and not just by the State. The real fear at local level is that any cost overruns will impact on projects locally. In the context of my constituency, I met with members of the County Tipperary Chamber in my office on Monday and their number one priority is to see the N24 project progressed. The western corridor is ahead of the eastern corridor. Can the Minister provide any update on the N24? I know the project team is hoping to submit the business case and to submit for planning in the first quarter of next year.</p>
+          <p eId="para_199"> It is also really important that we continue to properly resource the Connecting Ireland programme. We are hoping the town centre first initiative will be expanded in Clonmel.</p>
+          <p eId="para_200"> Can the Minister talk about any of the 140 bus routes proposed? The spine route between Nenagh and Clonmel is really important for me.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_150" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_201">On the 140 bus service routes, I can absolutely assure the Cathaoirleach there will be a very good regional spread, with a big focus on Irish Rural Link and Connecting Ireland within that.</p>
+          <p eId="para_202"> In relation to the N24, we expect the business case to be submitted to the Department of Transport by the end of the year. That would be ahead of the Government decision at approval gate one. All things being equal and if that is done on time, we expect it to progress. We are very supportive of the project. I know how important it is and I have spoken about it directly with the Cathaoirleach. An allocation of €2.7 million was given in 2026 to get it to this stage. Subject to the timelines being met with regard to the design and so on and once we receive the preliminary business case, we will come back for decision at approval gate one. I understand that is all going quite well at the moment.</p>
+          <p eId="para_203"> To offer assurance regarding any overspill that might happen on MetroLink, I do not envisage cost overruns on this project. We have never seen more detailed business cases than we have seen for it. We have some of the best internationally renowned contractors on board, with support from Irish companies as well, that have basically come together in three main consortiums. There will be a laser-like focus on cost and delivery. I mentioned time as being our biggest enemy. That is why it is really welcome that we were able to mediate out the judicial review. We will start enabling works next year and I expect the sod to be turned at Northwood in Santry in February. We have already awarded the archaeological contract. We will see major works happening next year and full construction works happening in 2028, which is on time. It will be of interest to the Cathaoirleach in his role as Chair of the Oireachtas committee to know that once the contracts are awarded and the final tender piece is done, we will get down to decisions on the absolute and definitive costs.</p>
+        </speech>
+        <speech by="#MichaelMurphy" eId="spk_151">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_204">I thank the Minister. I am going to cut my time short. For the benefit of members who have just joined us, I initially allocated ten minutes each. We have had a building evacuation, so I have to go back to seven minutes as the Minister must leave at 11.30 a.m. The next speaker is Deputy Cathal Crowe, followed by Deputies Boland and Michael Collins. There will not be a second round.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_152">
+          <from>Deputy Cathal Crowe<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_205">I thank the Minister for coming here this morning and for all his engagement with the committee. As he can probably remember from his days as a local authority member, Oireachtas representatives are brought in once a year to meet the chief executive and receive a briefing on where things are at overall in the county. That is happening around now in most counties. I was in Clare County Council headquarters the other day, where I was made aware of a few issues of concern that I want to bring to his attention.</p>
+          <p eId="para_206"> One is the deficit in roads funding. This is an historical issue and I have spoken to the Minister about it on several occasions. Over the years, there has been a deficit in money allocations to local authorities and, in addition, the cost per square metre for overlaying roads has not been updated for years. I understand there may be some positive movement in this regard, on which I hope the Minister can give an update.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_153" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_207">We are preparing the national, regional and local roads allocations right now. We are dealing with a deficit in roads funding over the previous ten years. We will not be able to catch up straight away, as the Deputy knows. I have met with him specifically to discuss road projects in Clare, just as I have met with many other Members to discuss projects. The allocations under the regional and local roads grant programme are there to supplement what the local authorities are doing. I want to have them out very early in the new year if not later this month, so that people have a full run at the year. We will endeavour to bridge that gap as best we can but it will be done over a number of years.</p>
+          <p eId="para_208"> The Deputy is right, as I mentioned in response to Deputy O'Hara, that there are inflationary pressures across everything we do. That means we must manage the investment appropriately and that we also need the local authorities to manage their funding appropriately and to prioritise the works that need to be done. We are at an advanced stage of preparation of allocations for local, regional and national roads. I want to have them out as soon as we can.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_154">
+          <from>Deputy Cathal Crowe<recordedTime time="2026-12-02T11:00:00+00:00"/></from>
+          <p eId="para_209">That is really positive. From what I have seen, the major thing that catches local authorities is the square metreage costings, which I understand are nine years old. Certainly, they have not caught up with inflation and where current costings are at. If they were updated, that in itself would be helpful. It will not solve everything but it will be somewhat transformative in terms of ensuring costings and budget allocations are more accurate. Action in this regard is appreciated.</p>
+          <p eId="para_210"> We had representatives of Irish Rail in here in recent weeks and some of the discussion was about price hikes. We anticipate there will be additional routes announced in the new year and possibly additional timetables published. Even though people do not like the fare hikes, if services are improved, that would be a positive thing.</p>
+          <p eId="para_211"> One of the big problems along the western corridor is a section of line at Ballycar in County Clare, near Newmarket-on-Fergus. Trains going between Limerick and Galway frequently cannot travel that section of line because it is flooded, with up to a metre of water on it. When that happens, trains cannot use it for ten or 11 weeks. What I am asking for is quite simple. The Office of Public Works, OPW, has some function in this, as does the council and Irish Rail, but there is no designated body to lead on addressing it. I would say it is primarily a rail issue. I do not expect the Minister to have all the answers today because we are throwing a lot of questions at him, but he might have a look at this and perhaps assign Irish Rail as the lead authority to address it. This project has been passed around for six or seven years, with no authority taking the lead, but it is primarily a rail issue.</p>
+          <p eId="para_212">Trains go along this section of line. If there were no trains, this would just be a flooded field. It is a rail issue. I think we need to designate Irish Rail as the lead authority, finance it and fund it. If we are going to have elongated platforms and longer trains, and if we are going to upgrade from commuter to intercity services, we should have a rail system befitting that. Solving a flood issue here would require a lead authority to fix it.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_155" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_213">To get back to roads funding, in Clare last year, I think we gave €6.5 million. That included €300,000 for the Shannon Airport access road. I would expect roads funding across each local authority to increase further into 2027.</p>
+          <p eId="para_214"> On the specific issue on the rail line, the Deputy has raised that with me before. We are dealing with a similar type of issue in Limerick, where we have indicated to the local authority that Iarnród Éireann will lead on that. We need other agencies to work with it. I will look specifically at that for the Deputy. I will revert to him on that project. He might let me get some details on that. I will come back to him.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_156">
+          <from>Deputy Cathal Crowe<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_215">I thank the Minister. The Minister mentioned Limerick. He was in Limerick ten or 12 weeks ago to open a section of new road - the Limerick northern distributor road, which traverses the two counties of Limerick and Clare. Phase 1 of that has been built and it is fantastic. Phase 2 is up in the air because something unprecedented happened. I have never seen it happen before. The whole road project file had a ministerial memo. The Minister's predecessor, the former Minister, Eamon Ryan, put a ministerial memo on top that the project was not to proceed from thereon. The local authorities have tried to reignite this project. They have submitted a new project appraisal to the Minister's Department. I ask that in 2027, he might look at allowing this project to be reconsidered. It cannot just be shelved forever. I live in the community on that border between the counties where the road ends. It is like the scene in "Road Runner" where Wile E. Coyote is running out of town and the motorway stops at a cliff edge. It is like that and we are going to need something to happen here. I hope the project appraisal might be considered in a new light with a new Minister and new hope. He might have a look at it in the new year.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_157" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_216">We met with one of the Deputy's councillors a few weeks ago. I looked back at the pausing decision that was made on phase 2, which was something that struck me as interesting. I will leave it at that. The project appraisal has not come up to me yet. The assessment of the appraisal has not been done. When it does, the Deputy can be assured that we will look at it. We will do more than look at it; we will look at it positively. I have not got the appraisal. I do not know the up-to-date cost or the status of the planning and all those different things we need to do.</p>
+          <p eId="para_217"> The Deputy is right; we were down at the Limerick northern distributor road a number of weeks ago. It is a fantastic piece of work there. It makes a big difference. This is a continuation of that but once the project appraisal is assessed, we will have a proper look at it.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_158">
+          <from>Deputy Cathal Crowe<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_218">Throughout the country, TII has a major function in regard to engaging on regional and national roads. What we have seen lately is that it can take time for road safety schemes to come through the Minister's Department and a local authority. The one instrument that councillors have in the short-to-medium term is to use their powers to reduce speed limits but that requires TII consent, and what we are repeatedly seeing is that it vetoes that. It does not allow these speed limits to be reduced. TII's view is that we should wait until the road is realigned and millions are spent on it, but that can take six or seven years. We need to back the local engineers, An Garda Síochána and the councillors if a speed limit change is recommended. I know we cannot interfere on each example with TII but it should be more positively toned towards these proposals.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_159" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_219">I will be very brief. I agree with the Deputy. We had actually asked the local authorities to do this. Look what happened in Dublin City Council, to be fair. It has made a significant decision within a metropolitan area. I agree with the Deputy. It is something we are looking at.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_160">
+          <from>Deputy Cathal Crowe<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_220">I thank the Minister.</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_161">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_221">The Minister is very welcome. I heard him speak in relation to the train carriages earlier on. He is now talking about the second half of the year. Originally, I think it had been quarter 2, so I am concerned that there might have been a slippage. Has the testing started?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_162" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_222">The testing has been done. We have submitted-----</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_163">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_223">The European testing.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_164" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_224">No, we do the testing here and then we submit an application to the European rail safety authority for its approval of what we have done. That has been done. The only reason we are saying the second half of the year - I have said that consistently - is that I do not know how long it is going to take it to assess it. The testing that has been done here has been very good. We have sent that to the European rail safety authority, which needs to approve it. Once it approves it, on we go to getting the carriages on the track.</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_165">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_225">Okay. I think Irish Rail had indicated a six-month period for that European assessment. I have been crammed into trains this week, last week and every week. I have seen people with disabilities who cannot get on. People with wheelchairs and buggies cannot get on. It is deeply unpleasant. I am very focused on the deployment of those train carriages, as I know the Minister is. There can be no slippage here. Every rail line in the country badly needs the additional space that these carriages will provide for all of us, not just on the northern commuter line but right across the network.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_166" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_226">I agree with the Deputy. Very briefly, the previous Government made the decision to buy 285 to 290 new rail cars. We have the first 90 plus and I want to get them deployed quickly. There was one minor issue, not one that came up in Ireland,-----</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_167">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_227">Absolutely.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_168" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_228">-----which was a battery issue in another jurisdiction that elongated the testing period. We had to go back and test them. We submitted that application a number of weeks ago now.</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_169">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_229">Okay, good. That is welcome.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_170" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_230">It is with the European rail safety authority, so that is where we are at.</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_171">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_231">I appreciate that clarification. I thank the Minister.</p>
+          <p eId="para_232"> Staying on public transport, I see we are giving a €7 million supplementary budget to it. I would like to bring up the impact of fare increases on commuters. I have the numbers. In the coming weeks, I will be raising as a Topical Issue the really negative impact of the fare increases from the fare determination in 2024, which came in in 2025, on Skerries and Balbriggan commuters. There has been a huge reduction of those commuters. I know the Minister, like me, does not want to see any more traffic or congestion on the M1 or the M50. Balbriggan and Skerries are growing. We should not be seeing anything like the reduction we are seeing in regard to those commuters, but we really are.</p>
+          <p eId="para_233"> I am deeply concerned that in January, we are going to have a further price hike that will bring the total fare increase for commuters in Skerries and Balbriggan to a doubling of the fare in 18 months. We already saw the impact in 2025 of the huge increase. It was an increase of over 30% in 2025 and it had a hugely negative impact on the number of commuters travelling from Balbriggan and Skerries. I urge the Minister again to talk to the NTA in advance of those fares coming in in January. The increase that is going to happen is really disproportionate. I am really concerned about the negative impact with regard to congestion on our roads. Congestion also costs money, as well as causing emissions and accidents. The Minister knows that, so we need to be much more analytical in increasing our fares.</p>
+          <p eId="para_234"> The NTA also confirmed to me that it did not analyse the data resulting from the impact of the 2025 fare determination.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_172" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_235">Sure. As the Deputy knows, I do not set the fares. The fare determinations come through the NTA. I know the impact, particularly on those two towns, that the fairer fares initiative has had.</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_173">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_236">Or unfair.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_174" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_237">It led to major reductions north of the Deputy's locality, with fares from Drogheda, Dundalk and elsewhere being cut by 50%.</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_175">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_238">Which was warranted.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_176" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_239">I will raise the Deputy's views again directly with the NTA, on foot of her intervention here today. I know the two towns very well. They are growing towns, thankfully. We have seen a major number of new houses there. However, I do not set the fares. I cannot instruct the NTA on it. The Deputy has made the point on a number of occasions and has made it well, so I will raise it again with the NTA.</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_177">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_240">I thank the Minister. I appreciate that.</p>
+          <p eId="para_241"> There are a couple of other things I want to touch on, including MetroLink. It is really good to see, in the Minister's opening statement, that works are committed to now and under way, as well as the allocation of money. I welcome that. One thing I am a bit concerned about is the impact of the works - both the MetroLink works and the proposed capital works in Dublin Airport - on existing bus routes. I refer to, from my perspective, the 33 route but also the Swords routes and the impact on the proposed L85 and L86 routes, both of which will now be terminating in Dublin Airport, if approved. I have serious concerns because we are seeing it on the 33 route that buses are being cancelled or delayed due to the roadworks through Swords. The NTA needs to be very careful in anticipating those works when designing bus routes, particularly in the next ten years, while we have such substantial works in the north of the county.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_178" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:10:00+00:00"/></from>
+          <p eId="para_242">What has impacted on people as well is the works that have been undertaken by Fingal on the R132. Some people - a couple of Deputies, not Deputy Boland - were saying that these are metro enabling works, but they are not. When those works are finished, and they are nearing completion, they will provide priority bus access as well. There will be disruption when the metro is being built and I think everyone knows that. We have got to try to minimise it as best we can.</p>
+          <p eId="para_243"> The Deputy has referenced a couple of new proposed routes, which I hope are the types of routes we will be able to get approved as part of our 140-odd services that we will be bringing forward and announcing on 14 December.</p>
+          <p eId="para_244">The work plan that will be put in place will very much take into account the need to ensure that public transport is not hindered and disruption is kept to a bare minimum. We will be opening four MetroLink offices in the area for community engagement, but there will be disruption. We have to try to minimise it.</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_179">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_245">Absolutely. I urge moving swiftly with the park-and-ride facility at Lissenhall and connecting buses. I noticed in the Estimates that there was a saving of €7.5 million in subhead E3. Is that the Coast Guard?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_180" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_246">That is search and rescue, the Coast Guard.</p>
+        </speech>
+        <speech by="#GraceBoland" eId="spk_181">
+          <from>Deputy Grace Boland<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_247">It is the Coast Guard. I am concerned that there is such a high level of saving there. Why was that money not spent?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_182" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_248">It was a milestone payment from last year because we had a new contract. We had a bullet payment last year, which was bigger, so that is disproportionate with regard to what is there. There is no reduction in the operational funding for the Coast Guard.</p>
+        </speech>
+        <speech by="#MichaelCollins2016" eId="spk_183">
+          <from>Deputy Michael Collins<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_249">I thank the Minister and his officials for being with us. I will start by trying to save the Minister a few bob. He would love to hear this on the greenways. The last time the Minister met the committee, he said he had €360 million for greenways. He can correct me on that. There was a meeting the Minister might have heard about. In fairness, he was abroad for a few days. It was in Ballinascarthy in west Cork and 650 people turned out, of whom 648 were totally opposed. There were two people who spoke who wanted the greenways and I am looking for their addresses so I can pass them on to TII to have it take the walkways around their houses, and to go through their land and their buildings.</p>
+          <p eId="para_250"> The 648 were very strong that the greenways will not and cannot happen. They have been told, and there is review of the greenway code going on at the moment, that TII is going to throw their old milking parlour and their calf sheds out of the way, and not to worry about it because it will shift them sideways. It is a case of this is the way it is going, and that is it. TII has got Cork County Council to deliver this message. One gentleman said at the meeting that he had sold ground, and is still awaiting money, to the council for a graveyard, and the official told him not to worry about that, that it would take the walkways through the graveyard and they will all be cremated anyway. That is the kind of attitude and mentality that exists. Others spoke about different areas. People were told TII would shift people's garages out of the way and not to worry about it. These are garages next to a person's private house. This is an outrageous plan.</p>
+          <p eId="para_251"> The Minister can save millions of euro by having greenways moved back to the LEADER board before the review of the code is published. I was on the LEADER board when we delivered walkways. I want a walkway, of course. The Sheep's Head Way and Beara Way were delivered with no problems. If somebody had a problem, the walkway went around the person's land and moved on. There was no hurt. There is mental hurt and anguish about this plan. TII is unable to deliver it. It is a cash cow for someone. Apparently, 60% of the expenditure is going on consultants, and it is costing €2 million per kilometre.</p>
+          <p eId="para_252"> At the same time, let us look at the roads, including the N71 into west Cork. This is all connected to what I want to say. On the N71, west of Skibbereen, although people might say there is a lot wrong on the east as well, you cannot drive parts of the road. People were sending me messages on Sunday night saying they had broken rims and broken tyres. A woman rang me yesterday who spent 12 seconds on the wrong side of the road on the N71 between Ballydehob and Kilcoe because she could not drive on the correct side of the road as it was bang full of potholes and the car was getting badly damaged.</p>
+          <p eId="para_253"> The Minister is saying there is extra money. I see loads of money here. If this dream that is going on about greenways, and taking them through farmers' and landowners' property, can be put back to the LEADER board, it will deliver the projects at about €100 million for the Minister. Why does he not go out to these roads at Kilcoe and Barnageehy between Ballydehob and Bantry on the N71? He can widen the road if he wants to and tar it with the €2 million, and then put in a walkway beside it, like they do in Mayo and places like that. That is where we want our walkways, not through farmers' lands. I will have to come back to that because my time is limited and there is a lot to say.</p>
+          <p eId="para_254"> Are there any talks about the Innishannon bypass, the Bandon northern relief road, the southern relief road, the Bantry relief road and passing bays? That is where we want the money spent, where lives can be saved and people who are trying to do a bit of business can get about and not be held behind a tractor for 20 or 25 minutes every day when trying to do a little bit of work. That is where we are asking for the money to be spent in west Cork. Nobody is asking to take a walkway through some farmer's land at an astonishing cost of €2 million per kilometre. That is mind-boggling stuff.</p>
+          <p eId="para_255"> I will move to the transport side. The Minister said, in fairness, that there would be announcements. There are a lot of great transport services out there and I would not dare be seen to be condemning them in any way, because I am not. However, there are services that were tendered last year, and the Minister is saying now that they will get preference. That is good news for the people of Grange, Timoleague and Clonakilty because they were ready to go. Businesses and people were fully prepared. It was good news for Kealkill, Bantry and Macroom too. There are areas that do not have any transport service, like Drinagh and Caheragh, but for those that were planned before, the Minister said there will be an announcement soon. How quickly will the buses be on the road? These places do not have a service already. I would appreciate that.</p>
+          <p eId="para_256"> I spoke about rail to west Cork already. We were talking about MetroLink, and I would not begrudge anyone in Dublin getting a MetroLink and better services. That is what we all need to look at going forward, but we do not have any link and we will not have rail. We would love to think that if a MetroLink can be thought about up here, we could maybe look at rail to Bandon. It does not look like it will ever happen. Have we spoken to the bus transport operators who want to provide a connection from west Cork to rail services in Cork city, where we have 80 or 90 miles of roadway without rail?</p>
+          <p eId="para_257"> I should maybe have emailed the Minister about the following issue previously. I was at a public meeting in Allihies. Maybe this is an answer the Minister can give me later on. A prospecting licence is being applied for, which will provide huge monetary profit to someone. The Minister's name was mentioned because he and the Minister of State, Deputy Cummins, are the two Ministers who will have the final write-off on that. The people of Allihies do not want that there because it is basically mining. They are very strong on it. There were 200 people at the meeting on Saturday saying they do not want that. They do not want to spoil the beauty of the area. I ask the Minister to look at that to make sure it does not happen. Maybe he could answer me on the rest of the issues.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_184" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_258">On greenways, when I was at COP in Turkey, I heard about the meeting, so news did travel. I have met some representatives of the group in question. In the past two weeks, I issued a letter to all local authorities reprioritising projects. That has gone out to them because I want to deliver projects that people want.</p>
+        </speech>
+        <speech by="#MichaelCollins2016" eId="spk_185">
+          <from>Deputy Michael Collins<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_259">What about the ones they do not want?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_186" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_260">What I am saying to the Deputy is that a new greenway strategy will be published early in the year. In some parts of the country there has been great benefit from greenways and active travel. There was a meeting just yesterday with the farming organisations on the review of the code of practice. Consultation in parts of the country can be done better. I will not give any commitment on that specific greenway, but I have issued a message to all local authorities in the past couple of weeks. We can supply the Deputy with the letter that I sent to Cork County Council. The message is about the priority projects and where I see them being. On buses, I will not be able to do everything next year, but priority has been given to the services that were ready to go. I will announce that on or about 14 December.</p>
+          <p eId="para_261"> I have not seen anything on the mining issue raised. I will have to look at it. I remain firmly committed to the delivery of active travel and greenways across the country, and we have to be mindful of public engagement too.</p>
+        </speech>
+        <speech by="#MichaelCollins2016" eId="spk_187">
+          <from>Deputy Michael Collins<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_262">Is compulsory purchase off the table?</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_188" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_263">We are doing the review of the code of practice, and the meeting just happened yesterday-----</p>
+        </speech>
+        <speech by="#MichaelCollins2016" eId="spk_189">
+          <from>Deputy Michael Collins<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_264">It should go back to the LEADER board, where it was delivered.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_190" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_265">We will come back to the Deputy on the other things.</p>
+        </speech>
+        <speech by="#MichaelMurphy" eId="spk_191">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:20:00+00:00"/></from>
+          <p eId="para_266">Before I conclude the meeting, I thank the Minister for his presence. I have two minutes to briefly address our Report on Road Safety: The Urgent Need for Action, which Deputy Moynihan, the Leas-Chathaoirleach of the committee, touched on. I formally ask that the Minister meet me and the Leas-Chathaoirleach either next week or the week after, maybe for 30 minutes, to discuss the report. It is the first report of its kind since the establishment of the committee structure in the Oireachtas. I remember reading the Road Safety Authority's report back in January on fatalities for 2025, and I said the committee needed to act. With tremendous support from the members, the report represents nine months of work, at 12 public hearings and many private hearings with 24 stakeholders, and makes 52 recommendations. I will not go through the recommendations, which are about education, safer infrastructure and working closely with the Minister's officials with regard to legislative reform. We need to see better implementation of existing legislation, how we collate data and how we use that data, but the three big recommendations are around accelerating the national camera safety strategy. On the 100,000 km of public road, there are nine static cameras and five average speed cameras. That speaks for itself. We want to see stronger enforcement, and we need to see the strengthening of our roads policing unit and alcohol breath testing.</p>
+          <p eId="para_267"> There is also the report from the European Road Safety Conference, which I was at.</p>
+          <p eId="para_268">We have the lowest level of roadside breath-testing in the European Union. Alcohol is a contributing factor in 30% of all fatal collisions. Ciarán Cannon described the report as a blueprint for saving lives. I am reading a copy of the respected Professor Denis Cusack's letter to the Minister. He describes the report as a truly landmark report on the progression of road safety in Ireland. It was endorsed by Alcohol Action Ireland. It is really now about implementation. We are calling for independent oversight. That is not just Deputy Moynihan or me. It is an evidence-based report. Witness after witness talks about the fragmented approach. There is no criticism in the report of any stakeholders. Everybody is doing a great job, but there is no co-ordination. We need independent oversight. Professor Cusack wrote strongly about that in his direct letter to the Minister. I sincerely hope the 52 recommendations do not turn into 52 missed opportunities to save lives and that there is an urgency around the implementation of the report that reflects the urgency of the crisis that we have on our roads.</p>
+          <p eId="para_269"> I thank the Minister for his support. I had really good engagement with the Minister of State, Deputy Canney, in the Chamber this morning when I raised a Topical Issue. I would welcome an opportunity for the Minister to meet with me and the Leas-Chathaoirleach to have a chat about the report. There is a lot of good stuff happening. I am already engaging on it. I mentioned Keith Walsh the last time, in terms of some of the legislative proposals that are going to be incorporated in the three upcoming Bills. I thank the Minister for his time today.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_192" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_270">The week after next I will make it my business to meet the Cathaoirleach and Leas-Chathaoirleach, with the Minister of State, Deputy Canney. I am in Brussels for the bulk of next week for the European Council but we can meet the following week. The report is a really good piece of work. I have gone through it, although not in detail. I welcome a lot of what is in it. Road safety is our number one issue. We have to reverse the trend in road deaths. This is a very important and constructive piece of work the committee has done under the Cathaoirleach and the Leas-Chathaoirleach. I will make sure my diary is aligned with the Minister of State's next week.</p>
+        </speech>
+        <speech by="#MichaelMurphy" eId="spk_193">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_271">We really appreciate that.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_194" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_272">I mentioned the advocacy piece very briefly in response to Deputy Moynihan. I am very serious about this. I met the Irish Road Victims Association about three or four weeks ago and it is something it is crying out for. We need to do that.</p>
+          <p eId="para_273"> I know we have our road safety ambassadors, which are welcome, but we must bring all of this together with a singular focus. I think we can improve upon it. The week after next I will make sure that happens. We will make sure my diary and the diaries of the Minister of State, the Cathaoirleach and the Leas-Chathaoirleach are aligned</p>
+        </speech>
+        <speech by="#MichaelMurphy" eId="spk_195">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_274">The Minister said it himself, when we talk about statistics; it is about victims and their families, and lives changed forever. There are individuals dealing with serious, life-changing injuries as well. I am reminded of the conference I was at in Brussels last Monday. We have seen fatalities drop in Europe by 15% over the last five or six years. The Minister alluded to that in his response to Deputy Moynihan, yet they have increased by 31% here. It is a real worry. I thank the Minister very much.</p>
+        </speech>
+        <speech by="#DarraghOBrien" eId="spk_196" as="#Minister_for_Transport">
+          <from>Deputy Darragh O'Brien<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_275">I thank the Chair.</p>
+        </speech>
+        <speech by="#MichaelMurphy" eId="spk_197">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_276">That concludes consideration of the Supplementary Estimate for Vote 31. On behalf of the committee, I thank the Minister and his officials for their attendance.</p>
+        </speech>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_4">
+        <heading>Teachtaireacht chuig an Dáil - Message to Dáil<recordedTime time="2026-12-02T11:30:00+00:00"/></heading>
+        <speech by="#MichaelMurphy" eId="spk_198">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T11:30:00+00:00"/></from>
+          <p eId="para_277">In accordance with Standing Order 110, the following message will be sent to the Dáil:</p>
+          <p class="indent_1" eId="para_278">The Select Committee on Transport has completed its consideration of the following Supplementary Estimate for public services for the year ending 31 December 2026: Vote 31 - Transport.</p>
+        </speech>
+        <summary eId="sum_7"> Cuireadh an roghchoiste ar athló ar 11.34 a.m. <i>sine die</i>.</summary>
+        <summary eId="sum_8"> The select committee adjourned at 11.34 a.m. <i>sine die</i>.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

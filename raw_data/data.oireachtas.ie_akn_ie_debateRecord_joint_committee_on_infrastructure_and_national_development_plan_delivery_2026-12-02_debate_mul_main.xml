@@ -1,0 +1,1320 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_infrastructure_and_national_development_plan_delivery/2026-12-02/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_infrastructure_and_national_development_plan_delivery/2026-12-02/debate"/>
+          <FRBRdate date="2026-12-02" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_infrastructure_and_national_development_plan_delivery"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_infrastructure_and_national_development_plan_delivery/2026-12-02/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_infrastructure_and_national_development_plan_delivery/2026-12-02/debate/mul@"/>
+          <FRBRdate date="2026-12-02" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_infrastructure_and_national_development_plan_delivery/2026-12-02/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_infrastructure_and_national_development_plan_delivery/2026-12-02/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-23" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="CathalByrne" href="/ie/oireachtas/member/id/Cathal-Byrne.S.2025-01-29" showAs="Cathal Byrne"/>
+        <TLCPerson eId="ConorSheehan" href="/ie/oireachtas/member/id/Conor-Sheehan.D.2024-11-29" showAs="Conor Sheehan"/>
+        <TLCPerson eId="JoeNeville" href="/ie/oireachtas/member/id/Joe-Neville.D.2024-11-29" showAs="Joe Neville"/>
+        <TLCPerson eId="JohnClendennen" href="/ie/oireachtas/member/id/John-Clendennen.D.2024-11-29" showAs="John Clendennen"/>
+        <TLCPerson eId="LouisOHara" href="/ie/oireachtas/member/id/Louis-O'Hara.D.2024-11-29" showAs="Louis O'Hara"/>
+        <TLCPerson eId="NaoiseOCearuil" href="/ie/oireachtas/member/id/Naoise-Ó-Cearúil.D.2024-11-29" showAs="Naoise Ó Cearúil"/>
+        <TLCPerson eId="PatriciaStephenson" href="/ie/oireachtas/member/id/Patricia-Stephenson.S.2025-01-29" showAs="Patricia Stephenson"/>
+        <TLCPerson eId="SeanFleming" href="/ie/oireachtas/member/id/Seán-Fleming.D.1997-06-26" showAs="Sean Fleming"/>
+        <TLCPerson eId="TonyMcCormack" href="/ie/oireachtas/member/id/Tony-McCormack.D.2024-11-29" showAs="Tony McCormack"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM BONNEAGAR AGUS SEACHADADH AR AN BPLEAN FORBARTHA NÁISIÚNTA</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Infrastructure and National Development Plan Delivery</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-02">Dé Céadaoin, 02 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-02">Wednesday, 02 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 03:30 p.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 03:30 p.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#JohnClendennen">John Clendennen</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#CathalByrne">Cathal Byrne</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#TonyMcCormack">Tony McCormack</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#PatriciaStephenson">Patricia Stephenson.</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#JoeNeville">Joe Neville</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#LouisOHara">Louis O'Hara</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#ConorSheehan">Conor Sheehan.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">I láthair / In attendance: Deputy Naoise Ó Cearúil and Senator Eileen Lynch.</summary>
+          <summary eId="sum_5">
+            <person as="#Chair" refersTo="#SeanFleming">Teachta / Deputy Sean Fleming sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Gnó an Chomhchoiste – Business of Joint Committee<recordedTime time="2026-12-02T15:30:00+00:00"/></heading>
+        <speech by="#SeanFleming" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T15:30:00+00:00"/></from>
+          <p eId="para_10">I wish to advise members of the constitutional requirement that they must be physically present within the confines of the Leinster House complex in order to participate in public meetings.</p>
+          <p eId="para_11"> The first item on the agenda is the minutes of the meeting of 25 November. They have been circulated. Are they agreed? Agreed.</p>
+          <p eId="para_12"> We have two items of correspondence for today's meeting. No. 73 is correspondence from a private citizen, namely Ms Caitriona McClean, that was directed to the Taoiseach and the Minister for public expenditure regarding the MetroLink approval gate 2 detailed business case, which was brought to the Cabinet on 16 December 2026. The committee was only copied on the correspondence, so no further action is required. The correspondence was sent directly to the aforementioned officeholders.</p>
+          <p eId="para_13"> No. 74 is correspondence from the Department of Housing, Local Government and Heritage following up on our meeting of 23 September. The Department has submitted further information relating to that meeting. It refers to the national development plan capital allocation and expenditure for social housing and starter homes delivery activity, private-build residential zoned land tax and the housing infrastructure investment fund.</p>
+          <p eId="para_14">Do the members wish to comment on the correspondence or just note it, and members can use the information as they see fit? We note that members agree to use it as they see fit.</p>
+          <p eId="para_15"> We will now suspend while the witnesses take their seats.</p>
+        </speech>
+        <summary eId="sum_6">
+          <i> Cuireadh an suí ar fionraí ar 3.40 p.m. agus cuireadh tús leis arís ar 3.42 p.m.</i>
+        </summary>
+        <summary eId="sum_7">
+          <i> Sitting suspended at 3.40 p.m. and resumed at 3.42 p.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_3">
+        <heading>National Development Plan Sectoral Plan for Education and Youth: Discussion<recordedTime time="2026-12-02T15:40:00+00:00"/></heading>
+        <speech by="#SeanFleming" eId="spk_2">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T15:40:00+00:00"/></from>
+          <p eId="para_16">Today, we are meeting representatives from the Department of Education and Youth for an engagement on the progress of the national development plan, NDP, sectoral plan of that Department. I am pleased to welcome Mr. Murty Hanly, Ms Emma Leonard, Mr. Hubert Loftus, Ms Edel McCormack and Mr. David Skene.</p>
+          <p eId="para_17"> Witnesses and members are reminded of the long-standing parliamentary practice that they should not criticise or make charges against any person or entity by name or in such a way as to make him, her or it identifiable or otherwise engage in speech that might be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative that they comply with any such direction. I remind members that they will be afforded a six-minute speaking slot for questions and answers and a second chance to come back in later in the sequence.</p>
+          <p eId="para_18"> I thank the witnesses for all the information they have supplied to us in advance of the meeting. As elected Members of Dáil Éireann and Seanad Éireann, people will find the information very interesting because they see things in their own counties and local authorities. It brings what is happening in the national development plan right down to community and local levels, which is what it all should be about. If members have not gone through the documentation to date, they will have good reading as the meeting goes on or after the meeting.</p>
+          <p eId="para_19"> I invite Mr. Loftus to make his opening statement.</p>
+        </speech>
+        <speech by="#" eId="spk_3">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T15:40:00+00:00"/></from>
+          <p eId="para_20">I thank the Cathaoirleach for the opportunity to be here. I thank the committee for inviting us to provide a briefing on our NDP sectoral investment plan for education and youth. By way of introductions, I am the head of the Department's planning and building unit. I am joined by four of my colleagues: Ms Leonard, director, and Mr. Skene, Mr. Hanley and Ms Edel McCormack, principal officers. I will use the opportunity of the opening statement to provide a high-level overview of our work and our delivery record, which may assist the committee in our discussions today.</p>
+          <p eId="para_21"> The planning and building unit is based in Tullamore and consists of approximately 250 staff, whose role is to support the planning and delivery of a modern and sustainable infrastructure for the school system, which involves a school estate of close to 4,000 schools. We are relatively unique among Departments, in that we are at the coalface of project delivery while working closely with a range of delivery partners and, of course, schools to deliver an ambitious and impactful programme. Over recent years, significant work has been undertaken to review and streamline our systems, processes and procedures. This has ensured that we are well positioned to deliver on our NDP commitments while continuing to provide the framework for all our work and direction of travel.</p>
+          <p eId="para_22"> I am conscious from members' comments at previous meetings that the committee's primary focus is on delivery, particularly the progress achieved during 2025 and 2026. The scale of activity across the school building programme has been significant, reflecting our forward planning, with more than 1,000 projects of varying scales on site across 2025 and a similar number projected for 2026. With our forward planning, we are expecting that level of delivery to continue into 2027.</p>
+          <p eId="para_23"> To illustrate the scale and breadth of our activity, it is useful to look at some key delivery statistics. In 2025 alone, over 220 large-scale, additional accommodation and modular projects were completed, including 16 new school buildings, providing more than 16,900 school places. We also opened five new special schools in repurposed accommodation and supported the opening of 406 new special classes for the 2025-26 school year through a combination of start-up grants, repurposing works, modular accommodation and delivery of pipeline projects. This strong momentum has continued into 2026. By the end of quarter 3 just gone, over 130 large-scale, additional accommodation and modular projects had been completed, including 15 new school buildings. We expect overall delivery this year to be at a similar level to 2025.</p>
+          <p eId="para_24"> Capital projects are facilitating the opening of four new special schools for the 2026-27 school year, as well as the expansion of existing special schools. Our capital investment is also supporting the opening of a record 587 special classes. Over 85% of those classes are being achieved through the repurposing of existing accommodation, reflecting our strong focus on optimising existing school capacity. We have streamlined our grant and approval processes for special education provision to facilitate rapid delivery and reduce the burden for schools.</p>
+          <p eId="para_25"> In the area of climate action, I wish to highlight two key achievements during the 2025 to 2026 period. We unlocked €116 million of EU funding for the school system through the REPowerEU programme, with 39 energy retrofit projects now completed. These have transformed those schools. We also significantly advanced the schools PV programme, funded through the climate action fund, with the result that over 90% of schools now have solar panels either <i>in situ </i>or approved. Through our climate action summer works scheme launched in 2025, we have sought to combine upgrade and maintenance objectives with progress on climate measures. Again, we are taking an integrated approach with the climate agenda. A total of 297 projects were approved to proceed in 2025. In 2026, we recently approved 229 projects.</p>
+          <p eId="para_26"> Beyond infrastructure delivery, the planning and building unit has also advanced key initiatives to support diversity of provision and streamline school admissions processes. These include the roll-out of the primary school survey and the piloting of a new common application system, called apply to school, both of which are important strategic initiatives and will have a lasting impact on the future shape of our schools and school communities. Through the NDP, over €7.55 billion will be invested between 2026 and 2030 to expand capacity and to develop and upgrade school facilities across the country for the almost 1 million students and over 100,000 staff who learn and work in our schools every day. The NDP sets out how we will take that work forward, setting clear priorities, strengthening delivery, and ensuring continued progress in providing high-quality learning environments for schools across Ireland.</p>
+          <p eId="para_27"> We have been very transparent in our approach. In January, we published a list of 105 school building projects in the first tranche to proceed over 2026 and 2027. These projects were prioritised, with a strong focus on maximising existing capacity and prioritising project roll-out to meet the most urgent needs, particularly to support special education provision. Our approach is underpinned by a very strong emphasis on achieving value for money and focus on delivering good-quality, functional accommodation for schools based on our suite of standard designs and specifications. Of the first tranche of 105 projects approved to proceed in January, nearly two thirds of them have been authorised to move to construction, are in construction currently or have been completed.</p>
+          <p eId="para_28">We are aiming to publish the next tranche of priority school building projects to progress to tender in 2027. In the meantime, consultation with stakeholders has been taking place and prioritisation work is continuing. Our priorities are special schools; schools fully in interim accommodation that are in urgent need of permanent accommodation; projects that significantly expand special class capacity; schools with major building condition issues; and projects needed to support demographic growth. An integrated energy and condition profile of the entire school estate is due to be completed in early 2027 and will also support the identification of future investment priorities. </p>
+          <p eId="para_29"> While the current and planned future level of investment in the school estate is significant, we must nonetheless tightly prioritise in order to remain within our annual NDP funding parameters and ensure that capital funding is directed to where it is needed most. We must also be ready to respond to an evolving context which includes, for example, the significant acceleration in special education requirements but also a changing demographic picture, which is seeing reduced demand particularly at primary level from an overall national perspective. Through the NDP, we have also brought clarity and certainty for schools to the timeline for payment of annual capital grants. We have confirmed the annual December-January payment timeline for the minor works and ICT grants and will begin stakeholder engagement on enhanced minor works funding for primary schools and a new grant for post-primary schools, informed by energy and condition survey data, for implementation from December 2028 to January 2029. </p>
+          <p eId="para_30"> Youth capital is also an important aspect of the Department’s work programme and will involve an investment of €20million over the period from 2026 to 2030. This represents a significant increase and the first time that the youth sector has had clear visibility and certainty regarding capital funding over a multi-year period. I thank the Chairman and we welcome any questions.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_4">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_31">I thank Mr. Loftus for the opening statement. It is full of practical information, which is something that people across the country will appreciate. I have a number of questions but I will let the members come in first.</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_5">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_32">I thank Mr. Loftus and his colleagues for coming in today and for his opening statement. Being from Offaly, I am particularly conscious of the excellent work being done by the planning and building unit in Tullamore Mr. Loftus mentioned, and I welcome the Government's €7.55 billion investment in school infrastructure. To be honest, we have high-quality schools right across the country which provide very good environments for learning. If we look at one of the successes we have in the country, it is our education system and what we have done there, and the great work being done by the Department of education and our teaching and other staff in both schools and colleges. </p>
+          <p eId="para_33"> In Offaly, for instance, we are lucky that we have had some very good projects, some of which are just finished or nearly finished. We have the Coláiste Choilm extension, which is a huge benefit to Tullamore and the surrounding areas. New ASD units recently opened in Killina Presentation Secondary School. A modern unit is going into Durrow National School and another modern unit is promised for Cloneyhurke National School. These are all very positive moves. </p>
+          <p eId="para_34"> There are then schools in my area looking either for new schools or for works to be done. Some were disappointed they were not mentioned in the tranche of projects in 2026. When in 2027 will the next tranche of school building projects be announced? What consideration is given to the length of time schools are on the waiting list?</p>
+        </speech>
+        <speech by="#" eId="spk_6">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_35">I thank the Deputy. A lot of work happened over the last number of years in terms of the school building programme. There is also a lot of work planned that we announced back in January and we have a work programme planned that will float through with the NDP. We are very proud of the fact that we have a strong track record of delivery. The Department of public expenditure did an organisational capacity review of the Department overall and the planning and building unit was acknowledged in terms of the delivery that we do. It even made a point in the findings of the report to say that the Department's planning and building unit has set a high standard for capital delivery and should be considered as an example of best practice for other Departments. That is something we are very proud of. We are proud of all the staff in Tullamore and also proud of all of our delivery partners in schools that enable all of that to happen. </p>
+          <p eId="para_36"> Going back to the Deputy's question about when in 2027 there will be an announcement, a lot of the stakeholder engagement work was done during 2026. We went out to stakeholders, patrons and all of that and got good feedback from those. That is currently being worked through. The team is prioritising and, as I said, the areas we are prioritising are special schools, DEIS schools, permanent accommodation, etc. We have not set a precise timeline yet but we are ambitious. We always want to do things earlier rather than later in the year, but our communications team feeds into that a bit as well. We envisage that it will be earlier in 2027 rather later.</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_7">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_37">Will it be before the middle of 2027?</p>
+        </speech>
+        <speech by="#" eId="spk_8">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_38">That is the ambition and target. Length of time is one of the factors, but there are a variety of factors.</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_9">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_39">I understand, but I am going to stop Mr. Loftus because we are limited to a small amount of time. I apologise. I am not trying to jump in, but he has answered the question.</p>
+          <p eId="para_40"> We have four major projects that are looking at me straight in the face every day and we have communities pushing for these to happen. Ard Scoil Chiaráin Naofa in Clara, which is hugely important, is doing really well to keep it going and to look after students with the existing school it has. That is at stage 2B. St. Mary's Secondary School in Edenderry is looking for an extension because, again, the principal and staff have gone above and beyond to be able to provide extra space by taking out different rooms and using them for classrooms. Oaklands Community College in Edenderry is a long time on the list as well. At the beginning of Covid, I remember that signs went up announcing that this was the site for Oaklands new secondary school. A lot of work is also to be carried out at St. Brendan's Community School in Birr. Its old design was a statement project at the time, but single glazed windows were installed and there is a lot of glass in it. A lot of it is now leaking as well and we need to get that sorted for them. Will the Department confirm whether all four projects are being considered for inclusion in the next tranche?</p>
+        </speech>
+        <speech by="#" eId="spk_10">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_41">The Deputy talked about those particular projects but, more generally, the job I have as head of the planning and building unit has a remit for around 4,000 schools, the needs across those and prioritising them. That is the structure and process that is looked at there.</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_11">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_42">Will the Department come back to us after the meeting?</p>
+        </speech>
+        <speech by="#" eId="spk_12">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_43">As a general point, in terms of projects going to the next cohort, we are looking at projects that are well-advanced in design, probably have planning permission and are pre-tender, so they are ready and well-positioned to get to site in the further period. Projects in the earlier design phases will be working through their pipeline. Each of those are considered on their merits. I know, for example, that Joe Cunningham in Laois and Offaly ETB has given us good feedback as part of the prioritisation for Oaklands. We are very conscious of Birr and projects have already been approved for that in terms of improving the energy efficiency of that school and doing some works there as well. There is quite a tranche of work being done across all of the projects.</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_13">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_44">The one that really stands out for me, as well as those two, is Ard Scoil Chiaráin Naofa in Clara. There is the situation there where a site was bought by Offaly County Council so that a new school can be built. Offaly County Council still has that site but a decision has to be made by the Department to go ahead, buy the site and build on it. It would be an awful thing to happen if Offaly County Council came under pressure and all of a sudden had to use that for residential homes. We would then have no place for the school, but it is needed. The population in Clara is getting bigger. It has a catchment area around it as well and is also taking students in from that.</p>
+        </speech>
+        <speech by="#" eId="spk_14">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_45">I travel a bit through Clara at times but it is not our biggest demographic pressure area. Moate and Tullamore are within shouting distance of it.</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_15">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_46">It might not be the biggest demographic area, but unfortunately, the school that is there already is not fit for purpose. There are prefabs upon prefabs stuck together to create classrooms. The school is old and needs a lot of work. If Mr. Loftus were to ask the principal or any of the teachers there, they would tell him it is not very usable or where we should be.</p>
+        </speech>
+        <speech by="#" eId="spk_16">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_47">That feeds into the prioritisation process. Ms Leonard is our director. She heads all of that prioritisation work for us.</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_17">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_48">I thank the Chair. I will come in afterwards again.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_18">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_49">If Deputy McCormack is still here, he will have an opportunity to come in later. The next speaker is Deputy O’Hara.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_19">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_50">I thank the witnesses for their time today. To follow on from Deputy McCormack regarding schools building projects, how many are on that list and how many are going to be included on the list due to be published next year? I ask for a rough estimate.</p>
+        </speech>
+        <speech by="#" eId="spk_20">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_51">Back in January, there was the initial tranche of projects, and they were due for delivery over a two-year period, between 2026 and 2027. We are now at the start of December, and approximately two thirds of those projects are either approved to go to construction, at construction or completed. Along with that tranche of projects launched, we also had some evolving needs to meet along the way in 2026, such as September provision and special needs provision regarding special classes. Along with that original 105, we approved another 50-odd accommodation scheme projects and 80 modular projects. That was all part of our forward planning to meet special needs requirements in particular.</p>
+          <p eId="para_52"> In terms of the next tranche of projects, there are two elements to that. There is working through prioritisation and that process, which has been led by Ms Leonard, is being worked through and is fairly well-advanced. The second piece is looking to see, within our funding parameters, where the funding parameters are which dictate the volume that can get to site between 2028 and 2030. That will be done over a number of tranches and is being worked through. No final decisions have been made on that at this point.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_21">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_53">Has the Department considered expediting the process for schools where exceptional needs have been identified, whether in terms of additional capacity or SEN facilities? To give a couple of examples from my constituency, St. Brigid's College, Loughrea has no SEN classroom. I am told there are no dedicated SEN rooms at all in Loughrea as a whole, which is completely unacceptable because it is quite a large town with a growing and very young population.</p>
+          <p eId="para_54"> Six years ago, that school was approved for redevelopment. That needs to include a fully equipped special educational needs unit, as well as classrooms. The school is under pressure with enrolment numbers increasing and so on. That is at stage 2A. All of the additional information requested has been submitted to the Department, but the school is waiting for the Department to come back and give it the sign-off to progress to the next stage, 2B. When projects get to 2B, is it then in the position to be included on the priority list or how does that work? Is this particular school, given the lack of SEN facilities in Loughrea, one that will be considered on that basis?</p>
+        </speech>
+        <speech by="#" eId="spk_22">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_55">There are a number of strands to the capital programme managed by the Department. When we talk about expediting, across the capital programme things can be expedited because there is an urgency of need from a special needs perspective, a demographics mainstream perspective, or in terms of a condition issue. We have our emergency work scheme as a way of dealing with the urgency of issues from a conditions perspective.</p>
+          <p eId="para_56"> In terms of special classes and SEN provision, we engage very closely with the NCSE every year as part of planning ahead and forward planning. For the current school year, we have organised a record level of additional special classes. We are very much guided by the demand coming through the NCSE process in terms of where to locate special class provision. As I said in my opening statement, in terms of urgency of need and getting that provision in there quickly, more than 85% of those 587 classes were organised in repurposed classrooms. That facilitated urgent delivery and is a very efficient way of providing for that need.</p>
+          <p eId="para_57"> In terms of the particular school the Deputy referenced, St. Brigid's, Loughrea, that is at stage 2A. If we look back through the lens of the large-scale projects we announced in January, there were two main cohorts to them: the projects that were already at tender stage 3 - getting them to site was a key priority and an important thing to do. That was a cohort of those projects. The other main cohort of those projects was stage 2B. They had their pre-tender documentation done or largely done and they also had planning permission, which can be a variable factor in terms of timelines around delivery.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_23">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_58">To give another example, because Mr. Loftus mentioned that the majority are repurposed accommodation and so on, in Gort Community School, three ASD classes are operating out of general classrooms, but again, the school is approved for a major extension that includes enhanced ASD facilities and special educational needs facilities as well as classrooms. The school is at stage 2B, so it is very eager to see that proceed.</p>
+        </speech>
+        <speech by="#" eId="spk_24">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_59">That project is at that stage 2B. It came into the Department a number of months ago for review, and that review is ongoing. Through the work led by Ms Leonard, that will feed into the prioritisation process going forward as well.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_25">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_60">The school is just waiting on sign-off from the Department to get to that next stage.</p>
+        </speech>
+        <speech by="#" eId="spk_26">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_61">There is a sign-off from a technical perspective and a sign-off from a prioritisation perspective. That prioritisation perspective looks at all of the projects at that stage and working through them and determines what is feasible. I ask Ms Leoanrd to come in.</p>
+        </speech>
+        <speech by="#" eId="spk_27">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_62">To briefly speak to the Deputy’s point on urgency, one thing we are looking at as part of the prioritisation exercise is whether some projects can be phased. In some cases, and taking account of the fact that we have to work within budgetary parameters, it may make sense from an overall programme perspective to do the first phase of two projects rather than all of one project. We are considering that. Within an extension or new build project, there may be a phase that is more urgent. We are also considering how that might assist to move things on through the programme.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_28">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_63">I appreciate the answers. I ask that the Department take a look at those two schools in particular, given the pressing needs they have in terms of special educational provision. Both schools are seriously under pressure in terms of enrolment numbers and potentially children not getting places because of the pressure they are under. I hope they can be considered and helped along the way as much as possible.</p>
+        </speech>
+        <speech by="#" eId="spk_29">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_64">We have a national remit and there are many other schools in a similar scenario. Our job is to prioritise within that cohort to move forward.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_30">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_65">I thank all our witnesses for joining us.</p>
+          <p eId="para_66"> The first issue I ever raised in the Dáil as an elected TD was an extension at Charleville National School, Tullamore, County Offaly. I am delighted it has been delivered and we have cut the ribbon. The Minister came down. However, the Department gave me a false sense of security that all I had to do was stand up in the Dáil and it would be delivered in a matter of months. Unfortunately, it does not work like that.</p>
+          <p eId="para_67"> I get a sense of frustration. Some of the feedback I get is that principals are not property developers yet they are expected to know the ins and outs of plans, flows and layouts. This all runs into money and dealing with professional fees in this day and age. I have seen first hand examples where professional fees have gone from €30,000 for a project to €130,000, and the cost of build has gone from €800,000 to €1.6 million. I understand we need to deliver projects and so on, but where I am coming from, and the whole purpose of this committee is infrastructure delivery and trying to cut out the bottlenecks and obstacles there. The Department's budget in 2020 was approximately €900-odd million. It is now €8 billion. We are looking at €1.6 million a year. That is a 70% increase in a number of years. How many staff are working in Tullamore? I acknowledge there is a departmental office in my constituency and it does a very good job.</p>
+          <p eId="para_68">What are the ratios of staff to the increase in capital or is it literally all as a result of increased costs?</p>
+        </speech>
+        <speech by="#" eId="spk_31">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_69">The main point is that we are quite unique as a Department in the sense that we are hands on in the delivery along with managing the planning and delivery of the overall capital programme. Other Departments might have agencies and bodies doing the actual delivery. We are quite unique in that way. Our staff-----</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_32">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_70">Is that a good or bad thing?</p>
+        </speech>
+        <speech by="#" eId="spk_33">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_71">I see it as a good thing.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_34">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_72">Especially in the Department's situation.</p>
+        </speech>
+        <speech by="#" eId="spk_35">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_73">I would because that gives us a national remit, hands on. Our people are down there in the weeds in terms of seeing all of the tenders. They are also down there in the weeds in engaging with patrons, schools and local authorities. It gives us the full picture rather than-----</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_36">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_74">Does the Department actually have a team on the ground that goes out and visits sites across the country?</p>
+        </speech>
+        <speech by="#" eId="spk_37">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_75">We have 250 staff. To be honest, that would have increased a bit but not significantly in line with the increase in the NDP funding. </p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_38">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_76">The 250 staff are still delivering. What is the cost of delivery per square metre in 2020 compared with the cost now?</p>
+        </speech>
+        <speech by="#" eId="spk_39">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_77">I will ask Mr. Skene to come in on that point but as a general point, our staffing has remained much the same so what we rely on is the private sector for design teams and project management teams to resource-----</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_40">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_78">Mr. Loftus is getting to my point now but I ask that he give me the square metre cost on top of it.</p>
+        </speech>
+        <speech by="#" eId="spk_41">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_79">I will give the Deputy the square meterage but it is important to say that when we are catering for the needs of 4,000 schools, the schools do not have an admin professional so we need to make sure we get good-----</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_42">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_80">Can I get the square metre cost because this is the point I am making exactly?</p>
+        </speech>
+        <speech by="#" eId="spk_43">
+          <from> Mr. David Skene<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_81">We work with what is called the basic building costs and then we have abnormal costs and so on that go on top of that. Our basic building cost was updated in 2024 to €2,420 per square metre. I do not have the figures for 2020 but it was around €1,940 per square metre. The biggest issue we have seen is construction inflation. Between 2017 and 2025 it has risen by 66%. That is just pure construction in inflation on its own without any-----</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_44">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_82">In terms of efficiencies, and this is where I have a concern, we have an increased budget but in theory we are not actually delivering any more than we were in 2019. Professional fees seem to be an ever-increasing challenge. We have discussed in the past here template models of planning. Would it not be better to have those professionals within the Department and to ensure we have a cookie cutter approach to the delivery of schools?</p>
+        </speech>
+        <speech by="#" eId="spk_45">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_83">I think we have achieved massive delivery. If you look at the area of special classes as an example, 587 special classes were delivered for the 2026-27 school year. We have never been at that level, going back a number of years. Another, more scalable example is that in 2026, out-on-site contractors were delivering 50 new school buildings within our capital programme.</p>
+          <p eId="para_84"> My third point is that in 2025 and 2026 and through forward planning in 2027 we expect 1,000 projects to be out at site. That is real delivery and making a real difference to real school communities. Yes, costs have increased but we have done a huge amount of reform efficiencies and where a lot of costs may be involved, for example in adding additional capacity. To go back to the example of the special classes, more than 85% of them were delivered in repurposed accommodation. Over the past five years we have opened 20 new special schools. We had not done that for years before. Most of them have been done in repurposed accommodation. I will go back to our Department of public expenditure friends, and I know we have issues with them at times, but they say we are an example of best practice across government in terms of delivery. That is something we are very proud of.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_46">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_85">I will come back the next time.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_47">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_86">I have a couple of questions for the buildings unit about the changes to the way modular accommodation is delivered. I have a couple of specific questions on that so would appreciate if the answers could be kept fairly tight. As far as I understand it, the buildings unit has changed in the past number of years from what would have been a tendering system to a new modular accommodation framework. Am I right in saying that?</p>
+        </speech>
+        <speech by="#" eId="spk_48">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_87">Yes. In 2020 we did a procurement for a new modular framework that was put in place in 2021 and then we updated that more recently.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_49">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_88">What are the value for money metrics used to assess the new modular accommodation framework versus the old tendering system?</p>
+        </speech>
+        <speech by="#" eId="spk_50">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_89">Our strategy in moving the modular accommodation framework forward was, first, to support delivery. Having a framework there condenses the procurement timeline. Second, it also reduces the admin burden for schools. If the local tendering was being done, that was an admin pressure point for schools. Having the framework in place enables that to get done more centrally. The third piece is that using standardised templates and layouts gave us an additional quality assurance in respect of the contractors and suppliers we wanted delivering modular accommodation. I have been in many modular accommodations. They are really good and positive and we have had great feedback from schools on the quality of it.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_51">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_90">I have no doubts about quality.</p>
+        </speech>
+        <speech by="#" eId="spk_52">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_91">We see it very much as the permanent accommodation solution.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_53">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_92">I have no doubts about the quality of the modular accommodation. How many modular units were delivered under this new framework since it was introduced, to date? If Mr. Loftus does not have the figure right now will he come back with the figure in writing because I have asked this as a parliamentary question in September. I also had to email the Secretary General of the Department for follow-up information. I still have not received a reply. How many modular units were delivered year by year for the past five years versus the comparable previous five years under the old tendering system? What is the cost per unit versus the old system? Is it cheaper per unit? Will Mr. Loftus come back in writing with the exact cost per unit?</p>
+        </speech>
+        <speech by="#" eId="spk_54">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_93">We will answer some of those questions as best as we can, Deputy. I mean Senator. I was nearly promoting you. Sorry, I was demoting the Deputy. </p>
+        </speech>
+        <summary eId="sum_8">(Interruptions).</summary>
+        <speech by="#" eId="spk_55">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_94">That is even worse.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_56">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_95">It all depends. That is very context specific to deal with.</p>
+        </speech>
+        <speech by="#" eId="spk_57">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_96">There have been 668 modular projects completed since 2021. The cost of a modular project can vary but the basic classroom of 82 sq. m would be €367,000 excluding VAT. There would be additional costs involved in relation to the site costs but that can depend on the individual site.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_58">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_97">That is under the new framework.</p>
+        </speech>
+        <speech by="#" eId="spk_59">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_98">That is under the new framework.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_60">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_99">Will Mr. Loftus come back with comparable costs per unit under the old tendering system?</p>
+        </speech>
+        <speech by="#" eId="spk_61">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_100">Yes. The one point I would make regarding comparisons between the old and the new, it might be difficult to make direct comparisons because the number of projects depends on the level of need. Our first port of call when we have need is to try to repurpose existing capacity. What we might have required back in 2017, 2019 or 2020 might be one thing. What we require in 2026 might be another thing. For example, of the 587 special classes we provided for the current school year, 46 were modular projects.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_62">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_101">Is that Mr. Loftus's way of telling me the new framework system is more expensive per unit than the old tendering system?</p>
+        </speech>
+        <speech by="#" eId="spk_63">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_102">No. I would say it is my way of telling the Deputy about the efficiency of the operation of the planning and building unit in terms of prioritisation and maximising existing capacity. I am also referring to what is relevant regarding the standards that we operated well, because we wanted to standardise that. I will ask Mr. David Skene, who leads in our procurement team, to respond as well.</p>
+        </speech>
+        <speech by="#" eId="spk_64">
+          <from> Mr. David Skene<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_103">The technical standards have changed significantly since 2019 and over the preceding years. We now have the likes of mechanical ventilation with heat recovery that must go in. We have heat pumps that must go in. The building standards have improved as well. As Mr. Loftus has suggested, the buildings are permanent. They are very different from the prefabs that were put in before 2019. These are permanent buildings, built using modern methods of construction to the very highest of building standards, and that obviously affects the cost as well.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_65">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_104">May I come back in again later?</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_66">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_105">Okay. I thank the Deputy.</p>
+        </speech>
+        <speech by="#CathalByrne" eId="spk_67">
+          <from>Senator Cathal Byrne<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_106">I appreciate the opportunity to ask a couple of questions. The big thing for me about this committee's work is trying to make sure not only that we have value for taxpayers' money but also that the best possible use of that money is being made and that Departments are maximising metrics and key deliverable standards. I have a few questions about local schools in Wexford, but I want to start by asking whether, as a school building project moves between the different stages, the Department works to a target. How long should a school expect to be at a particular stage?</p>
+        </speech>
+        <speech by="#" eId="spk_68">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_107">I will ask Ms Leonard, director, to come in on this as well. As a general point, different projects can have different timelines. Under our modular programme, typically we get those projects delivered within a 12-month period from approval to delivery. We get many of them done under planning exemptions. If planning permission is required, however, the timeline might evolve a bit. A variety of factors feed into the timelines of our larger-scale projects. Special schools will be a particular priority for us, so they will be moving through our pipeline more quickly than others. If you looked at our overall pipeline and did an age analysis of the projects within it, you would find that 42% of that pipeline relates to projects that got approved between 2022 and 2025. Another 44% got approval between 2018 and 2021. Therefore, 86% of our current pipeline comprises projects that have entered it since 2018. The balance of 14% predates 2018. That gives the Senator a higher level sense of what that pipeline age profile looks like. However, individual circumstances can vary from school to school.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_69">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_108">To which years does the 85% relate?</p>
+        </speech>
+        <speech by="#" eId="spk_70">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_109">Some 86% of the projects date from 2018 onwards, and that is across our large-scale and additional accommodation scheme programmes.</p>
+        </speech>
+        <speech by="#CathalByrne" eId="spk_71">
+          <from>Senator Cathal Byrne<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_110">I have a more specific question. When an individual school submits all the outstanding paperwork to the Department when seeking to move from stage 2a to stage 2b for a non-modular, non-special school project, say, a full school extension project, what timeline does the Department work to before making an assessment?</p>
+        </speech>
+        <speech by="#" eId="spk_72">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_111">With regard to moving projects from one stage to the next, whether it is from stage 1 to stage 2a or from stage 2a to stage 2b, there are a number of checks and reviews that we have to do. A project needs to be checked from a technical perspective in the context of all the documentation that is in, from a design perspective and, very importantly, from a scope perspective. We ask whether anything has changed since the original brief was approved that might impact on the scope. The project also needs to be checked from a cost perspective. This is key from an affordability perspective. In moving projects forward, we want to be confident that we have the funding to deliver when it comes to construction. As we described earlier, prioritisation is really important. We have many projects at stage 2a waiting to move to stage 2b. With regard to the length of time from one stage to the next, prioritisation is really important. Special schools were mentioned, but we are also considering other issues. For example, we ask whether a school is fully in interim accommodation and in urgent need of permanent accommodation. That is a key factor that we consider. We ask whether there is a serious condition issue that needs to be addressed. Then, from a demographic perspective, we ask whether there is there an urgent need.</p>
+        </speech>
+        <speech by="#CathalByrne" eId="spk_73">
+          <from>Senator Cathal Byrne<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_112">Given all that, does the Department work to a timeline? Does it have a metric whereby it aims to make the decision on a project within two years, three years or 12 months, for example? I understand the criteria on which the Department is basing its decisions and I am aware that every project is different, but what is the Department's internal metric in terms of making decisions within, say, two years or three years? What is its metric?</p>
+        </speech>
+        <speech by="#" eId="spk_74">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_113">The issue is that prioritisation will influence the time it takes to move a project from one stage to the next. It is very difficult to give a specific metric when we are working at the overall programme level. All other things being equal, if we take a special school, for example, as our first priority category, we could expect that project to spend about nine to 12 months at stage 2a before moving to stage 2b. That is at the individual project level in an optimal set of circumstances. However, we have to factor in all that I described in terms of affordability. Things can change because of our national development plan, NDP, allocations. There will be an NDP review in 2028. There are many things that can change. Those changes then affect how long it takes to move a project from one stage to the next. Our intent is to engage with the schools, the patrons and our delivery partners to explain that process. We have done a lot of that over recent months and been really transparent about how we are prioritising. Prioritisation is key in terms of the length of time it takes the project to move from one stage to the next.</p>
+        </speech>
+        <speech by="#CathalByrne" eId="spk_75">
+          <from>Senator Cathal Byrne<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_114">What would it be for a non-special school project?</p>
+        </speech>
+        <speech by="#" eId="spk_76">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_115">Again, it depends on the relative prioritisation of that project. It is very difficult to give a specific timeframe. However, through that period, we keep in touch-----</p>
+        </speech>
+        <speech by="#CathalByrne" eId="spk_77">
+          <from>Senator Cathal Byrne<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_116">Surely the Department has a metric whereby it aims to process all schools within, say, 12 months, two years, three years or four years. That is what I am trying to get at.</p>
+        </speech>
+        <speech by="#" eId="spk_78">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_117">The age analysis I suggested in relation to the overall pipeline should help to give the Senator a sense of the overall position, with 86% of the projects in our pipeline having only entered it since 2018 and 14% before 2018. That gives the Senator a sense of the expectations, bearing in mind all of the prioritisation work we do and all the assessments. The timeline can depend on whether the project is an additional accommodation scheme project or a large-scale project. It also depends on how proactive the design team doing the project is and on the school engaging with the team.</p>
+        </speech>
+        <speech by="#CathalByrne" eId="spk_79">
+          <from>Senator Cathal Byrne<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_118">I will ask some specific questions in the next round.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_80">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_119">I thank the witnesses for coming in. I am based on the border of Carlow and Kilkenny. I am going to ask a few specific questions about some of the major projects that have been delayed. For example, in the case of Kilkenny City Vocational School and Coláiste Pobail Osraí, €3.5 million has already been spent, but we have planning permissions at risk of expiring in 2027, and I think the lease arrangements will expire in 2028. I would like to know what the plans are for that project and, more generally, how these projects are designed when we do end up investing quite a bit and the planning is sometimes quite delayed. It is a bit of a concern. Maybe the witnesses could speak about both the specifics and the more general process?</p>
+        </speech>
+        <speech by="#" eId="spk_81">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_120">We very much have a structured process through the design process in relation to starting out what is the project brief and what we want to do, working that through outline design, developing it and working it through. That is all designed to work within the parameters of government infrastructural guidelines.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_82">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_121">For example, with the lease potentially expiring next year, would that be the normal procedure then?</p>
+        </speech>
+        <speech by="#" eId="spk_83">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_122">It is normal procedure for every project to work through that. We have done huge investment on Kilkenny recently. Two fabulous post primary schools were built there recently. We are very conscious of the vocational school there as well and the pobalscoil. That is a project at stage 2B, I think.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_84">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_123">Yes.</p>
+        </speech>
+        <speech by="#" eId="spk_85">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_124">That is pre-tender. That, no more than other projects, will be considered as part of our prioritisation work that Ms Leonard is leading on. All the factors we outlined earlier are considered in that mix. As part of that, we are also conscious of the planning permission pieces.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_86">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_125">Presumably the €3.5 million that has been spent on it since 2008 relates to the costs associated with design and getting it to planning stage. Is that correct?</p>
+        </speech>
+        <speech by="#" eId="spk_87">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_126">There are also enabling works done on that campus site - that would be part of the cost parameters there - so it is not just design costs. That is part of our forward planning to make sure it is ready for construction when the green light can come for that.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_88">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_127">I appreciate that. There is a huge sum of €7.5 billion for education infrastructure in the NDP. That is very good however there are areas of the country where there have been delays. Carlow and Kilkenny have been waiting almost two decades for many of the promised buildings and improvements and there is huge reliance of prefabricated accommodation and I would mention special education places as well. How are priorities balanced or how does the Department prioritise when we have seen such delays in certain areas? How does it plan to address them? What is the onward pathway for addressing the gaps and delays in some areas?</p>
+        </speech>
+        <speech by="#" eId="spk_89">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_128">I will ask Ms Leonard to come in on that. As a general point, we have 1,000 projects on-site. That is the scale. Parts of that cohort of projects are on-site in Carlow and Kilkenny as part of that. They are important elements. We have invested a lot over the years in Carlow and Kilkenny. Every county will want more projects as will every Deputy or Senator. Our job in the planning and building unit is to see where is the greatest need, how do we forward plan for that and ultimately how do we deliver that. We do have a strong track record of delivery.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_90">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_129">I am sure. I appreciate there are massive competing demands and there has to be prioritisation based on lots of different criteria. I fully understand that. It would be helpful for us to know that criteria as well.</p>
+        </speech>
+        <speech by="#" eId="spk_91">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_130">I will ask Ms Leonard to talk about that briefly.</p>
+        </speech>
+        <speech by="#" eId="spk_92">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_131">On the criteria for prioritisation in the pipeline, the key priority is special schools first - we have been very clear on that - then schools that are fully interim accommodation and are in urgent need of permanent accommodation; projects that are delivering capacity that is required because of demographic pressures - we do a lot of analysis on that and Mr. Hanly heads up that side to inform those decisions – and then projects where the condition of the school is of specific concern and needs to be addressed. That is within our pipeline. In the overall €7.55 billion, we also have a very strong focus, with about €2.25 billion, for the maintenance and operation of the existing estate. We need to balance that as well.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_93">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_132">I am sorry; how much?</p>
+        </speech>
+        <speech by="#" eId="spk_94">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_133">It is €2.25 billion. Our summer works programme has smaller investments but they make a very significant different to individual schools. We had an announcement around that recently with 229 projects approved under that programme. </p>
+          <p eId="para_134"> On our emergency works and our grant schemes, Mr. Loftus mentioned a number of our initiatives in that area in our NDP plan in his opening statement. It is a balancing act, and we acknowledge that, but we are trying with the resources we have to do the best we can across the school estate, taking account of all the competing priorities.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_95">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_135">How is that being communicated to schools? For example, Kilkenny City Vocational School has been waiting on this since 2008 when the proposal came. I appreciate that priorities change but how is that communicated? Will the school get any sense of when that project will move forward or is a case that the Department has to focus on, for example, special needs places and the school will be put to the end of the line until such a time as the Department deems otherwise? How is that communicated? How does priority relate to duration?</p>
+        </speech>
+        <speech by="#" eId="spk_96">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_136">We have had a very proactive engagement with patrons and management bodies on the prioritisation. We met them all before the summer and clearly outlined all our priorities. That includes Kilkenny Carlow ETB. We have also been engaging with the schools. We have been really clear and transparent about what our priorities are. </p>
+          <p eId="para_137"> With projects at 2B stage now, the prioritisation process for those is ongoing. Our intention is to have a tranche of projects announced that will move to tender in 2027. That is the process that is ongoing. We have explained that to schools that are on the list and have sought feedback on it from stakeholders which has been really valuable.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_97">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_138">I think it was in 2017 that it was accepted development would take place. When there is a belief, however that was communicated, that it would start immediately, that has an impact on the school community. We are a decade later and it has not happened. I am sure the Department is doing it but continuing that positive engagement to ensure expectation setting and everything is important. </p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_98">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_139">I thank the officials for coming in today and for their willingness to come in always. I want to pick up something Ms Leonard said in response to Senators Stephenson and Byrne. The Department's system is transparent in how it does things but some of the clarity comes in the second phase and it is how schools get on to the section where there is some doubt. We can see how they get to 2A or 2B. We understand how they get into whatever bucket they are in but the question is how they move on. That is often where we are at a bit of a loss. Ultimately, we cannot see everything and I fully get that – that is the officials’ role – but that can be where some of the confusion starts even for us. We are asked, “When are we going? How do we get there?”, and genuinely we do not know the answers. That can be an element of the confusion. How do you go from 2A to 2B? Can the officials highlight anything about the steps on that? I do not want to use examples – I will use them after – but sometimes we see a project that is stuck on 2A while others go. That is where the restless kicks in.</p>
+        </speech>
+        <speech by="#" eId="spk_99">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_140">I spoke about this earlier but whatever stage of the pipeline schools are in and whatever stage they are due to move to, it is really influenced by the prioritisation process I described by complying with the technical and price criteria.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_100">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_141">Sometimes a location can get stuck in second gear for other reasons. It can be planning or issues like that. I have seen places stuck in there for 15 years.</p>
+        </speech>
+        <speech by="#" eId="spk_101">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_142">Yes, that can also be a factor.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_102">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_143">We know that. That is the issue. It is a question of how we work around those rather than leaving them sit in a certain bucket, which can happen. They sit and sit. That is another issue. </p>
+          <p eId="para_144"> On a larger scale, I think I know the answer but how many projects were under construction for 2026 and will be finished in 2026? With a month left, how many will the Department finish?</p>
+        </speech>
+        <speech by="#" eId="spk_103">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_145">In my opening statement, I outlined that we have about 1,000 projects on-site in 2026. That is a similar level to 2025. With our forward planning, we expect that sort of level again in 2027. I will ask Ms Leonard to come in on how many will be completed.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_104">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_146">That is what I am thinking of. It is how many does the unit plan. I understand there are projects ongoing but it is a question of how many it plans to complete. I am asking about how many did it expect to do and how many have been done.</p>
+        </speech>
+        <speech by="#" eId="spk_105">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_147">I would make two points. The nature of a capital programme is that it is multi-annual in nature so in any given year-----</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_106">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_148">Totally.</p>
+        </speech>
+        <speech by="#" eId="spk_107">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_149">-----whether a project finishes in December or January can be a marginal enough decision point particularly in the context of a pretty challenging construction sector environment more generally.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_108">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_150">I know. All I want to do is get a feel for the-----</p>
+        </speech>
+        <speech by="#" eId="spk_109">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_151">I ask Ms Leonard to comment, if she wants to add anything further.</p>
+        </speech>
+        <speech by="#" eId="spk_110">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_152">In terms of the numbers, our target has been 150 to 200 completions, which is across large-scale additional accommodation and modular projects. We exceeded that target last year in 2025. We are not at the end of the year yet and we are gathering data, in particular on the additional accommodation completions, but we expect to be in a similar space and north of 200 completions in 2026.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_111">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_153">I presume the capital budget follows that to a degree. Will the Department have spent all the money from its capital programme in 2026 that it wished to spend? More importantly, and I know costs are increasing, it is not necessarily whether the Department can spend the money but more whether it finish the number of projects that it wants to finish while using the amount of money allocated. Have we been able to follow that in an era of inflation?</p>
+        </speech>
+        <speech by="#" eId="spk_112">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_154">We operate the capital programme very much with a multi-annual lens - it is a multi-annual capital programme - rather than look purely within the calendar year because we are conscious that the school year spans two calendar years as well. We came into 2026 with circa €1.7 billion worth of projects out at construction. We added circa €1.3 billion worth of projects into construction in 2026 to date. That is a total of about €3 billion. The flow of spend on any individual project can depend on many factors, such as weather events, tenders, accepting tenders and all of that sort of business. There is always that flow of whether a particular project spends what we expect it to spend in December 2026 or could that go into January 2027. The capital programme, more generally, and the capital budgets with the Department of public enterprise very much work on the basis that a carryover facility is available for all capital budgets of up to 10%.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_113">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_155">That makes sense so-----</p>
+        </speech>
+        <speech by="#" eId="spk_114">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_156">We expect that we will probably use some of that capital carryover provisions.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_115">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_157">Is Mr. Loftus saying there is about €3 billion committed to live projects, between this year and last year, that are still ongoing so far?</p>
+        </speech>
+        <speech by="#" eId="spk_116">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_158">Yes, and there will be an element of what we committed this year that will flow not just in 2026 but into 2027 and 2028 because that is the nature of the projects.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_117">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_159">I totally get that they are multi-year. That makes complete sense.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_118">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_160">Before I call some members who have indicated a second time, I will ask some quick questions. Will Mr. Loftus fill us in on the level of funding and mechanisms that can be availed of by private schools? What happens with private schools?</p>
+        </speech>
+        <speech by="#" eId="spk_119">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_161">Fee charging schools essentially get little or nothing from us on the capital front. Our biggest priority at post-primary is the schools on the free scheme. Obviously, through Department and Government policy, there is a level of funding provided on the current side. Between 2020 and 2026, out of the volume and billions of euro we have had in that period, probably only around €12 million would have gone into the fee charging schools.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_120">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_162">It is tiny or relatively small.</p>
+        </speech>
+        <speech by="#" eId="spk_121">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_163">Very small, relatively speaking.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_122">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_164">We get the running costs and teachers' salaries.</p>
+        </speech>
+        <speech by="#" eId="spk_123">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_165">Yes, exactly.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_124">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_166">Years ago, we used to talk about schools getting a prefab extension and now we use the word "modular". Please explain the difference. Is it just a change in terminology?</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_125">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_167">It is camping.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_126">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_168">An extra few bob is the cost of a unit.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_127">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_169">They are more expensive. We accept that, but please explain in layman's language.</p>
+        </speech>
+        <speech by="#" eId="spk_128">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_170">I went to school and was in what were termed "traditional prefabs" back in the day.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_129">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_171">Is that why Mr. Loftus went into the job that he did?</p>
+        </speech>
+        <summary eId="sum_9">(Interruptions).</summary>
+        <speech by="#" eId="spk_130">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_172">There has been a transformation in the job we have done since we went into it in terms of modular accommodation. There is a total world of difference between what was then, and we had them all. Many people would have been in the prefabs of old. The modular accommodation that is provided today is built to the same technical standards as traditional build. It is Government policy to use modern methods of construction. We are ambitious in the planning and building unit in terms of delivery. It is a challenging construction sector environment out there. We want to maximise, as much as we can, the various delivery streams that we use, and modular and modern methods or systems is just one of those.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_131">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_173">Is it quicker?</p>
+        </speech>
+        <speech by="#" eId="spk_132">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_174">We would have examples whereby, when we provided modular accommodation at some schools, the question was not really which teacher would teach in them but to pick between those teachers who put their hand up to go out into the modular. That reflects the standards and the polish they have.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_133">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_175">Do they have longevity?</p>
+        </speech>
+        <speech by="#" eId="spk_134">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_176">Absolutely. Whether it is traditional build or modular, it is important to have a good maintenance regime. In our NDP sectoral plan, we have placed a stronger and increasing emphasis on maintenance and having a proactive maintenance regime. One of the big things we have done is the energy and condition profile of the entire school estate. The survey fieldwork has been done around that. We are doing our quality assurance. That then will help guide us on a more proactive maintenance regime going forward. That is something really innovative in terms of how we are doing it. </p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_135">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_177">How do the running costs to heat a new modular build compare with traditional? Will solar energy play a big part in that?</p>
+        </speech>
+        <speech by="#" eId="spk_136">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_178">They are all built to the highest technical standards. These are very high efficiency in terms of energy efficiency insulated buildings. They do not rely on fossil fuels for heating. They are certainly a prized piece in terms of that.</p>
+        </speech>
+        <speech by="#" eId="spk_137">
+          <from> Mr. David Skene<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_179">Both are comparable in terms of design length and have a 60-year design life minimum. Some go beyond that.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_138">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_180">Sixty years is good.</p>
+        </speech>
+        <speech by="#" eId="spk_139">
+          <from> Mr. David Skene<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_181">They are certified by the National Standards Authority of Ireland, NSAI, so they are very high standard. They are all A-rated buildings. We could give the example of two-storey schools and people would not know they were in modular accommodation. People would honestly not know whether the accommodation was modular or built using permanent bricks and mortar.</p>
+        </speech>
+        <speech by="#" eId="spk_140">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_182">The NSAI has been doing certification around those and we factor that into our procurement process. They are on a journey in relation to that. Not every modular supplier would have gone through that fully. Any modular suppliers who already had it, or were on their way, got credit for that as part of our procurement process. We will factor it in at a stronger level going forward.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_141">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_183">Mr. Loftus mentioned the 14% of projects that were in the pipeline pre-2018. Will he send us a note on that? Has demand eased off? Has there been a population shift? Have boards of management taken their foot off the pedal? Were there extreme complications or was it value for money as to why the projects are not progressing? What are the top three reasons a project does not progress?.</p>
+        </speech>
+        <speech by="#" eId="spk_142">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_184">We can provide that and supply an age analysis. That is across our large-scale and additional accommodation scheme programme. If, for example, there are particularly site issues, planning issues, procurement issues or whatever, that can impact on the timeline. In some ways it might feel quite a while ago but 2018 is not that long ago-----</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_143">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_185">Yes, I accept that.</p>
+        </speech>
+        <speech by="#" eId="spk_144">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_186">-----in terms of a delivery for a large-scale multimillion euro investment. There can be a variety of factors that feed into that. It is a great achievement by the planning and building unit that 86% of our pipeline is only in that pipeline, and only approved to go into that pipeline, since 2018.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_145">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_187">I am curious to know the background. Would any of the 14% of projects have gone to construction?</p>
+        </speech>
+        <speech by="#" eId="spk_146">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_188">No, they are all in the design pipeline.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_147">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_189">Will Mr. Loftus send us a more detailed note to explain that?</p>
+        </speech>
+        <speech by="#" eId="spk_148">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_190">Absolutely.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_149">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_191">I have not heard mention of school buildings for Gaelscoileanna or religious minorities.</p>
+          <p eId="para_192">Do they get precedence in the system or are they just another school or is any emphasis given for religious minorities if they want a school?</p>
+        </speech>
+        <speech by="#" eId="spk_150">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_193">There is a variety of factors that feed into the prioritisation process, and that would be part and parcel of that. Taking the religious ethos, we have a cohort of schools within our pipeline. Obviously, there is a smaller number of schools involved there, but we have some great examples of schools that would have an investment in relation to that.</p>
+          <p eId="para_194"> We are very conscious of the importance of supporting Irish-medium provision and expanding the opportunities for pupils to enable them to get Irish provision. We have invested well north of €500 million over recent years in terms of Irish-medium provision. Looking at the projects we have in our capital programme announced back in January, there is a cohort of Irish-medium projects within that, which also feeds into the factors going forward.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_151">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_195">My two last questions are detail orientated, so you can come back with a detailed note on them. One is about St. Francis Special School in Portlaoise. The school has gone through the tender process so is looking for approval. Give us an update on that. You can send it to us. The other one has been mentioned already. I refer to LOETB and Joe Cunningham, the chief executive. Dunamase College is a very big school project for 1,000 pupils. There is an Irish-medium section in that new school. That is not a stand-alone Irish-medium school; it is part of that. You might give us an update on that. That completed planning a while ago. What is the estimated timescale?</p>
+        </speech>
+        <speech by="#" eId="spk_152">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_196">Both those projects are in Portlaoise, and Portlaoise is a pretty rapidly growing town as to how-----</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_153">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_197">You are telling me.</p>
+        </speech>
+        <speech by="#" eId="spk_154">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_198">We are very aware of it. We are very conscious of the special school provision there. St. Francis is one of those schools that we are moving forward with in relation to that. There is a project in relation to adding four classes to that. That is something that is out there. As regards the Dunamase project, the school is operating off a number of sites currently, so we are very conscious of the importance of adding to that. That project also has the added value in terms of adding a good bit of special class provision and-----</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_155">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_199">Special?</p>
+        </speech>
+        <speech by="#" eId="spk_156">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_200">Special classes within it. It is a 1,000-pupil school with six special classes. It also has an aonad, as you say, which is an important aspect-----</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_157">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_201">For Irish.</p>
+        </speech>
+        <speech by="#" eId="spk_158">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_202">-----of supporting Irish-medium provision. There is a lot of good feedback in relation to that aonad. Laois and Offaly ETB is in regular contact with us.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_159">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_203">I am delighted to hear it. There are a few Offaly people here as well. On both of those, send a slightly more detailed note-----</p>
+        </speech>
+        <speech by="#" eId="spk_160">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_204">We can provide an update to you, Deputy.</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_161">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_205">I thank Mr. Loftus again. I am very impressed by the witnesses' knowledge. Mr. Loftus and his colleagues seem to be very much on top of their brief, which is fantastic. I compliment them on the service they provide to the education system through the building section in Tullamore.</p>
+          <p eId="para_206"> I recently visited Crinkill National School, County Offaly, where they are experiencing some serious problems with a leaking roof. Their application under the emergency works scheme has been outstanding for approximately two years, and the problem is getting worse and worse, so much so that when I went out there last week the principal was able to show me a video of water coming down the side of the wall when we had rain and dampness already starting to appear on the walls when it is dry. It is a serious situation that needs to be solved and sorted. The witnesses might be able to come back to us on that. I do not expect them to have information now because it is obviously-----</p>
+        </speech>
+        <speech by="#" eId="spk_162">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_207">I might make two general points, if the Deputy does not mind. First, it is important that all schools have a good maintenance routine. I refer to the very basics of cleaning the gutters. It is a very simple-----</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_163">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_208">I do not think it is that in this situation.</p>
+        </speech>
+        <speech by="#" eId="spk_164">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_209">Yes, I know, but it is a general point. The second general point is that the emergency works scheme is there to deal with emergencies. That is what we use it for. It is a good scheme to achieve that. There is an opportunity that comes around every few years in terms of our climate action summer works scheme. Under that scheme, schools get the opportunity, and that window of opportunity was there in early 2025, to apply for what they consider the priority needs within their schools. If, for example, they feel the roof needs proper replacement or whatever else-----</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_165">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_210">Again, that is not the situation in this case. The school got an extension back in 2013, and at that stage Velux windows were put into new roofs and existing roofs. The flashing on the Velux windows is causing a problem, which has caused other problems as well. That is where the issue is.</p>
+        </speech>
+        <speech by="#" eId="spk_166">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_211">Okay. It sounds like a minor works-type issue.</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_167">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_212">Yes, but it is causing serious consequences at the moment so-----</p>
+        </speech>
+        <speech by="#" eId="spk_168">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_213">Yes, and we provide all schools with a minor works grant-----</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_169">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_214">Yes, and it needs to be addressed fairly quickly because an electrician had to come in to disconnect the electrics due to the fact that the water was coming down through some of the light fittings.</p>
+        </speech>
+        <speech by="#" eId="spk_170">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_215">We will arrange for someone to make contact with the school.</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_171">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_216">I also compliment the witnesses on the following. It is something I worked very hard on and was pushing from early on. I refer to Offaly School of Special Education and the fact that that has got planning permission now and will be going to build very shortly. Could the witnesses give me a timeline on that? Again, I do not expect that today, but I ask them to come back to me on a timeline as to when they think shovels will be in the ground with regard to that.</p>
+          <p eId="para_217"> Lastly, I reiterate the need for something to be done in Ardscoil Chiaráin Naofa. As I said, the school they are in at the moment is really not fit for purpose. We know we get better outcomes when the students have better facilities and more space, and in this case they do not have that. I do not think anybody in Clara should be left in a situation where they are not getting the same quality of education as people in Tullamore, Kilbeggan, Killina and other areas.</p>
+        </speech>
+        <speech by="#" eId="spk_172">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_218">I can name the towns across the country-----</p>
+        </speech>
+        <speech by="#TonyMcCormack" eId="spk_173">
+          <from>Deputy Tony McCormack<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_219">I heard the witnesses' statements today and I understand that the Department has a finite amount of money and a load of projects and that only a certain amount can be done each year, but I reiterate that need and I know all my colleagues here have their wish lists as well.</p>
+        </speech>
+        <speech by="#" eId="spk_174">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_220">We are linking in with the ETB in relation to the Clara school to see if there are efficiencies that can be got there in terms of the way forward, and that is ongoing. Offaly Special School of Education is an important project for us. As Ms Leonard outlined as part of the prioritisation work, special schools would be considered the top priority within our prioritisation process, so that will feed into the decision-making that will be done in the first half of 2027.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_175">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_221">I was not planning to speak on the special school of education in Offaly, but that school in Tullamore, in terms of the lack of daylight for children with a need, there is no question but that they need that support. That should be the ultimate priority for the Department. To have children in 2026 going into 2027 with no daylight is just wrong. It is inhumane. I support my colleague here. We need to see that delivered and we need to see it a priority. I ask Mr. Loftus just on a human level-----</p>
+        </speech>
+        <speech by="#" eId="spk_176">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_222">Special schools are one of our biggest priorities and-----</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_177">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_223">I understand special schools, but this is one with no daylight.</p>
+        </speech>
+        <speech by="#" eId="spk_178">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_224">Absolutely. We are very conscious they are in poor interim accommodation. They got in there on our list of projects, so we are very-----</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_179">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_225">If I am being brutally honest, that property was never acceptable, in my view, for a school and it should never have gone in there. I think that was an oversight on someone's part, and I do not mean to get into it because I have other points, but that site is far from appropriate for a special school and it was never suitable.</p>
+        </speech>
+        <speech by="#" eId="spk_180">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_226">There can be schools there that are in less-than-optimal circumstances, and our job, as part of the building unit, is to make sure that those that are in interim accommodation like that get their permanent accommodation solution as quick as they possibly can.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_181">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_227">Whether it be Oaklands, Dunkerrin, Clonyhurk or Geashill, we need all these projects prioritised.</p>
+        </speech>
+        <speech by="#" eId="spk_182">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_228">Or Cork or Kerry or Donegal.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_183">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_229">May I get a sense of the 105 projects that were approved in January? How many of those have a shovel in the ground 11 months later?</p>
+        </speech>
+        <speech by="#" eId="spk_184">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_230">That was a two-year programme.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_185">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_231">I appreciate that, but how many now have a shovel in the ground?</p>
+        </speech>
+        <speech by="#" eId="spk_186">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_232">It is a two-year programme, that is, 2026 and 2027. As of the start of December two thirds of them, of that two-year programme, either have shovels in the ground, are completed in some cases or have had the green light given to them to put shovels in the ground.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_187">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_233">Of the 105 schools, 60 have started.</p>
+        </speech>
+        <speech by="#" eId="spk_188">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_234">Two thirds either have shovels in the ground, shovels taken out of the ground because they are completed or have the green light to put shovels in the ground.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_189">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_235">That is good.</p>
+        </speech>
+        <speech by="#" eId="spk_190">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_236">That is over a two-year programme, and that reflects the strong track record. It is a cohort of our projects of all scales. As I said earlier, we have about 1,000 projects on-site, so that just reflects the priority we put towards delivery.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_191">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_237">I understand the demand and complexities that come with special classes but where schools have a need to accommodate special classes, what percentage of them are losing a general purpose room, library, hall or corridor as a result of having to accommodate such a class? For argument's sake, how many are having to sacrifice their sports hall, and how can that be addressed?</p>
+        </speech>
+        <speech by="#" eId="spk_192">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_238">The standard approach when we are repurposing existing capacity to cater for new special classes, and again, that is about 85% of those for the current school year, that would be classroom accommodation or similar. We are not in the business of taking away a school's general purpose or sports hall. We might find at times that if there is some delay with the repurposing works or if a school is waiting for the modular project, the sports hall might be used temporarily, but that would not be our default position.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_193">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_239">There was a reference made to emergency works, and I understand the process. There is feedback from some schools that they would prefer to make it more localised and have the plumber down the road call in. One of the complexities that has come across my desk relates to that climate power renew scheme with the EU where schools have now seen a 50%, 60% or 70% increase on their energy bills as a result of electrification through an air-to-water heat pump because when it was oil, the school was blasted for 30 minutes until it was warm, doors were left open, and it was put on again in two hours' time, whereas now, that steady heat from the air-to-water technology does not seem to be fully complementing the profile of the building and its usage. In fairness to the Department, it is looking into it, and there have been meetings with local schools, which I acknowledge.</p>
+        </speech>
+        <speech by="#" eId="spk_194">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_240">I will ask Ms Leonard who leads our climate area along with prioritisation and various other things to come in on that, but just on the point in relation to the emergency works scheme, that is an online portal that is very simple and straightforward to use. Regarding the business of the local plumber or whoever up the road, we must have a structure in terms of how business is done, and there is procurement and all of that. The piece around the plumber up the road, that really works through at the level of where the minor works grant funding is provided to schools for the really small level maintenance-type stuff, but there are engineers' or architects' reports needed to determine what needs to be done in an emergency scenario. I ask Ms Leonard to come on the climate-----</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_195">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_241">May I make one point before we move to that? We do not need an engineer's report to unblock a toilet. We need to be practical about this.</p>
+        </speech>
+        <speech by="#" eId="spk_196">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_242">That is true nor should we need an emergency works application.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_197">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_243">I understand that the enhanced minor works scheme will not open again until 2028. Correct me if I am wrong. Should that not be more a rolling scheme like the emergency works scheme so that when a school has a project, they can apply now rather than having to wait and then apply?</p>
+        </speech>
+        <speech by="#" eId="spk_198">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_244">Every year, we have given clarity and certainty for the school system with our minor works grant funding. Schools get their minor works grant funding each December or January, depending on what way we manage it each year. That gives the local power devolved down to schools entirely to prioritise what needs to be done within that minor works scheme. They do not have knock on the door of the Department at all. That is the really small-scale stuff. </p>
+          <p eId="para_245"> In terms of other works, such as our climate action summer works scheme, that is a multi-annual programme. The window for that opened and closed in early 2025. We got a large volume of applications. It will take a number of years to work through those applications. We did a first tranche in 2025. We did a second tranche in November for 2026, and that will move over the next few years, and we will then open it up again. The energy and conditions survey will also help us identify and prioritise on the proactive maintenance side of things as well. There are a variety of streams for delivery, and the EU retrofit programme that we got funding through was a mechanism to transform the accommodation of some schools as well. I will let Ms Leonard cover the point that the Deputy raised.</p>
+        </speech>
+        <speech by="#" eId="spk_199">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_246">Through the REPowerEU programme, we secured funding of €116 million for investment in the school estate in addition to the NDP resources. That has been a very significant investment across 40 schools. Overall, the feedback has been really positive, both through the REPowerEU programme and from our pathfinder programme that we implement with the SEAI. Schools should not be seeing 50% or 60% increases in their costs. I know that there have been a couple of specific issues, and we have reached out to the schools, so there may be an issue, for example, around commissioning of the system or other issues that our team can help with. If schools have an issue, we encourage them to reach out to the design team in the first instance, and the Department is also available to support.</p>
+          <p eId="para_247"> There are other things that schools can also do to reduce their electricity costs. For example, we encourage schools to look to the Office of Government Procurement, OGP, framework in terms of their electricity supplier, but in reality, the cost of electricity has increased significantly over the past couple of years, as we all know. The savings that we predicted through the pathfinder and REPowerEU programmes might not be as significant as initially anticipated because of the increase in the cost of electricity, but certainly, 50% or 60% increases should not be happening. If the schools reach out, we can see if there is an issue. We have reached out to a number of schools in Offaly and had good and really productive engagement with them.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_200">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_248">I thank the witnesses for their ongoing forbearance. The way prioritisation works is that a policy decision has been made to prioritise special schools and my colleague, Senator Byrne covered that well. If it makes sense, will the Department give us a list of all of the projects and indicate where each school project is in relation to stages 1 to 3? On average, how long does it take a school to go from stage 2B to stage 3? The reason I am asking that is we have an awful lot of schools at stage 2B in the Limerick area. I want to ask about Ardscoil Mhuire, which is a school in Corbally. It vacated its building and is going into its second full academic year in temporary accommodation. It is only going to tender for demolition on its old site. Where the school is now is totally unsuitable. It is basically half a former secondary school and the other half used to be Creagh Lane National School and then it was Gaelscoil Sairséal for years. I went to primary school in that building. It is totally unsuitable. It was totally unsuitable in the late 1990s. When will the school be able to move to planning? I tabled a parliamentary question on this issue and was told that an enabling works package incorporating demolition works was submitted to the Department and is currently under review from a technical and cost perspective. When will that process conclude? If the Department cannot tell me, will it tell me in writing.</p>
+        </speech>
+        <speech by="#" eId="spk_201">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_249">More generally, in terms of the list, the list of all our projects is published on the <i>gov.ie</i> website. In terms of transparency, we publish all projects and the status of all projects on the website. When we come back to the committee, we can give a link to that so that people are aware of it. In terms of the timelimes for stage 2B to stage 3, I will let Ms Leonard cover that in relation to this particular project.</p>
+          <p eId="para_250"> In terms of Ardscoil Mhuire, that is a project that is at stage 2B in our pipeline. It is a new school building that is envisaged there, and it will be considered as part of the prioritisation process. The piece around the demolition works, that was a sort of enabling works piece that, for the want of a better phrase, clears the pathway in relation to making it more deliverable in terms of efficiency.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_202">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_251">My issue with that is that the school was moved out of that building because that building was unsuitable. Where it has moved to is worse, but where they were, they were literally sat with grass growing up for the bones of a year and a half.</p>
+          <p eId="para_252">Why was it not done in a different way? The move should have been delayed until the tender went through for the demolition and then demolished. My concern is how long they are going to be in that temporary building. They could be in that temporary building for another four or five years. There is no sign of this going anywhere and that is what my concern is. I do understand the political factors at play as well.</p>
+        </speech>
+        <speech by="#" eId="spk_203">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_253">To be honest, when we are looking at all this, our team has engagement with the local stakeholders, patrons, schools and all of that kind of thing. There is a piece of working this through at individual level. The prioritisation process will ultimately determine that as well in terms of the pathway forward. Timelines and things like that will ultimately determine the length of time. Deputy Sheehan has suggested some timelines, but ultimately the prioritisation process will work that through. I might ask Ms Leonard to add to that if she wishes.</p>
+        </speech>
+        <speech by="#" eId="spk_204">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_254">Moving from stage 2B to stage 3 is a really key stage because, after the tender, we are bringing a project to construction and that is where we have the very significant level of funding requirement. We need to be very clear in moving a project to that stage that it is affordable. They are the checks that we constantly do.</p>
+          <p eId="para_255"> In terms of projects that are at stage 2B at the moment and not on the 105 list, they are all subject to the prioritisation process we described. We will not go through it again, but in 2027 we expect to have a new tranche of projects announced to proceed to tender. Projects that are currently at stage 2B will be in the mix for that.</p>
+          <p eId="para_256"> In terms of projects that are prioritised, for example, the projects on the 105 list that were at stage 2B, we are working through them to move them up to tender and construction as quickly as possible. Again, it is about being transparent and accountable that this is the group of projects that is prioritised and affordable within our NDP parameters and we are moving them forward.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_205">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_257">In terms of the 105 and the stage 2B list, how long has the longest project been at stage 2B? Is there an issue with projects at stage 2B that are costed at something that is now no longer realistic or deliverable, given that we have had war, inflation and everything like that?</p>
+        </speech>
+        <speech by="#" eId="spk_206">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_258">It is always a challenge to manage the capital programme and the parameters. The 105 projects list was a €1.6 billion programme for delivery over 2026 and 2027. We manage and operate within our NDP parameters. In terms of the cohort of projects that were at stage 2B already, in a sense, if we had more money, we would put more projects into the pipeline for delivery, but we have to operate within our parameters. As part of that we have to prioritise. Ms Leonard has outlined the nature of our prioritisation, and the energy and condition profile that we are doing of the school estate will add a further layer of data to support that prioritisation process.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_207">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_259">When is the new list going to come?</p>
+        </speech>
+        <speech by="#" eId="spk_208">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_260">Again, as I said earlier, the stakeholder engagement piece is being worked through currently. We did that over the summer. That feedback has come in during the autumn. We are now in the early winter and we are analysing that. The first half of 2027 is when we envisage that will be moving forward.</p>
+        </speech>
+        <speech by="#ConorSheehan" eId="spk_209">
+          <from>Deputy Conor Sheehan<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_261">I thank Mr. Loftus.</p>
+        </speech>
+        <speech by="#CathalByrne" eId="spk_210">
+          <from>Senator Cathal Byrne<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_262">I thank the witnesses very much for their engagement across the committee session. I want to ask about two issues related to my area in Wexford. At the moment, in the town of New Ross, which is a town approaching 9,000 people, there are five secondary schools. The CBS in New Ross is a co-ed mixed school with about 415 enrolled in it at the moment. Construction work is under way on new classrooms and additional buildings. What the school is really looking for is a PE-sports hall. It was approved in principle by the Department a number of years ago at the same time as the building works were approved. The building works got planning, went to tender and are under construction right now. That is very much welcomed, but the PE hall concept is still stuck at the master planning stage. Are there any plans to provide the school with a PE hall? Where are we at with PE hall funding at the moment as part of the national development plan and the €7.5 billion out to 2030? That is my first question.</p>
+        </speech>
+        <speech by="#" eId="spk_211">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_263">I thank the Senator for that. In terms of PE halls generally, they are an important priority for us as part of the NDP roll-out. Since 2020, we have delivered 42 PE halls as part of our NDP roll-out and we have another 21 PE halls under construction currently as part of the NDP roll-out. One of the things we are conscious of is that as part of the prioritisation we have been doing in recent years and under our additional accommodation scheme, the focus there is very much on classroom accommodation or special classes. It did not include PE halls. Part of the solution around that was a master plan for a school in terms of a PE hall. One of the big things we wanted to do as part of the new NDP that was published – the sectoral plan was published back in January – for the 2026 to 2030 period, was to have a PE hall programme for those schools that do not have a PE hall. Obviously, there will be an element of prioritisation within that. Across our post-primary schools, well over 90% of them have PE halls. Generally speaking, the schools that do not have PE halls are the smaller schools or there may be site constraint issues and all of that. There will be a prioritisation process to work that through going forward. There is light at the end of the tunnel at a programme level. Whether that translates down to New Ross CBS, that will be worked through in time because we will have other schools to prioritise. That is the type of work Ms Leonard and her team leads on.</p>
+        </speech>
+        <speech by="#CathalByrne" eId="spk_212">
+          <from>Senator Cathal Byrne<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_264">I thank Mr. Loftus very much. My second question is to do with Bridgetown College, which is located in the Rosslare municipal district. That is a very large council area that runs from the outskirts of Wexford town all the way down to Rosslare Strand and Rosslare Europort and all the way out to Carrig-on-Bannow and Bannow Bay. There are about 23,000 to 24,000 people living there but there is only one secondary school, which is Bridgetown College. Over the past year and a half I have been engaging with the school principal on trying to move this project forward, which is a significant, very large three-storey extension to the school that would allow it to go from 550 students up to 800 students. It is currently stuck in the system. Just to show how significant an issue this is locally, yesterday I received correspondence from the six councillors in the Rosslare municipal district urging all Members of the Oireachtas to progress this, as the sole secondary school in this large council area. It is important for the witnesses to come back to me now or in writing to see where exactly this is at in the programme so that we would be able to move it on as the sole secondary school in this council area, which has a growing population.</p>
+        </speech>
+        <speech by="#" eId="spk_213">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_265">I thank the Senator. It would not be the only single provider for an area. It is not the only area. To clarify, Senator Byrne says it is an extension to cater for 800 pupils. It is in our pipeline for an extension to 850. When we say a design capacity of 850, there is always a tolerance level built in there as well. A 15% tolerance level on top of that would add good capacity. Again, that project is at pre-tender stage - stage 2B. Ms Leonard and her team will be doing the prioritisation work to determine where the key priority is there within the readiness, the priority under the various categories outlined and the funding parameters available to us.</p>
+        </speech>
+        <speech by="#CathalByrne" eId="spk_214">
+          <from>Senator Cathal Byrne<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_266">I thank Mr. Loftus very much.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_215">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_267">One of the issues we have talked about and I want to go back to now is one I have raised with Mr. Loftus a number of times. It is St. Patrick's School in Celbridge. A lot of the work has been done on it.</p>
+          <p eId="para_268">The Department's team has put in a significant investment in time and effort, and a lot of money has been spent. I speak regularly with the school principal and board of management and have had meetings with them. I have seen the significant improvements in the heating system and that most of the repair work has been done. That is really positive. I might see the witnesses on site to observe the positive changes that have been made.</p>
+          <p eId="para_269"> At the same time, there are still outstanding elements of work. An overseer has been appointed and has come back. A key issue still to be addressed is transparency for the parents, who are the constituents I represent. They need to see an information report based on the works done in the summer and at Hallowe'en. If the team would draw up an email and send it to the board for distribution to the parents, that would be really key. Many parents have raised concerns directly with me and I have raised them with the officials. It is about getting that information out to them. Will the witnesses give a commitment in that regard?</p>
+        </speech>
+        <speech by="#" eId="spk_216">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_270">Absolutely. I have visited that school and walked the land. With the job I have, I do not have time to visit every school, or anything like it. We have done work at that school. I would have raised directly with the school management the importance of having a good maintenance regime to avoid issues getting to the point that they did. We have done proactive interim works there as well. Ultimately, the campus project involving the post-primary school, the special school and St. Patrick's National School will be the long-term solution.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_217">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_271">Yes, the three-school campus is the key. Mr. Loftus and I want to see it delivered. Ms Leonard spoke about projects being stuck in certain locations and people watching other schools move on. This project has been stuck since 2008 and, for various reasons, we have not seen a solution put in place.</p>
+        </speech>
+        <speech by="#" eId="spk_218">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_272">There were site issues involving NAMA and all that side of it. I will not go into that. The project is at stage 2A. We had engagement with the school on that, it submitted proposals and we fed back to it with some comments. The project is working its way through. The NDFA is a key delivery partner for us and the school is in a good delivery scheme as part of the NDFA process.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_219">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_273">The last aspect is the works required by KSNPM, which is overseeing the works along with Precision Construction Limited. There are still issues with some doors. I have been emailing Mr. Loftus's team and the officials have been very forthcoming with responses. We want to get those last few issues resolved this side of Christmas. There have been issues with condensation and roof leaks. We want to see them resolved.</p>
+        </speech>
+        <speech by="#" eId="spk_220">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_274">The team and the project managers are in very close contact with the school authority to keep it updated, and it is important then for the school authority to keep the school community updated in terms of where things are at.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_221">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_275">I thank Mr. Loftus.</p>
+          <p eId="para_276"> Deputies McCormack and Clendennen raised the issue of overall delivery and the need for support when it comes to special schools. There are a number of such schools in north Kildare, including Saplings Special School in Kill, which I have visited a number of times, and Stepping Stones Special School in Maynooth. The capitation grants for those schools are sometimes not enough to deliver capital infrastructure projects. Deputy Clendennen referred to a school in his area that is not fit for purpose. We sometimes see the same challenges with upkeep costs. What can the Department do to make an impact for such schools?</p>
+        </speech>
+        <speech by="#" eId="spk_222">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_277">I lead on the capital area within the Department, rather than the current area, but I will make a couple of general points.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_223">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_278">I am referring to the capital element of the projects. These are typically older schools that have been used previously for other purposes. There is a capital element to what is needed. It is not just about maintenance. Some, in effect, require a new school on the site. The capitation grants are there to keep things ticking along but, ultimately, they do not suffice where a building is struggling.</p>
+        </speech>
+        <speech by="#" eId="spk_224">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_279">There were very significant increases in our capitation funding last year and this year. A lot of really good work is happening there. We are putting huge investment into the school estate with all our projects. That is helping to address condition issues and improve climate and energy efficiency. In addition, we are committed under the NDP to increase the minor works grant provision at primary level and to introduce a scheme at post-primary level. We set out in the NDP document we published back in January that our intention is to have that done for December 2028 or January 2029, and we are doing work now in that regard. A key enabler of that is the energy and condition profile of the school estate. Survey work is being done and quality assurance reviewing of that data is currently ongoing. All of that will lead into stakeholder engagement, which we will undertake in advance of the increased funding.</p>
+          <p eId="para_280"> Ultimately, what we would like, rather than a generic grant that would provide the same to all schools, is to have some nuance based on energy and condition profile data, which might show that a particular school is in better or worse condition than another school of the same size. The energy and condition data provides some of that type of nuance. This is a new direction of travel for the planning and building unit and it is an important one that will help to support the school system.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_225">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_281">North Kildare is an area with a growing population. Census data shows the birth rate has slowed down somewhat but there is a need for new schools in many towns. Kilcock has grown rapidly, for example, and there are difficulties for students in getting into the schools in Celbridge. We see the increase in numbers year on year. In Maynooth and Leixlip, demand is far outstripping need. New schools are needed, as well as new types of schools, including Gaelscoileanna and Gaelcholáistí. All of that provision is needed in a rapidly growing area such as north Kildare where that growth is coming on top of an already large population.</p>
+          <p eId="para_282"> How do we ensure that areas like that receive not just the minimum level of provision but the highest level, or even a reasonable level, in keeping with an area in south Dublin, for instance, that might have a population that is more static but might have seen new schools built previously in different areas? We are constantly seeing that fight whereby a school is at No. 250 or No. 350 on the list, which gives people a feeling of no hope that they will get a new school. We tend to find the places eventually but, my God, it is a battle for people out there.</p>
+        </speech>
+        <speech by="#" eId="spk_226">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_283">I would not want to overplay that too much. We have invested some €500 million in Kildare in the past number of years.</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_227">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_284">I acknowledge how far things have come.</p>
+        </speech>
+        <speech by="#" eId="spk_228">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_285">We have to look at things nationally, not just the situation in north Kildare or anywhere else. It is important to look at the direction of travel. There has been a huge amount of residential development in Kildare but we must look at the population profile for primary and post-primary schools. My colleague Mr. Hanly, who leads on the forward planning area, might say more about that. There is a churn every year of approximately 130,000 students between new junior infants, new first years and children who have changed school. Part of our job in the planning and building unit is to manage that churn smoothly and efficiently year on year. To a very large degree, we achieve that. That does not happen by accident; it happens with good forward planning. Mr. Hanly leads on that and may have something to say in regard to north Kildare.</p>
+        </speech>
+        <speech by="#" eId="spk_229">
+          <from> Mr. Murty Hanly<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_286">In terms of prioritisation generally, the demographics and the demand versus capacity dynamic feed into our prioritisation exercise. If we identify an area with a need for additional school places due to increased population, that is factored into our consideration and is applied across the whole country in respect of all projects. They are assessed based on whether there is a demographic need for them.</p>
+          <p eId="para_287"> We come to our conclusions by means of the very granular and detailed analysis we carry out in respect of the existing school population. We have information on all children attending school, as well as information on preschool children, which we obtain from the Department of Social Protection through the child benefit data. That allows us to look at where all the children are living. We geocode the data down to 19,000 different small areas. We can look at the information at a very granular level and assess what the demographic profile is in every area around the country. That is our baseline.</p>
+          <p eId="para_288">What affects that going forward is internal migration, and the biggest driver of internal migration is new housing, as the Deputy said. We do a lot of work with local authorities. We do work with the LDA and other stakeholders to ensure we are informed as much as possible in respect of the roll-out of housing, and the level of demand that comes from new housing is then added to our existing underlying demographic profile to allow us to project forward in an informed way in respect of how the housing is impacting on the overall demand for schools in an area. As we all know, the demographic profile in general is reducing, and that is impacting across the board, even in areas where there is new housing, because the underlying demographic is dropping off. Even with new people coming in, there is capacity freeing up in the existing schools first before we have to add additional capacity. In north Kildare, for example, where there were maybe 10% or 5,000 more houses in the last four or five years, the increase in demand at primary school level was only around 2%. Where there are 5,000 new houses, we would have expected a big demand for schools, but because of the drop in the underlying demographic profile, that has not-----</p>
+        </speech>
+        <speech by="#JoeNeville" eId="spk_230">
+          <from>Deputy Joe Neville<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_289">As Mr. Hanly knows, the problem is that it could drop off in one small area.</p>
+        </speech>
+        <speech by="#" eId="spk_231">
+          <from> Mr. Murty Hanly<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_290">That is why we do it so granularly.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_232">
+          <from>Deputy Naoise Ó Cearúil<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_291">I thank the officials for coming in. I want to start with Stepping Stones Special School. I hope that the Department can share some information. There are issues with capitation and funding for the school, but I refer specifically to the proposed car park and the funding of it. The Minister of State, Deputy Moynihan, has visited the school with me. The school has been in here on multiple occasions, and I have been in contact with the Department on multiple occasions. It is a safety issue for the school, particularly as there are bus turnarounds, and as it is a special school, taxis come in and out. Parents are extremely upset about it because there have been a good few near misses. When will funding for that car park be allocated?</p>
+        </speech>
+        <speech by="#" eId="spk_233">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_292">Our team is doing a lot of engagement with that school currently on the issues there. It is a live issue with our team currently, and it is in ongoing contact with the school.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_234">
+          <from>Deputy Naoise Ó Cearúil<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_293">A lot of that contact has been on the capitation and forward planning, with the capitation from next year to pull forward to this year. I am aware of all that. I appreciate it if Mr. Loftus cannot comment on specifics relating to the car park right now because he does not have the information, but I would also appreciate if he could come back to me on that. It is an issue for this particular school. The space is there. It is about getting the funding to put the tarmac down.</p>
+          <p eId="para_294"> The three-school campus in Celbridge was mentioned earlier. There is St. Patrick's National School, St. Raphael's Special School and Celbridge Community School. I commend Mr. Loftus. He has had a hands-on approach to St. Patrick's National School, and there have been a lot of issues there, primarily because the building is so old. It was not meant to last as long as it did, but the Department has invested in that building. When there were significant leaks and issues with the floors this time last year, the fear from the school management, board of management and mostly from parents was that this investment by the Department in the existing temporary accommodation would essentially stall the three-school campus project. Can I get a guarantee or certainty from the Department that this is not the case?</p>
+        </speech>
+        <speech by="#" eId="spk_235">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_295">I have been out there, and as I said to Deputy Neville, we were anxious to address the particular issues there, but I will also say that there were some maintenance issues and a maintenance regime was needed to manage some of the issues there, and I will get to that point.</p>
+          <p eId="para_296"> The campus project is the permanent solution. The special school is part of that, and obviously special schools are a key element. In terms of doing campus projects more generally, as part of the prioritisation work, one always has to look to see how we will roll it out. Is it feasible, manageable and affordable within our NDP funding to do a full campus all at once or do we look at prioritisation in terms of the schools within that? These are all factors that feed into that. More generally, that school and that three-school campus is part of our National Development Finance Agency, NDFA, devolved programme, and the NDFA, which the committee probably has had in here, is a really strong player more generally in supporting Departments and capital roll-out in terms of project delivery.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_236">
+          <from>Deputy Naoise Ó Cearúil<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_297">I appreciate that and I realise that the different options need to be modelled. I am the former chair of Maynooth Community College, MCC. We had the campus in Maynooth between MCC and Maynooth Post Primary, MPP, School, and I went to school in MPP. However, regarding projects that are in stage 2A in particular, it seems to a lot of people that it is nearly a kind of purgatory. Projects stay there for a while, and schools do not know when they are moving to or moving on from stage 2B. That might not be the case, but that is certainly how it is felt by a lot of school management across Kildare anyway.</p>
+          <p eId="para_298"> Another school that is in stage 2A is Gaelcholáiste Mhaigh Nuad, which is located between two sites. Again, if Mr Loftus does not have the details in front of him, will he share them with the Chair and he can share them with me? Gaelcholáiste Mhaigh Nuad is based above the shopping centre in Maynooth, Manor Mills, and the practical classes are in the hall at the former Maynooth Post-Primary site, which is adjacent to Stepping Stones Special School in Maynooth. The difficulty with this school is the lack of resources in terms of having a pitch or putting on additional classes. It is okay if Mr Loftus does not have the details with him now. Can we get an update on Gaelcholáiste Mhaigh Nuad, which is at stage 2A? I was chair of that board of management and the founding chair of both schools, actually.</p>
+          <p eId="para_299"> My very last thing, and it is just a very brief comment, and I know that it does not fall within Mr. Loftus's remit, but it is the online school application scheme for secondary schools. Last year, it was in Celbridge, and this year it is in Celbridge and Maynooth. The principals in all of the secondary schools in both Maynooth and Celbridge have been extremely frustrated by it. It has been extremely difficult. It has been extremely easy for parents to apply, but the administration of it has been a mess. It has also made it far more difficult in going through first and second round offers, etc. Will the Department take a closer look at that and work with principals in the area who have gone through it? We had the trial process last year. I think three towns were involved and Maynooth was included this year. It has caused a lot of frustration for parents, and especially children in primary school and school management. However, what I find most difficult every year as a TD, and previously as a councillor for ten and a half years, is parents ringing me leading up to Christmas because their kids in sixth class are upset because their friends have school places guaranteed for the following September and they do not. It is always really upsetting for those few kids who do not have places. Again, I appreciate that Mr. Loftus cannot comment on that now, but if he could relay that back to the Department, I would appreciate it.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_237">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_300">Will Mr. Loftus pass on the information?</p>
+        </speech>
+        <speech by="#" eId="spk_238">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_301">I am happy to answer the question. I will let Ms Leonard respond to the question relating to the common application scheme. That is part of our other piece of work along with prioritisation and all of that.</p>
+          <p eId="para_302"> In terms of the general point, Gaelcholáiste Mhaigh Nuad is a new school that we are planning for 350 pupils. Again, it is at stage 2A, and that all feeds into our prioritisation processes in relation to that more generally.</p>
+          <p eId="para_303"> Terminology such as "purgatory" is not terminology I would use. The stages are there for a reason. The stages are there to align with the Government's infrastructural guidelines. It is essentially a structured process to make sure the designs are developed, pre-tender is done and good tender packages are prepared. Through that structure, we get the best scoping out of a project and we get the best clarity for the industry in terms of contractors and what they are tendering for. That then, ultimately, which should be the job of this committee, looks at what achieves the best and optimal value for money. Those are the reasons for that. I will let Ms Leonard very quickly talk about the common application system.</p>
+        </speech>
+        <speech by="#" eId="spk_239">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_304">Very briefly, the whole purpose of embarking work on a common application system-----</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_240">
+          <from>Deputy Naoise Ó Cearúil<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_305">Is to make it easier.</p>
+        </speech>
+        <speech by="#" eId="spk_241">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_306">-----is to reduce the burden on parents and children that the Deputy described because we are very conscious that it can take some time. Under the current system, multiple offers can be held while another child does not have a place. Ultimately, we want to get to a point where a common application system makes it easier to apply whether to one or multiple schools and makes the system of offers and acceptances a lot smoother.</p>
+          <p eId="para_307">That is our overall objective, why we have embarked on this work and why it is a commitment in the programme for Government.</p>
+          <p eId="para_308"> At the moment, we are piloting. We started last year with five school planning areas and we have extended it to ten this year. We have extended the functionality this year on the school side. Overall, we have had very positive and constructive engagement with the schools. We accept there are lessons to be learned and we are still engaging, I think twice daily, with each of the schools on the process. We will take on board the feedback and the lessons. This is a system we want to continue to evolve and make better but the overarching purpose of why we are doing this is focused on children, the parents and reducing the burden over time. There will be lessons to learn.</p>
+        </speech>
+        <speech by="#NaoiseOCearuil" eId="spk_242">
+          <from>Deputy Naoise Ó Cearúil<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_309">Something you would have would be prioritisation - first, second and third preferences like the CAO. The difficulty is that in Maynooth, for example, some kids have offers from the three secondary schools and some kids do not have an offer at all. That is where the frustration comes from.</p>
+        </speech>
+        <speech by="#" eId="spk_243">
+          <from> Ms Emma Leonard<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_310">In regard to the pilot, we wanted to get things up and running quickly so we could do a proof of concept and work with parents and schools. We are somewhat limited by the technology we are using for the pilot. That would be different for the nationwide system. We are also limited by legislation. Part of the roll-out of the nationwide system would also involve a legislative reform process. We are very conscious of what the Deputy is saying and I agree fully on some of the current constraints.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_244">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_311">Oaklands Community College in Edenderry is one we mentioned previously and there is a growing demand with the population in the area. If it moves to a new site, you are left with an old building. How can that be utilised in the best interest of the area? There is definitely a need for an additional special education facility in Offaly and even special classes. It might be something the Department would look at.</p>
+          <p eId="para_312"> Senator Byrne mentioned school halls. I have one example. I do not like giving specific examples for obvious reasons but Gaelscoil na Laochra in Birr got the full bells and whistles in the modular build, including a sports hall. It has planning permission for a window of time and the frustration I am encountering is, if the sports hall does not come, and they do not know when it is going to come, whether they should keep the planning active. Is it just going to elapse and they will have to reapply for a new planning application? I know it is difficult but is there any way a commitment in that regard can be given rather than the school dealing with the uncertainty?</p>
+        </speech>
+        <speech by="#" eId="spk_245">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_313">On the Gaelscoil in Birr, we are happy to be able to support that project.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_246">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_314">It is a fantastic school.</p>
+        </speech>
+        <speech by="#" eId="spk_247">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_315">That took us out of our rental space, giving us permanent, good accommodation and all of that. Ultimately, there were two phases to that process. When we are trying to manage the capital programme, you have to manage it from the overall perspective of the capital programme. What might be optimal in regard to the capital programme does not necessarily mean it is optimal for an individual school. I look at that school in regard to where it was in rented accommodation and the limitations of that and where it is today in terms of the quality of the new build it has. I am also conscious that it is not the biggest school in Ireland; it is a pretty small school. It has tremendous facilities there. There is a phase 2 to be done but the timeline of that has to feed into the timeline of our overall prioritisation.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_248">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_316">There was reference to demographics and forward planning, with 5,000 homes or a 2% increase. Is the Department having difficult conversations with schools where the reality is that they have reached 2B and, because of a greater emphasis or focus on demographics and so on, they are going to go backwards rather than forwards?</p>
+        </speech>
+        <speech by="#" eId="spk_249">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_317">It is always an evolving picture you are dealing with regard to managing the capital programme. It can be evolving in terms of pupil enrolments, demographics and special needs. When we are looking at project prioritisation, we are always looking to see whether what has been designed is still required, factoring in the evolving picture, whether there is any rescoping, phasing or reshaping to be done, etc., or maybe even adding special needs to a project. All of that is the nature of our job. That is why we are doing it and it is what we plan to do going forward.</p>
+        </speech>
+        <speech by="#JohnClendennen" eId="spk_250">
+          <from>Deputy John Clendennen<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_318">I thank Mr. Loftus.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_251">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_319">I thank Deputy Clendennen. I have one last comment before we are done. The witnesses might send a note, included with the information they are sending back - they might or might not be up to speed on it yet - on the issue of Saplings special school in Graiguecullen, County Laois. Laois and Offaly Education and Training Board, LOETB, will have an interest in this. The postal address is Carlow but it is actually in Laois. the witnesses know that the project was funded so far under the foreign investor fund. There is a shell on the site the past couple of years. That has run out of funds and the issue is trying to get the project completed because there is a need for the Saplings school there. There have been conversations with LOETB as the only body that could take it up. The witnesses might send a note.</p>
+        </speech>
+        <speech by="#" eId="spk_252">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_320">I am happy to answer that question for the Chair.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_253">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_321">Great.</p>
+        </speech>
+        <speech by="#" eId="spk_254">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_322">We are aware of that. That started life, as the Chair said, through that investor fund side of things. We have met with the school during the summer. We asked for various documentation on the project. We got some documentation in. We have more to come in and, when we get more in, we will be making judgments on the pathway forward. We are conscious of it being a special school and the importance of it.</p>
+          <p eId="para_323"> We are also conscious that education and training boards, ETBs, and Laois and Offaly ETB have done really well for us. We are very appreciative of it and of all the new special schools they have supported us in opening. We always look to see if there is a role that ETBs can play going forward and that has good value in terms of achieving good governance.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_255">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_324">As the structure is there, the concrete has been exposed to the weather for a significant period of time. Mr. Loftus seems to be nodding his head, so he is aware of that.</p>
+        </speech>
+        <speech by="#" eId="spk_256">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_325">That is part of the documentation piece we would be looking at there.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_257">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_326">From the Saplings organisation.</p>
+        </speech>
+        <speech by="#" eId="spk_258">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_327">Yes.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_259">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_328">I see there is talk of construction recommencing. What has been mentioned, or can the Department send a note on what has been-----</p>
+        </speech>
+        <speech by="#" eId="spk_260">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_329">We can provide a note, but from the Department's perspective, in regard to us coming in with whatever support we can provide, we want to be-----</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_261">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_330">It will be substantial. There is a long way to go on this.</p>
+        </speech>
+        <speech by="#" eId="spk_262">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_331">There is a fair journey to go; I accept that, but in whatever support we provide, we want to be fully satisfied about where things are at and the pathway to completion.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_263">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_332">Yes. When does the Department expect to receive some-----</p>
+        </speech>
+        <speech by="#" eId="spk_264">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_333">To be honest, I would have hoped to have received it at this stage. We had a meeting during the summer. Some information came in during the autumn. Some additional information came in but we are still awaiting further information. There has been contact with the design team on that. Does Mr. Skene want to talk on that?</p>
+        </speech>
+        <speech by="#" eId="spk_265">
+          <from> Mr. David Skene<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_334">Yes. In the past two weeks, we have gone back to the committee and the design team to ask for that information-----</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_266">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_335">The Department has gone back to the school.</p>
+        </speech>
+        <speech by="#" eId="spk_267">
+          <from> Mr. David Skene<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_336">To the school, yes. We are waiting on that information to come back.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_268">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_337">As the witnesses know, it is renting a community centre in Killeshin, a few miles out the road, for the past couple of years. It is temporary.</p>
+        </speech>
+        <speech by="#" eId="spk_269">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_338">Absolutely. When you look at this, this is a special school. It is in temporary accommodation, so we are always looking to see what the pathway forward is.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_270">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_339">There is a little bit to travel yet.</p>
+        </speech>
+        <speech by="#" eId="spk_271">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_340">There is a bit to travel yet before we are fully satisfied.</p>
+        </speech>
+        <speech by="#SeanFleming" eId="spk_272">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_341">At this stage, I thank Mr. Loftus and all his officials for assisting the committee today on this important matter. I will just say this, as I have not said it. This is a different meeting from most other meetings because of precisely what Mr. Loftus has outlined. He is from the Department but he is delivering everything. With every other group that comes in here, we meet the Department but it is not the delivery agency. It has a State agency or other body. I nearly felt like we were at a constituency clinic here for a while. If the Department were not the delivery body, it would not have got this.</p>
+          <p eId="para_342"> There has been great interest and the Department can see the concern in the detailed list of questions it got from all the different parts of the country. That is because it is the delivery body. It has had more specific questions here today than practically any other Department would normally get, so I thank the witnesses for the level of knowledge they have between themselves. It is clear to us that they have a good hands-on knowledge; all they need is a little bit more money.</p>
+          <p eId="para_343"> At this stage, I ask the witnesses to provide any information requested from them today, within two weeks, if possible. If there is a hitch with that, they can come back and let the clerk to the committee know.</p>
+          <p eId="para_344">There will be no other business at the meeting.</p>
+        </speech>
+        <summary eId="sum_10"> Cuireadh an comhchoiste ar athló ar 5.50 p.m. go dtí 3.30 p.m., Dé Céadaoin, an 9 Nollaig 2026.</summary>
+        <summary eId="sum_11"> The joint committee adjourned at 5.50 p.m. until 3.30 p.m. on Wednesday, 9 December 2026.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

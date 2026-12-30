@@ -1,0 +1,1262 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_defence_and_national_security/2026-12-02/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_defence_and_national_security/2026-12-02/debate"/>
+          <FRBRdate date="2026-12-02" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/select_committee_on_defence_and_national_security"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_defence_and_national_security/2026-12-02/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_defence_and_national_security/2026-12-02/debate/mul@"/>
+          <FRBRdate date="2026-12-02" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_defence_and_national_security/2026-12-02/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_defence_and_national_security/2026-12-02/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-05" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <analysis source="#source">
+        <parliamentary>
+          <voting eId="vote_1" href="#sum_103" refersTo="#sum_102" outcome="#lost">
+            <count eId="vote_1-count_1" href="#qty_1" value="4" refersTo="#ta"/>
+            <count eId="vote_1-count_2" href="#qty_2" value="6" refersTo="#nil"/>
+          </voting>
+          <voting eId="vote_2" href="#sum_107" refersTo="#sum_106" outcome="#carried">
+            <count eId="vote_2-count_1" href="#qty_3" value="6" refersTo="#ta"/>
+            <count eId="vote_2-count_2" href="#qty_4" value="4" refersTo="#nil"/>
+          </voting>
+        </parliamentary>
+      </analysis>
+      <references source="#debates">
+        <TLCConcept eId="#lost" href="/ie/oireachtas/ontology#DeclaredLost" showAs="Declared Lost"/>
+        <TLCConcept eId="#carried" href="/ie/oireachtas/ontology#DeclaredCarried" showAs="Declared Carried"/>
+        <TLCConcept eId="#staon" href="/ie/oireachtas/ontology#StaonVote" showAs="Staon Vote"/>
+        <TLCConcept eId="#nil" href="/ie/oireachtas/ontology#NílVote" showAs="Níl Vote"/>
+        <TLCConcept eId="#ta" href="/ie/oireachtas/ontology#TáVote" showAs="Tá Vote"/>
+        <TLCPerson eId="BrianStanley" href="/ie/oireachtas/member/id/Brian-Stanley.D.2011-03-09" showAs="Brian Stanley"/>
+        <TLCPerson eId="CathalCrowe" href="/ie/oireachtas/member/id/Cathal-Crowe.D.2020-02-08" showAs="Cathal Crowe"/>
+        <TLCPerson eId="CatherineCallaghan" href="/ie/oireachtas/member/id/Catherine-Callaghan.D.2024-11-29" showAs="Catherine Callaghan"/>
+        <TLCPerson eId="DonnchadhOLaoghaire" href="/ie/oireachtas/member/id/Donnchadh-Ó-Laoghaire.D.2016-10-03" showAs="Donnchadh Ó Laoghaire"/>
+        <TLCPerson eId="DuncanSmith" href="/ie/oireachtas/member/id/Duncan-Smith.D.2020-02-08" showAs="Duncan Smith"/>
+        <TLCPerson eId="HelenMcEntee" href="/ie/oireachtas/member/id/Helen-McEntee.D.2013-03-27" showAs="Helen McEntee"/>
+        <TLCPerson eId="MaeveOConnell" href="/ie/oireachtas/member/id/Maeve-O'Connell.D.2024-11-29" showAs="Maeve O'Connell"/>
+        <TLCPerson eId="PaulMurphy" href="/ie/oireachtas/member/id/Paul-Murphy.D.2014-10-10" showAs="Paul Murphy"/>
+        <TLCPerson eId="RichardBoydBarrett" href="/ie/oireachtas/member/id/Richard-Boyd-Barrett.D.2011-03-09" showAs="Richard Boyd Barrett"/>
+        <TLCPerson eId="RoseConwayWalsh" href="/ie/oireachtas/member/id/Rose-Conway-Walsh.S.2016-04-25" showAs="Rose Conway-Walsh"/>
+        <TLCPerson eId="RyanOMeara" href="/ie/oireachtas/member/id/Ryan-O'Meara.D.2024-11-29" showAs="Ryan O'Meara"/>
+        <TLCPerson eId="SineadGibney" href="/ie/oireachtas/member/id/Sinéad-Gibney.D.2024-11-29" showAs="Sinéad Gibney"/>
+        <TLCPerson eId="TomBrabazon" href="/ie/oireachtas/member/id/Tom-Brabazon.D.2024-11-29" showAs="Tom Brabazon"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN ROGHCHOISTE UM CHOSAINT AGUS SLÁNDÁIL NÁISIÚNTA</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Select Committee on Defence and National Security</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-02">Dé Céadaoin, 02 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-02">Wednesday, 02 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Roghchoiste le chéile ag 06:30 p.m.</summary>
+        <summary class="Center" eId="sum_2">The Select Committee met at 06:30 p.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2"/>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#TomBrabazon">Tom Brabazon</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#MichaelCahill">Michael Cahill</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#CatherineCallaghan">Catherine Callaghan</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#CathalCrowe">Cathal Crowe,+</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#HelenMcEntee">Helen McEntee (Minister for Defence)</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#MaeveOConnell">Maeve O'Connell</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#RyanOMeara">Ryan O'Meara</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#DonnchadhOLaoghaire">Donnchadh Ó Laoghaire</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#DuncanSmith">Duncan Smith</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_12">
+                  <person refersTo="#BrianStanley">Brian Stanley.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">+ In éagmais le haghaidh cuid den choiste / In the absence for part of the meeting of Deputy Michael Cahill.</summary>
+          <summary eId="sum_5">I láthair / In attendance: Deputies Richard Boyd Barrett, Sinéad Gibney and Paul Murphy.</summary>
+          <summary eId="sum_6">
+            <person as="#Chair" refersTo="#RoseConwayWalsh">Teachta / Deputy Rose Conway-Walsh sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Defence (Amendment) Bill 2026: Committee Stage (Resumed)<recordedTime time="2026-12-02T18:30:00+00:00"/></heading>
+        <summary eId="sum_7">SECTION 5</summary>
+        <speech by="#RoseConwayWalsh" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_13">This evening, the select committee is resuming its consideration of the Defence (Amendment) Bill 2026. I ask members to please confine discussion to the relevant amendment and section. While each member has a right to discuss an amendment, please be aware that once the amendment is disposed of, he or she should not raise the same issues when discussing the section.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_2">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_14">I move amendment No. 34:</p>
+          <p class="indent_1" eId="para_15">In page 7, line 10, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+          <p eId="para_16"> I just want to let the Chair know there are a group of amendments that all do exactly the same thing. I will, therefore, move this one and withdraw all of the remaining ones. I have the list but as we approach them----- </p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_17">I will go through each one and work with the Deputy-----</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_4">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_18">-----I will let the Cathaoirleach know. Obviously, because we are being guillotined, we have only so much time and I want to make sure that we get to discuss as much as possible.</p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_5">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_19">It is at the Deputy's discretion.</p>
+        </speech>
+        <summary eId="sum_8"> Amendment put and declared lost.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_6">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_20">I move amendment No. 35:</p>
+          <p class="indent_1" eId="para_21">In page 7, line 10, to delete “relevant international force” and substitute “relevant United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_9"> Amendment put and declared lost.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_7">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_22">I move amendment No. 36:</p>
+          <p class="indent_1" eId="para_23">In page 7, between lines 11 and 12, to insert the following:</p>
+          <p class="indent_2" eId="para_24">“(1B) A United Nations international force may be established and organised by international organisations listed (b) to (d), provided that it is mandated either by a United Nations General Assembly or Security Council.”.”.</p>
+        </speech>
+        <summary eId="sum_10"> Amendment put and declared lost.</summary>
+        <summary eId="sum_11"> Question, "That section 5 stand part of the Bill", put and declared carried.</summary>
+        <summary eId="sum_12">SECTION 6</summary>
+        <speech by="#SineadGibney" eId="spk_8">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_25">I move amendment No. 37:</p>
+          <p class="indent_1" eId="para_26">In page 7, lines 19 and 20, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_13"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#PaulMurphy" eId="spk_9">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_27">I move amendment No. 38:</p>
+          <p class="indent_1" eId="para_28">In page 7, lines 19 and 20, to delete “a relevant international force” and substitute the following: </p>
+          <p class="indent_2" eId="para_29">“an international force or body established, mandated, authorised, endorsed, supported, approved or otherwise sanctioned by a resolution of the Security Council or the General Assembly of the United Nations”.</p>
+        </speech>
+        <summary eId="sum_14"> Amendment put and declared lost.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_10">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_30">I move amendment No. 39:</p>
+          <p class="indent_1" eId="para_31">In page 7, line 20, to delete “international force” and substitute “United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_15"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_11">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_32">I move amendment No. 40:</p>
+          <p class="indent_1" eId="para_33">In page 7, line 24, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_16"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_12">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_34">I move amendment No. 41:</p>
+          <p class="indent_1" eId="para_35">In page 7, line 24, to delete “international force” and substitute “United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_17"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_13">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_36">I move amendment No. 42:</p>
+          <p class="indent_1" eId="para_37">In page 7, line 26, to delete “the relevant international force” and substitute “the International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_18"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_14">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_38">I move amendment No. 43:</p>
+          <p class="indent_1" eId="para_39">In page 7, line 26, to delete “the relevant international force” and substitute “the United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_19"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_15">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_40">I move amendment No. 44:</p>
+          <p class="indent_1" eId="para_41">In page 7, line 28, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_20"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_16">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_42">I move amendment No. 45: </p>
+          <p class="indent_1" eId="para_43">In page 7, line 28, to delete “a relevant international force” and substitute “the United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_21"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_17">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_44">I move amendment No. 46: </p>
+          <p class="indent_1" eId="para_45">In page 7, line 30, to delete “a relevant international force” and substitute “an International United Nations Force”. </p>
+        </speech>
+        <summary eId="sum_22"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_18">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:30:00+00:00"/></from>
+          <p eId="para_46">I move amendment No. 47:</p>
+          <p class="indent_1" eId="para_47">In page 7, line 30, to delete “a relevant international force” and substitute “the United Nations international force”. </p>
+        </speech>
+        <summary eId="sum_23"> Amendment put and declared lost.</summary>
+        <summary eId="sum_24"> Question, "That section 6 stand part of the Bill", put and declared carried.</summary>
+        <summary eId="sum_25">SECTION 7</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_19">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:40:00+00:00"/></from>
+          <p eId="para_48">I move amendment No. 48:</p>
+          <p class="indent_1" eId="para_49">In page 9, between lines 8 and 9, to insert the following:</p>
+          <p class="indent_2" eId="para_50">“(k) the establishment of an open and transparent appeals process;</p>
+          <p class="indent_2" eId="para_51">(l) the arrangements to be put in place to provide accommodation where the officer’s primary residence is a military installation;</p>
+          <p class="indent_2" eId="para_52">(m) procedures to be put in place to ensure the welfare of officers under suspension.”.</p>
+          <p eId="para_53"> Section 7 is a very different animal from the rest of the legislation. It is very important and we are supportive of it but I will add some observations on how it might be strengthened for particular sets of circumstances. The section deals with disciplinary procedures. Obviously, it is appropriate that there would be strong and robust disciplinary procedures for members of the Defence Forces who are before the civilian courts in relation to very serious allegations. It is important that there are robust procedures in relation to that, but it is also important that there is fair procedure. </p>
+          <p eId="para_54"> With regard to suspensions, there are a number of other grounds that we propose to add as areas that the Minister ought to make regulation for under this section. First, we call for "the establishment of an open and transparent appeals process" in order to provide that a soldier or member of the Defence Forces who is suspended has the opportunity to make an open and transparent appeal. Second, arrangements should be "put in place to provide accommodation where the officer's primary residence is a military installation". It is not difficult to imagine how there might be circumstances in which somebody in Haulbowline or the Curragh who is living on site at a Defence Forces installation is suspended but is still on site in a military installation or a base of some kind. We suggest that in such circumstances, arrangements should be put in place to ensure such a person is provided with accommodation. Obviously, the person might not be in a position, or might not be permitted, to stay where he or she is currently accommodated. Finally, we propose that procedures "be put in place to ensure the welfare of officers under suspension". Could the Minister speak to the section as well as the amendment? In seeking to provide for an appropriate person under subsection (m) of this amendment, it might be possible to put a place a point of contact for the officer, who would have to check in with the officer at prescribed intervals. A point of contact is an individual designated to ensure contact is maintained with the suspended person for administrative purposes and to safeguard mental health and welfare. This is all in full support of robust procedures but obviously seeks to ensure that procedures are fair and transparent as well.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_20">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T18:40:00+00:00"/></from>
+          <p eId="para_55">I do not know if it would be helpful to outline the context. Alternatively, I can speak directly to the amendments. Given that this element of the Bill is quite distinct from the main thrust of the Bill, and given its importance, I will give a general overview of sections 7, 8, 9, 11 and 12, which pertain to suspensions and related matters, before addressing amendment No. 48. There are essentially three provisions in this element of the Bill - the suspension of an officer, the dismissal of an officer, and the reporting obligations when charged with a criminal offence. It is important to highlight at the outset that the focus of this is to be administrative in nature, and not punitive, so it is not a disciplinary procedure. That approach is being taken on the basis that this is a person who perhaps has not been found guilty of anything or is going through a process. It very much seeks to make sure that an administrative process is in place and that we strengthen the process through this legislation where it does not currently exist.</p>
+          <p eId="para_56"> The first element, dealing with suspension, is contained in sections 7 and 11 of the Bill, which set out the grounds and fair procedures for the suspension of a serving member. Section 7 with officers and section 11 deals with enlisted members. The provisions are identical for both officers and enlisted persons, but obviously one section deals with officers and the other deals with enlisted members. The reason for separate sections is that the Defence Act has separate parts for both officers and enlisted personnel, so we have chosen to keep them separate here too. The amended provisions in the Defence Act for officers will be at section 46 and the amended provisions for enlisted personnel will be at section 62. The six grounds for suspension are as follows: the member has been charged with a criminal offence; the member has been convicted of a criminal offence; the member is under investigation under sections 177, 178 or 179 of the Defence Act; the member has been convicted of an offence against military law; the prescribed military authority is satisfied that the member may have behaved in a manner likely to bring discredit on the Defence Forces; and, finally, the prescribed military authority is satisfied that the member has engaged in conduct that may prejudice national security. The rationale for suspension will be that the suspension is needed, first, possibly in the public interest and, second, to maintain public confidence in the Defence Forces or for the purpose of an investigation. There are a number of potential reasons.</p>
+          <p eId="para_57"> Where it is proposed to suspend a person subject to military law, in this section, the following procedures will apply: the prescribed military authority will inform the person of the reason for the suspension; will provide the member with an opportunity within a particular timeframe to make representations regarding the proposed suspension; and will consider within a prescribed timeframe any representations made by the member. That will be set out following the enactment of this legislation. In that context, the Bill provides in section 7, for officers, and in section 11, for enlisted members, that the regulations will be made on the following matters: the manner in which a member will be informed of a suspension, which will be set out in regulation; the duration of the suspension; the prescribed military authority in respect of each rank of the officer concerned; the matter and the timeframe for representations; the date on which the suspension will take effect; the periodic review of the suspension for the member; the relevant military authority for the respective rank; the remuneration of the member during a period of suspension; any restrictions in relation to employment outside of the Defence Forces that may apply to a member during a period of suspension; and any incidental or supplementary and consequential provisions deemed to be necessary or expedient for the purposes of the regulations. The chief of staff must then, as soon as practicable, inform the Minister of the suspension of a member. The provisions of the Bill do not apply to the military judge and to the Director of Military Prosecutions, DMP, as they are statutorily independent appointments.</p>
+          <p eId="para_58"> The second element, dealing with the dismissal of an officer, is set out in section 8. It provides for the amendment of section 50 of the principal Act, which specifies in legislation that the President, on the advice of the Government, may dismiss an officer where, first, the dismissal is necessary for the purpose of safeguarding national security; second, the officer has been convicted of a criminal offence by a civil court; and third, the officer has in the opinion of the Minister engaged in conduct that has brought discredit to the Defence Forces. The Chief of Staff will make the recommendation to the Minister. The Minister will not decide himself or herself to bring forward the dismissal of an officer; it will be a recommendation made to him or her and it will happen in a similar way that happens now. In doing so, any information relevant to the recommendation will be provided. That recommendation will then have to go to the Government. When the Chief of Staff proposes to make a recommendation, he or she must inform the officer of the reason for the proposed dismissal, provide the officer with an opportunity within that timeframe to make representations regarding the proposed dismissal, and consider any of the representations made by the officer within that timeframe. On receipt of the recommendation from the Chief of Staff, the Minister will consider the recommendation and then will make a determination on whether to advise the President - this would be through the Government and the Cabinet - on the dismissal of the officer. It is very similar to the process that happens at the moment. This Bill is putting the process on a statutory footing within the Defence Act in a way that does not currently exist. I appreciate the Deputy's support for the amending provisions themselves and the reason for them.</p>
+          <p eId="para_59"> I will touch on the proposals in the Deputy's amendment, firstly with regard to the process. As I have outlined, everything in the Bill as it stands is included for the reasons I have explained. There is a very clear and comprehensive due process to be followed before any serving member is put on suspension. The Bill retrospectively sets down the matters to be provided for in regulations, so everything I have outlined will have to be set out clearly in regulations. This includes, but is not limited to, the manner and period within which the serving member is informed; the manner in which representations can be made; the period within which such representations can be made; and the review of the suspension. It is really important that we have clarity and guidance around fair procedures, as set out in the Bill. I believe that what I have outlined here captures that. This is something we have engaged extensively on.</p>
+          <p eId="para_60"> The second element of the amendment relates to accommodation. The criteria at the moment for accommodation facilities for serving members on military installations is for periods of operational or training activities. Essentially, somebody should be in accommodation during periods of operational or training activities. The situation where a military installation is a serving member's primary residence should not arise here. If a serving member is on suspension, he or she obviously will not be in operational or training activities and so would be required to move from the barracks. It would not be the person's permanent accommodation, or it should not be. That is certainly not the way things should be working.</p>
+          <p eId="para_61"> The third element of the amendment relates to "the welfare of officers under suspension". I fully accept the premise of this proposal in terms of making sure fair process, due process and fair procedures are in place for any person who is going through this process.</p>
+          <p eId="para_62">In line with the recommendations in the Peter Ward report, the priority has been to place suspension on a statutory footing, but, importantly, as an administrative basis, not a punitive measure. Every member of the Defence Forces, both officers and enlisted personnel, are notified of the suspension and given the fair procedures. They have a right to make representation before that decision is finalised.</p>
+          <p eId="para_63"> Separate to that, a range of different welfare supports is available to all serving members. There is personnel support service, PSS. They would be able to access the military chaplaincy service and the confidential 24-7 INSPIRE counselling service. All of this would still be available to them throughout that suspension. That is there, but they would still be able to access it even if they were going through the period of suspension. For that reason, I believe that what we have here addresses what it is the Deputy is saying. I appreciate the intention behind the amendments and the overall support for what we are trying to do here.</p>
+        </speech>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_21">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_64">I would like to ask the Minister to consider this further between now and Report Stage, in particular, ground (l), regarding arrangements to be put in place to provide accommodation where the officer's primary residence is a military installation. According to her statement, it should not arise that outside of operational requirements, Defence Forces officers would be living on-site. I do not know whether that is the practical reality. It is a fairly common feature for other ranks. There are a dozen or so places where there is accommodation on Defence Forces bases. I am not sure it is always the case that this is operationally required. In ideal circumstances and if there was not a housing crisis, it might be the way, but it is entirely possible that officers could be living on base and it is not strictly operationally required. In those circumstances, it might effectively be because there is a housing crisis. It might effectively be their primary residence. I appreciate what the Minister is saying that it is an administrative thing, but in practical terms, when comes to ground (m), it is potentially a distressing set of circumstances, even if the intent is administrative and even it is appropriate. In many instances, it will be. It still is a potentially distressing set of circumstances for the officer in question. I would like the Minister to revisit that. Is she saying that Defence Forces officers should only live in Defence Forces accommodation if it is operationally required? That is not my understanding of it.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_22">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_65">That is the policy, yes. If it is not happening, then that is something separate, but that is the policy. There should not be a situation if somebody finds themselves going down this particular path and if they are not involved in operational or training activities, they should not be living there. That is the policy. That is what is set out. I do not have the exact policy in front of me, but that is the-----</p>
+        </speech>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_23">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_66">Could the Minister repeat that phrase again?</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_24">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_67">That is the policy. Unless they are in operational or training activities, the policy is that they should not be living there. If somebody is living there separate to that, I cannot say that it is not happening, but the policy is that they should not be.</p>
+        </speech>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_25">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_68">There is a difference between operationally required and on operational activity. They are always at operational activities. They are permanently at operational activities. It depends on how that is interpreted, but if their operations are connected to McKee, the Curragh, Gormanston or whatever, any of those grounds could be considered. It may be the case that the Defence Forces officer is, strictly speaking, living there and it is justified because they are operationally active at that particular location and therefore they are permitted to live there. It is effectively their primary residence.</p>
+          <p eId="para_69"> I am not going to die in a ditch here and now over it but let us be real here. There is a housing crisis. I am quite sure that the Defence Forces are not letting fellas who are not able to find places go without accommodation if they have accommodation that is suitable. That is just a reality. Grounds are found for that. We were in Haulbowline recently. There were a lot of Cork people, but there are people there from counties Sligo, Offaly, Louth and places like that. If they are from these places, are in Haulbowline but are suspended, it is not appropriate for them to stay in Haulbowline. What are they to do? I ask the Minister to take that away and look at it.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_26">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_70">My understanding of the interpretation of operational activities is that it is a specific operation so that it would not be a permanent position or fixture. On training, a member is not. Thankfully, when we look at the overall figures, be it in Haulbowline, where I was recently, or in terms of Gormanston or others, we need more accommodation and we are committed to making sure that we invest more. The numbers that are being inducted and trained are increasing. There is a need for more accommodation. I do not think that there is any extra capacity there. I will clarify when we come back to this the next time, but operational activities is not a permanent position so there should not be someone in permanent accommodation or residence where they are engaged in training or operational activities that are specific operational activities. I can perhaps get clarity on that when I come back for the Deputy.</p>
+        </speech>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_27">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_71">Even if that is the case and they have been there because they are connected to that location because of their operational activities, despite the fact that the Minister's position is they should no longer be there because their suspension means that they are no longer operationally active, they had been up until that point. Therefore, this situation is still arising abruptly. Even if it is the case that their activity and the operation they are participating in in Gormanston, Haulbowline or wherever ends, it is still the case that they will suddenly have to move. That is potentially appropriate in the circumstances, but there is an obligation on the Defence Forces to provide them with accommodation in such circumstances.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_28">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_72">It would not be their primary residence. It would be assumed that they have another residence. If it is for a fixed period, they have possibly left. We all meet with people who have had to move to the other side of the country because they have been moved for operational reasons, but you would hope they do have a primary residence to go back to. I appreciate what the Deputy is saying that there can be challenging circumstances for people, but if you are no longer involved in the operational activities or in training, that would have been temporary and you would have always been moving on to somewhere else or back to your own primary residence. I can clarify just in terms of operational activities in terms of what that specifies and what that is specific to.</p>
+        </speech>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_29">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_73">The other regulations may have been a bit more covered, but in relation to (l) and (m), could the Minister please consider it again? For (m), I know the Minister is saying it is administrative, but it is a challenging set of circumstances for somebody to face in their career, and rightly so, but it is no harm to have a point of contact tying in with them. I know, operationally, that might happen anyway, but it is appropriate that it would be in the regulations.</p>
+        </speech>
+        <summary eId="sum_26"> Amendment put and declared lost.</summary>
+        <summary eId="sum_27"> Section 7 agreed to.</summary>
+        <summary eId="sum_28">SECTION 8</summary>
+        <summary eId="sum_29"> Question proposed: "That section 8 stand part of the Bill."</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_30">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_74">I once again raise the issue of the adjudicator. Maybe on Report Stage or in the Seanad, we might get some kind of update. It is important. I will make that point again. It is part of the bargain for Defence Forces personnel. They forego their entitlements in terms of normal trade union representation and so on. They recognise that they have particular sets of circumstances. It is only fair that the State, Defence Forces and Department of Defence ensure that there is a fair form of arbitration and evaluation of people's claims, that they are weighed sensibly, and, ultimately, that they have a place to go if their grievance has not been addressed and that there is a decision to be made. The Minister acknowledged the other day that she was hoping to make progress on that, which I welcome. I reiterate that it is really important and this has been a gap for far too long.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_31">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T18:50:00+00:00"/></from>
+          <p eId="para_75">Team members here are working very hard on it. Hopefully, we will have progress on it.</p>
+        </speech>
+        <summary eId="sum_30"> Question put and agreed to.</summary>
+        <summary eId="sum_31"> Section 9 agreed to.</summary>
+        <summary eId="sum_32">SECTION 10</summary>
+        <speech by="#RoseConwayWalsh" eId="spk_32">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_76">Amendment No. 49 has been ruled out of order.</p>
+        </speech>
+        <summary eId="sum_33"> Amendment No. 49 not moved.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_33">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_77">I move amendment No. 50:</p>
+          <p class="indent_1" eId="para_78">In page 10, line 28, to delete “relevant international force” and substitute “United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_34"> Amendment put and declared lost.</summary>
+        <speech by="#RoseConwayWalsh" eId="spk_34">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_79">Amendment No. 51 has been ruled out of order.</p>
+        </speech>
+        <summary eId="sum_35"> Amendment No. 51 not moved.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_35">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_80">I move amendment No. 52:</p>
+          <p class="indent_1" eId="para_81">In page 10, line 30, to delete “relevant international force” and substitute “United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_36"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_36">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_82">I move amendment No. 53:</p>
+          <p class="indent_1" eId="para_83">In page 10, line 32, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_37"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_37">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_84">I move amendment No. 54:</p>
+          <p class="indent_1" eId="para_85">In page 10, lines 32 and 33, to delete “a relevant international force or for any purpose specified in section 337” and substitute “a United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_38"> Amendment put and declared lost.</summary>
+        <summary eId="sum_39"> Question, "That section 10 stand part of the Bill", put and declared carried.</summary>
+        <summary eId="sum_40">SECTION 11</summary>
+        <summary eId="sum_41"> Question proposed: "That section 11 stand part of the Bill."</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_38">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_86">I am partially speaking to the amendments that are ruled out of order. They arise later but it seems as appropriate a place as any rather than disrupting any of the later debate on the triple lock part of it. Will the Minister give me a response to the points in relation to the chaplains and the recognition of their rights to representation? I will leave the stuff on the working time directive, albeit that is fairly important. It is in a separate amendment.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_39">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_87">That is something that we are working on at the moment. I met the representative associations early on when I came into this Department. They obviously highlighted it as a priority. While it had initially been thought by some that it could be a simple amendment, there is a wider piece of work that needs to be done. I have given a commitment, and gave it again recently at the conference, which I know the Deputy also attended, to work with them on the wider piece of work that needs to be done. Unfortunately, it will take a little bit longer because it is not just about one group of representatives. There are also their own representatives in terms of bishops and others. There are a number of layers and issues that need to be looked at here. I am committed to it and I appreciate that members cannot be part of the representative associations at the moment. I have asked my team to work on it and we will work as quickly as we can. Some of the team are here and we are very conscious of the desire. I have met some of the chaplains and others as well. I know that this is important to them.</p>
+        </speech>
+        <summary eId="sum_42"> Question put and agreed to.</summary>
+        <summary eId="sum_43"> Section 12 agreed to.</summary>
+        <summary eId="sum_44">SECTION 13</summary>
+        <speech by="#SineadGibney" eId="spk_40">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_88">I move amendment No. 55:</p>
+          <p class="indent_1" eId="para_89">In page 13, line 6, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_45"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#SineadGibney" eId="spk_41">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_90">I move amendment No. 56:</p>
+          <p class="indent_1" eId="para_91">In page 13, line 10, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_46"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#SineadGibney" eId="spk_42">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_92">I move amendment No. 57:</p>
+          <p class="indent_1" eId="para_93">In page 13, line 15, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_47"> Amendment, by leave, withdrawn.</summary>
+        <summary eId="sum_48"> Question, "That section 13 stand part of the Bill", put and declared carried.</summary>
+        <summary eId="sum_49">SECTION 14</summary>
+        <speech by="#SineadGibney" eId="spk_43">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_94">I move amendment No. 58:</p>
+          <p class="indent_1" eId="para_95">In page 13, line 21, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_50"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_44">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_96">I move amendment No. 59:</p>
+          <p class="indent_1" eId="para_97">In page 13, line 21, to delete “a relevant international force” and substitute “a United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_51"> Amendment put and declared lost.</summary>
+        <speech by="#BrianStanley" eId="spk_45">
+          <from>Deputy Brian Stanley<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_98">I move amendment No. 60:</p>
+          <p class="indent_1" eId="para_99">In page 13, line 21, to delete “relevant international force” and substitute “force mandated by the United Nations Security Council or United Nations General Assembly”.</p>
+        </speech>
+        <summary eId="sum_52"> Amendment put and declared lost.</summary>
+        <summary eId="sum_53"> Question proposed: "That section 14 stand part of the Bill."</summary>
+        <speech by="#SineadGibney" eId="spk_46">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_100">I will speak to this section briefly. I covered some of this yesterday, so I do not want to spend too long at it again. This section excludes people serving on a relevant international force from leave by purchase. In effect, that creates a situation where not only have the terms under which people have enlisted been changed and they are no longer guaranteed to only be on UN missions, but they cannot leave if they are mid-contract. Out of respect for the very specific legal scenario where people enlisted in the first place, there should not be any further restriction on things like leave by purchase. We should also allow for the very real possibility that people will not wish to serve on non-UN-mandated missions and allow them to leave the Defence Forces on those grounds. I know we had a lot of back and forth on this yesterday but I would like an answer from the Minister on why those participating in international forces are excluded from leave by purchase.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_47">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T19:00:00+00:00"/></from>
+          <p eId="para_101">It does not currently exist in terms of people's ability to leave without the criteria that the Deputy referenced and have been set out. The vast majority of people who join the Defence Forces know they will be serving overseas. I do not want to repeat some of yesterday but if you look at the number of missions that currently exist and the number of personnel who are overseas at the moment, the vast majority of those I am aware of - I gave an example of some I met recently where the mission had stopped being a UN mission - would very much like to stay on. I know the Deputy is talking about if they do not want to stay on or if that is not possible for them, but I am not proposing to make any concessions or changes that would allow this amendment to be taken on board. I know the Deputy does not agree with that and that is okay but I am not proposing in this legislation to allow somebody to take that decision on the basis that it would potentially no longer be a UN mission.</p>
+          <p eId="para_102"> The Defence Forces themselves and the views people have are taken into consideration. While I have not been a member, other colleagues here have. The approach in terms of how colleagues engage with one another and the culture within the Defence Forces have changed. If a person asks for or makes their views known, I hope that they are taken into consideration. It is not set out here but that culture is changing. Given the small number overseas, those who are overseas are there because they want to be.</p>
+          <p eId="para_103">Again, Operation IRINI had not changed in terms of those who served on it. While the mission itself may have changed and adjusted over time, in terms of those who were on the mission, that itself had not changed. It was just without a UN mandate and that is where we have to lead. I do not propose to make any changes to this in this regard.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_48">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_104">I do not agree, as we discussed yesterday. I do not believe we should be making these policies and this specific legislation on the basis of anecdotal evidence. I think that the genuine feelings of the population are quite clearly mixed on this. There is no reason to believe that same mixture does not follow through into the Defence Forces. While I have no doubt but that the proportions would be different there, there is no doubt that some people in the Defence Forces do not support this legislation. I find it particularly problematic that there are no facilities for people whose jobs are fundamentally changing. Those who do not agree with this very fundamental change in their terms and conditions are not being given any facility.</p>
+          <p eId="para_105"> To return to the specific point that I am asking today, the logic should also apply to deployments outside the State under section 337. I just do not understand the distinction that is being made for section 336 specifically. Can the Minister explain that?</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_49">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_106">Section 337 is specific to a relevant international force.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_50">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_107">Yes.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_51">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_108">Whereas, obviously, section 336 is not.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_52">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_109">Why is it being made because they are the ones who are being excluded by purchase whereas others are not?</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_53">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_110">Sorry, yes. Section 336 is the relevant international force and section 337 is separate. They are both referenced there but one is referenced as a relevant international force, which is section 336, or for any purpose specified in section 337. They are both covered in it. Sorry, I had read that wrong.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_54">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_111">Does the exclusion apply to both?</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_55">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_112">It is both.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_56">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_113">Yes, okay. I do not agree with it but I would rather get into further discussion.</p>
+        </speech>
+        <summary eId="sum_54"> Question put and declared carried.</summary>
+        <summary eId="sum_55"> Sections 15 to 17, inclusive, agreed to.</summary>
+        <summary eId="sum_56">SECTION 18</summary>
+        <speech by="#SineadGibney" eId="spk_57">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_114">I move amendment No. 61:</p>
+          <p class="indent_1" eId="para_115">In page 14, line 4, to delete “a relevant international force” and substitute “an International United Nations Force”. </p>
+        </speech>
+        <summary eId="sum_57"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#SineadGibney" eId="spk_58">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_116">I move amendment No. 62:</p>
+          <p class="indent_1" eId="para_117">In page 14, line 14, to delete “a relevant international force” and substitute “an International United Nations Force”. </p>
+        </speech>
+        <summary eId="sum_58"> Amendment, by leave, withdrawn.</summary>
+        <summary eId="sum_59"> Section 18 agreed to.</summary>
+        <summary eId="sum_60"> Section 19 agreed to.</summary>
+        <summary eId="sum_61">SECTION 20</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_59">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_118">I move amendment No. 63:</p>
+          <p class="indent_1" eId="para_119">In page 14, lines 26 and 27, to delete “as part of a relevant international force under section 336 or for any purpose specified in section 337” and substitute the following:</p>
+          <p class="indent_2" eId="para_120">“by the replacement with an International United Nations force for any purpose specified in section 337”. </p>
+        </speech>
+        <summary eId="sum_62"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_60">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_121">I move amendment No. 64:</p>
+          <p class="indent_1" eId="para_122">In page 14, line 26, to delete “a relevant international force” and substitute “an International United Nations Force”. </p>
+        </speech>
+        <summary eId="sum_63"> Amendment, by leave, withdrawn.</summary>
+        <summary eId="sum_64"> Section 20 agreed to.</summary>
+        <summary eId="sum_65">SECTION 21</summary>
+        <speech by="#RoseConwayWalsh" eId="spk_61">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_123">Amendment No. 65 is in the name of Deputy Tóibín. As Deputy Tóibín is not here, his amendment falls.</p>
+        </speech>
+        <summary eId="sum_66"> Amendment No. 65 not moved.</summary>
+        <speech by="#SineadGibney" eId="spk_62">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_124">I move amendment No. 66:</p>
+          <p class="indent_1" eId="para_125">In page In page 14, to delete lines 33 to 37, to delete page 15, and in page 16, to delete lines 1 to 15 and substitute the following:</p>
+          <p class="indent_2" eId="para_126">
+            <b>“Service outside State by contingent or member of Defence Forces as part of an international United Nations force</b>
+          </p>
+          <p class="indent_3" eId="para_127"><b> 336.</b>(1) Subject to <i>subsection (2)</i>, where an international United Nations force operates for the purpose of peace-keeping, peace-enforcement or conflict prevention consistent with the Charter of the United Nations, a contingent or member of the Defence Forces may be despatched for service outside the State as part of the international United Nations force.</p>
+          <p class="indent_3" eId="para_128">(2) Defence Forces shall not be despatched under <i>subsection (1)</i> other than—</p>
+          <p class="indent_4" eId="para_129">(a) with the prior approval of the Government, and</p>
+          <p class="indent_4" eId="para_130">(b) in the case of a contingent, where Dáil Éireann has, on a proposal by the Minister, passed a resolution approving the despatch for service of the contingent. </p>
+          <p class="indent_4" eId="para_131">(c) as part of a force established, mandated, authorised, endorsed, supported, approved or otherwise sanctioned by a resolution of either— </p>
+          <p class="indent_5" eId="para_132">(i) the Security Council of the United Nations, or </p>
+          <p class="indent_5" eId="para_133">(ii) the General Assembly of the United Nations.</p>
+          <p class="indent_3" eId="para_134">(3) Where a resolution under <i>subsection (2)(b)</i> has been passed by Dáil Éireann in respect of a particular contingent of the Defence Forces, a subsequent resolution of Dáil Éireann shall not be required for the purposes of despatching for service a contingent intended to replace, in whole or in part, that contingent.</p>
+          <p class="indent_3" eId="para_135">(4) A contingent or member of the Defence Forces may, with the prior approval, and on the authority, of the Government, be despatched for service outside the State as part of a force to be assembled or embarked before being deployed as part of an international United Nations Force provided that the contingent or member is not so deployed until Dáil Éireann has passed a resolution approving the despatch for service of the contingent under <i>subsection (2)(b)</i>.</p>
+          <p class="indent_3" eId="para_136">(5) A contingent or member of the Defence Forces may, with the prior approval, and on the authority, of the Government, be despatched for service outside the State as part of an international United Nations Force without a resolution approving of such despatch having been passed by Dáil Éireann under <i>subsection (2)(b)</i> where—</p>
+          <p class="indent_4" eId="para_137">(a) the contingent consists of not more than 12 members of the Defence Forces, or</p>
+          <p class="indent_4" eId="para_138">(b) the contingent is intended to replace, in whole or in part, a contingent referred to in <i>paragraph (a)</i>.</p>
+          <p class="indent_3" eId="para_139">(6) Notwithstanding <i>subsection (5)(a)</i>, where a contingent is despatched under <i>subsection (5)(b)</i>, the contingent may, for a period of not more than 30 days from the date on which the contingent commander of the replacement contingent takes over from the contingent commander of the original contingent, consist of more than 12 members of the Defence Forces.</p>
+          <p class="indent_3" eId="para_140">(7) A member of the Reserve Defence Force shall not be despatched under this section unless that member has consented to the despatch in accordance with section 86A or 91A, as the case may be.</p>
+          <p class="indent_3" eId="para_141">(8) A contingent or member of the Defence Forces who was serving outside the State as part of an international United Nations Force in accordance with section 2 of the Defence (Amendment) (No. 2) Act 1960 immediately before the repeal of that Act by section 3(1)(a) of the Defence (Amendment) Act 2026 shall, on and after the commencement of the said section 3(1)(a), continue to serve outside the State as part of an international United Nations force under this section.</p>
+          <p class="indent_3" eId="para_142">(9) The Minister shall, as soon as is reasonably practicable, inform in writing the relevant Joint Oireachtas Committee with responsibility for the Department of Defence of the following:</p>
+          <p class="indent_4" eId="para_143">(a) the despatch of a member or contingent of not more than 12 members of the Defence Forces for service outside the State as part of an international United Nations force;</p>
+          <p class="indent_4" eId="para_144">(b) where a contingent is despatched, the number of members of the Defence Forces that the contingent referred to in paragraph (a) consists of;</p>
+          <p class="indent_4" eId="para_145">(c) the duties carried out by the member or contingent referred to in <i>paragraph (a)</i>; </p>
+          <p class="indent_4" eId="para_146">(d) the relevant resolution of the UN Security Council or General Assembly of the United Nations which established, mandated, authorised, endorsed, supported, approved or otherwise sanctioned the international United Nations force.”.</p>
+        </speech>
+        <summary eId="sum_67"> Amendment put and declared lost.</summary>
+        <speech by="#BrianStanley" eId="spk_63">
+          <from>Deputy Brian Stanley<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_147">I move amendment No. 67:</p>
+          <p class="indent_1" eId="para_148">In page 14, line 35, to delete “where a relevant international force” and substitute “United Nations Force”. </p>
+        </speech>
+        <summary eId="sum_68"> Amendment put and declared lost.</summary>
+        <speech by="#RoseConwayWalsh" eId="spk_64">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T19:10:00+00:00"/></from>
+          <p eId="para_149">As a vote has been called in the Dáil I propose that we suspend this meeting and resume after the vote in the Chamber.</p>
+        </speech>
+        <summary eId="sum_69">
+          <i> Cuireadh an suí ar fionraí ar 7.16 p.m. agus cuireadh tús leis arís ar 7.43 p.m.</i>
+        </summary>
+        <summary eId="sum_70">
+          <i> Sitting suspended at 7.16 p.m. and resumed at 7.43 p.m.</i>
+        </summary>
+        <speech by="#PaulMurphy" eId="spk_65">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T19:40:00+00:00"/></from>
+          <p eId="para_150">I move amendment No. 68:</p>
+          <p class="indent_1" eId="para_151">In page 14, line 35, to delete "a relevant international force" and substitute "an International United Nations Force".</p>
+        </speech>
+        <summary eId="sum_71"> Amendment put and declared lost</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_66">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T19:40:00+00:00"/></from>
+          <p eId="para_152">I move amendment No. 69:</p>
+          <p class="indent_1" eId="para_153">In page 14, line 35, to delete "relevant international force" and substitute "United Nations international force".</p>
+        </speech>
+        <summary eId="sum_72"> Amendment put and declared lost</summary>
+        <speech by="#RoseConwayWalsh" eId="spk_67">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T19:40:00+00:00"/></from>
+          <p eId="para_154">Amendments Nos. 70, 71, 171 and 172 are related and may be discussed together. Can someone from the Independent and Parties Technical Group move this amendment?</p>
+        </speech>
+        <speech by="#PaulMurphy" eId="spk_68">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T19:40:00+00:00"/></from>
+          <p eId="para_155">I move amendment No. 70:</p>
+          <p class="indent_1" eId="para_156">In page 14, line 36, to delete "peace-enforcement".</p>
+          <p eId="para_157"> This amendment removes the options of peace enforcement or conflict prevention. It is worth taking some time to discuss it because it relates to what appears to be movement from the Minister over the course of last week and today. I glanced briefly at the Minister's Instagram video from earlier, where there is now mention of three amendments. From my reading of it, the first amendment is similar to the one previously reported in the newspapers, namely, that where a resolution of the United Nations General Assembly is in existence, the Government will pay regard to it or make some reference to it. It does not seem to be binding in any way, however, so it is not particularly meaningful. The third amendment is something in terms of reporting requirements. The second amendment, however, is potentially substantial if it is as the Minister says it is, which is to keep the triple lock for peace enforcement. That is an interesting move in the sense that, as Deputy Ó Laoghaire was making the point yesterday, for years the Government has hung this entire campaign around the idea that we cannot allow Russia, China or, as is sometimes thrown in, the US to have a veto over where we can send our troops and that Ireland has to be a sovereign country and we have to send our troops where we want. Now, however, the Minister now appears to be telling us that she accepts that, in terms of peace enforcement, this is actually precisely what international law says and the UN Charter says that countries cannot just send their troops wherever they want on peace enforcement missions and they can only be sent with the agreement of the Security Council. If the Minister could confirm again that this is what she is saying, namely, that the triple lock will be kept for peace enforcement, that would be valuable.</p>
+          <p eId="para_158"> It is also worth discussing conflict prevention. Sometimes quite terrible things are done in the name of conflict prevention. In distinction from peacekeeping, where there is a peace agreement between two sides and an agreement to bring in people to keep that peace, conflict prevention does not have that element. If the Minister is accepting that the triple lock is to stay in terms of peace enforcement, why is it not to stay in terms of conflict prevention? If the triple lock is to stay for peace enforcement, she might provide some examples of missions we may go on where the triple lock is gone, namely, missions that fall under the categories of peacekeeping or conflict prevention.</p>
+          <p eId="para_159"> A core point of the debate as it has unfolded over the past couple of months or so, although the debate has gone on for years, has concerned Lebanon. The Minister spoke in the video earlier about a campaign of disinformation. The Minister knows, I know and we all know that the Minister introduced the concept of peace enforcement in Lebanon. That was originally out there. The Minister has now said this on multiple occasions. I accept that. She said last week that we would not be going to Lebanon on peace enforcement unless it is UN-mandated. This week, she has said she will bring forward an amendment to make that explicit. Unless there is a UN mandate, we will not participate in peace enforcement after the ending of the current version of the triple lock. What sort of missions does the Minister envisage us participating in without a UN mandate? What missions are left? Will she give examples of missions currently in existence that do not have a UN mandate but, when this legislation is passed in the amended form she is talking about, that we would be able to send troops on without a UN mandate to participate in? In particular, are there examples that fall under the category of conflict prevention?</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_69">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T19:40:00+00:00"/></from>
+          <p eId="para_160">Building on Deputy Murphy's comments, I have introduced amendment No. 71, which looks specifically at conflict prevention. I echo the point that we welcome what we are hearing, although we have to see what these amendments look like, about the triple lock remaining for peace enforcement. That is welcome.</p>
+          <p eId="para_161">Understanding conflict prevention and the distinction between the two and the definitions is really crucial in this legislation because it has been apparent a few times that perhaps the perception from the Government is that things are implicit. We had a bit of back and forth on that in the last couple of days. I would argue that, in these kinds of situation, things need to be crystal clear. Our amendment No. 71 deletes "peace-enforcement or conflict prevention" as the purpose of the "relevant international force". Parts of this have already been discussed but the fact remains that peace enforcement without a UN mandate is illegal under international law. That has been affirmed by experts in the UN Charter and international law and it is vital that legal reality is reflected in the language of the Bill. The Minister's confirmation that no peace enforcement missions would happen without a UN Security Council mandate is welcome and while I appreciate that she has said she will amend the provision, the idea that there would be no consideration given to the need to distinguish between peace enforcement and other functions before now is a bit mind-boggling, but I will leave that there.</p>
+          <p eId="para_162"> Separately, the term "conflict prevention" here is quite broad and has not had much attention yet in the discussion on the Bill. We need to have absolute clarity about what the terms we are dealing with mean within this Bill. I would appreciate clarity on what "conflict prevention" as opposed to "peacekeeping" means, what the limitations of it are and what contexts the Government is imagining it might happen in, especially as UN definitions of it do not make reference to the use of force or military involvement. Does it mean deterrent forces? Does it mean mustering Irish forces along borders overseas? If we had British forces mustered along the Border between us and the Six Counties because the British wished to do it without any UN sanction, we would view that as anything but preventing conflict. We would view it as an acceleration, or even an initiation, of conflict. Thus, in the case of so-called potential deterrent forces, it is vital to understand that a deterrent force can easily be seen as a force mustered along a border to prepare for invasion or violence. That is especially relevant in areas of the world where borders are contested.</p>
+          <p eId="para_163"> This is why ensuring UN legitimacy and oversight is still so vital and why we all still want to keep the triple lock. It lends credibility to forces engaging in conflict prevention. Parties, or potential parties, to a conflict will accept the stated intentions of a UN-backed force because there is a level of trust and transparency there. The same standards and trust simply are not available for forces sponsored by NATO, the EU or other organisations. That is a reality of geopolitics that seems to be lost on the Government. Its bluster about how we would never do something or how this is not the intention behind potential deployment of troops does not hold up because, ultimately, situations like this can involve the best of intentions and still be viewed as, and result in, an escalation of hostilities without the proper international credibility and oversight. That perception would not only undermine the goals of the deployment but also potentially lead to inflaming sensitive situations and put lives at risk where that is avoidable.</p>
+          <p eId="para_164"> I would like the Minister to answer on what exactly "conflict prevention" means in this Bill. I would not only like examples but for her to outline the breadth of activity that this term covers. Will she also explain what consideration has been given by her and her officials to the potential for non-UN deterrent forces to escalate situations of global conflict?</p>
+        </speech>
+        <speech by="#RyanOMeara" eId="spk_70">
+          <from>Deputy Ryan O'Meara<recordedTime time="2026-12-02T19:50:00+00:00"/></from>
+          <p eId="para_165">I want to come back in on peace enforcement as well. I raised it with the Minister at Wednesday's meeting last week, if I am not mistaken. We have had quite a lot of meetings but I am fairly sure. At the time I asked her, essentially, what we had been discussing, what came up yesterday in committee when other members started to pick up on the peace enforcement argument that it would still require a Security Council mandate, and what other members have somewhat mentioned just now. I would like to go back to it again because I was not overly satisfied with the answer last week in relation to it being implicit in the Bill. I raised that with the Minister afterwards, and also with the Taoiseach, to understand how that was the case because there is a lot of concern about the peace enforcement element and the question of whether it would need a Security Council mandate has been raised by many in the public. I do not think it was really picked up on until yesterday even though the Minister mentioned it last week when I asked her. I would like her to clarify how it was implied in the Bill to begin with, because that was not part of public discourse that I could hear. I am not saying that it was not there, but it had not been picked up on.</p>
+          <p eId="para_166"> I would also like her to give guidance on what exactly the amendment will say. I appreciate that she is not going to give me the wording on the spot but will it again be a case of stating, for the avoidance of doubt, that peace enforcement will still require a Security Council mandate and that, where it has already been implied in the legislation, that is the case?</p>
+          <p eId="para_167"> On peacekeeping, peace enforcement and conflict prevention, and for the avoidance of doubt and for anyone who ever wants to look back on this debate, I ask the Minister to distinguish between the three of them and what they mean. One thing I know for certain is that the public want to understand this, and it is tricky legislation for people out there who have never had to encounter this before and want to understand what each distinct term means.</p>
+        </speech>
+        <speech by="#BrianStanley" eId="spk_71">
+          <from>Deputy Brian Stanley<recordedTime time="2026-12-02T19:50:00+00:00"/></from>
+          <p eId="para_168">I apologise to the Minister because I have not been following her on Instagram. I did not see the video but I heard about it in the last half an hour and, obviously, it is welcome if there is movement in that regard.</p>
+          <p eId="para_169"> Our amendment No. 71 deals with peace enforcement and conflict prevention. We have discussed the matter here and I have raised it a number of times alongside colleagues in relation to this Bill and the UN mandate. Obviously, the movement on this is very welcome. The Minister might just articulate it. I appreciate that an amendment will have to be drafted by her officials but it would be very good if she could give us the gist, intent or effect of it. I am wondering about needing the mandate for peace enforcement but not for peacekeeping. The Minister might address that.</p>
+          <p eId="para_170"> On conflict prevention, the Minister is saying that it is not the intention to use it in any overly militaristic way but the road to hell is paved with good intentions. I do not want to compare us with what George Bush and Tony Blair did in the 2000s with Iraq, which was done in the guise of conflict prevention and making the world safer. It upended the Middle East and that is still going on. I am not making that comparison with us but "conflict prevention" could be very broad. If the Government is minded to move and to take on board the points that have been made by the members of the committee and those who have attended these meetings and put the work in during the pre-legislative scrutiny earlier in the year, it would be a good day's work. We need to be clear about international law. That is what this is about. It is about multilateralism. I said to the Minister yesterday that it was important for the Government to bring the people at least some part of the way with it and not face down everything that is being raised. I await anxiously what the Minister will say on all of this.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_72">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T19:50:00+00:00"/></from>
+          <p eId="para_171">I want to come in on peace enforcement and conflict prevention. They were both recommended by our committee as part of our pre-legislative scrutiny report, so I do not support deleting them from the final draft of the Bill. The Minister mentioned it last week in relation to Article 53 and peace enforcement. It was mentioned again this week. I am glad that the Minister will make it more explicit in the legislation but it is not that the Government has changed anything in the legislation on peace enforcement. It was not the Government that was hopping up and down saying peace enforcement meant we were taking a side in a war. We maintained from the get-go that any future mission would be in line with international law and the principles of the UN Charter. Article 53 of the UN Charter states that, in order for peace enforcement to occur or for a mission to be classed as peace enforcement, there must be a UN Security Council mandate. That does not just stand for Ireland but for any state that is involved in peace enforcement.</p>
+          <p eId="para_172">I accept that it is implied in the legislation. I also accept that it would be more helpful for it to be explicitly stated. I spoke with the Minister about this last week and in the run-up to last week as well. I am confident that the Minister, as she said last night, will explicitly state it in the legislation. I sincerely hope that will happen.</p>
+          <p eId="para_173"> I would like to ask the Minister a question about conflict prevention. From my recollection of our pre-legislative scrutiny, it is to do with the presence of an international force to prevent a war occurring through monitoring and observation. If Ireland gets involved in a conflict prevention mission in good faith, as we did in the past in Cyprus in the 1960s and in Macedonia in the 1990s, and then the mission parameters change, is it wholly within our autonomy and sovereignty through our own decision to withdraw from that mission?</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_73">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T20:00:00+00:00"/></from>
+          <p eId="para_174">I want to make a quick comment on this. The articles within the Charter of the United Nations that are being cited as being included in the principles are confusing the debate here. The principles of the United Nations are specifically outlined in Article 2 of the UN Charter. Article 53 is an entirely separate article of the UN Charter. Our assertion is that removing "principles of" as a phrase allows us to come back to the actual articles of the Charter and be bound by them legally, instead of choosing to interpret "principles". It is really important because it is consistently coming up as an issue.</p>
+          <p eId="para_175"> Perhaps I can take the opportunity to add an additional question. In the new IRINI mandate, threats to the economic interests of the EU are cited. Would that be considered conflict prevention or would the Minister specifically exclude economic interests? I have an amendment in on this question but we might not reach it, so it would be helpful to get that clarity now.</p>
+        </speech>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_74">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T20:00:00+00:00"/></from>
+          <p eId="para_176">It is a peculiar turn of events. We are dealing with a fairly substantial change to the legislation that we have not seen as of yet. We will have to judge that change when we see it. I have been reflecting on this. It was a very interesting discussion yesterday. My view is that it is not really viable that to say it is implicit in the legislation. If the Minister proposes to put it into the legislation - that is the language I intend to use from here, as it is not in the legislation - I do not think there is any meaningful sense in which she can say that. In order for it to be implicit that under Article 53 peace enforcement requires a UN mandate, that would have to mean that the State agrees to be bound by the UN Charter - not aspire to the UN Charter, but agree to be bound by it, including in a way that is justiciable in court. I do not think it is in there at all right now. If this had been the Minister's position on Second Stage, I think she would have said it. If the Minister had been in debates where people were talking about removing the triple lock and she was proposing not to get rid of it for peace enforcement, I think she would have said it, given that people were making statements in relation to peace enforcement.</p>
+          <p eId="para_177"> Incidentally, my position, as I have said before at this committee, is that the UN has always been able to authorise peace enforcement. The triple lock did not prevent it. An Irish Government could choose not to participate in a peace enforcement mission that was mandated under the UN, but it was always potentially an option. Irish personnel were involved in peace enforcement in Congo, albeit that was before or maybe was contemporaneous with the triple lock. Given that this was part of the debate, I think that if the Minister had intended to be bound by the UN Charter in not participating in peace enforcement that was not UN-mandated, I think she would have said it. So it is a change in position. The question, when we see these amendments, will be whether this is vague and aspirational or a meaningful commitment. If we are not going to agree to be bound by the UN Charter and if we are not going to make it very clear - for example, by removing the references to "the principles of" and replacing them with "in accordance with" or some formula like that - all that will happen is that the Irish State is going to participate in peace enforcement as part of an international force that does not have a UN mandate but it is going to call it something else.</p>
+          <p eId="para_178"> I am looking forward to seeing this amendment. Provided it is worded correctly, potentially it would make a difference. I would still be of the view that peacekeeping should also have a UN mandate. I just make the point that neither "peace enforcement" nor "peacekeeping" is mentioned specifically in the UN Charter. There is maybe a closer relation of "peace enforcement" in that it talks about enforcement action. There is no specific reference in the UN Charter to "peacekeeping". It is just a practice that evolved and various things were added on afterwards. That is the test. Is it going to be legally enforceable that a Minister cannot just say they have decided that something is not peace enforcement even though to all intents and purposes it is peace enforcement, and it is happening without a UN mandate? We will wait and see in relation to that.</p>
+          <p eId="para_179"> The first of the changes that the Minister is proposing in the video would allow Ireland to have consideration on a resolution that the Minister can consider, if it exists. If it does not, that is fine and we will carry on as we planned anyway, and we will deploy as part of an international force. The other difficulty that arises - it is probably not so much a legal issue as a political one - is where a defence Minister and a government have agreed to participate in a peacekeeping mission without a UN mandate into the future. I refer to circumstances in which the mission has been established for five or six years in a particular location but the relevant organisation, whether it is the OSCE, Partnership for Peace or the EU, changes its mandate, as they frequently do. Then the Irish Government will face a decision whether to withdraw from that position or participate in the new peace enforcement element of the mandate in a location where Irish personnel are already located. It seems to me that there would be a considerable amount of pressure from the other countries participating in that deployment for the Irish personnel to stay there, and that an Irish Government would find some kind of formula of language to say it is not actually peace enforcement even though every other country might be calling it peace enforcement.</p>
+          <p eId="para_180"> We will wait and see. I welcome the change of heart from the Minister. We will look to see what the legal position will be when she publishes the amendments.</p>
+        </speech>
+        <speech by="#DuncanSmith" eId="spk_75">
+          <from>Deputy Duncan Smith<recordedTime time="2026-12-02T20:00:00+00:00"/></from>
+          <p eId="para_181">I have watched the Minister's video a good few times. It is really going to impact my algorithm. I am really concerned.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_76">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T20:00:00+00:00"/></from>
+          <p eId="para_182">You will be getting awful Fine Gael stuff now.</p>
+        </speech>
+        <speech by="#DuncanSmith" eId="spk_77">
+          <from>Deputy Duncan Smith<recordedTime time="2026-12-02T20:00:00+00:00"/></from>
+          <p eId="para_183">I know. I will have to do some work over the weekend to reset the algorithm.</p>
+          <p eId="para_184"> After watching it a number of times and trying to close the gap between what the Minister says and what the wording of these amendments is going to be, my concern is that it is still going to fall shy. I still cannot get my head around what the Minister said, in mentioning overseas missions and wanting to maintain that UN link, about paying cognisance to a UN resolution should one exist. What is the bar for us to bring a resolution? There is no such thing as an inconsequential overseas mission or an unimportant overseas mission for us. They have always been important and they have always had import. If we are making a decision on an overseas mission and we give cognisance to a UN General Assembly resolution, and if we take at face value what the Minister has said and if that transposes to her amendment, we must bear in mind that a UN General Assembly resolution could be brought by any country in the world. Some country that has no significance to where the mission is could bring a resolution and we would pay cognisance to it. I do not understand why we would not bring a resolution or look to co-sign or co-sponsor a resolution for an overseas mission. The Minister has always been concerned with outsourcing sovereignty and how we cannot let the veto impact what we do.</p>
+          <p eId="para_185">When it comes to an overseas mission, it is a big deal for this country. It is an important action and we want to maintain a link. I welcome the move towards that to keep that link with the UN General Assembly. I do not understand why the Minister does not go that extra yard to say we will bring it to the UN General Assembly for a resolution to that end. The timing might be awkward. There may be timing issues, etc. in relation to that. I am not saying it can be done at a moment's notice but I still do not understand why we would not want to do that. First, why would we bring a mission where no General Assembly resolution existed and would not think to bring one ourselves? Second, why would we pay cognisance to a resolution that has been brought forward by a country that might have no practical relevance or link to that overseas mission itself? We are back to thinking this is just words and wordplay when we are looking for this to fall at a particular point of language in the legislation. As we have said all along, the triple lock just means UN approval. Within that there is a lot of scope as to what that UN approval would look like. The Irish State knows the UN inside out and has an unbelievable record in the UN. When we are dealing with overseas missions we want the State to be able to say it wants to do this, that it will bring a resolution and is not going to wait for another state or give cognisance to another state to bring one or to act in the absence of one at all. I do not see why we cannot go the extra yard in that direction. What is the bar for us to bring a UN resolution, either as a co-sponsor or as the main sponsor in relation to an overseas mission? It seems that if we were to follow the Minister's video to its logical conclusion we would never actually bring a resolution on an overseas mission to the General Assembly.</p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_78">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T20:10:00+00:00"/></from>
+          <p eId="para_186">Perhaps the Minister could let us all know what is in the video and we could put it on the record-----</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_79">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T20:10:00+00:00"/></from>
+          <p eId="para_187">There were other videos. Everybody else was doing videos so I said I had better do one as well just to-----</p>
+        </speech>
+        <speech by="#BrianStanley" eId="spk_80">
+          <from>Deputy Brian Stanley<recordedTime time="2026-12-02T20:10:00+00:00"/></from>
+          <p eId="para_188">For the purpose of information, could we show it on the screen for those who have not seen it?</p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_81">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T20:10:00+00:00"/></from>
+          <p eId="para_189">That will not be necessary.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_82">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T20:10:00+00:00"/></from>
+          <p eId="para_190">The video, essentially, relays what I have been saying at the committee since last week. I hope I have been clear on all three areas where I propose to bring amendments that I would be bringing forward the amendments. Unfortunately, the video does not say anything different in that regard. It just tells more people beyond this room that this is what we are doing. It is alerting people to the fact that we are having good debate and discussion, and that I am engaging with colleagues in government, with Fine Gael, Fianna Fáil and Opposition colleagues, and that we are having a discussion to the point where we can bring forward amendments and changes to reflect people's views here. This is healthy in any legislative process. That is the approach we should always take. This is simply for anybody who is questioning what the video is.</p>
+          <p eId="para_191"> In terms of our overall objective with this Bill, it has always been that we would ensure we can continue to send our troops on peacekeeping. That is the triple lock and that is what we have discussed. That has always been said. It is so we can continue to send our troops on peacekeeping. That does include conflict prevention, because they tend to be in the same bracket. Peace enforcement is different because you are looking at an element of force. In terms of the distinction between the two, these are within different provisions within the UN Charter. In a peacekeeping mission, soldiers help to prevent tensions from escalating, they monitor ceasefires, they protect civilians and support humanitarian assistance and they help preserve the conditions necessary for long-term peace and stability. Their role is to help ensure that agreements are respected and that conflict does not re-emerge. Peacekeeping has been a traditional role of Ireland's overseas service for decades. The majority of overseas deployments are involved in peacekeeping keeping tasks. UNIFIL is a perfect example of that. There is also UNDOF in the Golan Heights; UNTSO in the Middle East; and EUFOR Althea in Bosnia and Herzegovina. In all of these missions, Irish personnel are working alongside international partners in maintaining stability, protecting communities and monitoring agreements, which is an important one that I am really sorry we will not be in a position to do once we leave south Lebanon. I believe there should be further monitoring, given what Israel has done to south Lebanon. Peacekeepers also help prevent a return to violence. With UNIFIL, for example, Irish troops have served there and they have maintained stability but obviously that position has changed. Over the decades it has been through periods of stability and instability. The mission itself has been very challenging. There have been more peaceful times, if I could use that word, and now that has changed completely. The mandate has not been renewed and we are pulling out.</p>
+          <p eId="para_192"> As for Syria, the Irish personnel serve with the UN mission monitoring the ceasefire between Israel and Syria. Their role is to observe, to report and to help ensure the ceasefire holds. With UNTSO in the Middle East, Irish officers serve as military observers, helping to monitor ceasefires and report on developments across the region. The EUFOR Althea mission in Bosnia and Herzegovina is often described in terms of conflict prevention. Conflict prevention is generally understood to mean work that stops violence breaking out or getting worse. We are protecting civilians and supporting lasting peace. The EUFOR operation Althea in Bosnia and Herzegovina is still UN mandated but to be honest, this is something that is precarious every time it goes to be renewed even though that particular issue has not changed and the position on the ground has not changed. If that mission was to lose its UN mandate we would not be able to stay even though we have been there for a long time. The position may not have changed but every year it is Russia, I believe, that suggests it might pull its support for it. If that were to happen the next time it is to be renewed - and it has been more recently - then we are left in a situation where we have to leave. Our troops have such a proud tradition of being there on the ground and are well respected and valued. Operation Irini is also one that would be seen as conflict prevention. As I have mentioned many times, we already have had to leave that. If members were to ask what we would go back to, we would have to consider that mission. That would entail looking at the mission itself, taking advice from the Defence Forces and making sure it complies with the Charter and with international law. Then the Government would have to decide if it is over 50 personnel and then it would go to the Dáil as well.</p>
+          <p eId="para_193"> Peace enforcement generally means using military force to stop violence where parties have not agreed to peace. In these situations an international force may be authorised to use military force to protect civilians. We know that in a small number of situations over the years peacekeeping missions have turned into peace enforcement with the focus of protecting civilians. That may not perhaps have been where it started off but if a massacre is about to occur or if a situation arises, do you want your soldiers to stand by or do you want to make sure they are protecting civilians, enforcing international decisions, restoring security and stopping attacks? I have mentioned many times some of the Irish examples where personnel have served in peace enforcement missions such as Mali, Liberia, Chad and East Timor. These were under UN mandates.</p>
+          <p eId="para_194"> The Deputy said that it is only generally referred to in terms of Article 53 and asked why there is a difference here. Article 53 does not refer to peacekeeping. It does not refer to conflict prevention. Article 53 says:</p>
+          <p class="indent_1" eId="para_195">The Security Council shall, where appropriate, utilize such regional arrangements or agencies for enforcement action under its authority. But no enforcement action shall be taken under regional arrangements or by regional agencies without the authorization of the Security Council, with the exception of measures against any enemy state, as defined in paragraph 2 of this Article, provided for pursuant to Article 107 or in regional arrangements directed against renewal of aggressive policy on the part of any such state, until such time as the Organization may, on request of the Governments concerned, be charged with the responsibility for preventing further aggression by such a state. </p>
+          <p eId="para_196"> This is clearly outlined in Article 53 and that has not changed. With regard to saying the legislation has changed, as published Part XIV of this legislation provides for "Service outside State by contingent or member of Defence Forces as part of relevant international force" and states "Subject to subsection (2), where a relevant international force operates for the purpose of peace-keeping, peace-enforcement or conflict prevention consistent with the principles of the Charter of the United Nations...". Again, this comes back to the principles. I have engaged with colleagues on this and there is a difference between the two. The "principles" refers to a decision that we would take in terms of the types of mission, which then comes down to our decision. The reference I made to the Constitution and Article 29 refers to the principles. That is very clearly the legal advice that I have. With the United Nations Charter, it is under Article 52 and it does not refer to the principles of it. They are two distinct things but in terms of referring to the "principles" this is on the basis that it is a choice we would take and is specific to Article 29 in our Constitution, which refers to the principles of international law. They are two distinct things it is important to point out and stress again. Deputy Ó Laoghaire gave an example where a mission might change and others were going to stay but there was no UN mandate and it was peace enforcement.</p>
+          <p eId="para_197">That would not be compliant with the charter, and they should not be there either. We would be bound by this legislation and by Article 53 of the UN Charter, which says we could not be there if it did not have a mandate. I am very clear about this. This has not changed the legislation. Again, the advice I have is that we do not need to change it or to bring any further clarity. However, I want to bring that clarity to make sure that this is absolutely clear, so we are working on the language of the three amendments I have already referred to several times and that I will bring forward. That is being worked on, but it will be very clear and I think will reference Article 53 specifically and the requirement for the Security Council.</p>
+          <p eId="para_198"> In terms of the General Assembly, there has been a lot of discussion here as to how we can make sure that there is a very clear connection. Even though, obviously, the legislation has been clear, we must be consistent with the principles of the Charter of the United Nations. We are not walking away from the charter. Preferably, any mission would still have a UN Security Council mandate. I think we would all prefer if that were the case, but if it is not, where there is a General Assembly resolution, we would have regard to that. I have engaged with Fianna Fáil colleagues, Fine Gael colleagues and other colleagues in the Chamber specifically to make sure that that is recognised. That language is being worked through to make sure we can capture that in the best way possible.</p>
+          <p eId="para_199"> There are, however, a lot of conspiracy theories here and seeing around shadows. Maybe what I am saying is just what is the case, and maybe Deputies would accept that what I am saying about peace enforcement is what is the law and is what I am going to explicitly make sure is clear in this legislation. It seems Deputies do not agree with it. I am not the one who has talked about our Defence Forces taking sides with Israel. Under no circumstances will we join a mission where we are taking sides with Israel. I got a text this evening from somebody who is heading back out there in a week's time and who is saying that consistent language is really dangerous and is not appropriate when there are troops on the ground in what is such a volatile situation. I have not been pushing that out there, but there has been a narrative, not necessarily from people in this room, that we should not be on peace enforcement, full stop, and that this is an awful direction for us to go in.</p>
+          <p eId="para_200"> As Deputy Callaghan has said, both conflict prevention and peace enforcement are part of missions we have been involved in or are currently involved in, but also, it was at the request of this committee that we expressly state not just peacekeeping but also conflict prevention and peace enforcement. I know we do not always accept recommendations - I do accept that - but I do not see any reason why we would not have included peace enforcement. We are involved in peace enforcement now, we have been in the past, and if the conditions allow, if there is a mandate, if we choose to decide or choose that that is what we want to do and take those decisions, then that is our choice, but we will never be forced to be part of any mission. The problem is when it comes to peacekeeping and conflict prevention. I have mentioned Operation IRINI. That is one that I think we should consider immediately going back to if we were to change this and if there were to be a force protection element, which has been discussed and which is separate to peace enforcement, for the current north Lebanon mission. We would not be able to do this if this did not change.</p>
+          <p eId="para_201"> I cannot predict missions into the future. I suppose there are potential other options that may come into the future, but we cannot even have those discussions at the moment. If there are discussions happening potentially around future missions, if the triple lock is in place, we cannot even have those discussions with people. It just stops us from being in a position to make those decisions ourselves. I have to keep getting back to this as the crux of why we are making these changes, in order that we make these choices ourselves. In terms of peace enforcement, everybody is in the same boat, so it is not that we are keeping the triple lock for a specific reason. Under Article 53 of the UN Charter, that is the case for everybody, and if somebody does not comply with it, that is for them to reconcile, but we will have to comply with this. Every part of this legislation can be challenged, put to a court of law and upheld in the court, and that is what I would expect with any law like this.</p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_83">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T20:20:00+00:00"/></from>
+          <p eId="para_202">I call Deputy Paul Murphy and then Deputy Gibney.</p>
+        </speech>
+        <speech by="#PaulMurphy" eId="spk_84">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T20:20:00+00:00"/></from>
+          <p eId="para_203">I will try to be brief enough. As regards the first point, the Minister says maybe it is the case that what she is saying is true. I hope that it is, but maybe it is the case that what she said on Second Stage was accurate and reflected her intentions for the Bill and what is actually written in the Bill, as opposed to what we were told yesterday is implied in the Bill when it is definitely not implied. She said on Second Stage:</p>
+          <p class="indent_1" eId="para_204">Unfortunately, we have heard few meaningful solutions from the Opposition in recent weeks and months when it comes to ensuring that Ireland is the country that decides where we send our troops, not Russia, America, China, Britain or France. There have been no serious answers to the questions of what we do about the Security Council veto. I put it to the Opposition that there is nothing neutral about allowing another country to decide where we send our troops. Allowing other countries to dictate where we send our troops simply allows superpowers to have their interests reflected in what should be Irish decisions.</p>
+          <p eId="para_205"> However, the Minister is now saying to us that when she gave that speech, actually what she meant, and what was implied in that paragraph, is that the Government is in favour of such a veto continuing for peace enforcement missions. I do not find that credible. I think that what has happened is a rowback. It is welcome that there is a rowback; the question is whether it will be a sufficient rowback and written in watertight language that is absolutely clear that Article 53 applies in terms of peace enforcement. We have been around back and forth and back and forth again and we can just keep going around. The Minister accepts that there is a distinction and that there is a reason for the distinction between the two references to the Charter of the United Nations. In one place, however, it appears in relation to peace enforcement all in one - "for the purpose of peace-keeping, peace-enforcement or conflict prevention" - and, again, we have answers from the Minister's predecessor previously stating explicitly that the legislation would not make any distinction between peacekeeping and peace enforcement as it would be impractical to do so. That is on the Dáil record. It is all in the one place and it is "consistent with the principles of the Charter of the United Nations", which, as we have gone back and forth on repeatedly, and people can go and read up on this, is not Article 53 but Article 2 of the UN Charter.</p>
+          <p eId="para_206"> The way to resolve this is very easy. Literally the next amendment, amendment No. 72, which we have already debated, deletes the words "the principles of" such that the text would read "peace-keeping, peace-enforcement or conflict prevention consistent with the Charter of the United Nations". That would resolve it, so I hope the Government will support it. That is one issue.</p>
+          <p eId="para_207"> As regards the second issue, again, it is good that we have a concrete example in Operation IRINI. Again, I welcome the Minister's clarity in saying, yes, this is conflict prevention so does not require a UN mandate and does not have a UN mandate. An extension of the UN mandate was not sought by the penholder, France, and the Minister says this is something we should consider. For me, this underlines the point that even if there is a rowback in terms of peace enforcement, it is insufficient because you could still send troops to participate in Operation IRINI without any UN mandate. The reason there is no UN mandate in practical terms is that it was not applied for. The reason it was not applied for is that they knew they would not get it because the whole purpose of the mission has fundamentally changed. What started as a mission to enforce the arms embargo on Libya, something agreed by the international community, has changed. Different tasks were added by the European Council decision, adding maritime situational awareness in the Mediterranean, gathering "information on potentially illegal activities" not already covered under the current mandate and "information useful for the protection of critical maritime infrastructure", and, second, conducting monitoring and surveillance activities, gathering information on illicit activities other than the trafficking of arms and related material and illicit exports of petroleum for Libya, as well as information useful to the protection of critical maritime infrastructure, contingency planning and so on. There is also a reference in the mandate to "detect, monitor and report on illicit activities and threats to the security, safety and economic interests of the Union". This is therefore a conflict prevention mission the Government is considering, if it gets rid of the triple lock, sending our troops on that involves protecting "the economic interests of the Union". Presumably, this is a reference to the so-called Russian shadow fleet.</p>
+          <p eId="para_208"> We have an amendment, which hopefully we will reach, amendment No. 80, that says members of the Defence Forces "shall not be despatched for service outside of the State as part of a relevant international force where a goal of peace-keeping, peace-enforcement or conflict prevention is the protection of commercial interests". Why on earth should we send our soldiers to participate in something that is not real peacekeeping but about the protection of commercial, economic interests? It is a good thing that we are not participating in Operation IRINI because the mandate has fundamentally changed. It is not doing the same thing as was being done previously. This we cannot do that is the triple lock working. Unfortunately, even with the rowback that appears to be taking place on peace enforcement, the Minister is still saying, and I appreciate the clarity, that we could be involved in IRINI. This proves the point that the amendment she talks about is not enough. We need to keep the triple lock, not just for peace enforcement but for peacekeeping and conflict prevention. It would ensure that the only missions we are on are Blue Helmet missions.</p>
+          <p eId="para_209">That is what people recognise as peacekeeping. It is when the UN authorises it. Saying that something is conflict prevention and then, in effect, protecting the economic interests of particular commercial operations or whatever shows the kind of grey area that can operate.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_85">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T20:30:00+00:00"/></from>
+          <p eId="para_210">I will also pick up on the comment that we might just believe the Minister. I have been active in this debate for these past two years, or 18 months at least, and I have found the lines from the Government to be quite disingenuous, so I do not necessarily believe this on the face of it until I see it written into the legislation. That is why any suggestion that things are implicit, when the obfuscation I have encountered in this whole debate has been just galling, is not something I will accept until it is crystal-clear and I see it in black and white.</p>
+          <p eId="para_211"> As an example of that, the Minister and her predecessor have said - and I said this the other day - that they were looking for suggestions, that they wanted to co-operate with us and that they wanted to overcome the veto, which was purportedly the Government's whole issue here, even though we realise now that, actually, it is a greater UN dodge the Government is looking for. We might not get to the next grouping of amendments, in which I have many amendments that allow us, as a country, to create a level of standards that we will lack if we lose the mandate of the UN, be that through the Security Council or the General Assembly.</p>
+          <p eId="para_212"> In addition, we have consistently talked about the fact that the General Assembly itself cannot satisfy the triple lock. We have still not had any clear demonstration that this is something that the Government commits to doing, that it has done or that it wants to do. It is just a blanket argument that it is too difficult, too bureaucratic and too time-consuming, so there is no point. We are told in a dismissive way that something is not a credible suggestion, even though my position, as I have said again and again, is that to pursue the satisfaction of the triple lock by the General Assembly is in itself UN reform. It would help us not only to resolve the issues we have around the triple lock, but also to force that change within the United Nations in order that the other areas that are affected by the current deadlock at the UN Security Council and the activities of the five permanent members would also be addressed because we would start to see the uniting for peace resolution used more frequently by the General Assembly. Of course we will have doubts about the bona fides of these suggestions the Minister is putting forward until we see them in black and white.</p>
+          <p eId="para_213"> Deputy Murphy has essentially covered the same question I was going to ask, but I want to get a bit more specific with it. I refer to the same quote he mentioned around the mandate of Operation Irini now including "in order to detect, monitor and report on illicit activities and threats to the security, safety and economic interests of the Union". Building on the questions that have already been put to the Minister, does she consider the protection of economic interests, as quoted there, to be conflict prevention? Does she specifically think that is what that is? Can she qualify that? Will protection of economic interests be considered peacekeeping and-or conflict prevention in general? If economic interests will be a qualification or a reason for our pursuing military activity, we have to understand something. It is a good reason to ask, under the category of peace enforcement, peacekeeping and conflict prevention listed throughout this legislation and not distinguished in any meaningful way, which element this will fall under. That is important, particularly now that the Minister has introduced this potential row-back on peace enforcement, essentially maintaining a partial triple lock.</p>
+        </speech>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_86">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T20:30:00+00:00"/></from>
+          <p eId="para_214">A lot has been covered by the previous two speakers.</p>
+          <p eId="para_215"> In the Minister's understanding, is the UN Charter enforceable in Irish law? Can somebody take a case? My understanding is that it is not, effectively, and that while you can make reference to it in constitutional cases and things like that as a supporting argument, you cannot take a case in an Irish court. I think it is Article 29 of the Constitution that says we are bound by an international agreement only if we provide for it in an Act of the Oireachtas, so unless the Minister intends to provide for the UN Charter specifically in an Act of the Oireachtas, I do not think it will apply or have legal force. She has talked about people being able to bring it to the courts and so on.</p>
+          <p eId="para_216"> We will see two amendments that the Minister is putting a lot of store in. She might say this has been the Government's position all the time, but it is not in there. There is nothing in there. You cannot hang your hat on anything. The UN Charter says lots of things, and I am not sure it is the case that the Irish Government has always been strictly bound by the UN Charter. It might aspire to stay in compliance with it and try to do so, but it is not strictly bound, under our legislation, by the UN Charter. It is not in there. We shall see if it comes to pass, but the question will be whether this amendment will say, as it should, that Ireland, the Minister or the Irish State - whatever the formulation - shall not authorise Irish Defence Forces personnel to participate in an international force where it is participating in peace enforcement and said peace enforcement does not have UN authorisation. That is the kind of thing it should say, give or take. If it says "have regard to" or "shall consider", we all know what would happen if that were to come before the courts. The reason we put this stuff into legislation is that if people feel there is a breach, a case can be taken. If it a case comes to the courts stating that the Minister has authorised Irish personnel to participate in peacekeeping or a peacekeeping mission that does not have UN authorisation and the Minister says the Government "had regard to" a particular resolution, it is then a debate as to whether it is an accurate interpretation of that resolution. Ultimately, however, the court will almost certainly decide that that is at the Minister's discretion and she considered it, had regard to it and made her final assessment. Where the law says "have regard to" or "have consideration", unless it has been demonstrated that the Minister did not even give it a cursory look, it is still at the discretion of the Minister or the Government discretion. As such, "have regard to" or "give consideration to" will not cut it. The Minister is still talking about getting rid of the triple lock, and I think the same will apply in relation to peace enforcement unless there is something explicit. I hope there is something explicit because the Minister has given us a commitment - and we will hold her to that commitment over the coming years regardless of what is in the legislation - that no Irish Defence Forces personnel will participate in peace enforcement. She has said that very clearly, and we will hold her to that, but what is needed from a legislative point of view, and for the confidence of the Irish people, is that that is explicit. It is not there at the moment; that is just a fact.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_87">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:30:00+00:00"/></from>
+          <p eId="para_217">I come back to the purpose of this Bill, which is to amend the triple lock legislation so Ireland has the sovereign decision when it comes to members of our Defence Forces going overseas in the service of peace. As it stands, that veto applies if our Defence Forces personnel are going in the service of peacekeeping. It is disingenuous to say that the Minister has changed position, there has been a dramatic change in our legislation or there has been a big row-back. None of those things are true. Peace enforcement, which we included as recommendation No. 15 in our report, was to ensure that members of the Defence Forces had options and that there was peacekeeping, conflict prevention and peace enforcement. It is in black and white in the UN Charter that peace enforcement requires a UN Security Council mandate. We never said anything different. It would have been really helpful if some members of the Opposition had not taken the term "peace enforcement" and decided to use it as a tool to spread fear, that it meant we were choosing to send our young men and women off to war or to pick a side.</p>
+          <p eId="para_218">They really did home in on the word "enforcement" when it was said all along by the Government that there was no intention to change our neutrality and pick a side in a conflict. Rather, it is implicit that peace enforcement required a UN Security Council mandate. The Minister has said that the amendment she is bringing forward will make that explicit in order to remove any doubt. We have significant certainty about the future of any mission. It has been outlined since the start that any future mission in which Ireland will take part will be in accordance with international law and the principles of the UN Charter. Peace enforcement is also bound by international law.</p>
+          <p eId="para_219"> As for the assertion that it would be a bad decision to return to service as part of Operation Irini, as members of this committee, we visited the Naval Service base at Haulbowline and listened intently to the briefings that were given by senior staff there saying what a benefit it was to the Naval Service to be involved in Operation Irini and that it was a shame it had to withdraw. It is very easy to sit in a room and decide it would be bad for our Defence Forces. When it comes to how we are going to participate in a mission, every decision should be made in conjunction with professional military advice and legal advice from the Attorney General, ensuring that the mission fulfils international law and is in the best interests of the Irish Defence Forces. The Cabinet will decide and there will be Dáil approval, should that be required. There is, therefore, an awful lot of democratic oversight in this process.</p>
+          <p eId="para_220"> I reiterate that just because there is an option to join a mission, that does not mean that Ireland is going to join every mission. However, Ireland should have the sovereign decision at the end of the day. If the mission suits us, we go for it and if it does not suit us, we say "No". I asked the Minister earlier whether, if a mission changes mid-stream, we still have the authority to withdraw.</p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_88">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_221">We can argue the toss about this and we will see with the wording, but I think it is a change. I am distrustful - international law or not - of peace enforcement as a concept. Nonetheless making it explicit that we would only be involved with UN authorisation is better than having it implicit and in line with the principles of the charter. That seems to be a change. </p>
+          <p eId="para_222"> When we go on to conflict prevention and Operation Irini is given as an example, that is when my worries escalate. I think a meeting is taking place today that is co-hosted by NATO and Operation Irini. This is against the background of very serious concerns about the spillover of the Ukraine-Russia conflict into the Mediterranean. We have seen that play out with attacks by Ukraine on Russian vessels but we have also seen it the other way, with spillover from Russia going the other direction. There are real concerns - not just among left-wing anti-war activists - about the potential for the Ukraine-Russia conflict to spill over. We are seeing that play out, which is a pretty alarming escalation of that conflict. We know where NATO stands in that conflict. It does take a side, as do many of the powers that dominate NATO. I assume we did not have anybody present at that meeting. Could the Minister confirm that?</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_89">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_223">I am not aware of it.</p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_90">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_224">To me, that says it all. We have constant statements to the effect that we are not joining NATO, but we then have a statement that we might well deploy our troops in a mission involving NATO. As we speak, Operation Irini and NATO are meeting to plan the next phase of Operation Irini, which has evolved from just enforcing an arms embargo on Libya to one that has a much wider remit. It is essentially interacting with the escalating conflict between Russia and Ukraine, Europe and Russia and NATO and Russia, so that is worrying. Let us not forget the damage NATO did in Libya with its bombing campaign. To me, that confirms all the reasons for us to be concerned about the trajectory of this move by the Government. Notwithstanding a welcome turnaround on peace enforcement, if conflict prevention equals missions with NATO, I am against it. I think people who care about our neutrality would be pretty alarmed by the thought that we are going to be deploying troops in missions in conjunction with NATO.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_91">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_225">Our troops are currently deployed on a NATO-led mission in Kosovo. Members of the Oireachtas defence committee visited Kosovo. It is my recollection that the Cathaoirleach had a private meeting with a NATO commander.</p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_92">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_226">We went to Kosovo.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_93">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_227">There was a private meeting. The Cathaoirleach met a NATO commander. Was it a NATO commander? I forget what he-----</p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_94">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_228">We met everybody who was there.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_95">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_229">I know but-----</p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_96">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_230">The Deputy should not be questioning me.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_97">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_231">Just for clarity because I did not want to say the wrong thing. That is all.</p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_98">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_232">I am sure the Deputy would not say the wrong thing.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_99">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_233">Today even, as members of the defence committee-----</p>
+        </speech>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_100">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_234">There is a UN mandate.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_101">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_235">I know that but I am talking about NATO. NATO is not a dirty word.</p>
+        </speech>
+        <speech by="#PaulMurphy" eId="spk_102">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_236">It is a dirty word.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_103">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_237">We co-operate with NATO.</p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_104">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_238">That is the problem.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_105">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_239">Deputy Ó Laoghaire and I, as members of the defence committee, were in McKee Barracks today where a NATO-led cyberdefence exercise taking place. All members of the committee were invited to that today because that is a grown-up defence conversation. We work in partnership with NATO but that does not mean we are joining NATO. There is no suggestion that this is what we are going to do. There is nothing in this legislation that suggests we are joining NATO. That is my point.</p>
+        </speech>
+        <speech by="#BrianStanley" eId="spk_106">
+          <from>Deputy Brian Stanley<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_240">As one of the members of the committee who was on that visit to Kosovo, my understanding is that the mission had a UN mandate. I went for information purposes. I am not in favour of Irish troops participating in missions with NATO troops without a UN mandate. The difference is that the Irish personnel there are very much in senior positions, are in a strong position to influence matters and are there with a UN mandate. That is a key difference. The way Deputy Callaghan put it is that, somehow or other, the Cathaoirleach had a secret meeting with somebody from NATO. The truth is-----</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_107">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_241">I was just saying-----</p>
+        </speech>
+        <speech by="#BrianStanley" eId="spk_108">
+          <from>Deputy Brian Stanley<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_242">-----that we all met the command of the mission-----</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_109">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_243">To be fair, the Cathaoirleach had meetings we did not have.</p>
+        </speech>
+        <speech by="#BrianStanley" eId="spk_110">
+          <from>Deputy Brian Stanley<recordedTime time="2026-12-02T20:40:00+00:00"/></from>
+          <p eId="para_244">I did not interrupt the Deputy. We met the command of the mission for information purposes. It was to learn about the mission, its purpose and how it was going in order to be able to report back to the committee. That was the purpose of it, so it would be wrong to try to paint it as something else.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_111">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_245">That is an accurate reflection of what happened. The Chair of the committee, whoever it was, had a separate meeting that I was not at. That is all I am saying.</p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_112">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_246">I am very sorry you were not there.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_113">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_247">Deputy Callaghan's point may be more directed at Deputy Boyd Barrett, who very clearly does not want us to be involved with NATO in any way, shape or form.</p>
+        </speech>
+        <speech by="#RoseConwayWalsh" eId="spk_114">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_248">Just to make it clear, neither do I.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_115">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_249">I am not going to get into that again but there is engagement that happens with NATO members. NATO representatives were at our meeting here in Ireland. I do not think that is a bad thing. The UN was here as well. That is a fundamental difference in the views we hold. As I have referenced many times, we have been part of many Partnership for Peace operations since 1999. Members of the Defence Forces already serve alongside NATO members. Some 23 EU member states are NATO members and our Defence Forces serve with them on missions overseas. As Deputy Callaghan has pointed out, we are currently part of a NATO-led mission in Kosovo. When people think of our peacekeeping troops, they think of UNIFIL, Bosnia and Herzegovina, the Middle East and Kosovo. Irish troops have been involved in that mission and it is something we are very proud to be part of. The fact that it is led by NATO does not change the fact that what the mission is doing is important. There is a fundamental difference of opinion when it comes to NATO but we are not members and are not going to be. That should not stop us being involved in or party to missions that are NATO-led, where they are in line with the UN Charter and international law or have a UN Security Council mandate, or where NATO members are involved. Many of the other states involved in UNIFIL that I have mentioned are NATO members. We also serve alongside the neutral states of Austria and Switzerland. There is a fundamental difference of opinion there.</p>
+          <p eId="para_250"> On the Bill itself, I do not know exactly when the Deputy got the parliamentary question response he referenced but I would assume the Bill had not been published at that stage. The Bill has not changed since it was published. I have not changed anything in it since it was published. The Deputy might not like to accept what I am saying as fact but I have stated it so many times here that it would be pretty bizarre if I were to change what I am saying in terms of the requirement for a UN mandate. It is not to be implied, suggested or adjacent to anything. It would be very clear. Again, the advice I have is that what is in this legislation is clear. It says "consistent with the principles of the Charter of the United Nations" and in line with international law. However, for the avoidance of doubt, I have said that I will bring forward an amendment because people clearly do not believe what I am saying, although I have been very clear in what I am saying all along.</p>
+          <p eId="para_251"> That does not change the fact that, as the Deputy referenced, there are still five countries that have a say in where we send our peacekeepers and troops, including for conflict prevention. They will still potentially have a say in where we send our troops on other missions. I spent a number of hours this morning with the deputy economic minister from Ukraine, who is here as part of the second economic forum, which is something we committed to last year when President Zelenskyy visited Ireland for the first time and we signed a roadmap out to 2030 and focused on how we can see mutual benefit across both of our countries through our economic relationship. I do not agree with the idea that the country that is killing citizens in Ukraine every single day and every single week has a say in where we send our troops. The Deputy is saying the UN Security Council being retained for peace enforcement changes that. It does not. Russia would still have a say in where we send our troops for peacekeeping missions and where we might keep our troops for conflict prevention. The argument is exactly the same. It does not change what I said on Second Stage-----</p>
+        </speech>
+        <speech by="#PaulMurphy" eId="spk_116">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_252">We are okay with Russia keeping the veto for peace enforcement.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_117">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_253">This applies to everybody. This will apply to everybody in terms of the UN Charter. Article 53 applies to everybody.</p>
+        </speech>
+        <speech by="#PaulMurphy" eId="spk_118">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_254">I understand that. I have understood that the whole time. That is why I have been against getting rid of it.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_119">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_255">I am not okay with it but the UN Charter is the UN Charter and we are not proposing to change that.</p>
+        </speech>
+        <speech by="#PaulMurphy" eId="spk_120">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_256">The Government is going to accept that Russia will still have a veto as regards peace enforcement but only peace enforcement.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_121">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_257">We accept the UN Charter and Article 53. That has not changed. However, Russia has a say in where we say our troops. That has not changed. It should not have a say in where we send our troops or where we keep our troops. It should not be able to pose such a threat that mandates are not renewed, as is the case with Operation Irini, UNIFIL and other operations. As the Deputy has said, France did not look for a renewal because it knew it would be vetoed by one of the four other permanent members. Why should we have this mechanism when no other country in the world does? You can look at other neutral countries. The question I get asked when we are talking about this Bill and the concerns around it is whether we are the only country that has this and how we compare to others. We are the only country in the world that has this type of mechanism. It is really important that we change that.</p>
+          <p eId="para_258"> To be clear, it is not that the Government is not looking to join Operation Irini. We cannot so we are not having those conversations. The triple lock prevents it. However, when the Deputy asks for an example of the type of mission we should consider should this be changed, that is one such mission. Having spoken to those who were part of it, I know the benefits it had for our Defence Forces, their expertise and their knowledge and what they contributed to that mission. Of course, if a mission changes, we have to look at that change to see whether it is in line with our overall objectives, our values, the charter and international law.</p>
+          <p eId="para_259"> On economics, we currently monitor our waters, including for the shadow fleet, because we want to protect our critical infrastructure and because, where there is an escalation in our seas, that can create disturbance and conflict. However, it would have to be very clear that there was potential for something to create conflict or escalation in an area. If it was just to benefit a big multinational company, that would not fit in with or align with anything we are talking about here. It is not as simple as saying that it is black and white and that you are able to pursue it or not. Everything has to be assessed on the basis of whether something in our maritime domain could create an instability, including one that could then lead to a conflict.</p>
+          <p eId="para_260"> As I have said, we already work with other countries in terms of our maritime domain. We recently signed a memorandum of understanding with the UK to see how we can work more closely together to protect our seas, our critical infrastructure and our maritime domain more generally. I see that as a good thing rather than a bad thing. It is a really good thing that we are investing in our maritime domain. We dealt with the Supplementary Estimates yesterday and a lot of the focus was on the additional ask and request. Everything in which we are investing in that regard has to do with our maritime domain: the land-based radar, the maritime-borne radar and the towed array sonar we are investing in. All of this investment has the objective of protecting our waters, our critical infrastructure and our environment because, if anything should happen to one of these shadow fleet vessels, the ecological and environmental damage would be unthinkable. It is therefore really important for lots of different reasons. Again, monitoring and protecting our waters in that way is not a peacekeeping mission or something that would require a mandate anyway. It is not black and white.</p>
+          <p eId="para_261"> As regards moving away from the UN, we are absolutely not moving away from the UN. I am not sure if the speech I was given by Martin Fraser was sent to Deputies. It should have been. I will just double-check. It should have been sent to Deputies last week because they asked for it. We have consistently raised the need to reform the General Assembly and the Security Council in order for the UN to be more efficient and effective in its overall objectives. We will continue to do that. We are not walking away from the UN. In fact, we approved our first UN office at Cabinet only a few weeks ago. We are absolutely committed to the UN and every single level and layer of it. The fact of the matter is that the UN Security Council is not working. That is the reason we are here. We want to be in a position to make decisions ourselves while maintaining that really strong, important and essential connection to the UN, which we are all bound by. We are members of the UN and so we are bound by it and by international law.</p>
+        </speech>
+        <speech by="#DuncanSmith" eId="spk_122">
+          <from>Deputy Duncan Smith<recordedTime time="2026-12-02T20:50:00+00:00"/></from>
+          <p eId="para_262">Again, I would just like to know what the determinant would be in bringing a General Assembly resolution or co-sponsoring one. In the last few months, we have brought resolutions on human rights, nuclear non-proliferation, the protection of women and girls in conflict zones, and human rights in Ukraine, North Korea and Iran. We are very active at the United Nations in terms of bringing General Assembly resolutions. What would determine whether we would bring a motion allowing us to go on a mission? I hate to labour the point but it is a simple question. When we are so active in bringing forward and co-sponsoring really important motions on a whole range of very important issues, is it not logical that we would seek to bring forward motions that would lead to us bringing our troops on overseas missions?</p>
+          <p eId="para_263">I just do not understand why we would not be proactive in that.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_123">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_264">That will not change. I assume and expect that we will continue to do that. However, if a situation arises where something happens quickly and you need to be able to respond, you will not have that time to do that. It is about trying to get that balance and making sure you are not constricted by putting something else in place at the same time. I understand, as I think we all do, the importance of the General Assembly, but no new peacekeeping force has been established through the General Assembly since the 1950s. I know that there are proposals to reform it and move things forward, but that is the case and those are the facts at the moment. As I said, I will bring forward amendments to reflect what Deputies here and Deputies who are not here have rightly reflected as the desire to make sure that this General Assembly connection is not lost. Again, we have to look at it from the perspective of every situation that may arise.</p>
+        </speech>
+        <speech by="#DuncanSmith" eId="spk_124">
+          <from>Deputy Duncan Smith<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_265">The Chair might indulge us. Notwithstanding the timing issues that may exist, it seems the Minister is preparing to bring forward an amendment that states that the Government will give cognisance to a General Assembly motion should one exist. What type of motion is that? Is it one gathering dust from UNGA 1979 or 1976? What is the point then? What is the point of including that language if we are not going to be proactive about seeking to bring one? On the off-chance that there might be one out there from 11 years ago, sure, we might give it a nod. That is not really practical.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_125">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_266">For the vast majority of situations, there are General Assembly resolutions. For the vast majority of conflicts or areas, there are resolutions. Again, however, if something happens quickly where there is not a resolution, this is to allow that flexibility while making sure that we do have that connection. As I said, we are working through exactly what kind of language can make that work in the most effective way possible. I think that is something that all Deputies would welcome in that regard.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_126">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_267">I have a couple of points but I will be brief because I am keen to move on to the next grouping. On the establishment of international forces, they do not happen overnight. Even Dáil oversight would be an issue in that regard because we go on recess, for example. If it arose at that time, that would be an issue.</p>
+          <p eId="para_268"> On IRINI, the UN Security Council does not authorise military or peacekeeping missions simply to secure trade routes, extract resources or protect a specific country's business interests. That is not the role of the UN under the charter. That economic interests piece would have been a legitimate reason to refuse the changed IRINI mandate. I wanted to get that on the record.</p>
+        </speech>
+        <summary eId="sum_73"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#BrianStanley" eId="spk_127">
+          <from>Deputy Brian Stanley<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_269">I move amendment No. 71:</p>
+          <p class="indent_1" eId="para_270">In page 14, lines 36 and 37, to delete “, peace-enforcement or conflict prevention”.</p>
+        </speech>
+        <summary eId="sum_74"> Amendment put and declared lost.</summary>
+        <speech by="#PaulMurphy" eId="spk_128">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_271">I move amendment No. 72:</p>
+          <p class="indent_1" eId="para_272">In page 14, line 37, to delete “the principles of”.</p>
+        </speech>
+        <summary eId="sum_75"> Amendment put and declared lost.</summary>
+        <summary eId="sum_76"> Amendments Nos. 73 and 73a not moved.</summary>
+        <speech by="#DuncanSmith" eId="spk_129">
+          <from>Deputy Duncan Smith<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_273">I move amendment No. 74:</p>
+          <p class="indent_1" eId="para_274">In page 15, between lines 6 and 7, to insert the following:</p>
+          <p class="indent_2" eId="para_275">“(a) where—</p>
+          <p class="indent_3" eId="para_276">(i) the relevant international force has been established by, or operates pursuant to, a resolution of the Security Council of the United Nations or of the General Assembly of the United Nations, or</p>
+          <p class="indent_3" eId="para_277">(ii) a permanent member of the Security Council has voted against a draft resolution of the Security Council providing for the establishment or authorisation of a relevant international force in the territory in which the relevant international force is to operate and, following an attempt to have the matter considered by the General Assembly in accordance with resolution 377 A (V) of the General Assembly adopted on 3 November 1950 (commonly known as the ‘Uniting for Peace’ resolution), the General Assembly has not adopted a resolution establishing or recommending the establishment of such a force,”.</p>
+        </speech>
+        <summary eId="sum_77"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_130">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_278">I move amendment No. 75:</p>
+          <p class="indent_1" eId="para_279">In page 15, between lines 6 and 7, to insert the following:</p>
+          <p class="indent_2" eId="para_280">“(a) where a member of the Security Council has exercised a veto in respect of a proposed peace-keeping mandate in the same territory,”.</p>
+        </speech>
+        <summary eId="sum_78"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_131">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_281">I move amendment No. 76:</p>
+          <p class="indent_1" eId="para_282">In page 15, between lines 6 and 7, to insert the following:</p>
+          <p class="indent_2" eId="para_283">“(a) where a member of the Security Council has exercised a veto in respect of a proposed peace-keeping mandate in the same territory,</p>
+          <p class="indent_2" eId="para_284">(b) where an attempt to secure a United for Peace resolution has been unsuccessful in respect of a peace-keeping mandate in the same territory,”.</p>
+        </speech>
+        <summary eId="sum_79"> Amendment put and declared lost.</summary>
+        <speech by="#PaulMurphy" eId="spk_132">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_285">I move amendment No. 77:</p>
+          <p class="indent_1" eId="para_286">In page 15, line 10, after “contingent” to insert the following:</p>
+          <p class="indent_2" eId="para_287">“, and where a resolution that establishes, mandates, authorises, endorses, supports, approves or otherwise sanctions the relevant international force has been passed by the Security Council or the General Assembly of the United Nations”.</p>
+        </speech>
+        <summary eId="sum_80"> Amendment put and declared lost.</summary>
+        <speech by="#BrianStanley" eId="spk_133">
+          <from>Deputy Brian Stanley<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_288">I move amendment No. 78:</p>
+          <p class="indent_1" eId="para_289">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_290">“(c) with the approval of the United Nations General Assembly or the United Nations Security Council”.</p>
+        </speech>
+        <summary eId="sum_81"> Amendment put and declared lost.</summary>
+        <speech by="#RoseConwayWalsh" eId="spk_134">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_291">Amendments Nos. 79, 80, 82, 84 to 88, inclusive, 113 to 119, inclusive, 178 and 179 are related and all of these amendments may be discussed together.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_135">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:00:00+00:00"/></from>
+          <p eId="para_292">I move amendment No. 79:</p>
+          <p class="indent_1" eId="para_293">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_294">“(2A) A contingent or member of the Defence Forces shall not be despatched for service outside of the State as part of a relevant international force if the relevant international force uses cluster munitions as part of their activity.”.</p>
+          <p eId="para_295"> I would like to discuss the selection of my amendments within this grouping, which constitute the bulk of them. I will emphasise once again that we have been invited to put forward constructive ideas around how the frustrations that the Government has expressed around the triple lock could be dealt with. This is a section that does exactly that. We have said that if the Government is going to lose the connection with the UN - and whether or not the Minister fully agrees that this is what it will do, I do believe that this is losing the connection with the UN - then we ask ourselves what it used to provide. If we are not going to rely on the mandate from the Security Council or General Assembly any more, how can we recreate standards? That is what this grouping of amendments looks to do. It is to create standards we can trust, such that we will not be dragged into the wrong type of activity or the wrong type of company.</p>
+          <p eId="para_296"> My amendments in this grouping seek to address the huge gaps in the legislation in relation to international oversight and minimum standards for the types of forces we engage in and, to put it bluntly, the company we keep. UN oversight guarantees certain standards. In removing UN oversight, we need to guarantee that the forces we are going on missions with also meet those same standards.</p>
+          <p eId="para_297"> Amendment No. 79 prohibits us from participating in an international force where the international force uses cluster munitions in its activity.</p>
+          <p eId="para_298"> Amendments Nos. 80, 82 and 86 prohibit us from participating in an international force where the goal of the peacekeeping, peace enforcement or conflict prevention is the protection of commercial interests, economic interests of other states or commercial supply lines. We have just discussed this, but this makes it explicit within the legislation. If we are to participate in these missions, it is important to bake in safeguards to reassure this House and the general public that deployments overseas as part of a relevant international force will not be done in the service of economic or commercial interests, which, I think from the discussion we have just had, clearly would be the case if this legislation goes through without amendment. I am sure the Minister will reassure me that she does not envision it, but if this is not something she envisions happening, there should be no issue with accepting these amendments.</p>
+          <p eId="para_299"> There is huge scope for mission creep here, particularly in the case of missions such as IRINI, which have been covered. IRINI's remit at EU level was amended this year. We have gone into some of this, so I will not repeat the wording. One piece we have not touched on was that constraining Russia's "shadow fleet" outside of the mandate of the UN Security Council, focusing on the economic and commercial interests of the European Union, is also included. What all of that amounts to, and the earlier references to economic interests, is a mission that has now expanded to defend EU economic interests, potentially using Irish military force. Protecting EU commercial interests is not neutral. It is not peacekeeping. It is not even peace enforcement. There is a reason that missions with economic goals do not get UN mandates, because they are not for the common good.</p>
+          <p eId="para_300">They are quite deliberately for the interests of a few states. Is it the intention of the Government to push back against this kind of mission creep and proactively exclude commercial and economic interests from the scope of missions or is getting rid of the UN mandate going to pave the way for missions with the goal of protecting the economic interests of the EU at the expense of our neutrality? I would like the Minister to clarify this.</p>
+          <p eId="para_301"> Amendment No. 84 prohibits us from participating in an international force where other participating countries have conscription. Like I have previously stated, this amendment also seeks to ensure safeguards are in place and that we will not participate in missions alongside just anybody. The Irish people are consistently against conscription. I know there are no intentions from this Government to introduce conscription but that is not the case for many other countries. I have an issue, as do many other people, with the idea of missions we are a part of involving soldiers who were simply forced to be there, forced to be sent overseas and forced to risk the their lives. While Irish soldiers may not be conscripted, I am of the belief - I hope it is a belief shared by this Government - that it is wrong to support missions that involve forcing young men and women to fight and die for a cause they do not wish to or are not willing to be involved in. It is not something we should support or legitimise by our participation.</p>
+          <p eId="para_302"> Anticipating some of the responses, one of the questionable positions aired recently was the potential for Ukrainian men to be supported in being forced back to their home country where they will be forced into conscription. We also have European Union member states moving towards conscription right now. Germany has introduced or formalised existing travel measures whereby people now have to notify. They always did have to notify but it is now more than the form-filling exercise it was previously. It is a formal part. If you are a man of military age, between 18 and 45, you now have to notify the authorities if you leave Germany for a period of more than three months, I believe. I would argue that is moving towards a potential model of conscription.</p>
+          <p eId="para_303"> Amendment No. 85 prohibits us from participating in an international force where Government or military officials of other countries participating or co-operating with the force have outstanding International Criminal Court warrants. I wish that this amendment was just a hypothetical safeguard but unfortunately we are seeing increasingly across the world the facilitation of impunity, non-compliance and attacks on the International Criminal Court. If states are not willing to comply with it or their officials have outstanding International Criminal Court warrants, we should not be willing to take up arms alongside them as part of an international force. That is particularly relevant when so many governmental and military figures across the world are currently wanted for war crimes and crimes against humanity but are living with impunity and evading justice. Treating states that act with this kind of impunity, particularly in light of the kinds of crimes we see at the International Criminal Court, as normal is not acceptable. It should be a bare minimum that we do not fight alongside them while they evade and undermine the International Criminal Court. The Government should have no issue accepting this as an amendment and making it explicit in this legislation.</p>
+          <p eId="para_304"> Amendment No. 87 gives a carve-out that our soldiers have a national chain of command in cases where international force commanders order them to act unlawfully in breach of their oath of allegiance. Concerning NATO membership, whether or not we think it is a dirty word, we can quote defence officials within those membership ranks saying, for example, "Do not quote laws to men with swords". It is vital we ensure that in the context where Irish soldiers are under international force commanders, they are protected from being in a position where their force commander orders them to act unlawfully and they have no Irish chain of command to protect them in that situation.</p>
+          <p eId="para_305"> Amendments Nos. 113 to 118, inclusive, would all prohibit us from participating in missions based on the standards of international law from other participating states. Amendments Nos. 113, 114 and 115 are about respect for international rule of law and compliance with international courts. These amendments are underpinned by the principle that in the absence of UN legitimacy of deployment, we have to be much more careful and discerning about the company we keep. Amendment No. 113 prohibits us from missions where other participating states in the relevant international force are subject to provisional measures ordered by the International Court of Justice under the Convention on the Prevention and Punishment of the Crime of Genocide. Amendment No. 114 prohibits us from missions where any government officials of other participating states in the relevant international force are subject to legal proceedings at the International Criminal Court. Amendment No. 115 prohibits us from missions where other participating states in the relevant international force are imposing sanctions on judges of the International Criminal Court or the International Court of Justice. Amendment No. 116 prohibits us from missions where other participating states in the relevant international force are not party to the Treaty on the Non-Proliferation of Nuclear Weapons. Amendment No. 117 prohibits us from missions where other participating states in the relevant international force are not party to the Convention on Cluster Munitions. Amendment No. 118 prohibits us from missions where other participating states in the relevant international force are not party to the Convention on the Prohibition of the Use, Stockpiling, Production and Transfer of Anti-Personnel Mines and Their Destruction.</p>
+          <p eId="para_306"> Will the Minister please accept the amendments that prohibit us from participating in missions with countries subject to provisional measures under the Genocide Convention, with countries not signed up to the cluster munitions or nuclear non-proliferation treaties or the anti-personnel mines conventions? Will she accept the amendments that prohibit us from participating in missions with countries that impose sanctions on International Criminal Court and International Court of Justice judges? In the absence of UN approval and oversight, why are we not setting standards ourselves of the company we keep? That is a sovereign decision. The Minister asked for suggestions; these are constructive suggestions I put forward in good faith.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_136">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T21:10:00+00:00"/></from>
+          <p eId="para_307">There are lot of amendments so I will go through them one by one. I thank the Deputy for making the recommendations. We have said we want to engage on it. At the same time, it is important where we put forward changes or where we change the legislation that it does not have the effect of actually preventing us from being part of peacekeeping missions. That is the crux of what we are talking about.</p>
+          <p eId="para_308"> On the first amendment, amendment No. 79, on working with any relevant international force if the international force uses cluster munitions, it proposes that forces should not be dispatched for service outside of the State as part of a relevant international force if the force uses cluster munitions as part of its activities. We are very clear in our opposition to cluster munitions. The text of the convention on cluster munitions was agreed at a diplomatic conference chaired by Ireland in Dublin in 2008. On the wider matter, we have said consistently we are strongly committed to that convention.</p>
+          <p eId="para_309"> My view is the amendment would have unintended consequences because it would impose an absolute prohibition on the deployment of personnel alongside any defence forces or personnel that use cluster munitions, regardless of the nature of Ireland's role or whether Irish personnel have any involvement whatsoever in their use. We are committed when it comes to the convention on cluster munitions. However, as for excluding Ireland from important peace support, humanitarian or stabilisation missions fully consistent with our values and national interests, that is what we are trying to encourage and support and make sure there are no unintended consequences.</p>
+          <p eId="para_310"> In terms of commercial interests, we have discussed this but, to be clear, we do not deploy our troops to protect the commercial interests of states or private entities. That would not be a basis for us to deploy any mission. I gave an example earlier which is relevant. In a number of situations where many peace support operations may contribute to peace, support humanitarian access, conflict prevention and maritime security, those activities themselves may have a wider economic benefit but that does not mean they are undertaken in terms of the sole focus of an economic interest of any particular state or entity or commercial interests, whether it is a large company or otherwise. This sets out perhaps a more vague or uncertain legal threshold that needs to be met and might prevent us from taking part in missions that are credible and worthy.</p>
+          <p eId="para_311"> On the other amendments concerning conscription, we referenced this the other day and as the Deputy said herself, obviously we do not conscript in Ireland nor is that proposed. Under section 55 of the Defence Act, people choose to enlist in the Reserve Defence Force. They choose to become members of the Permanent Defence Force. However, it is an unintended consequence, if we were to say we would not work alongside any international force where conscription is part of its overall structure, that would potentially prevent Ireland from being involved in peacekeeping, conflict prevention or peace enforcement missions that are-----</p>
+        </speech>
+        <speech by="#DuncanSmith" eId="spk_137">
+          <from>Deputy Duncan Smith<recordedTime time="2026-12-02T21:10:00+00:00"/></from>
+          <p eId="para_312">We would not be able to take part in UNIFIL.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_138">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-02T21:10:00+00:00"/></from>
+          <p eId="para_313">There are a lot of things we would not be able to take part in. I appreciate and understand where the amendments are coming from but that would just put in more blockages and prevent us from being part of quite a number of potential missions. That is the reason I cannot accept the amendments Deputy Gibney outlined.</p>
+        </speech>
+        <speech by="#PaulMurphy" eId="spk_139">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:10:00+00:00"/></from>
+          <p eId="para_314">I will focus on the amendment concerning commercial interests. The amendments say we should not dispatch members of the Defence Forces where a goal of the operation is the protection of commercial interests.</p>
+          <p eId="para_315">The second amendment, amendment No. 82, is when the goal is "the protection of economic interests of one or more states other than the State". The Minister says she cannot accept that amendment because it might prevent us from going on missions that are very worthy and so on. However, in a slightly earlier breath, she says not to worry as we would never be sending troops to protect commercial interests. Let us accept the amendment then so we are not sending troops to protect commercial interests. Of course, this amendment would not stop us deploying troops on missions that are genuinely peacekeeping that may have a side effect of some commercial benefit. If you have peace, there is likely to be commercial benefit. The purpose is to stop us sending troops on missions that have a goal of the protection of commercial interests or of economic interests. Is IRINI not a good example? In one breath the Minister tells us not to worry as we would never send our troops on a mission that is designed to do that, but on the other hand, we can look at the mandate of IRINI, Article 3(2) of the decision of 9 October 2026, which reads "IRINI shall contribute to constraining Russia’s “shadow fleet”, as defined in International Maritime Organization (IMO) Assembly Resolution A.1192(33)" and the purpose of it in (3)(1), which is "in order to detect, monitor and report on illicit activities and threats to the security, safety and economic interests of the Union". A goal of IRINI as redesigned without a UN mandate, very deliberately outside of an international law framework, is the protection of the economic interests of the European Union. Then, the Minister having told us in one breath not to worry as we would never be sending soldiers to protect economic or commercial interests, also says IRINI is one of those missions that we cannot currently take part in because of the triple lock and which she would seriously consider sending troops to if she were to succeed in getting rid of the triple lock. There is a contradiction there and that is why it is important we have these amendments.</p>
+        </speech>
+        <speech by="#CatherineCallaghan" eId="spk_140">
+          <from>Deputy Catherine Callaghan<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_316">I will reference amendment No. 87 on national command. On overseas missions, the senior Irish officer always retains command of Irish troops. While the operational can be delegated to the international commander, Irish troops always obey and are beholden to Irish military law. Ireland can also impose what is known as a "national caveat" on what its personnel may be ordered to do. Again, members of the Defence Forces will only obey a lawful command. It is expressly provided for in section 17A of the Defence Act 1954 inserted by the Defence (Amendment) Act 2021. During pre-legislative scrutiny in July 2025, it was stated by Lieutenant Colonel Conor King that senior Irish officers retain command of Irish troops always, even when they are under the operational control of another country. That is just to specifically say I do not support that amendment.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_141">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_317">I do not have any fresh questions. I just want to respond to the fact that what the Minister perhaps describes as unintended consequences is exactly my intention. There should be some safeguards on where we send our troops. That is what we are trying to replicate after the removal of the mandate. Regarding conscription, we talked yesterday about how we do not want to send troops overseas if they do not want to be there, so the same principle should apply to those whom we fight alongside.</p>
+        </speech>
+        <summary eId="sum_82"> Amendment put and declared lost.</summary>
+        <speech by="#PaulMurphy" eId="spk_142">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_318">I move amendment No. 80:</p>
+          <p class="indent_1" eId="para_319">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_320">“(2A) A contingent or member of the Defence Forces shall not be despatched for service outside of the State as part of a relevant international force where a goal of peace-keeping, peace-enforcement or conflict prevention is the protection of commercial interests.”.</p>
+        </speech>
+        <summary eId="sum_83"> Amendment put and declared lost.</summary>
+        <speech by="#TomBrabazon" eId="spk_143">
+          <from>Deputy Tom Brabazon<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_321">I move amendment No. 81:</p>
+          <p class="indent_1" eId="para_322">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_323">“(2A) A proposal by the Minister under subsection (2)(b) shall—</p>
+          <p class="indent_3" eId="para_324">(a) specify a current resolution of the General Assembly of the United Nations (in this section referred to as the ‘relevant General Assembly resolution’), and</p>
+          <p class="indent_3" eId="para_325">(b) include a statement explaining the manner in which the despatch of the contingent concerned for service outside the State as part of the relevant international force is consistent with, and in pursuance of, the aims and purposes of the relevant General Assembly resolution.</p>
+          <p class="indent_2" eId="para_326">(2B) A resolution passed by Dáil Éireann under subsection (2)(b) shall refer to the relevant General Assembly resolution specified in the proposal under subsection (2A)(a).</p>
+          <p class="indent_2" eId="para_327">(2C) For the avoidance of doubt, nothing in subsections (2A) and (2B) requires the relevant General Assembly resolution to have established, mandated, authorised, endorsed, supported, approved or otherwise sanctioned the relevant international force concerned or the despatch of the contingent concerned, and it shall be sufficient that the despatch of the contingent concerned is wholly consistent with the aims and purposes of the relevant General Assembly resolution.</p>
+          <p class="indent_2" eId="para_328">(2D) In this section ‘current’, in relation to a resolution of the General Assembly of the United Nations, means a resolution adopted by the General Assembly of the United Nations that has not been rescinded, superseded or otherwise terminated.</p>
+          <p class="indent_2" eId="para_329">(2E) Where a resolution has been passed under subsection (2)(b) in respect of a particular contingent of the Defence Forces, a report made under section 341 shall, in respect of the service of that contingent as part of the relevant international force concerned, include the Minister’s assessment as to whether that force continued to operate in a manner consistent with the aims and purposes of the relevant General Assembly resolution referred to in that resolution.”.</p>
+          <p eId="para_330"> I will withdraw this amendment at this stage and maybe reintroduce it on Report Stage.</p>
+        </speech>
+        <summary eId="sum_84"><b>
+					</b>Amendment, by leave, withdrawn.</summary>
+        <speech by="#SineadGibney" eId="spk_144">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_331">I move No. 82:</p>
+          <p class="indent_1" eId="para_332">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_333">“(2A) A contingent or member of the Defence Forces shall not be despatched for service outside of the State as part of relevant international force for the protection of economic interests of one or more states other than the State.”.</p>
+        </speech>
+        <summary eId="sum_85"> Amendment put and declared lost.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_145">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_334">I move amendment No. 83:</p>
+          <p class="indent_1" eId="para_335">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_336">“(c) with the prior approval of a United Nations mandate as per the Charter of the United Nations and international law and where it has been established, mandated, authorised, endorsed, supported, approved or otherwise sanctioned by the United Nations General Assembly or Security Council.”.</p>
+        </speech>
+        <summary eId="sum_86"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_146">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_337">I move amendment No. 84:</p>
+          <p class="indent_1" eId="para_338">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_339">“(2A) A contingent or member of the Defence Forces shall not be despatched for service outside of the State as part of a relevant international force if members of that relevant international force have been conscripted.”.</p>
+        </speech>
+        <summary eId="sum_87"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_147">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_340">I move amendment No. 85:</p>
+          <p class="indent_1" eId="para_341">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_342">“(2A) A contingent or member of the Defence Forces shall not be despatched for service outside of the State as part of a relevant international force where there is a warrant or proceedings of the International Criminal Court against any member of the Government or military of another State who is part of, or cooperating with, that relevant international force.”.</p>
+        </speech>
+        <summary eId="sum_88"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_148">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_343">I move amendment No. 86:</p>
+          <p class="indent_1" eId="para_344">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_345">“(2A) A contingent or member of the Defence Forces shall not be despatched for service outside of the State as part of a relevant international force for the protection of commercial supply lines.”.</p>
+        </speech>
+        <summary eId="sum_89"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_149">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_346">I move amendment No. 87:</p>
+          <p class="indent_1" eId="para_347">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_348">“(2A) A member of the Defence Forces shall have resort to the Irish national chain of command and can countermand or refuse to follow an unlawful order or orders from a relevant international force that are in breach of Irish Officers solemn oath of allegiance to the principles of <i>Bunreacht na hÉireann</i>.”.</p>
+        </speech>
+        <summary eId="sum_90"> Amendment put and declared lost.</summary>
+        <speech by="#PaulMurphy" eId="spk_150">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_349">I move amendment No. 88:</p>
+          <p class="indent_1" eId="para_350">In page 15, between lines 10 and 11, to insert the following:</p>
+          <p class="indent_2" eId="para_351">“(2A) A contingent or member of the Defence Forces shall not be despatched for service outside of the State as part of a relevant international force for the protection of commercial supply lines.”.</p>
+        </speech>
+        <summary eId="sum_91"> Amendment put and declared lost.</summary>
+        <speech by="#PaulMurphy" eId="spk_151">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_352">I move amendment No. 89:</p>
+          <p class="indent_1" eId="para_353">In page 15, to delete lines 11 to 15.</p>
+          <p eId="para_354"> I will withdraw this in the hope we get to amendment No. 100.</p>
+        </speech>
+        <summary eId="sum_92"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#RoseConwayWalsh" eId="spk_152">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_355">Amendments Nos. 90 and 91 are related and may be discussed together. They are both in the name of Deputy Heneghan. Is anybody from Deputy Heneghan's group here who wishes to move those?</p>
+        </speech>
+        <speech by="#PaulMurphy" eId="spk_153">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_356">I do not think he has a group.</p>
+        </speech>
+        <summary eId="sum_93"> Amendments Nos. 90 and 91 not moved.</summary>
+        <speech by="#PaulMurphy" eId="spk_154">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_357">I move amendment No. 92:</p>
+          <p class="indent_1" eId="para_358">In page 15, to delete lines 16 to 22.</p>
+        </speech>
+        <summary eId="sum_94"> Amendment put and declared lost.</summary>
+        <speech by="#SineadGibney" eId="spk_155">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_359">I move amendment No. 93:</p>
+          <p class="indent_1" eId="para_360">In page 15, lines 19 and 20, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_95"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_156">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_361">I move amendment No. 94:</p>
+          <p class="indent_1" eId="para_362">In page 15, lines 19 and 20, to delete “relevant international force” and substitute “United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_96"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#PaulMurphy" eId="spk_157">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_363">I move amendment No. 95:</p>
+          <p class="indent_1" eId="para_364">In page 15, to delete lines 23 to 31.</p>
+        </speech>
+        <summary eId="sum_97"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#SineadGibney" eId="spk_158">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_365">I move amendment No. 96:</p>
+          <p class="indent_1" eId="para_366">In page 15, line 25, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_98"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#PaulMurphy" eId="spk_159">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:20:00+00:00"/></from>
+          <p eId="para_367">I move amendment No. 97:</p>
+          <p class="indent_1" eId="para_368">In page 15, line 25, to delete “a relevant international force” and substitute “an International United Nations Force”.</p>
+        </speech>
+        <summary eId="sum_99"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#DonnchadhOLaoghaire" eId="spk_160">
+          <from>Deputy Donnchadh Ó Laoghaire<recordedTime time="2026-12-02T21:30:00+00:00"/></from>
+          <p eId="para_369">I move amendment No. 98:</p>
+          <p class="indent_1" eId="para_370">In page 15, line 25, to delete “relevant international force” and substitute “United Nations international force”.</p>
+        </speech>
+        <summary eId="sum_100"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#PaulMurphy" eId="spk_161">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:30:00+00:00"/></from>
+          <p eId="para_371">I move amendment No. 99:</p>
+          <p class="indent_1" eId="para_372">In page 15, line 27 to delete “where—” down to and including line 31 and substitute “.”.</p>
+        </speech>
+        <summary eId="sum_101"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#PaulMurphy" eId="spk_162">
+          <from>Deputy Paul Murphy<recordedTime time="2026-12-02T21:30:00+00:00"/></from>
+          <p eId="para_373">I move amendment No. 100:</p>
+          <p class="indent_1" eId="para_374">In page 15, line 28, to delete “50 members” and substitute “12 members”.</p>
+        </speech>
+        <debateSection name="division" eId="dbsect_3">
+          <summary eId="sum_102">Amendment put: </summary>
+          <summary title="division" eId="sum_103">The Committee divided: Tá, <quantity refersTo="#ta" normalized="4" eId="qty_1">4</quantity>; Níl, <quantity refersTo="#nil" normalized="6" eId="qty_2">6</quantity>.</summary>
+          <debateSection name="ta" eId="dbsect_4">
+            <p eId="para_375">Tá</p>
+            <p eId="para_376">
+              <person refersTo="#RoseConwayWalsh">Conway-Walsh, Rose.</person>
+            </p>
+            <p eId="para_377">
+              <person refersTo="#DonnchadhOLaoghaire">Ó Laoghaire, Donnchadh.</person>
+            </p>
+            <p eId="para_378">
+              <person refersTo="#DuncanSmith">Smith, Duncan.</person>
+            </p>
+            <p eId="para_379">
+              <person refersTo="#BrianStanley">Stanley, Brian.</person>
+            </p>
+          </debateSection>
+          <debateSection name="nil" eId="dbsect_5">
+            <p eId="para_380">Níl</p>
+            <p eId="para_381">
+              <person refersTo="#TomBrabazon">Brabazon, Tom.</person>
+            </p>
+            <p eId="para_382">
+              <person refersTo="#CatherineCallaghan">Callaghan, Catherine.</person>
+            </p>
+            <p eId="para_383">
+              <person refersTo="#CathalCrowe">Crowe, Cathal.</person>
+            </p>
+            <p eId="para_384">
+              <person refersTo="#HelenMcEntee">McEntee, Helen.</person>
+            </p>
+            <p eId="para_385">
+              <person refersTo="#MaeveOConnell">O'Connell, Maeve.</person>
+            </p>
+            <p eId="para_386">
+              <person refersTo="#RyanOMeara">O'Meara, Ryan.</person>
+            </p>
+          </debateSection>
+          <summary title="tellers" eId="sum_104"/>
+          <summary title="decision" refersTo="#lost" eId="sum_105">Amendment declared lost.</summary>
+        </debateSection>
+        <speech by="#RoseConwayWalsh" eId="spk_163">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T21:30:00+00:00"/></from>
+          <p eId="para_387">As the time permitted for this debate has expired, I am required to put the following question in accordance with the order of the Dáil of 1 December: "That, the amendments set down by the Minister for Defence, and not disposed of are hereby made to the Bill; in respect of each of the sections undisposed of, other than section 3, which is hereby deleted, that the section or, as appropriate, the section, as amended, is hereby agreed to in Committee; and the Title is hereby agreed to in Committee."</p>
+        </speech>
+        <debateSection name="division" eId="dbsect_6">
+          <summary eId="sum_106">Question put: :</summary>
+          <summary title="division" eId="sum_107">The Committee divided: Tá, <quantity refersTo="#ta" normalized="6" eId="qty_3">6</quantity>; Níl, <quantity refersTo="#nil" normalized="4" eId="qty_4">4</quantity>.</summary>
+          <debateSection name="ta" eId="dbsect_7">
+            <p eId="para_388">Tá</p>
+            <p eId="para_389">
+              <person refersTo="#TomBrabazon">Brabazon, Tom.</person>
+            </p>
+            <p eId="para_390">
+              <person refersTo="#CatherineCallaghan">Callaghan, Catherine.</person>
+            </p>
+            <p eId="para_391">
+              <person refersTo="#CathalCrowe">Crowe, Cathal.</person>
+            </p>
+            <p eId="para_392">
+              <person refersTo="#HelenMcEntee">McEntee, Helen.</person>
+            </p>
+            <p eId="para_393">
+              <person refersTo="#MaeveOConnell">O'Connell, Maeve.</person>
+            </p>
+            <p eId="para_394">
+              <person refersTo="#RyanOMeara">O'Meara, Ryan.</person>
+            </p>
+          </debateSection>
+          <debateSection name="nil" eId="dbsect_8">
+            <p eId="para_395">Níl</p>
+            <p eId="para_396">
+              <person refersTo="#RoseConwayWalsh">Conway-Walsh, Rose.</person>
+            </p>
+            <p eId="para_397">
+              <person refersTo="#DonnchadhOLaoghaire">Ó Laoghaire, Donnchadh.</person>
+            </p>
+            <p eId="para_398">
+              <person refersTo="#DuncanSmith">Smith, Duncan.</person>
+            </p>
+            <p eId="para_399">
+              <person refersTo="#BrianStanley">Stanley, Brian.</person>
+            </p>
+          </debateSection>
+          <summary title="tellers" eId="sum_108"/>
+          <summary title="decision" refersTo="#carried" eId="sum_109">Question declared carried.</summary>
+        </debateSection>
+        <speech by="#RoseConwayWalsh" eId="spk_164">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T21:40:00+00:00"/></from>
+          <p eId="para_400">That concludes the committee's consideration of the Bill.</p>
+        </speech>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_9">
+        <heading>Teachtaireacht chuig an Dáil - Message to Dáil<recordedTime time="2026-12-02T21:40:00+00:00"/></heading>
+        <speech by="#RoseConwayWalsh" eId="spk_165">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T21:40:00+00:00"/></from>
+          <p eId="para_401">In accordance with Standing Order 110, the following message will be sent to the Dáil:</p>
+          <p class="indent_1" eId="para_402">The Select Committee on Defence and National Security has completed its consideration of the Defence (Amendment) Bill 2026 and has made amendments thereto.</p>
+        </speech>
+        <summary eId="sum_110"> Cuireadh an roghchoiste ar athló ar 9.40 p.m. <i>sine die</i>.</summary>
+        <summary eId="sum_111"> The select committee adjourned at 9.40 p.m. <i>sine die.</i></summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

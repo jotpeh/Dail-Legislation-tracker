@@ -1,0 +1,1245 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/seanad/2026-12-18/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/seanad/2026-12-18/debate"/>
+          <FRBRdate date="2026-12-18" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/house/seanad/27"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/seanad/2026-12-18/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/seanad/2026-12-18/debate/mul@"/>
+          <FRBRdate date="2026-12-18" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/seanad/2026-12-18/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/seanad/2026-12-18/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-22" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <analysis source="#source">
+        <parliamentary>
+          <voting eId="vote_1" href="#sum_10" refersTo="#sum_9" outcome="#carried">
+            <count eId="vote_1-count_1" href="#qty_1" value="30" refersTo="#ta"/>
+            <count eId="vote_1-count_2" href="#qty_2" value="19" refersTo="#nil"/>
+          </voting>
+          <voting eId="vote_2" href="#sum_30" refersTo="#sum_29" outcome="#carried">
+            <count eId="vote_2-count_1" href="#qty_3" value="33" refersTo="#ta"/>
+            <count eId="vote_2-count_2" href="#qty_4" value="17" refersTo="#nil"/>
+          </voting>
+        </parliamentary>
+      </analysis>
+      <references source="#debates">
+        <TLCConcept eId="#lost" href="/ie/oireachtas/ontology#DeclaredLost" showAs="Declared Lost"/>
+        <TLCConcept eId="#carried" href="/ie/oireachtas/ontology#DeclaredCarried" showAs="Declared Carried"/>
+        <TLCConcept eId="#staon" href="/ie/oireachtas/ontology#StaonVote" showAs="Staon Vote"/>
+        <TLCConcept eId="#nil" href="/ie/oireachtas/ontology#NílVote" showAs="Níl Vote"/>
+        <TLCConcept eId="#ta" href="/ie/oireachtas/ontology#TáVote" showAs="Tá Vote"/>
+        <TLCPerson eId="AidanDavitt" href="/ie/oireachtas/member/id/Aidan-Davitt.S.2016-04-25" showAs="Aidan Davitt"/>
+        <TLCPerson eId="AliceMaryHiggins" href="/ie/oireachtas/member/id/Alice-Mary-Higgins.S.2016-04-25" showAs="Alice-Mary Higgins"/>
+        <TLCPerson eId="AlisonComyn" href="/ie/oireachtas/member/id/Alison-Comyn.S.2025-01-29" showAs="Alison Comyn"/>
+        <TLCPerson eId="AnneRabbitte" href="/ie/oireachtas/member/id/Anne-Rabbitte.D.2016-10-03" showAs="Anne Rabbitte"/>
+        <TLCPerson eId="AubreyMcCarthy" href="/ie/oireachtas/member/id/Aubrey-McCarthy.S.2025-01-29" showAs="Aubrey McCarthy"/>
+        <TLCPerson eId="CathalByrne" href="/ie/oireachtas/member/id/Cathal-Byrne.S.2025-01-29" showAs="Cathal Byrne"/>
+        <TLCPerson eId="ChrisAndrews" href="/ie/oireachtas/member/id/Chris-Andrews.D.2007-06-14" showAs="Chris Andrews"/>
+        <TLCPerson eId="ConorMurphy" href="/ie/oireachtas/member/id/Conor-Murphy.S.2025-01-29" showAs="Conor Murphy"/>
+        <TLCPerson eId="DeeRyan" href="/ie/oireachtas/member/id/Dee-Ryan.S.2025-01-29" showAs="Dee Ryan"/>
+        <TLCPerson eId="DiarmuidWilson" href="/ie/oireachtas/member/id/Diarmuid-Wilson.S.2002-09-12" showAs="Diarmuid Wilson"/>
+        <TLCPerson eId="EileenFlynn" href="/ie/oireachtas/member/id/Eileen-Flynn.S.2020-06-29" showAs="Eileen Flynn"/>
+        <TLCPerson eId="EileenLynch" href="/ie/oireachtas/member/id/Eileen-Lynch.S.2025-01-29" showAs="Eileen Lynch"/>
+        <TLCPerson eId="EvanneNiChuilinn" href="/ie/oireachtas/member/id/Evanne-Ní-Chuilinn.S.2025-01-29" showAs="Evanne Ní Chuilinn"/>
+        <TLCPerson eId="FionaOLoughlin" href="/ie/oireachtas/member/id/Fiona-O'Loughlin.D.2016-10-03" showAs="Fiona O'Loughlin"/>
+        <TLCPerson eId="FrancesBlack" href="/ie/oireachtas/member/id/Frances-Black.S.2016-04-25" showAs="Frances Black"/>
+        <TLCPerson eId="GarethScahill" href="/ie/oireachtas/member/id/Gareth-Scahill.S.2025-01-29" showAs="Gareth Scahill"/>
+        <TLCPerson eId="GarretAhearn" href="/ie/oireachtas/member/id/Garret-Ahearn.S.2020-03-30" showAs="Garret Ahearn"/>
+        <TLCPerson eId="GerardPCraughwell" href="/ie/oireachtas/member/id/Gerard-P-Craughwell.S.2014-10-10" showAs="Gerard P. Craughwell"/>
+        <TLCPerson eId="HelenMcEntee" href="/ie/oireachtas/member/id/Helen-McEntee.D.2013-03-27" showAs="Helen McEntee"/>
+        <TLCPerson eId="ImeldaGoldsboro" href="/ie/oireachtas/member/id/Imelda-Goldsboro.S.2025-01-29" showAs="Imelda Goldsboro"/>
+        <TLCPerson eId="JoanneCollins" href="/ie/oireachtas/member/id/Joanne-Collins.S.2025-01-29" showAs="Joanne Collins"/>
+        <TLCPerson eId="JoeConway" href="/ie/oireachtas/member/id/Joe-Conway.S.2025-01-29" showAs="Joe Conway"/>
+        <TLCPerson eId="JoeFlaherty" href="/ie/oireachtas/member/id/Joe-Flaherty.D.2020-02-08" showAs="Joe Flaherty"/>
+        <TLCPerson eId="JoeOReilly" href="/ie/oireachtas/member/id/Joe-O'Reilly.S.1989-10-01" showAs="Joe O'Reilly"/>
+        <TLCPerson eId="LauraHarmon" href="/ie/oireachtas/member/id/Laura-Harmon.S.2025-01-29" showAs="Laura Harmon"/>
+        <TLCPerson eId="LindaNelsonMurray" href="/ie/oireachtas/member/id/Linda-Nelson-Murray.S.2025-01-29" showAs="Linda Nelson Murray"/>
+        <TLCPerson eId="LorraineCliffordLee" href="/ie/oireachtas/member/id/Lorraine-Clifford-Lee.S.2016-04-25" showAs="Lorraine Clifford-Lee"/>
+        <TLCPerson eId="LynnRuane" href="/ie/oireachtas/member/id/Lynn-Ruane.S.2016-04-25" showAs="Lynn Ruane"/>
+        <TLCPerson eId="MalcolmNoonan" href="/ie/oireachtas/member/id/Malcolm-Noonan.D.2020-02-08" showAs="Malcolm Noonan"/>
+        <TLCPerson eId="ManusBoyle" href="/ie/oireachtas/member/id/Manus-Boyle.S.2025-01-29" showAs="Manus Boyle"/>
+        <TLCPerson eId="MargaretMurphyOMahony" href="/ie/oireachtas/member/id/Margaret-Murphy-O'Mahony.D.2016-10-03" showAs="Margaret Murphy O'Mahony"/>
+        <TLCPerson eId="MariaByrne" href="/ie/oireachtas/member/id/Maria-Byrne.S.2016-04-25" showAs="Maria Byrne"/>
+        <TLCPerson eId="MariaMcCormack" href="/ie/oireachtas/member/id/Maria-McCormack.S.2025-01-29" showAs="Maria McCormack"/>
+        <TLCPerson eId="MarkDaly" href="/ie/oireachtas/member/id/Mark-Daly.S.2007-07-23" showAs="Mark Daly"/>
+        <TLCPerson eId="MarkDuffy" href="/ie/oireachtas/member/id/Mark-Duffy.S.2025-01-29" showAs="Mark Duffy"/>
+        <TLCPerson eId="MartinConway" href="/ie/oireachtas/member/id/Martin-Conway.S.2011-05-25" showAs="Martin Conway"/>
+        <TLCPerson eId="MaryFitzpatrick" href="/ie/oireachtas/member/id/Mary-Fitzpatrick.S.2020-06-29" showAs="Mary Fitzpatrick"/>
+        <TLCPerson eId="MikeKennelly" href="/ie/oireachtas/member/id/Mike-Kennelly.S.2025-01-29" showAs="Mike Kennelly"/>
+        <TLCPerson eId="NessaCosgrove" href="/ie/oireachtas/member/id/Nessa-Cosgrove.S.2025-01-29" showAs="Nessa Cosgrove"/>
+        <TLCPerson eId="NiallBlaneyIND" href="/ie/oireachtas/member/id/Niall-Blaney.D.2002-06-06" showAs="Niall Blaney"/>
+        <TLCPerson eId="NoelODonovan" href="/ie/oireachtas/member/id/Noel-O'Donovan.S.2025-01-29" showAs="Noel O'Donovan"/>
+        <TLCPerson eId="OllieCrowe" href="/ie/oireachtas/member/id/Ollie-Crowe.S.2020-03-30" showAs="Ollie Crowe"/>
+        <TLCPerson eId="ParaicBrady" href="/ie/oireachtas/member/id/Paraic-Brady.S.2025-01-29" showAs="Paraic Brady"/>
+        <TLCPerson eId="PatCasey" href="/ie/oireachtas/member/id/Pat-Casey.D.2016-10-03" showAs="Pat Casey"/>
+        <TLCPerson eId="PatriciaStephenson" href="/ie/oireachtas/member/id/Patricia-Stephenson.S.2025-01-29" showAs="Patricia Stephenson"/>
+        <TLCPerson eId="PaulDaly" href="/ie/oireachtas/member/id/Paul-Daly.S.2016-04-25" showAs="Paul Daly"/>
+        <TLCPerson eId="PaulineTully" href="/ie/oireachtas/member/id/Pauline-Tully.D.2020-02-08" showAs="Pauline Tully"/>
+        <TLCPerson eId="PJMurphy" href="/ie/oireachtas/member/id/PJ-Murphy.S.2025-01-29" showAs="PJ Murphy"/>
+        <TLCPerson eId="RayMcAdam" href="/ie/oireachtas/member/id/Ray-McAdam.S.2026-11-06" showAs="Ray McAdam"/>
+        <TLCPerson eId="SarahOReilly" href="/ie/oireachtas/member/id/Sarah-O'Reilly.S.2025-01-29" showAs="Sarah O'Reilly"/>
+        <TLCPerson eId="SharonKeogan" href="/ie/oireachtas/member/id/Sharon-Keogan.S.2020-03-30" showAs="Sharon Keogan"/>
+        <TLCPerson eId="TeresaCostello" href="/ie/oireachtas/member/id/Teresa-Costello.S.2025-01-29" showAs="Teresa Costello"/>
+        <TLCPerson eId="TomClonan" href="/ie/oireachtas/member/id/Tom-Clonan.S.2022-04-04" showAs="Tom Clonan"/>
+        <TLCEvent eId="bill.2026.63.seanad.4_sub" href="/ie/oireachtas/bill/2026/63/seanad/4_sub" showAs="Defence (Amendment) Bill 2026: Report Stage (Resumed) and Final Stage (Seanad)"/>
+        <TLCRole eId="Acting_Chairperson" href="/ie/oireachtas/role/office/acting_chairperson" showAs="Acting Chairperson"/>
+        <TLCRole eId="An_Cathaoirleach_Gníomhach" href="/ie/oireachtas/role/office/an_cathaoirleach_gníomhach" showAs="An Cathaoirleach Gníomhach"/>
+        <TLCRole eId="Minister_for_Defence" href="/ie/oireachtas/role/minister/defence" showAs="Minister for Defence"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>SEANAD ÉIREANN</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>SEANAD ÉIREANN</docProponent>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-18">Dé hAoine, 18 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-18">Friday, 18 December 2026</docDate>
+      </block>
+      <block name="volume">
+        <docNumber refersTo="#vol_318">Vol. 318</docNumber>
+      </block>
+      <block name="number">
+        <docNumber refersTo="#no_11">No. 11</docNumber>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus>Unrevised</docStatus>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus>Neamhcheartaithe</docStatus>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Chuaigh an Cathaoirleach i gceannas ar 10:30 a.m.</summary>
+        <summary class="Center" eId="sum_2">Machnamh agus Paidir.</summary>
+        <summary class="Center" eId="sum_3">Reflection and Prayer.</summary>
+      </debateSection>
+      <debateSection name="billReport" refersTo="#bill.2026.63.seanad.4_sub" eId="dbsect_2">
+        <heading>Defence (Amendment) Bill 2026: Report Stage<recordedTime time="2026-12-18T10:30:00+00:00"/></heading>
+        <speech by="#MarkDaly" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T10:30:00+00:00"/></from>
+          <p eId="para_1">As we have no Order of Business this morning, we will go straight into the Defence (Amendment) Bill 2026 - Report and Final Stages, which is the only business on the Order Paper today.</p>
+          <p eId="para_2"> Before we commence, I remind Senators that they may speak only once on Report Stage, except the proposer of an amendment, who may respond to the discussion on the amendment. On Report Stage, each amendment needs a seconder.</p>
+          <p eId="para_3"> Amendment No. 1, which is in the name of Senators Craughwell and Conway, arose out of committee proceedings. Amendments Nos. 1 and 78 to 81, inclusive, are related and may be discussed together. Is that agreed? Agreed.</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_2">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T10:30:00+00:00"/></from>
+          <p eId="para_4">I move amendment No. 1:</p>
+          <p class="indent_1" eId="para_5">In page 6, between lines 11 and 12, to insert the following:</p>
+          <p class="indent_2" eId="para_6">
+            <b>“Review of Act</b>
+          </p>
+          <p class="indent_3" eId="para_7"><b>4.</b>After 12 months of the commencement of this Act, the Minister shall complete a review, assessing and evaluating the effects of this Act and how it has influenced the work of the Defence Forces and report any impediments to overseas service for peace-related operations and humanitarian deployments for the Army, Air Corps or Navy. The Minister shall be required to report annually to the Joint Oireachtas Committee with responsibility for defence.”.</p>
+          <p eId="para_8"> The Minister is welcome back to the House. We are on Report and Final Stages. When I tabled this amendment on Committee Stage, I said that it would be important, given the amendment that was made by the Minister with respect to peace enforcement missions and the requirement for the United Nations Security Council approval. We learned this week that wearing the blue beret and blue helmet sadly does not protect peacekeepers. My thoughts are with the Nepalese who were killed in recent days.</p>
+          <p eId="para_9"> The blue beret does not protect people in any way, but in light of the fact that that remains a triple lock within the legislation if it passes, I am seeking that, after 12 months, the Minister will complete a review. The important point of the amendment I am proposing is in relation to any impediments to overseas service if, for example, an opportunity arises for Ireland to provide peacekeepers to some part of the world where people are being slaughtered or dying. We frequently talk in this House about Gaza in particular, more so than Ukraine, but innocent people are being killed every day of the week, and I know that members of the Defence Forces would be proud to serve as a buffer between warring parties, which is where peace enforcement really comes in. From that point of view, if there are impediments, we need to know what those are.</p>
+          <p eId="para_10"> The Minister will recall that when I spoke on Second Stage, I recommended that her Department have emergency legislation on ice should we find ourselves with a Rwanda- or Kosovo-type situation or any of the other rapidly escalating genocidal conflicts that take place in the world, so that we would be in a position to amend the legislation if needed to put peacekeepers on the ground.</p>
+          <p eId="para_11"> Speaking today, I am particularly conscious of the engagement I have had with members of the Defence Forces - mainly retired, I have to admit, because I am respectful of the apolitical position of those who are serving there, and I do not wish to compromise them. However, there is a concern that in the event of an escalating situation where peacekeepers could go in and make a real difference, the Irish Defence Forces would not be impeded in any way from playing their role as internationally recognised peacekeeping people with massive respect throughout the world. The Minister has adverted to that and made that point many times. I also know that she has visited our troops on the ground and experienced the overall level of professionalism that they are capable of.</p>
+          <p eId="para_12">I realise that this is Report Stage and that it is unlikely that an amendment will be taken at this stage because the Minister is anxious to get this legislation through before the end of the year. I fully respect that. However, should the Minister not be able to accept the amendment, perhaps she would commit to considering it for discussion in the new year.</p>
+        </speech>
+        <speech by="#JoeConway" eId="spk_3">
+          <from>Senator Joe Conway<recordedTime time="2026-12-18T10:40:00+00:00"/></from>
+          <p eId="para_13">Tacaím leis an leasú seo atá molta ag an Seanadóir Craughwell. Bhí mé ag ceapadh faoin mBille seo le fada. Tá sé deargshocair i m'aigne gurb é seo an ród ceart a thógáil dár dtír agus do ghnáthmhuintir na hÉireann. I have listened to a lot of the discussions and the travails of this Bill as it has gone through the House. I have not spoken on it but I have listened with great interest to the many amendments, some of which I thought had value. However, I will put on the record that I have been absolutely convinced of the rectitude and wisdom of the Bill for a long time. Nothing has happened in the meantime that has altered my opinion. We enjoy extraordinary advantages living in a democracy. The two bodies that guarantee that democracy are our civil power and our military power. What we do and say in this House has a big bearing on the morale of both services. It is hugely important that our military forces are accorded the maximum flexibility to professionally engage in their trade.</p>
+          <p eId="para_14"> We have all seen examples of the pepper spray of malignancy in bad actors over the last while. There are many. Not just in Europe but go forleathan sa domhan, all over the world, the security and order of the civilised way of behaving with each other, the civility we accord to each other and the democratic principles we stand up for are continuously under threat from bad actors. We have murderous regimes not too far from us that have, as we have seen on our television screens, blown their own friends out of the sky after a disagreement. We know the sort of people we are dealing with. While I do not want to go into any history lessons here, we saw the constant erosion of freedoms and the constant bullying of smaller states that went on in the progress from 1933 to 1939. I cannot help but see a mirror image of that now. As for the veto we talked about so much during the course of this Bill's progress, it may be well for us to remember that, for ten continuous years from 1945 to 1955, this country was vetoed and forbidden from joining the United Nations by the Soviet Union, whose successor is the Russian Federation in all its glory.</p>
+          <p eId="para_15"> I am delighted to have been given a chance to say my few words on this. I thank Senator Craughwell for his amendment. I am not too sure it is going to make any progress with the Minister but perhaps, as he has suggested, she will give some consideration to it as we go along.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_4">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T10:40:00+00:00"/></from>
+          <p eId="para_16">Our amendments are quite different. You could question the grouping but, in the interests of efficiency, it is fine to have them grouped. Effectively, what we are trying to do in these amendments is not to speak of a general report but to look at the annual reporting process. This annual reporting process is to be very heavy-duty. The rationale, the basis in the UN Charter or any resolution, the international law analysis and so on will not be available to the Dáil before a deployment is approved. That is an issue. In that context, we have been told that we must wait for the report. What happens in the report is therefore really important.</p>
+          <p eId="para_17"> What we are really focusing on here is a few specific aspects of the report. We are asking that the report be published to both Houses of the Oireachtas. I know the decision on deployment is a matter for the Dáil but the Seanad has an oversight role, particularly in examining how our activities intersect with other issues, amendments relating to which were sadly voted against yesterday. I would appreciate if the Minister would clarify some of these points. For example, we had asked that climate emissions be included in the reporting process. We also explicitly asked that human rights be part of the process. I understand those amendments were rejected but perhaps the Minister would like to clarify whether these are things she is going to examine, including in future reports.</p>
+          <p eId="para_18"> Amendment No. 81 looks at the question we have heard raised again and again, that is, the question of the prioritisation of UN peacekeeping missions and of the UN being the priority. We have tried to insert mechanisms to show how it is a priority. It is not the priority in terms of process because there is no commitment to going through a UN process with regard to peacekeeping or conflict prevention. Will it be a priority in terms of resources? This amendment asks that the annual report include a review of the comparative financial investment and resources being committed to UN peacekeeping compared to peacekeeping by other relevant international forces during the year.</p>
+          <p eId="para_19"> In this, I want to acknowledge Senator Craughwell. He made a very relevant point at the beginning of this debate. He spoke about the fact that we are seeing, not because of the veto but because of the choice of many countries to move into regional alliances, for example, the choice of European countries to choose mandates that serve EU interests rather than UN principles as a priority, a situation where we will not see as many Chapter VI missions as we would have seen in the past. Just this week, the Secretary General of the United Nations, António Guterres, said that the UN is being asked to operate on a shoestring. The money is being pulled from the United Nations. If Ireland is serious about prioritising the United Nations, it is really important that we have a comparative report that shows how our financial resources and our allocation of personnel are prioritising the United Nations. That is one of the issues when we talk about peacekeeping missions not happening and not getting approved.</p>
+          <p eId="para_20"> The point was made that, when missions are not being approved through the UN process, there will only be peacekeeping missions - we do not have a definition of what that means outside the UN - or conflict prevention missions - we definitely do not have a definition of what that means outside of the UN - that certain countries want to champion. The question of interests therefore becomes a real concern again. We have all seen cases of certain situations getting attention while others do not, despite similar human rights abuses and threats to democracy being present. The one that gets attention is often the one to which resources are attached or where interests are at play. There is a real concern that money and the wealthiest countries of the world will dictate where there is engagement in the future, whether peacekeeping, conflict prevention or other military engagement. There is concern that they will dictate and set the agenda rather than the violation of the principles we share under the UN Charter and any consideration of need. It is an important question. The Minister might answer that.</p>
+          <p eId="para_21"> On amendment No. 79, the Minister mentioned that she responded in the Dáil with regard to reporting on deployment under section 337. However, there is a problem in that it is not proposed to report on all of the provisions of section 337. That is a really important matter. It is frustrating to be asked again and again what we would do if the missions were cancelled. The point has been very ably made that there is much to do. Many of these areas are listed under section 337 and none are limited, or were previously limited, by the triple lock.</p>
+          <p eId="para_22">There are huge amounts of work to be done. Our operation where we were saving lives in the Mediterranean that I have mentioned - 7,000 lives - that humanitarian mission never needed Security Council approval. That fell under this same category provided for in section 337. Our armed forces could be engaged in all kinds of humanitarian activities. In terms of training, again, we know this is a very movable piece. Globally, we have seen examples of training escalating into a situation where it ends up training one side in what becomes a civil war. We have seen those situations happen. I am not going to suggest that we would have the egregious forms of training that we know the United States engaged in in the past in the School of the Americas, which were, of course, training in torture that they provided. That was under training for them. Again, I am saying that training matters. The detail of what is in training matters. At the moment, there is no report on what we are doing under training. It may well be very positive things. Even if the Minister does not accept the amendment, I appeal to her to indicate that she will include in her annual report a full report on all those categories under section 337. Let us have a report that reports on everything our forces are doing. Some may be lengthy components of the report and some may be very brief but otherwise we will have activities taking place that are not getting scrutiny even in the annual report. That would be important. That is especially the case when we look to the humanitarian tasks, which certainly should be escalating in a context of so much of the world becoming unlivable and the intensification of emergency situations and natural disasters internationally, that is, human-driven natural disasters.</p>
+          <p eId="para_23"> Amendment No. 78 is to ensure that we would have a report published in both Houses. I have said that. My amendments in this grouping are Nos. 79 and 81.</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_5">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T10:50:00+00:00"/></from>
+          <p eId="para_24">Before I bring in Senator Stephenson, I ask Senator Conway to second the amendment.</p>
+        </speech>
+        <speech by="#JoeConway" eId="spk_6">
+          <from>Senator Joe Conway<recordedTime time="2026-12-18T10:50:00+00:00"/></from>
+          <p eId="para_25">I second the amendment.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_7">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-18T10:50:00+00:00"/></from>
+          <p eId="para_26">I thank the Minister for coming back. I am going to speak first to Amendment No. 80, which is my amendment in this grouping, and it is about including a reporting requirement for service outside of the State of a contingent or member of the Defence Forces other than service as part of a relevant international force during the preceding year. The Minister made a commitment to report for deployments of relevant international forces but there is a gap here because we will have people who will be outside of the State on service and we will not have oversight of or transparency in respect of what they are doing. It is particularly important that we would have that in light of the increased cap of 50. I want to reinforce that point on international military exercises and international military training. I believe it is new in how it has been drafted within this legislation. It is important that we understand exactly what that looks like, exactly what work is being done and on the humanitarian tasks, even if just to have a good understanding from the perspective of pride in the full work the Defence Forces are doing. That would be incredibly important.</p>
+        </speech>
+        <speech by="#HelenMcEntee" as="#Minister_for_Defence" eId="spk_8">
+          <from>Minister for Defence (Deputy Helen McEntee)<recordedTime time="2026-12-18T10:50:00+00:00"/></from>
+          <p eId="para_27">I thank the Senators for the amendments. I will speak to them individually and more broadly, if I can. I acknowledge that we have many troops who are serving overseas, particularly during the Christmas period. I recognise them and the sacrifice that they are making, as well as their families. I wish them well and thank them sincerely for their service to our State but also for the work they are doing overseas.</p>
+          <p eId="para_28"> I thank and acknowledge Senators for their proposals and their thoughtful engagement on this legislation and on the Bill. In terms of the first amendment, there is something we probably do not engage enough on in respect of any legislation. I have been in this House and the other House many times where there have been requests for reports after 12 months. There is a requirement after 12 months of any legislation passing for a report to be undertaken once the legislation is signed into law. This gives an opportunity to assess the operation of the legislation itself to see how it is working. Looking at the practical implications for overseas deployments for Defence Forces would be one of those specifically for this Bill. While I appreciate there is not a requirement to lay the report itself before these Houses - it is as Senator Higgins has pointed out, because there is a requirement for approval from the Dáil if it is over 50 personnel, as opposed to approval from here. What I can state very clearly and what I am absolutely committed to is coming before the House here, be it at that 12-month period where we have the initial report, once the legislation is enacted, after the first year of deployments that would be laid before the Dáil. I am very happy as Minister to come before this House and to discuss the contents of both of those reports. It is really important for any legislation, but in particular something such as this, where we are talking about sending our men and women, our troops, overseas. We all place importance in making sure that those missions are being carried out in the manner that we expect but also in making sure that the legislation is operating in the way that it should. Our peacekeepers - our soldiers - are so well trained and want to be overseas helping and supporting other people, albeit in very difficult conflict zones. I too acknowledge the Nepalese peacekeepers who were killed this week, which again, highlights the dangers. This was a UN mission but unfortunately, even with the blue beret, many times and oftentimes it is not safe for our peacekeepers, so I wish to acknowledge them and the devastation obviously for their country and families as well. I do not want a situation, however, where our peacekeepers are prevented from doing what they want to do. It is important that we do have assessment of the legislation. My commitment is to engage directly with the Defence Forces as well. It is to engage with senior management to make sure that they are able to engage in the appropriate way, that they are able to look at certain missions and to see what is appropriate for them but also if an issue starts to emerge whereby they feel that they are prevented from engaging in missions that they should be able to engage in, that they are trained for and that they have engaged in up to now, then we need to take an assessment at that point and see where we go from there. I really do hope and expect that this legislation will allow for the Defence Forces to engage on missions potentially into the future or indeed on current missions that will allow them to partake where they would not ordinarily be allowed to because of the triple lock.</p>
+          <p eId="para_29"> In terms of the other amendments, specifically in terms of both Houses, as I said, the reason it is Dáil Éireann for the report is because it is Dáil Éireann that is approving it. I am very happy to come before the House here and to discuss exactly what is in the report and the details of the elements in it. I did set out the other evening - I am happy to do so again - that obviously we have reports already that are presented to the House and the level of detail that is in that report is quite substantial. That includes training missions as well. I will highlight certain points. For the EUMAM Ukraine training missions, it sets out that there have been 24 training modules and 1,200 Ukrainian personnel have been trained in a variety of areas including tactical combat, casualty care, combat lifesaver, demining, mine clearance, drill instruction training and basic training. It talks about who they are training with and where that is happening. As there is that level of detail in the reports already, it is appropriate that we would maintain that level of detail.</p>
+          <p eId="para_30"> In terms of going beyond the first two categories, the first two categories in section 377 are new, so while our Defence Forces are only now going to be carrying out close protection for the President or potentially for members of Government, or that they would be rescuing people from disasters or from difficult situations, it is putting it down in this format in legislation for the first time. It is appropriate that we would report on these but to be honest, I think of the reports that come to me that I have to sign off on. They might be for a person who is travelling overseas for St. Patrick's Day to be part of the procession or somebody going over for two days of training or somebody going over on a short stint to replace somebody else. This is something that happens quite often. I do not believe that this needs to be presented in a full report, but obviously this information is available to TDs or Senators if they ask for it. I fully understand and appreciate the desire to see and to understand exactly what our soldiers are doing but there are many steps that are already set out that provide for that and allow for that. I fully accept that it is important that I as Minister, or any other Minister, would come before this House to explain exactly how legislation is impacting a year later.</p>
+          <p eId="para_31"> In response to Senator Higgins's point, I think we are in a really difficult situation with the UN at the moment. The problem is that we have not had a new mission agreed since 2014. So while there might be a view that we are moving to CSDP missions, European missions and others, it is quite simply due to the fact that we have no new missions. We can sit and wait and keep trying to make changes and to change the veto and to amend how the UN works but that does not change the fact that we are not able to open up new missions. That is why people are looking to go elsewhere and why they are being obliged to go elsewhere.</p>
+          <p eId="para_32">At the same time we are such supporters of the UN that we want to see that change and reform so we will keep advocating for change and for reform. We will continue to provide funding. We are one of the few countries in the world that has increased our humanitarian funding this year and has increased our funding to those who need it most and to international and multilateral organisations like the UN. We will continue to advocate to those who have pulled back to change that route. We have to, because of the impact it is having. </p>
+          <p eId="para_33"> Even the President, on her visit to Jordan, visited a number of UN camps or centres that I visited and they were talking about the impact the reduction in funding will have on their staff. To be honest, what is happening is that they are cutting staff wages to make sure they can maintain the level of support they are providing but that is having a detrimental impact. We have to advocate for increases in funding where it has been cut. It leaves us in a real bind. How do we move forward with the UN when there are no new missions and funding had been cut, while at the same time needing to ensure our peacekeepers can take part in missions that are extremely valid, worthy and necessary as well? That is something we will work on and continue to advocate for. In the meantime this legislation aims to ensure we can take part in those missions. I thank Senators for their amendments. For the reasons I have outlined I cannot accept them but at the same time, there is a real importance in a Minister being here and being able to engage and respond to the issues that have been raised.</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_9">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_34">I thank the Minister for her comprehensive reply. I appreciate that a report after 12 months is standard. It was more the impediments I was interested in, if there had been any. As we know, the military cannot speak out themselves. It would fall to a Minister to tell us if something like that happened.</p>
+          <p eId="para_35"> In respect of the other amendments, Senator Wilson was the first person in this House to recommend a triple lock, but a triple lock within the Irish State, and that would give the Seanad a voice. Indeed, Senator Higgins's amendment, that this House would be entitled to a report, is a worthy one. I think Senator Higgins will remember, with me, having a former Minister for Defence in here during PESCO debates. Senator Higgins asked some very probing questions and the then Minister declined to reply, picked up his papers, said he was only answerable to the Dáil and walked out. I was sitting in the Chair at the time.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_10" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_36">Which Minister?</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_11">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_37">There is a constitutional issue with respect to a Minister being obliged to respond to Seanad Éireann when it comes to reporting to the Seanad. From that point of view, while there is great merit in what Senator Higgins has asked for, there is no constitutional imperative to compel an answer and that is one of the problems. I believe 100% that both Houses of the Oireachtas should be entitled to question, particularly when we are talking about sending troops into harm's way. I will always remember that and was actually outraged. I checked and there is no Standing Order that allows us so maybe a referendum on giving the Seanad the third lock in the future is something we should look at. We might introduce legislation on that next year.</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_12">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_38">Does the Minister wish to reply?</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_13" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_39">No, I will leave the last response to the Senator.</p>
+        </speech>
+        <speech by="#DiarmuidWilson" eId="spk_14">
+          <from>Senator Diarmuid Wilson<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_40">That legislation has to come from the Lower House.</p>
+        </speech>
+        <summary eId="sum_4"> Amendment put and declared lost. </summary>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_15">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_41">Amendments Nos. 2 and 3 in the names of Senators Higgins, Black, Ruane and Flynn have been ruled out of order as they were previously rejected in Committee of the whole Senate.</p>
+        </speech>
+        <summary eId="sum_5"> Amendments Nos. 2 and 3 not moved.</summary>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_16">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_42">Amendments Nos. 4 and 5 in the names of Senators Andrews, Murphy, Collins, McCormack, Ryan and Tully have been ruled out of order as they were previously rejected in Committee of the whole Senate</p>
+        </speech>
+        <summary eId="sum_6"> Amendments Nos. 4 and 5 not moved.</summary>
+        <speech by="#GerardPCraughwell" eId="spk_17">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_43">I move amendment No. 6:</p>
+          <p class="indent_1" eId="para_44">In page 9, between lines 14 and 15, to insert the following:</p>
+          <p class="indent_2" eId="para_45">“(k) the establishment of an open and transparent appeals process;</p>
+          <p class="indent_2" eId="para_46">(l) the arrangements to be put in place to provide accommodation where the officer’s primary residence is a military installation;</p>
+          <p class="indent_2" eId="para_47">(m) procedures to be put in place to ensure the welfare of officers under suspension.”.</p>
+        </speech>
+        <speech by="#JoeConway" eId="spk_18">
+          <from>Senator Joe Conway<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_48">I second it.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_19">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_49">I will move it.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_20">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_50">Yes, Senator Andrews.</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_21">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_51">Senator Craughwell already has moved it.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_22">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_52">I had indicated I wanted to move it.</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_23">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_53">I do not mind. I can second it and Senator Andrews can move it.</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_24">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_54">This is amendment No. 6 and not amendment No. 8. Amendments Nos. 6 and 8 are related and may be discussed together, by agreement. Is that agreed? Agreed. For clarity, Senator Craughwell has proposed amendment No. 6. Will Senator Andrews second it and we will deal with amendment No. 8 when we come to it?</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_25">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_55">Yes, that is alright.</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_26">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T11:00:00+00:00"/></from>
+          <p eId="para_56">I apologise to my colleague Senator Andrews for stealing his thunder on this because it originally was his amendment. I would like to acknowledge Senator Andrews for bringing forward this amendment on Committee Stage. Apology over.</p>
+          <p eId="para_57"> We discussed this the other day and we discussed some of the issues in respect of the discipline that is included in this section of the Bill, especially in respect of suspensions. Senator Andrews, in his original amendment, pointed out a number of issues and one of those was the issue of providing alternative accommodation. I have looked at Defence Forces regulations and in fact, for a soldier to live outside barracks, he or she needs permission from his or her commanding officer. Even though we do not have all soldiers living in military accommodation, a significant number of young commissioned officers live in messes all over the country, as do a significant number of enlisted personnel. It is not just training personnel who live in barracks. We have done some excellent work in providing barracks accommodation, particularly in my own old haunt, An Chéad Chath at Dún Uí Mhaoilíosa. There is the finest accommodation down there for private soldiers. We recently opened the most wonderful university students' accommodation complement, USAC, building for commissioned officers and cadets who are attending university. In that instance, on Senator Andrews's point about providing accommodation, this is their primary residence. In the event of a suspension and them being asked to leave their primary residence, that is significant from my point of view.</p>
+          <p eId="para_58"> We need to address that by way of Defence Forces regulations because we will not get an amendment to the Bill, so could I have an assurance from the Minister on behalf of her Department? I know her Department will work with RACO and PDFORRA to ensure we come up with the best possible outcome for members of the Defence Forces in respect of accommodations.</p>
+          <p eId="para_59"> In respect of the other issues I raised the other day regarding investigations and the length of time suspensions can take place, I hope that when we see the Defence Forces regulation when it is finally drafted that it would be brought to the Oireachtas joint committee on defence and that we would have oversight of it to ensure natural justice and fair procedures. The Defence Forces will always try to meet this standard and when the Department drafts legislation and Defence Forces regulations it always try to ensure natural justice and fair procedures are to the forefront at all times. We owe our military personnel that extra level of care. Despite any comment that was made here regarding the independent review group report or anything else, I know and the Minister knows the Defence Forces are working really hard to overcome any of the impediments and difficulties and serious allegations there have been. From that point of view, I have massive faith in the current Chief of Staff and his two deputy chiefs of staff, and indeed the brigade commanders working right down through the various colonels and lieutenant colonels, commandants, captains, lieutenants, company sergeants, sergeant majors and sergeants. All of them have committed to this. There is massive work being done to ensure the Defence Forces is the premier organisation in the country and that people can feel safe in them. I reiterate what I said the last day I stood here. The Irish Defence Forces is not the only organisation in this country that have had some horrific abuses, particularly of female personnel. The Defence Forces are not the only places in this country where that happens. It should be stamped out at all levels, not just in the Irish Defence Forces. However, we must ensure the welfare of those who serve in them.</p>
+          <p eId="para_60">A man or a woman is innocent until proven guilty. If suspension is required, which is what we are now talking about, for a criminal investigation, then that person needs to be accommodated. Back when I served, when soldiers came to retirement, many of them just stayed on in barracks and nobody took any notice. They turned up at the mess for breakfast, dinner and tea, and they sailed away quietly. We used to say that old soldiers never die, they just fade away. That is what happened with a lot of the guys who were single, who were institutionalised all of their lives and who had nowhere to go. I accept that times are different, but we must look after the welfare of troops.</p>
+          <p eId="para_61"> Once again, I thank Senator Andrews for the original amendments, which we have extended to cover both enlisted personnel and commissioned officers. I look forward to the Defence Forces regulations. I do not believe the Minister is going to accept the amendment, but I look forward to seeing the regulations when they come out. I hope we can all work together on them.</p>
+        </speech>
+        <speech by="#PatCasey" as="#An_Cathaoirleach_Gníomhach" eId="spk_27">
+          <from>An Cathaoirleach Gníomhach (Deputy Pat Casey)<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_62">Before I bring in Senator Andrews, I welcome pupils from Hansfield Educate Together school to today's proceedings in Seanad Éireann. I wish you all a very happy Christmas.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_28">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_63">In relation to this amendment, as was mentioned previously, there is no intention to cause difficulties for Defence Forces personnel. That is accepted. However, without clear legislation, that could very well happen if somebody is suspended and does not have anywhere to go. While it may not happen very often, it can and may well happen. In those circumstances, an individual being left homeless without, at that stage, having been found guilty of anything is very unfair. We need to ensure that the mistakes that were made in the past will not be made again in the future.</p>
+          <p eId="para_64"> Different barracks have been mentioned. In Cathal Brugha Barracks, there are residents, Army personnel and their families, who are caught in limbo. I am not sure if the Minister is aware of the situation there. These people have been left in limbo because this was not planned for properly. The danger is that it will happen again if what is going to happen it is not clearly written down in legislation. We could very well find that a particular individual could be left in limbo or left homeless. That is a real concern, and it is not addressed in the Bill. The Minister may provide assurances on this, but it should be stated in primary legislation in order to ensure that no individual in the Defence Forces is left in limbo, just like the residents in Rathmines and Cathal Brugha Barracks. In that context, it is really important that the primary legislation is changed to ensure that the mistakes of the past will not be replicated in the future. Nobody wants to see anybody left high and dry, but that is what will happen if this is not clearly laid out in legislation. I ask the Minister to consider that.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_29" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_65">I thank both Senators for bringing this amendment forward again. We had a good discussion and debate the other day specifically in relation to suspensions, how they would apply and making sure there is fair and due process. It is set out very clearly in the regulations that there are timings, that things cannot go on indefinitely and that a person is not left without some clarity, good, bad or indifferent, as to what is happening. I will not repeat what I read out the other day, but the intention is that the regulations will be as detailed as possible. We will work really closely with RACO and PDFORRA to make sure that the health and well-being of each individual is taken into account in the regulations.</p>
+          <p eId="para_66"> I cannot accept the amendment and would stress that the policy is clear in terms of accommodation and who should or should not be in it. I appreciate that there are circumstances where there might be grey areas and certain scenarios or situations. In those scenarios or situations, I would expect that the Defence Forces would work with individuals and support them, as they do now. While I cannot put that into legislation, I can commit to working very closely with the representative associations to make sure that we have, in so far as possible, a structure in place within the regulations. Again, I would stress that the whole point of this is that it is not punitive and that in the context of suspensions, it is not seen as a punitive measure against somebody who has not been found guilty of a crime but who might be under investigation. That investigation might be being carried out by An Garda Síochána or the Defence Forces, but we must ensure that we have a proper process in place and that there is a clear statutory framework around that. We must also ensure that we work with the representative associations.</p>
+          <p eId="para_67"> To Senator Craughwell's point regarding some retired members of the Defence Forces, we are obviously working closely with the retired members' associations and the new office. They are looking at issues like accommodation, health, mental health and addressing some of the concerns that have come to the fore, particularly regarding people who are living alone or who have been retired for a number of years and are having challenges with accommodation, accessing healthcare, social welfare and other issues. I will work closely with the associations that represent retired members and with PDFORRA and RACO to ensure that we get these regulations right. While there will not be a role for the Oireachtas committee to approve them, I do not see why the regulations could not be discussed by the committee. Members could go through them and if issues emerge or something else needs to be addressed, there is a process by means of which we can deal with those concerns, either through the committee or through the Houses more generally.</p>
+        </speech>
+        <speech by="#DiarmuidWilson" eId="spk_30">
+          <from>Senator Diarmuid Wilson<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_68">I thank the Minister for her reply. The case has been well made by Senators Craughwell and Andrews. This is a very important issue. I ask that the Minister meet with both representative bodies as soon as possible and that she enshrines this in regulation in order to make it clear that somebody who is under suspension has, as Senator Andrews pointed out, been found guilty of nothing and should not lose his or her accommodation pending the outcome of an investigation. I urge the Minister to work on this as a matter of priority.</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_31">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_69">I thank the Minister very much indeed for her answer. It is really reassuring that she has placed on the record of this House that she will work with PDFORRA and RACO as the Defence Forces regulations are being developed I assume that once the regulations have been agreed, the joint committee will get an opportunity to go through them to ensure the level of fairness and natural justice that we expect from the Defence Forces are enshrined in those regulations. I thank the Minister for her willingness to engage on this and to engage with both representative bodies.</p>
+        </speech>
+        <summary eId="sum_7"> Amendment put and declared lost. </summary>
+        <speech by="#PatCasey" as="#An_Cathaoirleach_Gníomhach" eId="spk_32">
+          <from>An Cathaoirleach Gníomhach (Deputy Pat Casey)<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_70">Amendments Nos. 7, 9, 12, 14, 17, 21, 44, 51 to 55, inclusive, 57, 86 and 89 are related and may be discussed together by agreement. Is that agreed?</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_33">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_71">It is not agreed. I propose that amendments Nos. 14, 44, 53 and 55 be taken separately.</p>
+        </speech>
+        <speech by="#PatCasey" as="#An_Cathaoirleach_Gníomhach" eId="spk_34">
+          <from>An Cathaoirleach Gníomhach (Deputy Pat Casey)<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_72">Senator Higgins has proposed that amendments Nos. 14, 44, 53 and 55 be taken separately as opposed to in the aforementioned grouping. Is that agreed? Agreed. On that basis, amendments Nos. 7, 9, 12, 17, 21, 51, 52, 54, 57, 86 and 89 are related and may be discussed together by agreement. Is that agreed? Agreed. As this is a large grouping, I ask each Senator contributing to identify the amendment to which he or she wishes to speak.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_35" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_73">Apologies. Could the Chair repeat that, please?</p>
+        </speech>
+        <speech by="#PatCasey" as="#An_Cathaoirleach_Gníomhach" eId="spk_36">
+          <from>An Cathaoirleach Gníomhach (Deputy Pat Casey)<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_74">Hopefully, I will get it right. The grouping comprises amendments Nos. 7, 9, 12, 17, 21, 51, 52, 54, 57, 86 and 89.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_37">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-18T11:10:00+00:00"/></from>
+          <p eId="para_75">I move amendment No. 7:</p>
+          <p class="indent_1" eId="para_76">In page 10, to delete lines 33 to 38, and in page 11, to delete lines 1 to 3.</p>
+          <p eId="para_77"> I will speak to amendments Nos. 7, 9, 86 and 89 first. I will not move these amendments because they are consequential to other amendments that were not accepted but what they represent is important to touch on today. These amendments concern the definition of "relevant international force". It comes to the essence of the whole debate around the triple lock. I will touch on points I have made throughout the week because it is important we get this on record. I know what the Minister's response will be but I want to have the opportunity to air this again.</p>
+          <p eId="para_78"> The Minister said there is a difficult situation in the UN, and there is. We see UN agencies not receiving funding and humanitarian responses being cut back across the board. People are pulling out of the UN because they have been given the signal by countries like the US that multilateralism is over, the international order is over, the UN is not fit for purpose and we should not bother with it. We agree that is what is happening but we diverge in that we believe we should double down on our efforts. Even though we have increased our humanitarian funding, which is something I highly respect about the Department of Foreign Affairs and Trade and the Government, we are still signalling the UN is not fit for purpose and is broken, and that we are not willing to reform it. </p>
+          <p eId="para_79"> Has the Government applied for deployments to existing missions? Some of them are due to be closed, including MONUSCO in the DRC, but others are alive and well, for example, UNMIS in South Sudan. That would show a commitment to continuing to deploy our peacekeepers. We keep talking about continuing our proud tradition of peacekeeping but that does not exist outside the remits of the UN. We will do something else. We will continue peace enforcement in the context of the UN because the triple lock is being retained for that. Conflict prevention, as we have heard, is entirely without definition under international law and it can be misinterpreted by the people we are preventing conflict with. There is preventative action to prevent conflict, as we have seen with Iran by the US and the Israeli state. The nuts and bolts it comes down to is we cannot do peacekeeping without the UN. We might say it but that is not what it is. Peacekeeping was defined by the UN. Are there requests in for deployment to the existing missions? As we have touched on in previous discussions this week, there are missions being renewed every year.</p>
+          <p eId="para_80"> Our stance as a neutral country goes beyond not being part of mutual defence agreements or NATO. It is about not taking part in other people's wars and conflicts. Peacekeeping through the UN ensures that. It means we are actually peacekeeping and are not seen by anyone in the world as engaging in something that is no longer peacekeeping. The UN is the only body which can determine the common good. It is the only international body with the majority of countries as member states and the only international body that fights for the common good. Every other one has a regional lens and a regional interest. It is the only forum through which we can be assured we are not intentionally or accidentally - this can happen accidentally - involved on one side of a conflict or another.</p>
+          <p eId="para_81"> We quite often hear this refrain around Ukraine. People say we provide humanitarian support to Ukraine and stand politically in explicit solidarity with Ukraine, but that is because there was a breach of international law. The UN is the arbiter of international law. It is the locus for that. We can take a position when international law is being broken; of course we can. We can side with the country that is aggrieved and that has faced an aggression, in the case of Ukraine, from Russia's illegal act of aggression from which all the other war crimes have stemmed. That is important because often during this discussion we have been told we support Ukraine and have been asked if that is undermining our neutrality. It is not at all, because international law is the basis upon which we conduct our independent foreign policy. When it is breached, we say so.</p>
+          <p eId="para_82"> The risk, as we have said again and again, is when we no longer operate peacekeeping missions through the UN. We might still have systems where we say these missions will be bound by international law, but it will be without the UN defining what missions are for the common good. We know about the intransigence of the Security Council. The Security Council is broken and not fit for purpose. We need reform. We have to pursue the General Assembly.</p>
+          <p eId="para_83"> We will not do that in this legislation. I know we will not amend this legislation because then the Dáil would have to be recalled to get this passed before Christmas. To a certain extent, this is all a bit arbitrary. It is still important we are here and have these discussions. Some people might not want to be here and it is unusual for us to be here on a Friday. Nevertheless, it is important we have this opportunity and I know the Minister will think the same, as will all my colleagues in the House today. It is also important that we acknowledge this is kind of a charade. None of these amendments will be accepted because of the timelines involved. Maybe Senators Andrews and Craughwell's amendment, which has been accepted to be a very good amendment, will be implemented outside of statutory requirements. Nevertheless, we are here just performing. Hopefully, some of the public are watching.</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_38">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:20:00+00:00"/></from>
+          <p eId="para_84">I do not mean to intervene but could the Senator speak just to the amendments? Everybody wants to come in.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_39">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-18T11:20:00+00:00"/></from>
+          <p eId="para_85">I will speak to the amendments. It is unfortunate none of the amendments in the list will be accepted today because of the timelines for passage of the legislation. It is important to acknowledge that. It is concerning because we are demonstrating a lack of dedication to multilateralism and the international order we have stood by for decades. It suggests we are no longer proud of Ireland's unique stance. We heard throughout the debate that no other country has this and it is very strange Ireland is like this. We are not proud to be different. We are not proud of our unique offering. I am concerned and disappointed that none of my amendments around the definition of international United Nations force have been accepted.</p>
+          <p eId="para_86"> Amendment No. 57 concerns the increase from 12 to 50 in the cap on the number of troops who can be deployed. The Minister mentioned this week that is because we have to ensure we deploy a safe number. A platoon is 30 or 35 and we need additional backup. The problem is that is basically saying there will be no double lock for platoons. There will be a single lock. It will be a government-ministerial decision to send an entire platoon anywhere in the world. It will be up to the Minister of the day, whether the current Minister or a future Minister, to make that decision. That includes for redeployment, when there is no argument for urgency. The Minister mentioned the need to be nimble and to be able to send troops on short notice, but that would not apply in the case of redeployment.</p>
+          <p eId="para_87"> Under the Defence (Amendment) Act 2006, deployments involving humanitarian action where we need to rescue a citizen in a difficult state in another country can take place anyway. The justification of the need for speed does not hold much weight. It is a massive increase. Twelve was people going on advisory missions or to provide oversight of a deployment; 50 is a full platoon of which we will have no parliamentary oversight. MINUSMA in Mali was only 14 personnel anyway. It was a triple lock mission but it was only two over the cap. We already have loads of missions that this would fall under, which means there will be a rake of deployments for which there will be no double lock. That is actually a sincerely, genuinely massive change. It is disappointing we are having this increase without much recourse for meaningful action on it.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_40">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T11:30:00+00:00"/></from>
+          <p eId="para_88">Regarding the amendments put forward by colleagues in the Civil Engagement Group and the Cross-----</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_41">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:30:00+00:00"/></from>
+          <p eId="para_89">Could the Senator reference the amendments he is speaking to? This will just keep the debate on the line.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_42">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T11:30:00+00:00"/></from>
+          <p eId="para_90">I am discussing the concept of a "relevant international force". It is a very vague expression. My understanding of that is that it would encompass coalitions of the willing, task forces and stabilisation forces. Without a UN mandate and being involved in peace enforcement, they are fighting formations. They may be relevant international missions, but by definition, they will be fighting formations without a UN mandate. I do not understand how that sits or is consistent with our policy of military neutrality.</p>
+          <p eId="para_91"> We have seen on a UN mandated peace-keeping mission to Syria the murder of four Nepalese peacekeepers by Israeli artillery. To be clear, the Israeli artillery positions on the border of Lebanon and Syria are fixed positions; they are not manoeuvre units. In many cases, they have been there for decades. On those sophisticated artillery pieces, they have all the GPS data of the UN positions, which is logged into their targeting systems and digital targeting acquisition systems. All UN positions are illuminated 24-7, as I know the Minister has seen on her visits. It is impossible to hit a UN position accidentally.</p>
+          <p eId="para_92"> Even with a UN mandate, they are butchering our UN colleagues. I hope the Minister and my colleagues across the floor, who will no doubt vote against our amendments, realise precisely where they are going to send their sons in these relevant international formations. I was that son. Where is the Government going to send them? I do not know if that has been fully understood, because it will not be the Minister or anyone voting here today who will be going into that environment; it will be our sons and daughters. To echo what Senator Stephenson said, I am at a loss to understand why we would vote down these constructive amendments.</p>
+          <p eId="para_93"> On relevant international formations, I heard people again ask why we would allow Russia to veto a mission. Does that mean we should recuse ourselves from international maritime conventions because Russia was a signatory? Should we recuse ourselves from international aviation agreements because Russia or China are signatories to them? That argument has been put forward again and again as a rationale for getting rid of the triple lock, and it is completely facile. I do not know if the Minister fully understands the consequences of doing this and taking part in a relevant international force such as the one being set up now for Ukraine, as has been suggested.</p>
+          <p eId="para_94"> Vladimir Putin's primary objective is to disrupt Europe's security architecture. It is in the Gerasimov doctrine. He wants to break the security relationship between Europe and the United States. Sadly, Washington currently regards Putin as its friend. If Europe deploys troops into Ukraine as part of one of these non-UN mandated missions, Putin will have achieved his aim of breaking the security link between ourselves and the United States. Hopefully, in future presidencies, we may come back to that transatlantic relationship. Does the Minister understand that by participating in these missions and following the logic of people like Kaja Kallas and Ursula von der Leyen, she is part of a collective political <i>Anschluss </i>that robs Ireland of its sovereignty and unique status-----</p>
+        </speech>
+        <speech by="#SharonKeogan" eId="spk_43">
+          <from>Senator Sharon Keogan<recordedTime time="2026-12-18T11:30:00+00:00"/></from>
+          <p eId="para_95">Hear, hear.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_44">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T11:30:00+00:00"/></from>
+          <p eId="para_96">-----as a neutral state? The Government is doing this at the worst possible moment.</p>
+          <p eId="para_97"> I submitted an amendment that was rejected, but I still do not understand why the Government wants to increase the number of troops who can be deployed without a Dáil vote and UN mandate. The Minister wants to increase that from 12 to 50 but she has not said why. If she is going to say it is because we need to move people quickly and to evacuate those caught in an airport, or in a humanitarian or man-made catastrophe, I will say that this can be done now as the legislation stands. There is no impediment to any of those deployments. Where will the Minister deploy 50 fully armed Irish troops?</p>
+          <p eId="para_98"> Senator Stephenson asked why the figure of 50 has been decided on. I asked the same question during pre-legislative scrutiny in the committee. It does not correspond with any military unit. The Minister's officials and members of the general staff were unable to provide an answer to me. The Minister is now calling it a platoon plus. If you send a fully armed platoon plus abroad without a Dáil vote, and it is not being sent for humanitarian reasons because you can do that now - we do not need a change in legislation to do that - you are sending a unit that will always be subordinate to international command.</p>
+          <p eId="para_99"> Let us be clear on this. There will be no UN mandate. It will not be peacekeeping. Let us play a Christmas game of charades to understand what I am describing here. It is not a book and it is not a film. It is not a UN mission; I have got that. It is not peacekeeping because there is no peace-keeping now. It is going to be a relevant international formation. It will not be for evacuation, for humanitarian rescue or for assisting as we did when we put out the bush and gorse fires in Northern Ireland. It is going to be a coalition of the willing, a task force or a stabilisation force. It is going to be a fighting force. We are going to send up to 50 of our troops into that, without reference to the Dáil, and they are going to be under foreign command. The Government has amended the legislation over the years to explicitly state, as Senator Higgins and I discussed at length in the committee, that our troops will be subject to the military discipline and law of other states. They are just called "relevant". Is that the United States? Who is that?</p>
+          <p eId="para_100"> Riddle me this, Minister. When you put all those things together, you can see quite clearly what this is. This gives the Minister or any future Minister, without reference to anybody in these Houses, the power to send a platoon plus of our troops to a fighting force without a UN mandate. The Minister says that this is consistent with our neutral status, but it is not. It ends our militarily neutral status.</p>
+          <p eId="para_101"> I support these amendments. I am still hoping for a miracle, like "Miracle on 42nd Street". I hope there might be some people of conscience in this House who might decide this afternoon to do the right thing by our sons, our daughters, our grandchildren and the future generations of our country.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_45">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T11:30:00+00:00"/></from>
+          <p eId="para_102">I wish to speak to amendments Nos. 12 and 21.</p>
+          <p eId="para_103"> The Minister said earlier in the week that she could not accept these amendments because it would reverse the intention of the Bill. That is exactly why we have retabled these amendments today. We completely disagree with the Government's intention to remove the triple lock, which is the key legal protection our neutrality enjoys. The narrative that the triple lock and neutrality are not intertwined is simply untrue. It is the most visible symbol of this State's neutral status. It is a point of pride for Irish people that we have this unique commitment to peace and to the United Nations. Neutrality is part of our identity as Irish people. When you look at the rise of the right in Europe, you worry that a time will come when we will be joining military alliances with those particular countries.</p>
+          <p eId="para_104"> Everybody in this House and outside it, right across the country, admires the Defence Forces. They have elevated Ireland to a point where we have significant international soft and diplomatic power that is way above our size as a country.</p>
+          <p eId="para_105">Everybody across the world admires our professional Defence Forces. People are proud of our neutrality. Our Defence Forces are proud of our neutrality. The difficulty is that I have heard Government TDs and Senators saying we were neutral yesterday, we are neutral today and we will be neutral tomorrow. We may be neutral tomorrow but the removal of the triple lock will allow us in the very near future, in the coming months and years, to be part of military alliances with countries and states that are not interested in peace. They are interested in participating in aggressive foreign interventions.</p>
+          <p eId="para_106"> I have heard many people say that the Irish people are not that engaged on this issue or are confused about it. The Irish people are not confused about the triple lock and its importance. They people understand completely what the implications will be. They understand that, in time, when we join military alliances, we will be part of a military intervention and their sons and daughters will be participating in that military intervention. That is something ordinary families fear right across the country.</p>
+          <p eId="para_107"> We all admire the Defence Forces. Ireland has benefited greatly from their contribution over many decades, but this will fundamentally change the view that people have of Ireland and the Defence Forces. The triple lock is at the core of the Irish people's perception of this country, our identity and our values, yet the Government pretends not to understand why the Opposition is deeply concerned when it attempts to dismantle the very core of our neutrality.</p>
+          <p eId="para_108"> If the triple lock is simply a mundane legal mechanism, why has this Bill captured the public's attention and the political spotlight? It is because people are absolutely outraged and upset and fear for our future if we join military alliances, which we will inevitably do, whether under this Government or future Governments. That is what will happen. With the rise of right-wing leaders in Europe, we could well end up in a military alliance with very right-wing governments of EU member states, and that worries people. People do understand that, and that is why the Irish people want to have their voice heard. They want to be able to speak and have a referendum on this. They are being denied that simply because the Government has the numbers in here to go around the public. The Government does not trust the public. It knows, based on opinion polls, that it would be defeated in any referendum because the Irish people value neutrality. Unfortunately, the Government does not value neutrality or the triple lock and that is why it is trying to get rid of the triple lock.</p>
+          <p eId="para_109"> This Bill would open the door to this Government or a future Government sending our soldiers abroad to foreign wars without any mandate under international law, which would be the death knell of our status as a neutral country. We cannot claim to be a neutral country if we send our soldiers to take part on one side of a military conflict.</p>
+          <p eId="para_110"> Our neutrality has been this State's greatest form of protection and is needed now more than ever. We are in a very volatile period of history, with the possibility of global war becoming more and more of a reality each and every day.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_46">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T11:40:00+00:00"/></from>
+          <p eId="para_111">Hear, hear.</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_47">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:40:00+00:00"/></from>
+          <p eId="para_112">No interruptions, please.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_48">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T11:40:00+00:00"/></from>
+          <p eId="para_113">That is not interrupting. I said "Hear, hear". Everybody can say that.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_49">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T11:40:00+00:00"/></from>
+          <p eId="para_114">When we see the wars raging in Ukraine, across the Middle East and Africa, we can see that the world is becoming more volatile. What we need now is peacekeepers. We need people who have credibility as honest brokers and we will be sacrificing all of that by getting rid of the triple lock. Ordinary people know and understand that. Fascism is on the rise in Europe and throughout the world, and truly dangerous and radical people are gaining power in countries that previously stood for peace and democracy. Our neutrality is more important now than ever in ensuring that we stay out of foreign wars and continue to be a voice for peace in an increasingly unpeaceful world. The public understands that, and that is why they feel very strongly about having a referendum or choice. It is not about whether we trust the Government or trust politicians. It is about people having a voice and having a say in how Ireland is seen across the world in the future. If the Government succeeds in scrapping the triple lock, it will make Ireland less safe. That is the reality.</p>
+          <p eId="para_115"> The Government is claiming that it is still committed to neutrality, yet this Bill is aimed at directly giving it the power to scrap our neutrality at will. We are neutral today and might be neutral tomorrow but the door is open for us to end that neutrality. The current and future Governments will have the opportunity to get rid of neutrality and join military alliances and coalitions of the willing. We know where coalitions of the willing have got countries in the past, and that could well be replicated in the future.</p>
+          <p eId="para_116"> The Government is claiming it is still committed to our neutrality, yet this Bill is aimed at directly giving it the power to scrap our neutrality at will. This is the direction of travel that the Government is putting us on and it is a disgrace that such a fundamental change is being decided in Leinster House and not by the Irish people. The Irish people should have an opportunity to have their say on this particular issue.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_50">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T11:40:00+00:00"/></from>
+          <p eId="para_117">On the comment about coalitions of the willing, the Minister confirmed the possibility of such coalitions two days ago in the House.</p>
+          <p eId="para_118"> What is key here in relation to the amendments is the basis on which we have deployments. We are removing a process that is known and that has an inherent transparency because it requires us to go through processes with the UN Security Council or General Assembly, with all the oversight. There is the checklist that is applied and there is also the fact that the arguments have to be put forward and made. We are moving into a space where not only are we looking at other missions, including missions outside the UN context, but we are also looking at coalitions of the willing in a very uncertain way.</p>
+          <p eId="para_119"> Our amendment No. 17 is a very basic safeguard. I do not know why such a provision is not in place already. It proposes that where relevant international forces are operating for the purposes of peacekeeping or conflict prevention, their operations must be consistent with the principles of the UN Charter and international law. We have discussed how being consistent with the principles of the UN Charter are not the same as being consistent with the charter. We have also had examples of missions that have been talked about that are not consistent with the principles, such as that of impartiality. We are trying to insert the language "and international law". The Minister might say that international law applies anyway, but international law is referred to elsewhere in the Bill. A choice has been made to refer to international law in relation to organisations that are operating within the context to which I refer. However, where we are referring to international forces, the language "and international law" is not inserted.</p>
+          <p eId="para_120"> International law is crucial here because what the Minister very worryingly outlined for us on Committee Stage is that she will not be publishing her legal rationale in relation to deployments prior to a vote in the Dáil on deployment. She will have the Attorney General's advice and then, in the report at the end of the year, she will say what we did and, maybe, why it was done, although the language is still very loose regarding that report. International law is the crux. People want to know why, under international law, they are taking action.</p>
+          <p eId="para_121"> Just this week, or perhaps last week, the Taoiseach, Deputy Micheál Martin, was on a podcast with Alastair Campbell.</p>
+          <p eId="para_122">It is worth remembering that Alastair Campbell was the person who prepared what became known, infamously, as the "dodgy dossier". It was the dossier that justified the UK's participation in the Iraq war. It was based on bad evidence. Because of Alastair Campbell's love of the media, he could not help but leak it to the media and there was eventually some transparency. The situation we will have is that we will not know what the advice is. We will not have independent scrutiny. In the that case, the PhD of an individual was taken and the language and adjectives were changed to sound stronger. Conflicts have been fought on poor information. There have been dangerous situations on the basis of poor information.</p>
+          <p eId="para_123"> The Minister will understand, given the context, why we want transparency. We want to know what bits of international law are applying here and what checks are applying to ensure we are not contributing to other breaches of international law in areas such as self-determination or in respect of any other principle. This is the information that the public deserves and the Dáil deserves when it is being asked to make an incredibly consequential decision. We hear the Government say, "We will decide", and talk about sovereignty. In this whole process, we are seeing a pulling away from the collective sovereignty that we had previously agreed to pool. We pool sovereignty in many areas, including in respect of environmental and employment laws. We pool sovereignty with the European Union in certain areas. We agreed to use the same toolbox for international law and the UN Charter when we were looking at questions such as those relating to deployment. That was not a dilution. It was a sovereign decision that this is the checklist that will apply. The UN standard was important. It was not about where you go but what you do. That standard being applied was what the public demanded. It was not just about that being the standard being applied. The guarantees that they were previously given were that the standard would apply and we would see it being applied. We are now moving into a situation where deployment is actually going to become much more opaque. The public will have less insight into it. The Dáil will not be provided with the rationales in terms of the votes.</p>
+          <p eId="para_124"> We then go to the other amendment in this section, amendment No. 51. It relates to the shift to the deployment of up to 50 troops. Let us be clear that nobody is objecting to the idea of the deployment of up to 50 troops. The problem is that it is about the deployment and redeployment of up to 50 troops without a Dáil vote. I started this debate very concerned about the triple lock. I remain incredibly concerned about its removal. However, I am now, as we come towards the end, extremely concerned about the double lock. We have seen that the double lock Dáil vote will be without any information or transparency in respect of international law, the UN Charter or how it relates to a particular mission, particularly in contexts where "peacekeeping" and "conflict prevention" are not defined by the Minister. References are made to the language in the UN Charter but we already know that the examples of conflict prevention that the Minister has given do not fit that language. We know we are in a situation where there will be free-form interpretation of what "peacekeeping" and "conflict prevention" are. We are not going to be provided with the rationale for how those interpretations are consistent with the UN Charter or international law. In fact, international law is not even mentioned in this section unless the Minister chooses to accept amendment No. 17. The vast majority of deployments will not be going through the Dáil at all. There will not even be the double lock taking place blind without the information being provided. It will simply be a ministerial single lock on the vast majority of deployments. The rationale for why there was a separate category was because of the triple lock, but if the triple lock is gone, why is it so burdensome to have a Dáil vote when deploying a platoon? If it is that there may be situations of expediency where action needs to be taken quickly, that could have been provided for as an exception rather than a rule. However, that does not stand up on redeployment, where an original 50 troops are followed by another 50. Why would the Minister not at least be applying the double lock, as a general rule if not in all cases, to the deployment of the fewer than 50 troops or to that number? Why would it not be applied at least in terms of the redeployment of a platoon? If she is saying that it may only concern one or two individuals, perhaps she should have kept that category of 12 and inserted a new category between 12 and 50 to cover this space. The argument is about not needing to do it every time somebody goes to a parade. However, there is a big difference between somebody going to take part in a parade and a platoon that is being deployed into a situation. In fact, in many of these UN missions, the numbers were less than 50. There is an issue there.</p>
+          <p eId="para_125"> Some people have asked whether there are constitutional issues if we do not have even Dáil oversight where 50 troops are deployed if they end up deployed into situations, for example, under conflict prevention, which are unknown or which stray into the area of direct military conflict, or, though we hope it will never happen, war. These questions need answering.</p>
+          <p eId="para_126"> I will speak on one other aspect of this section. I have taken out amendment No. 55. I will speak about the redeployment question. We have never had the answer on redeployment. Why not go to the Dáil to sanction redeployment? What will we do if we see a pattern whereby most deployments are taking place under a single lock? We are moving away from a transparent international process. It may have been skewed and problematic in terms of the Security Council and everything else. I have read the minutes of Security Council meetings. They are there and I can see them. I have access to them but I do not have access to the advice of the Attorney General. Decisions have been taken by the Security Council that I have not liked. I have read them and, as a member of the public, read the minutes. I can see them. However, I am not going to have access to the advice of the Attorney General. The Minister is not going to publish her explanations. We are moving away from our collective pooled sovereignty and from collective oversight. Perhaps she could answer those questions on the single lock, the double lock, and, of course, the continued removal of the triple lock.</p>
+        </speech>
+        <speech by="#SharonKeogan" eId="spk_51">
+          <from>Senator Sharon Keogan<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_127">I want to address, in particular, amendments Nos. 17, 21, 44, 51, 52,-----</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_52">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_128">Amendment No. 44 is out.</p>
+        </speech>
+        <speech by="#SharonKeogan" eId="spk_53">
+          <from>Senator Sharon Keogan<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_129">-----54 and 57.</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_54">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_130">Some of those amendments have been removed from this grouping.</p>
+        </speech>
+        <speech by="#SharonKeogan" eId="spk_55">
+          <from>Senator Sharon Keogan<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_131">Which has been ruled out?</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_56">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_132">They have not been ruled out but have been removed from the grouping. They will be discussed later as individual amendments. Amendment No. 54 was one the Senator called out.</p>
+        </speech>
+        <speech by="#SharonKeogan" eId="spk_57">
+          <from>Senator Sharon Keogan<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_133">Which amendments are we discussing now?</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_58">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_134">Amendments Nos. 7, 9, 12, 17, 21, 51, 52, 54, 57, 86 and 89.</p>
+        </speech>
+        <speech by="#SharonKeogan" eId="spk_59">
+          <from>Senator Sharon Keogan<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_135">Yes, these are the ones-----</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_60">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_136">Amendments Nos. 14, 44, 53 and 55 are going to be discussed individually.</p>
+        </speech>
+        <speech by="#SharonKeogan" eId="spk_61">
+          <from>Senator Sharon Keogan<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_137">Amendments Nos. 54 and 55 are going to be discussed individually.</p>
+        </speech>
+        <speech by="#PatCasey" as="#Acting_Chairperson" eId="spk_62">
+          <from>Acting Chairperson (Senator Pat Casey)<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_138">No, amendment No. 55 is going to be discussed individually.</p>
+        </speech>
+        <speech by="#SharonKeogan" eId="spk_63">
+          <from>Senator Sharon Keogan<recordedTime time="2026-12-18T11:50:00+00:00"/></from>
+          <p eId="para_139">I will speak to the amendments I have before me. They expose a fundamental contradiction in the Government's approach to the legislation. Throughout this debate, we have been assured that the Government remains committed to the United Nations, international law and Ireland's traditional approach to overseas military engagement, yet whenever amendments are proposed to give those commitments a stronger footing in the law, it appears determined to resist them.</p>
+          <p eId="para_140">If the Government genuinely believes our military deployments should remain consistent with the principles and purposes of the United Nations, why is it so reluctant to make those obligations legally meaningful? Amendment No. 21 seeks to preserve UN involvement while amendment No. 17 expressly references international law alongside the UN Charter. These are reasonable safeguards. They seek to ensure Irish military deployments remain anchored to recognised international standards. I accept the Minister's argument that the UN faces serious difficulties but surely the weakness of international institutions is not an argument for weakening our commitment to the principles they uphold. At a time powerful states increasingly disregard international law, smaller countries such as Ireland should be insisting on stronger standards, not weaker ones. We must remember this legislation will outlast the Government. A lot of people have expressed that. The Minister may sincerely believe Ireland will never participated in inappropriate military operations but future governments may face entirely different pressures. That is why what the law permits matters considerably more than what today's Government promises.</p>
+          <p eId="para_141"> I also support amendment No. 51 concerning replacement contingents. I accept routine troop rotations should not require repeated parliamentary votes but missions can continue for years, during which their objectives, geographical scope and operational character may change substantially. Surely parliamentary consent cannot remain indefinitely when a mission has fundamentally changed from what was originally authorised. Does the Minister accept such circumstances should require renewed Dáil consideration?</p>
+          <p eId="para_142"> Amendment Nos. 52, 54 and 57 concern the increase from 12 to 50 in the number of personnel who may be deployed without prior Dáil approval. I remain unconvinced by the Government's justifications. The Minister argues the 50 personnel may be necessary for an effective military contingent and I accept that. Nobody wants Irish soldiers deployed without adequate personnel or support but the question is not whether Ireland should be able to deploy 50 soldiers but whether the Government should be able to deploy them without obtaining Dáil approval.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_64">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T12:00:00+00:00"/></from>
+          <p eId="para_143">Hear, hear.</p>
+        </speech>
+        <speech by="#SharonKeogan" eId="spk_65">
+          <from>Senator Sharon Keogan<recordedTime time="2026-12-18T12:00:00+00:00"/></from>
+          <p eId="para_144">I am not convinced about what the Minister is doing. I am not convinced about this coalition of the willing. Nobody in this House gave the Minister authority to sign up for any coalition of the willing. Who authorised her or any Minister of Defence, Minister for foreign affairs or Taoiseach to do that? Nobody authorised the Minister to do that. Nobody did. There was no Dáil vote on signing us up to a coalition of the willing. How dare the Government? Every international agreement is passed by these Houses. It does not matter whether they are trade agreements or other types. We sign up to agreements. At whose behest did the Government walk into the coalition of the willing, without Dáil or Seanad approval? How dare it? If 50 personnel are necessary, why should the Government not explain that necessity to Dáil Éireann and seek its approval? This is especially concerning when European defence co-operation is deepening and international tensions are increasing. Ireland is entitled to co-operate with its European partners and we are equally entitled to maintain safeguards appropriate to our circumstances. </p>
+          <p eId="para_145"> The Government argues this legislation gives Ireland greater control over decisions but control is not simply about possessing the power to act; it is also about establishing the circumstances in which that power may properly be exercised. A government subject to meaningful legal and parliamentary safeguards is not a weaker government but a more accountable one. For those reasons, I support the amendments I have mentioned and urge the Minister to reconsider her position.</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_66">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T12:00:00+00:00"/></from>
+          <p eId="para_146">I asked the question on Second and Committee Stages as to whether we believe in sovereignty and that Ireland is a proud nation standing among the nations of the world that is sovereign and capable of making its own decisions and deciding the chart of its future on the world stage. If the Government makes a mistake, it will be held to account by the electorate. That is democracy and what it is about. There are calls here for the Senate to have a role in decisions regarding the deployment of troops. I fully support that but unfortunately the Constitution does not, and I have to live within the Constitution. I am a constitutional Senator. I am here as part of the reforming body of the Oireachtas. We are here to scrutinise government legislation and we are doing that.</p>
+          <p eId="para_147"> When it comes to deployment, I am mindful of the most frightening time in my military service. Unfortunately, the Government of the day made an error in the approach it took to the burial of Frank Stagg. I found myself as platoon sergeant in the front section of the riot platoon on that day. I would hate to think that I would have been sent there with 12 people. There were eight of us in the front section and a full platoon there on the day. Even with a full platoon there, I would have felt vulnerable. We are arguing here about 12 versus 50 members. Having served as a sergeant in the Defence Forces, I believe 50 should be the minimum. We should not be putting our troops' lives in peril by sending a small section of people into harm's way with no backup. Restricting it to 12 people is absolute nonsense. Did the people arguing for 12 speak to serving members of the Defence Forces or retired members? There is no amendment that states if we are sending 12, there must already be troops from other countries there to protect them. I cannot believe we are arguing about 12 people.</p>
+          <p eId="para_148"> I cannot believe we are arguing about titles like international law. The Irish people support international law. The Irish Government is unlikely in most cases to find itself at odds with international law and if they are they will be very quickly called into line by the international bodies in the world. I have said from the outset that anything I say on this Bill is about the Defence Forces. People are talking about the Minister's decision but tomorrow morning, the Government could fall, there would be another Minister put in place and it would be his or her decision we would be arguing about. There are calls for the Minister of the day to report to the Seanad. There is no constitutional requirement for the Minister of the day to come anywhere near the Seanad when it comes to a military operation. All the Government needs is the Dáil. I, Senator Wilson and others have said there should be a triple lock but it should be an Irish triple lock. The Constitution does not allow for that so we must live with what we have got. The Government of the day will be held to account. I was absolutely appalled the day the entire Opposition to the Government walked out of this House and stood on the plinth in what was a PR disaster.</p>
+        </speech>
+        <speech by="#MikeKennelly" eId="spk_67">
+          <from>Senator Mike Kennelly<recordedTime time="2026-12-18T12:00:00+00:00"/></from>
+          <p eId="para_149">Hear, hear.</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_68">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T12:00:00+00:00"/></from>
+          <p eId="para_150">Our job is to hold Government to account in Parliament. I will be the first person to stand up in this House and criticise a Minister or a Government who abuses our troops by putting them in harm's way without the correct measures in place.</p>
+          <p eId="para_151">Fifty people is not a massive ask and if troops are going into the line, they need to know that they have colleagues with them who can protect their backs. The answer to the question of why 50 personnel when that number exceeds the number of a platoon is, of course, that the forces have to bring the ancillary staff, medics, drivers and radio operators if they are going into harm's way. I reject the arguments being made on behalf of the people who cannot speak. They are the people who wear the uniform and stand guard every single day of the week, whether in Lebanon, the Golan Heights, Syria or wherever they are. They are there wearing the Tricolour on their shoulder and are there proudly.</p>
+          <p eId="para_152"> Trying to pass an amendment asking the Government to put 12 people in harm's way with no back-up is absolutely outrageous. The minimum number of personnel we should ever deploy into harm's way is 50. In fact, I would prefer to see a figure somewhere close to 150. At the end of the day, I cannot sit quiet and allow these things to be said. I just cannot. I respect the passion that my colleagues are speaking with and their views, but I am speaking from the perspective of somebody who deals with people in the Defence Forces. I am here at the behest of RACO and PDFORRA. I was nominated by them to the Seanad. I served in uniform myself and I know what I would want if I were being put into the front line.</p>
+          <p eId="para_153"> I served in a spearhead battalion in my time. Senator Clonan made the point yesterday that British forces can be sent anywhere in the world at very short notice. A spearhead battalion is on 24-hour standby to be sent anywhere in the world. I served in a spearhead battalion. There is no way on God's earth that the British forces would send 50 men into harm's way; they would send an entire battalion. Let us get real about this. Of the people talking about the Defence Forces, how many of them have actually engaged with them? How many of them have sat down, spoken to them and asked their view? It is a damn pity that we cannot allow our Chief of Staff to step out into the public arena and say what he would like, or she, if we ever get to the stage where we have a woman as chief of staff. There we go. That is one for you.</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_69">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:10:00+00:00"/></from>
+          <p eId="para_154">I welcome guests of Senator Aubrey McCarthy from Dublin Christian Mission, DCM, youth group. They are most welcome to Seanad Éireann. The Leader has indicated that he wishes to speak.</p>
+        </speech>
+        <summary eId="sum_8"> Debate adjourned.</summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_3">
+        <heading>Gnó an tSeanaid - Business of Seanad<recordedTime time="2026-12-18T12:10:00+00:00"/></heading>
+        <speech by="#GarretAhearn" eId="spk_70">
+          <from>Senator Garret Ahearn<recordedTime time="2026-12-18T12:10:00+00:00"/></from>
+          <p eId="para_155">I move:</p>
+          <p class="indent_1" eId="para_156">That, notwithstanding anything in Standing Orders relative to public business or the Order of the Seanad of 16 December 2026, that proceedings on the Defence (Amendment) Bill 2026 shall, if not previously concluded, be brought to a conclusion at 1.30 p.m., by the putting of one question from the Chair, which shall, in relation to amendments, include only those set down or accepted by Government.</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_71">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:10:00+00:00"/></from>
+          <p eId="para_157">Is that agreed? Not agreed.</p>
+        </speech>
+        <debateSection name="division" eId="dbsect_4">
+          <summary eId="sum_9">Question put: </summary>
+          <summary title="division" eId="sum_10">The Seanad divided: Tá, <quantity refersTo="#ta" normalized="30" eId="qty_1">30</quantity>; Níl, <quantity refersTo="#nil" normalized="19" eId="qty_2">19</quantity>.</summary>
+          <debateSection name="ta" eId="dbsect_5">
+            <p eId="para_158">Tá</p>
+            <p eId="para_159">
+              <person refersTo="#GarretAhearn">Ahearn, Garret.</person>
+            </p>
+            <p eId="para_160">
+              <person refersTo="#NiallBlaneyIND">Blaney, Niall.</person>
+            </p>
+            <p eId="para_161">
+              <person refersTo="#ManusBoyle">Boyle, Manus.</person>
+            </p>
+            <p eId="para_162">
+              <person refersTo="#ParaicBrady">Brady, Paraic.</person>
+            </p>
+            <p eId="para_163">
+              <person refersTo="#CathalByrne">Byrne, Cathal.</person>
+            </p>
+            <p eId="para_164">
+              <person refersTo="#MariaByrne">Byrne, Maria.</person>
+            </p>
+            <p eId="para_165">
+              <person refersTo="#PatCasey">Casey, Pat.</person>
+            </p>
+            <p eId="para_166">
+              <person refersTo="#LorraineCliffordLee">Clifford-Lee, Lorraine.</person>
+            </p>
+            <p eId="para_167">
+              <person refersTo="#AlisonComyn">Comyn, Alison.</person>
+            </p>
+            <p eId="para_168">
+              <person refersTo="#MartinConway">Conway, Martin.</person>
+            </p>
+            <p eId="para_169">
+              <person refersTo="#TeresaCostello">Costello, Teresa.</person>
+            </p>
+            <p eId="para_170">
+              <person refersTo="#OllieCrowe">Crowe, Ollie.</person>
+            </p>
+            <p eId="para_171">
+              <person refersTo="#PaulDaly">Daly, Paul.</person>
+            </p>
+            <p eId="para_172">
+              <person refersTo="#AidanDavitt">Davitt, Aidan.</person>
+            </p>
+            <p eId="para_173">
+              <person refersTo="#MarkDuffy">Duffy, Mark.</person>
+            </p>
+            <p eId="para_174">
+              <person refersTo="#MaryFitzpatrick">Fitzpatrick, Mary.</person>
+            </p>
+            <p eId="para_175">
+              <person refersTo="#JoeFlaherty">Flaherty, Joe.</person>
+            </p>
+            <p eId="para_176">
+              <person refersTo="#ImeldaGoldsboro">Goldsboro, Imelda.</person>
+            </p>
+            <p eId="para_177">
+              <person refersTo="#MikeKennelly">Kennelly, Mike.</person>
+            </p>
+            <p eId="para_178">
+              <person refersTo="#EileenLynch">Lynch, Eileen.</person>
+            </p>
+            <p eId="para_179">
+              <person refersTo="#PJMurphy">Murphy, P. J.</person>
+            </p>
+            <p eId="para_180">
+              <person refersTo="#MargaretMurphyOMahony">Murphy O'Mahony, Margaret.</person>
+            </p>
+            <p eId="para_181">
+              <person refersTo="#LindaNelsonMurray">Nelson Murray, Linda.</person>
+            </p>
+            <p eId="para_182">
+              <person refersTo="#EvanneNiChuilinn">Ní Chuilinn, Evanne.</person>
+            </p>
+            <p eId="para_183">
+              <person refersTo="#NoelODonovan">O'Donovan, Noel.</person>
+            </p>
+            <p eId="para_184">
+              <person refersTo="#FionaOLoughlin">O'Loughlin, Fiona.</person>
+            </p>
+            <p eId="para_185">
+              <person refersTo="#JoeOReilly">O'Reilly, Joe.</person>
+            </p>
+            <p eId="para_186">
+              <person refersTo="#AnneRabbitte">Rabbitte, Anne.</person>
+            </p>
+            <p eId="para_187">
+              <person refersTo="#GarethScahill">Scahill, Gareth.</person>
+            </p>
+            <p eId="para_188">
+              <person refersTo="#DiarmuidWilson">Wilson, Diarmuid.</person>
+            </p>
+          </debateSection>
+          <debateSection name="nil" eId="dbsect_6">
+            <p eId="para_189">Níl</p>
+            <p eId="para_190">
+              <person refersTo="#ChrisAndrews">Andrews, Chris.</person>
+            </p>
+            <p eId="para_191">
+              <person refersTo="#FrancesBlack">Black, Frances.</person>
+            </p>
+            <p eId="para_192">
+              <person refersTo="#TomClonan">Clonan, Tom.</person>
+            </p>
+            <p eId="para_193">
+              <person refersTo="#JoanneCollins">Collins, Joanne.</person>
+            </p>
+            <p eId="para_194">
+              <person refersTo="#JoeConway">Conway, Joe.</person>
+            </p>
+            <p eId="para_195">
+              <person refersTo="#NessaCosgrove">Cosgrove, Nessa.</person>
+            </p>
+            <p eId="para_196">
+              <person refersTo="#GerardPCraughwell">Craughwell, Gerard P.</person>
+            </p>
+            <p eId="para_197">
+              <person refersTo="#EileenFlynn">Flynn, Eileen.</person>
+            </p>
+            <p eId="para_198">
+              <person refersTo="#LauraHarmon">Harmon, Laura.</person>
+            </p>
+            <p eId="para_199">
+              <person refersTo="#AliceMaryHiggins">Higgins, Alice-Mary.</person>
+            </p>
+            <p eId="para_200">
+              <person refersTo="#SharonKeogan">Keogan, Sharon.</person>
+            </p>
+            <p eId="para_201">
+              <person refersTo="#AubreyMcCarthy">McCarthy, Aubrey.</person>
+            </p>
+            <p eId="para_202">
+              <person refersTo="#MariaMcCormack">McCormack, Maria.</person>
+            </p>
+            <p eId="para_203">
+              <person refersTo="#ConorMurphy">Murphy, Conor.</person>
+            </p>
+            <p eId="para_204">
+              <person refersTo="#MalcolmNoonan">Noonan, Malcolm.</person>
+            </p>
+            <p eId="para_205">
+              <person refersTo="#SarahOReilly">O'Reilly, Sarah.</person>
+            </p>
+            <p eId="para_206">
+              <person refersTo="#LynnRuane">Ruane, Lynn.</person>
+            </p>
+            <p eId="para_207">
+              <person refersTo="#PatriciaStephenson">Stephenson, Patricia.</person>
+            </p>
+            <p eId="para_208">
+              <person refersTo="#PaulineTully">Tully, Pauline.</person>
+            </p>
+          </debateSection>
+          <summary title="tellers" eId="sum_11">Tellers: Tá, Senators Cathal Byrne and Paul Daly; Níl, Senators Patricia Stephenson and Tom Clonan.</summary>
+          <summary title="decision" refersTo="#carried" eId="sum_12">Question declared carried.</summary>
+        </debateSection>
+        <speech by="#ChrisAndrews" eId="spk_72">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T12:20:00+00:00"/></from>
+          <p eId="para_209">On a point of order, last Tuesday and Wednesday the Leader of the House told us that there would be plenty of time, and yet today the Government is guillotining the Bill.</p>
+        </speech>
+        <speech by="#NiallBlaneyIND" eId="spk_73">
+          <from>Senator Niall Blaney<recordedTime time="2026-12-18T12:20:00+00:00"/></from>
+          <p eId="para_210">The Opposition wasted 2.5 hours.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_74">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T12:20:00+00:00"/></from>
+          <p eId="para_211">That shows the disrespect the Government has for not just the Upper House, but for the Irish people. This is too big an issue to be guillotined.</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_75">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:20:00+00:00"/></from>
+          <p eId="para_212">A point of order is under the Standing Orders of the House-----</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_76">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T12:20:00+00:00"/></from>
+          <p eId="para_213">Last Tuesday and Wednesday-----</p>
+        </speech>
+        <speech by="#NiallBlaneyIND" eId="spk_77">
+          <from>Senator Niall Blaney<recordedTime time="2026-12-18T12:20:00+00:00"/></from>
+          <p eId="para_214">The Opposition wasted 2.5 hours.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_78">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T12:20:00+00:00"/></from>
+          <p eId="para_215">-----he said it and now all of a sudden the Government can guillotine it.</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_79">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:20:00+00:00"/></from>
+          <p eId="para_216">The vote has been taken and a decision has been made.</p>
+        </speech>
+      </debateSection>
+      <debateSection name="billReport" refersTo="#bill.2026.63.seanad.4_sub" eId="dbsect_7">
+        <heading>Defence (Amendment) Bill 2026: Report Stage (Resumed) and Final Stage<recordedTime time="2026-12-18T12:20:00+00:00"/></heading>
+        <summary eId="sum_13"> Debate resumed on amendment No. 7:</summary>
+        <summary eId="sum_14">
+				</summary>
+        <summary eId="sum_15">In page 10, to delete lines 33 to 38, and in page 11, to delete lines 1 to 3.</summary>
+        <summary eId="sum_16">-(Senator Patricia Stephenson)</summary>
+        <speech by="#MarkDaly" eId="spk_80">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:20:00+00:00"/></from>
+          <p eId="para_217">We are on amendment No. 7 and we will wait for the Minister. Will the Members who are staying resume their seats? Senator Craughwell had concluded. The next speaker is Senator Tully.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_81">
+          <from>Senator Pauline Tully<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_218">I will speak about amendment No. 52. The Bill, for some reason, provides for an increase in the number of Defence Forces personnel that can be deployed without Dáil approval from 12, which it is currently, to 50. The Government is proposing to allow more than four times the number currently allowed to be deployed without Dáil approval. The amendment seeks to retain it at 12.</p>
+          <p eId="para_219"> I cannot see a valid reason for this. The only reason is that the Government wishes to hide engagements from public accountability and scrutiny. I am not speaking about humanitarian or emergency responses. I am talking about foreign military engagements with relevant international forces, whatever they are. The description is vague. I question whether they will be peacekeeping missions. There is no obligation to the UN or the Dáil. The Government does not want scrutiny or oversight of where the 50 soldiers can be sent. It is basically a single lock, ministerial deployment of up to 50 troops. Is this even constitutional under Article 28.3.1°, with the lack of Dáil vote and the undefined nature of conflict prevention?</p>
+        </speech>
+        <speech by="#FrancesBlack" eId="spk_82">
+          <from>Senator Frances Black<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_220">On Wednesday, the Minister told us her preference will always be a UN mission. These amendments seek to put that into law. Amendment No. 14 says that conflict prevention, like peace enforcement, needs the authorisation of the Security Council. We heard on Committee Stage how a conflict prevention mission can turn into a fighting mission overnight. What conflict prevention missions that do not have a UN mandate does the Minister want Ireland to go on?</p>
+          <p eId="para_221"> Amendments Nos. 17 and 55 add three words, "and international law". The Minister told the House the Government will comply with international law. If that is the case, let us write it down in the legislation.</p>
+          <p eId="para_222"> Amendment No. 44 replaces the weak words "have regard to" with a real link, which is that approval must be consistent with a UN resolution.</p>
+          <p eId="para_223"> Amendment No. 51 keeps the Dáil vote for deployments of up to 50 soldiers, which is an army platoon. Whether it should go abroad without a Dáil vote is a democratic question, not a military one.</p>
+          <p eId="para_224"> Amendment No. 53 states that if the UN Human Rights Council finds breaches of humanitarian law, a mission will not be renewed. The council has already criticised the EU's role in Libya under Operation Irini, which is the mission the Minister would like to join.</p>
+          <p eId="para_225"> The Minister also confirmed on Wednesday that the Attorney General's advice will not be published so the Dáil will vote blind. I know from my occupied territories Bill that Attorneys General can be wrong, as my colleague said the other day. They can be wrong for many years. For years we were told on that advice that it could not be done - until the International Court of Justice, ICJ, proved us right in 2024. This amendment, therefore, asks that the Oireachtas see the legal basis before soldiers are sent into danger. I hope the Minister will accept these amendments.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_83">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_226">On amendment No. 52, the rationale for seeking to reduce the number of armed Irish troops the Government can send from 50 to 12-----</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_84">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_227">I did not realise, because I was not in the Chair, that the Senator already spoke on this grouping of amendments. I will bring him back in for the next one.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_85">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_228">I am responding.</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_86">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_229">No.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_87">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_230">What Senator Craughwell said was completely incorrect. It was not to do with the number. It had to do with the number that can be deployed without a Dáil vote. I just wanted to make that clear.</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_88">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_231">I will bring the Senator back in on another amendment. The list is here, but unfortunately, my eyesight is not what it used to be and I did not see the Senator's name.</p>
+          <p eId="para_232"> No other Senator is asking to contribute. I call the Minister.</p>
+        </speech>
+        <speech by="#HelenMcEntee" as="#Minister_for_Defence" eId="spk_89">
+          <from>Minister for Defence (Deputy Helen McEntee)<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_233">The grouping contains quite a few amendments, but I will make a few general points in response to points that were made. It has been suggested that I do not fully understand what is in the legislation, what we are proposing to do or the possible implications of the decisions being taken today.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_90">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_234">Nobody is saying that.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_91" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_235">I want to be clear. I fully understand what the Government is trying to do, exactly what the intention behind the legislation is and the implications for the Defence Forces, which are that they will continue their proud tradition of peacekeeping following the enactment and implementation of the legislation.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_92">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_236">You do not understand it.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_93" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_237">I also fully understand-----</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_94">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_238">Sorry, Minister. Senator Clonan, this debate has always been conducted in a respectful manner. Everyone knows that, no matter who is speaking, interruptions are not allowed and I ask the Senator to continue to observe that.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_95" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_239">I also fully understand there is clearly an attempt to use intentionally provocative and inflammatory language, such as political <i>Anschluss</i>. Nazi Germany's annexation of Austria is not what we are talking about. Perhaps others do not understand what we are trying to do, but I fully understand the objective of the legislation. It is important people do not use intentionally inflammatory language that has nothing to do with what we are trying to achieve.</p>
+          <p eId="para_240"> There have also been suggestions of a referendum. Any of the amendments on referendums that have been proposed have not been accepted for a simple reason. A referendum is to put something into the Constitution, take something out of it or amend something in it and no one has told me what we are to have a constitutional referendum on. If people want to put the triple lock in the Constitution, they will essentially be enshrining in the Constitution the right of five other countries to have a say in where Ireland sends troops. I simply do not understand why Senators would want to put in the Constitution-----</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_96">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_241">Please, Minister. I apologise to the Cathaoirleach. At this late stage, can we say it is the UN, not the Security Council? I ask the Minister to be accurate.</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_97">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_242">I ask Senator Higgins not to interrupt the Minister or anyone else.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_98" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T12:30:00+00:00"/></from>
+          <p eId="para_243">I was simply pointing out that a lot of people have asked for it to be put to the people. With the greatest respect, I am not referring to Senator Higgins. A lot of people have asked that it be put to the people, but have not said what should be put to the people. I am therefore asking whether we are to put something, such as the triple lock, into the Constitution. If we did so, other countries' role in where we deploy our troops would be enshrined in the Constitution. Article 29.4.9° is clear that we cannot join a military alliance. Should we change that? Article 29 references how we deploy our troops and the intention behind our international presence, which is that our troops focus on peace. If someone can tell me what we want to do in changing the Constitution or putting in or taking out something, that is a different discussion. It is easy to say that it should be put to the people, without saying what is being put to them.</p>
+          <p eId="para_244"> On trusting the Government, me or any future Government, the people I trust are the Defence Forces. In the past, in missions in Western Sahara, Congo or Mali, it was on the basis of recommendations from our troops, where they had concerns for the safety of our troops on the ground, that we pulled out. They were UN-mandated missions. Today we heard about the killing of Nepalese peacekeepers under the UN banner. It is not safe. We are not sending our troops to places where they will inherently be safe. Peacekeeping is dangerous, as are conflict prevention and peace enforcement. I trust Defence Forces personnel to make recommendations when they see environments change, a change in dynamic where our troops are being put more at risk, to make that advice available to the Government for us to make decisions.</p>
+          <p eId="para_245"> There was a question about whether we are looking at other missions. Yes, we always look at whether there are options to expand and grow. A mission I have mentioned a number of times this week is EUFOR Althea in Bosnia-Herzegovina, where we have a small number at the moment. There is potential for it to expand and grow and, certainly, we should be looking at those options. I have also said that whether it will be renewed every year is precarious. We could expand a mission and not renew it the following year. That is what we are trying to change so we are not at the behest of other countries, such as Russia, China, the US, the UK and France.</p>
+          <p eId="para_246"> On having public and Dáil oversight, some of the amendments relate to how we can ensure there is scrutiny and oversight and it has been suggested there will be less. I simply do not accept there will be less. More information will be provided to the Dáil in reports than is currently.</p>
+          <p eId="para_247">It will not change the fact that, as I outlined on Wednesday night, if we are sending our troops, even if it is under 50, to a CSDP mission, there will be set out very clearly for people to see a legal framework for that CSDP mission. I read into the record of the House some of the contents of the Lebanese CSDP mission. That is there for people to see, the legal framework is there for people to see, and that will not change, whether it is a UN-mandated mission, whether it is an EU mission or whether it is from other organisations. We will be able to see that. We are not sending our troops to a random place on a wing and a prayer. There will be a legal framework there, and we will be able then to set out in the reports that are provided to the Dáil and in the reports that are set out later, at the end of the year, exactly what our troops are doing, what they are doing in part of the mission, whom they are working with and the numbers that are deployed.</p>
+          <p eId="para_248"> In terms of the overall numbers, perhaps the Senator was not there at the time, but the official the Senator keeps referring to responded and set out very clearly, RACO responded and set out very clearly and retired members responded and set out very clearly that it was to ensure that our troops were not just effective but also safe. To me, that is the most important thing. It has been said time and time again and it was set out when the Bill was published. Perhaps the Senator does not agree with it but the Senator should not say that people did not respond because the officials, who might not be here now but who are outside, were there on the day and responded and set out the reason why the number went from 12 to 50. Nobody responded to me when I asked the other evening why it should be 12. Why not pick a random number, such as 45 or 13? If we are going to have a situation where we can send troops without numbers, which we have decided we should, then let us make sure that it is a number whereby our troops are safe and whereby they can actually be operationally effective.</p>
+          <p eId="para_249"> In terms of some of the specific amendments, amendment No. 7 is a consequential amendment. Section 10 provides for consequential amendments to section 61 of the Defence Act which are necessary as a result of the repeal of the Defence (Amendment) (No. 2) Act 1960 and the Defence (Amendment) Act 2006. They are required to ensure consistency between the wording of this section of the Defence Act 1954 and other sections of the Defence Act.</p>
+          <p eId="para_250"> As regards amendment No. 9, these amendments seek to delete section 13 of the Bill. This section provides for consequential amendments to section 70 of the Defence Act 1954 which are necessary as a result of the repeal of the Defence (Amendment) (No. 2) Act 1960 and the Defence (Amendment) Act 2006.</p>
+          <p eId="para_251"> Amendment No. 12 in effect deletes the proposed new section 336 of the Defence Act 1954. This is such a substantial part of the overall Bill. It provides the basis for the deployment of members of the Defence Forces as part of a relevant international force. The new section replaces existing provisions set out in the Defence (Amendment) (No. 2) Act 1960, which is being repealed, so it is really important in terms of the overall legislation. This amendment would seek to delete the provisions in this Bill for the deployment of members. I cannot accept it for those reasons.</p>
+          <p eId="para_252"> We are not taking amendment No. 14 yet.</p>
+          <p eId="para_253"> In terms of amendment No. 17 and international law, I have gone through this previously. Perhaps we have not done so in as much detail in this House, but where we have the principles of the United Nations and where we have international law referenced and the charter, it depends on whether we are talking about the international force or our decision in terms of the type of mission we are deploying to. In terms of this specific amendment, I refer to the insertion of "and international law" at this point. Article 29 of the Constitution relates to international relations in this regard. Article 29.3 states, "Ireland accepts the generally recognised principles of international law as its rule of conduct in its relations with other States." There are, therefore, reasons why there are certain elements in certain parts of the legislation but not others.</p>
+          <p eId="para_254"> In terms of amendment No. 21, I appreciate the arguments the Senator has set out but, obviously, this would be completely contrary to the purpose of the legislation. It would be completely contrary to the overall objective of the legislation.</p>
+          <p eId="para_255"> We are not taking amendment No. 44 yet.</p>
+          <p eId="para_256"> Amendment No. 51, which would delete "not", relates to the number of 50. I have set out the position a number of times.</p>
+          <p eId="para_257"> Amendments Nos. 52 and 54 are similar in terms of the numbers of 12 and 50.</p>
+          <p eId="para_258"> I apologise if I have missed any amendments that are not included.</p>
+          <p eId="para_259"> Amendment No. 57 relates to the numbers of 50 and 12. I have discussed that.</p>
+          <p eId="para_260"> Amendments Nos. 86 and 89, I think, are in the next grouping as well, so I will leave it at that.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_99">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-18T12:40:00+00:00"/></from>
+          <p eId="para_261">There are a few issues. On the constitutional point, we were specifically talking about Article 27 of the Constitution, which allows this House to vote against legislation and then send the Bill forward. When we are talking about that, it is important we are clear on what the calls were for. This is one of our brilliant constitutional rights as a Chamber, so why not exercise it?</p>
+          <p eId="para_262"> With regard to the question of the 12, that is because it exists in the current Defence (Amendment) Act. It exists in the legislation so we are asking for it not to be changed. There were some spurious arguments made by one Senator here that we are talking about sending off troops into these dangerous circumstances without enough people to protect them. The 12 troops that currently are sent without the triple lock are sent there for things like training oversight and high-level expertise they can offer in command situations in deployments. I do not mind how many there are. I want our troops to be sent off safely in safe platoon numbers, but what I want is Dáil oversight. That is what this is about. The Minister has removed the triple lock for peacekeeping and there is no triple lock for this conflict prevention, which has no legal basis anyway, so what we are asking for is Dáil oversight in those circumstances. We are not asking for the Minister to be able to wildly decide on any whim. It might not be the current Minister's whim but it will be other Ministers' whims. We talk about the coalition of the willing. We are removing all parliamentary process for any troops that are sent in numbers of 50 and under. It is madness. There is a single lock, which is not a lock. It is one person making a decision, and it could actually be unconstitutional under Article 28.3.1° of the Constitution due to a lack of a Dáil vote and the highly unspecified and undefined nature of conflict prevention. It is really important that we get that on record. Conflict prevention has not been defined in this legislation. It is not defined in the UN Charter, which is referred to in this Bill. Conflict prevention has only a loose definition in UN terms as preventative diplomacy, which is not a statutory definition. The Government is willing to widen the scope of deployments without any Dáil oversight, permissions with no international legal or statutory standing, with a single lock. We are getting rid of the triple lock. As we are getting rid of it, we do not actually need the cap. The Government is getting rid of the triple lock so it does not need to have the cap increased if it wants to have the parliamentary oversight. What we are actually seeing here, to be clear, is more platoons being able to be deployed with no parliamentary oversight, with no reports to Parliament, with no vote, with no debate, with no discussion. Why are more people not concerned about that, particularly if we are being told how dangerous these deployments are? Surely that is more reason to have a good debate about it. When we know that on humanitarian missions and rescue missions you can send troops without any oversight, why would we not try to have debate and oversight and make sure that we are comfortable and sure, particularly in instances where people are going to dangerous missions? I find it astounding. It is particularly important when you think that some of the missions we might be deploying on - for example, Irini or Aspides - are for commercial purposes. Both Irini and Aspides have a commercial and economic interest, which, again, is not a legitimate reason under international law for conducting peacekeeping or conflict prevention. Well, conflict prevention has no standing under international law, but for peacekeeping. We are therefore at risk of passing something here that is unconstitutional because there will be no Dáil oversight, and that would be quite concerning. We could become a participant to war unwittingly without Dáil assent, and that is unconstitutional.</p>
+          <p eId="para_263"> Let us not get bogged down in the numbers, whether it is 50, 70, 12, ten, four or 15. It is not about the numbers; it is about parliamentary oversight. It might not be for this Chamber because we are not constitutionally bound that way, but it should certainly be concerning for our colleagues in the other House.</p>
+          <p eId="para_264"> I want to reinforce the idea that if we are sending people, as we have heard, to these dangerous places - and of course conflict zones are dangerous - why would we not want to have oversight over that? This is not about sending people to places with not enough support; it is simply about the question of parliamentary oversight. It is crucial that we get that clear and that we also get clear that we are now ensuring that up to 50 people, huge numbers, a huge increase, platoons plus, will be sent anywhere in the world without any oversight from the Oireachtas, and when there is oversight from the Oireachtas no legal advice will be provided to the Dáil for 50-plus troops. That is incredibly concerning when, as Senator Higgins mentioned, the legal basis for missions for overseas deployments in the UN is widely available to anyone, any member of the public, and instead we will be asking TDs to vote on something they do not have the legal basis for.</p>
+          <p eId="para_265">"Just trust us" is the basis of these major decisions that will be made into the future. That is incredibly worrying. All of this obfuscation and muddying of the waters is going on. The Minister is making changes that I do not agree with around the triple lock. The Government, through its decision, has the full ability to send off troops, with Dáil oversight, and even then the Minister is trying to weaken the standards by increasing the cap for deployments from 12 to 50. The Minister already has free rein and the balance of power in both Houses and still whole platoons can now be deployed without that oversight. It is a massive concern.</p>
+        </speech>
+        <summary eId="sum_17"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#GerardPCraughwell" eId="spk_100">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_266">I move amendment No. 8:</p>
+          <p class="indent_1" eId="para_267">In page 12, between lines 21 and 22, to insert the following:</p>
+          <p class="indent_2" eId="para_268">“(k) the establishment of an open and transparent appeals process;</p>
+          <p class="indent_2" eId="para_269">(l) the arrangements to be put in place to provide accommodation where the officer’s primary residence is a military installation; </p>
+          <p class="indent_2" eId="para_270">(m) procedures to be put in place to ensure the welfare of officers under suspension”.</p>
+        </speech>
+        <speech by="#JoeConway" eId="spk_101">
+          <from>Senator Joe Conway<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_271">I second the amendment.</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_102">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_272">Given what the Minister has already confirmed, I will withdraw the amendment.</p>
+        </speech>
+        <summary eId="sum_18"> Amendment, by leave, withdrawn.</summary>
+        <speech by="#PatriciaStephenson" eId="spk_103">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_273">I move amendment No. 9:</p>
+          <p class="indent_1" eId="para_274">In page 13, to delete lines 12 to 27.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_104">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_275">I second the amendment.</p>
+        </speech>
+        <summary eId="sum_19"> Amendment, by leave, withdrawn.</summary>
+        <summary eId="sum_20"> Amendment No. 10 not moved.</summary>
+        <speech by="#MarkDaly" eId="spk_105">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_276">Amendment No. 11 is out of order.</p>
+        </speech>
+        <summary eId="sum_21"> Amendment No. 11 not moved.</summary>
+        <speech by="#ChrisAndrews" eId="spk_106">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_277">I move amendment No. 12:</p>
+          <p class="indent_1" eId="para_278">In page 15, to delete lines 3 to 41, and in page 16, to delete lines 1 to 34.</p>
+        </speech>
+        <speech by="#MariaMcCormack" eId="spk_107">
+          <from>Senator Maria McCormack<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_279">I second the amendment.</p>
+        </speech>
+        <summary eId="sum_22"> Amendment put and declared lost.</summary>
+        <speech by="#MarkDaly" eId="spk_108">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_280">Amendment No. 13 is out of order. </p>
+        </speech>
+        <summary eId="sum_23"> Amendment No. 13 not moved.</summary>
+        <speech by="#AliceMaryHiggins" eId="spk_109">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_281">I move amendment No. 14:</p>
+          <p class="indent_1" eId="para_282">In page 15, to delete lines 7 to 13 and substitute the following:</p>
+          <p class="indent_2" eId="para_283"><b>“336.</b>(1) Subject to subsection (2), where a relevant international force operates for the purpose of peace-keeping consistent with the principles of the Charter of the United Nations or for the purpose of peace-enforcement or conflict prevention with the authorisation of the Security Council of the United Nations in accordance with Article 53 of the said Charter, a contingent or member of the Defence Forces may be despatched for service outside the State as part of the relevant international force.”.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_110">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_284">I second the amendment.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_111">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_285">This was again a last appeal to engage with the process that is there and that we sadly saw misrepresented, yet again, in terms of the General Assembly. There has always been in the legislation a capacity under the General Assembly. It should still be the case. The language is there. I appeal to engage with the process. </p>
+          <p eId="para_286"> The General Assembly has sent missions in the past, not just once, but twice. One was to west Guyana, which is now West Papua, a place that has been sadly betrayed in recent trade agreements. </p>
+          <p eId="para_287"> I will move to put the amendment because the time is being guillotined and I want to get to the larger grouping in which other Senators have amendments.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_112">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_288">I support the amendment. None of these amendments are introduced mischievously. They are certainly not introduced to put our people in harm's way. It is precisely the opposite. Senator Craughwell is quite rightly proud of his military service. As a platoon commander in the infantry role, I was responsible for all of those under my command and to bring them all home safely from Lebanon under fire. As a battery commander, which, as Senator Craughwell knows, is a company commander in the 2nd Field Artillery Regiment, I was also responsible for over 100 troops involved in the type of aid to the civil power operations he described in Ballina. When we say we want to be bound by the principles of international law and we do not want 50 troops to be deployed without a Dáil vote, it is not contrary to our interests. It is precisely the opposite. I want to clarify that. Finally, <i>Anschluss </i>is a German word. It means "join". That is all it means.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_113">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_289">Amendment No. 14 is also about conflict prevention. The triple lock will remain for peace enforcement but I note again that conflict prevention is not legally defined. Preventative force has been used to justify a huge number of resource-driven, economically based wars during history and I do not want the Defence forces involved with such wars in any manner. That is why the inclusion of conflict prevention would be so crucial. It is incredibly disappointing that there has been a completely <i>laissez-faire </i>approach to conflict prevention.</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_114">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_290">On the issue addressed by Senator Clonan, the Minister has already outlined that she took her advice from senior military officers in RACO and PDFORRA. All were satisfied that 50 was a valid number. I took my advice from commandants, lieutenant colonels, colonels, brigadier generals and sergeant majors, company sergeants, sergeants, corporals and privates. In fact, one sergeant major sent me a text this morning asking what it was all about and why we were not just letting this go through because troops need to serve overseas. I took my advice from people who had countless terms overseas, serving with the United Nations, the EU and NATO. In all cases they agreed with the 50 figure.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_115">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_291">We-----</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_116">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_292">I ask Members not to interrupt a Senator in possession or the Minister. It is not helpful to the debate. I call the Minister.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_117" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_293">I will leave it for the Senator to reply.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_118">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_294">Did the Minister decline to respond to the question on conflict prevention?</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_119">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_295">That is entirely up to the Minister.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_120" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_296">No.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_121">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_297">We will put it to a vote but amendment No. 14 is the one that tries to bring conflict prevention back onto the pitch. If it is really about peacekeeping and the tradition of peacekeeping being the core issue, the Minister should remove peacekeeping, if she must, from the triple lock. Obviously, I do not support that but it would be a way to do it. Conflict prevention is the ambiguous space. It does not come under Article 6 missions or Articles 7 or 8. Conflict prevention is an undefined, unknown space. There has been a litany of actions, among them the concept of preventative war, which we have heard from Israel, or the language of the pre-emptive strike, weapons of mass destruction and many other things. Often military action is couched in the language of it preventing another military action. Conflict prevention is undefined. People are really concerned about that. It is unclear and it is the most ambiguous component of this legislation. The amendment would simply bring conflict prevention under the same standard as peace enforcement. There would still be peacekeeping operating without the triple lock - if the genuine focus is the proud tradition and so forth – but conflict prevention, as it is more ambiguous, would require the safety net of Security Council or General Assembly scrutiny and agreement.</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_122">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_298">I will bring in the Minister again.</p>
+        </speech>
+        <speech by="#HelenMcEntee" eId="spk_123" as="#Minister_for_Defence">
+          <from>Deputy Helen McEntee<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_299">Apologies. When we were talking about the numbers again, that is why I said I thought I had responded. I know we have had discussions on this but conflict prevention is an existing legislative term in the Defence (Miscellaneous Provisions) Act 2009, and we are not changing that. The reason I have separated or made clear in the legislation that peace enforcement will still require the Security Council mandate is that it is referenced in Article 53 whereas conflict prevention is not.</p>
+          <p eId="para_300"> On the overall international peace and security architecture, the UN Security Council Resolution 1366, which followed on from the Secretary General's report, which stated that "conflict prevention lies at the heart of the mandate of the United Nations", was one of the first Security Council resolutions. More generally, the term already appears, as I said, as part of that. It involves activities around early warning, mediation, confidence-building measures, monitoring missions, institution building, capacity building and support for political dialogue. It is not in the same family as peace enforcement. It is for that reason that we have separated the two. It is not defined in the previous legislation and the reason we have not defined it now is that it is generally understood. That is not going to change in terms of how we decide to join a mission, whether it is conflict prevention or otherwise. Obviously a peace enforcement mission would be very clearly set out under the Chapter VII missions themselves.</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_124">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T12:50:00+00:00"/></from>
+          <p eId="para_301">Under Standing Order 39, a Senator shall not speak more than once upon a motion, except to close a debate on a motion that he or she is the proposer of.</p>
+          <p eId="para_302">As the Senator is the proposer, I will allow her to speak again, as the Minister has responded.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_125">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_303">I will be very brief because I am conscious of the time and I am aware that others wish to speak. The Minister has described exactly how loose "conflict prevention" is. We know what Chapter VI is. Sadly, we are not applying Chapter VI in terms of peacekeeping any more, but at least the language is there. We know what peace enforcement is. That is there in Chapters VII and VIII. Conflict prevention is language that exists in the case law about how it is being interpreted but we are removing it from the context of a UN safety net so now we do not know how conflict prevention will be interpreted in the future. The Minister mentioned Security Council resolutions that reference it, but we are taking it out of the Security Council context. We are taking it out of the General Assembly context. Right now, to be honest, as it stands, "conflict prevention" is just two words alongside each other that may sit alongside a whole set of other language. There is no safety net in this. The Minister has said that it is not as clearly defined as peace enforcement. It is an ambiguous space and in that context, it is a dangerous space. I remember the language. I remember the use of terms like "weapons of mass destruction". When I was 16, during the first Iraq war, I was tying ribbons. We gave the example of the Taoiseach in a panel discussion with Alistair Campbell talking about how we are all "too woke". Alistair Campbell produced that dossier, which was ambiguous and suggested that there was a preventative need and that there were dangerous weapons whose use needed to be prevented. It is really crucial in this regard. We are signalling to the Minister that "conflict prevention" is ambiguous and unclear. The Minister has suggested that missions like Irini fit under conflict prevention when they include language on economic interests. That is just one clear example of how ambiguous that phrase is. I will finish on that point because I am conscious that we have other sections to get to.</p>
+        </speech>
+        <summary eId="sum_24"> Amendment put and declared lost.</summary>
+        <speech by="#MarkDaly" eId="spk_126">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_304">Amendments Nos. 15 and 16 have been ruled out of order.</p>
+        </speech>
+        <summary eId="sum_25"> Amendments Nos. 15 and 16 not moved.</summary>
+        <speech by="#AliceMaryHiggins" eId="spk_127">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_305">I move amendment No. 17:</p>
+          <p class="indent_1" eId="para_306">In page 15, line 9, after “Nations” to insert “and international law”.</p>
+        </speech>
+        <speech by="#FrancesBlack" eId="spk_128">
+          <from>Senator Frances Black<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_307">I second the amendment.</p>
+        </speech>
+        <summary eId="sum_26"> Amendment put and declared lost. </summary>
+        <speech by="#MarkDaly" eId="spk_129">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_308">Amendments No. 18, 19 and 20 have been ruled out of order.</p>
+        </speech>
+        <summary eId="sum_27"> Amendments Nos. 18 to 20, inclusive, not moved.</summary>
+        <speech by="#ChrisAndrews" eId="spk_130">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_309">I move amendment No. 21:</p>
+          <p class="indent_1" eId="para_310">In page 15, between lines 20 and 21, to insert the following:</p>
+          <p class="indent_2" eId="para_311">“(c) with the prior approval of a United Nations mandate as per the Charter of the United Nations and international law and where it has been established, mandated, authorised, endorsed, supported, approved or otherwise sanctioned by the United Nations General Assembly or Security Council.”.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_131">
+          <from>Senator Pauline Tully<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_312">I second the amendment.</p>
+        </speech>
+        <summary eId="sum_28"> Amendment put and declared lost.</summary>
+        <speech by="#MarkDaly" eId="spk_132">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_313">Amendments Nos. 22, 28, 29, 31 to 34, inclusive, 49, 50, 59 to 64, inclusive, 67, 93 and 94 are related and may be discussed together by agreement.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_133">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_314">I move amendment No. 22: </p>
+          <p class="indent_1" eId="para_315">In page 15, between lines 20 and 21, to insert the following: </p>
+          <p class="indent_2" eId="para_316">“(2A) A member of the Defence Forces shall have resort to the Irish national chain of command and can countermand or refuse to follow an unlawful order or orders from a relevant international force that are in breach of Irish Officers solemn oath of allegiance to the principles of Bunreacht na hÉireann.”</p>
+        </speech>
+        <speech by="#MariaMcCormack" eId="spk_134">
+          <from>Senator Maria McCormack<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_317">I second the amendment.</p>
+        </speech>
+        <speech by="#ChrisAndrews" eId="spk_135">
+          <from>Senator Chris Andrews<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_318">These amendments put in place safeguards to prevent our Defence Forces personnel from being put in positions that would violate our neutrality, our Constitution or international law. Amendment No. 22 provides for members of the Defence Forces to refuse to follow "orders from a relevant international force that are in breach of [their] solemn oath of allegiance to the principles of Bunreacht na hÉireann”, customary international law or the Universal Declaration of Human Rights. These requirements would also ensure that Defence Forces personnel are not deployed under circumstances that would contravene our neutrality and are not deployed with another country, such as Israel, that is subject to provisional measures ordered by the International Court of Justice, ICJ. It would simply be unacceptable for our Defence Forces to be deployed alongside countries indicted for genocide by the ICJ or alongside countries that have not ratified the convention on cluster munitions, the convention on anti-personnel mines or the Treaty on the Non-Proliferation of Nuclear Weapons. The Minister will argue that Ireland would not deploy alongside these sorts of countries and that the Government does not plan or envisage a change to that policy. However, the fact is that if this Bill is passed, the door is open for that happen in the future. It will no longer be possible to rule out Ireland participating in these sorts of missions along with these sorts of countries. Politics and international conditions change and the Government of the day will have the power to sign us up to whichever international mission it sees fit.</p>
+          <p eId="para_319"> I have huge concerns that if the Bill is passed as proposed, without amendments, the Government is putting us on a course away from neutrality and away from our independent foreign policy. This Bill being passed will not end our neutrality and that should be acknowledged. However, Ireland has a strong reputation as a neutral country, built on decades of advocacy for multilateralism and international law, for peace building and as proud peacekeepers under the authority of the UN. We have that reputation today and we will have it tomorrow, but the danger is that this Bill is opening the door to a change in our approach and a slippery slope towards of the end of our neutral status. Taken in isolation, this Bill may not seem to put our neutrality at risk but it does not exist in isolation. Fine Gael has long been determined to dismantle and undermine our neutrality and it is disappointing to see Fianna Fáil getting on board with that agenda. This Government appears determined to align itself with the EU's drive to militarise Europe, create a pan-European defence army and accelerate the ReArm Europe strategy.</p>
+        </speech>
+        <speech by="#MariaMcCormack" eId="spk_136">
+          <from>Senator Maria McCormack<recordedTime time="2026-12-18T13:00:00+00:00"/></from>
+          <p eId="para_320">This Government has made very clear its intention to remove the requirement for a UN mandate in the triple lock. The guillotining of this debate today, which involves skipping so many important amendments, is absolutely shameful. It is cutting off the opportunity for Members to have a meaningful debate in this House.</p>
+          <p eId="para_321"> What is more alarming for me is the Government's rejection of our amendment and the fact that it is not even willing to commit to consulting the Joint Committee on Defence and National Security. A particularly important element of the amendment relates to the role of that committee. It provides that the Minister would consult the committee regarding a potential deployment under the United Nations General Assembly Uniting for Peace resolution. When we are discussing the deployment of Irish troops overseas, surely parliamentary scrutiny and democratic accountability should be central to that process. What possible justification could there be for excluding the joint committee? What is the purpose of having a dedicated committee on defence and national security if we are not going to utilise its expertise and provide its members with an opportunity to scrutinise potential deployments? We are not just talking about routine administration decisions. We are talking about sending Irish men and women overseas into dangerous situations. The committee should have the opportunity to examine the nature of the proposed mission, its objectives, its legal basis, the risks to Defence Forces personnel and its compatibility with Ireland's military neutrality. These are decisions that could have profound consequences for our soldiers, their families and Ireland's international standing.</p>
+          <p eId="para_322"> For generations, Irish men and women have worn blue helmets with immense pride. From Lebanon to the Congo and across the world, members of our Defence Forces have served under the UN flag, building a reputation for Ireland as a country committed to peace. That reputation was not built overnight.</p>
+          <p eId="para_323">It was built through decades of service, sacrifice and, tragically, lives lost. We owe it to those who have served, those who continue to serve and those families to recognise the importance of that legacy. This amendment seeks to protect that legacy by ensuring that UN peacekeeping remains a priority for this Government and future Governments. If the deployment of Irish troops overseas does not warrant consultation with the Committee on Defence and National Security, what exactly does?</p>
+        </speech>
+        <speech by="#FrancesBlack" eId="spk_137">
+          <from>Senator Frances Black<recordedTime time="2026-12-18T13:10:00+00:00"/></from>
+          <p eId="para_324">I will be speaking to amendments Nos. 22, 28, 29 and 31 to 34, inclusive. These amendments are really about our values. The triple lock gave us one simple test: does the UN stand behind this mission? With that test gone, these amendments help fill the gap. Amendment No. 22 says that Irish soldiers' first loyalty is to our Constitution and that they can refuse an unlawful order from a foreign commander. Amendments Nos. 29, 31 and 33 say that our troops will not be sent to protect commercial interests, trade routes or access to oil, gas or minerals. Let us look at Operation Aspides in the Red Sea. The EU authorised naval ships to protect merchant shipping and to use force, where necessary. Is that the kind of mission the Government has in mind? If not, why not write that into law? Amendment No. 28 says that we only serve on missions with human rights monitoring. Amendment No. 32 says that, where a former colonial power is involved, the Minister will first consult the Oireachtas. Irish peacekeepers have been trusted around the world because we never ruled anyone else's land. We have said that many times. Amendment No. 34 says that, where there is a choice, UN missions come first. That is exactly the preference the Minister described on Wednesday.</p>
+        </speech>
+        <speech by="#PatriciaStephenson" eId="spk_138">
+          <from>Senator Patricia Stephenson<recordedTime time="2026-12-18T13:10:00+00:00"/></from>
+          <p eId="para_325">A lot of the amendments I have in this group relate to the company we keep. I refer to amendments Nos. 49, 50 and 59 to 64, inclusive. We do not want to have any involvement in a force that uses cluster munitions as part of its activity. Handicap International has said that 93% of casualties caused by cluster munitions are civilians and that children make up half of those killed. These munitions are commonly used by the IDF in Gaza. The International Red Cross document states:</p>
+          <p class="indent_1" eId="para_326">People who survive the explosion of a submunition are likely to have serious, often multiple blast or fragment injuries. Such injuries include not only damage to vital organs but also the loss of hands and feet. Eye injuries are common. Submunitions also tend to kill or injure several people in a single incident more frequently than other explosive remnants of war</p>
+          <p eId="para_327"> Cluster munitions maim people, cause bodily harm and kill people. The small bombs within them come out and lay over the land. They stay there for a very long time. Children are killed by them most frequently. Why would we want to be involved in that? The Minister will say that some of the people we already go on peacekeeping missions with use these awful weapons. However, we no longer have the legitimacy of the UN, so we do actually need to change how we consider what forces we deploy with. We had the protections of the UN but we will no longer have those safeguards and structures. The forces we associate ourselves with will impact how we are seen internationally.</p>
+          <p eId="para_328"> We are unilaterally rejecting all of these amendments. We are rejecting those on the ICJ and those asking that we do not engage with forces that are actively sanctioning the ICC, that is, the US and Russia. I am sorry, but I do not think we should be going on new missions of this kind. The Minister mentioned on Wednesday evening that we are already on deployment with US troops on KFOR, but I am talking about new missions that do not have a UN mandate. That is the crucial difference. The Minister might say that there are other safeguards in other missions but the EU and OSCE simply do not have the same safeguards or frameworks as the UN.</p>
+          <p eId="para_329"> We always hear this refrain that, if we pass these amendments, it will limit the kinds of missions we can go on and our ability to go on certain missions. That is the point. We want to have limitations placed on the kinds of missions Ireland gets involved with. We want our peacekeepers to be deployed on missions of the highest calibre, missions that are fully in line with international law and humanitarian law. Cluster munitions are inherently indiscriminate weapons. They scatter bombs across wide areas, which then explode. Why would we want to risk ourselves? The states that still use cluster munitions or which have not signed up to the agreement are China, India, Israel, North Korea, Pakistan, Russia, South Korea and the United States. Lithuania left the agreement in 2024, the first party to do so since 2008.</p>
+          <p eId="para_330"> On the issue of the ICJ cases, we are still going to engage with forces that have active ICJ cases against them. That is Israel because of allegations it is committing genocide in Gaza. That is Germany because of a case brought by Nicaragua, which alleges that Germany has breached the Genocide Convention and international humanitarian law by providing assistance and munitions to Israel. That is Russia because of a case brought by Ukraine for obvious reasons. These are countries we are asking that we not engage with because they have active cases against them at the International Court of Justice. We need to have red lines. This Bill ensures we have no red lines. We have no red lines because we are no longer standing by the UN mandate. We have no red lines, protections or safeguards. That is honestly shocking. Countries that have not accepted the jurisdiction of the ICJ include China, the US, Iraq, Israel, Libya, Qatar and Yemen. Why are we not providing that protection in this legislation? This is not a group of countries we want to have military associations with because of the things they do, the deployments they have undertaken and the violations they have overseen.</p>
+          <p eId="para_331"> This does not tell us that the Minister is in any way serious about meeting us halfway. Every perceived restriction or limitation and every attempt we have made to bring the standard of our deployments up or to ensure that standard has been denied and rejected. The Minister will have lots of reasons. She will say that we already do this or that. We no longer have the UN mandate. We should have a higher standard. The idea that we would deploy with forces that use cluster munitions is absolutely outrageous, particularly when the convention was signed here in Ireland. We should be proud of that. We should be fighting for other countries around the world to have higher standards. We should be doing that diplomacy rather than lowering the standards across all countries.</p>
+        </speech>
+        <speech by="#GerardPCraughwell" eId="spk_139">
+          <from>Senator Gerard P. Craughwell<recordedTime time="2026-12-18T13:10:00+00:00"/></from>
+          <p eId="para_332">I understand that, when my colleagues were sitting down to write amendments to this Bill, they did so with the best of intentions and good faith, but words matter. Let us look at amendment No. 22, which states:</p>
+          <p class="indent_1" eId="para_333">A member of the Defence Forces shall have resort to the Irish national chain of command and can countermand or refuse to follow an unlawful order or orders from a relevant international force that are in breach of Irish Officers solemn oath of allegiance to the principles of Bunreacht na hÉireann.</p>
+          <p eId="para_334"> What about enlisted personnel? Are they excused from this? Can an enlisted person follow an illegal order? It is well settled, I believe since the Nuremburg trials, that to say you were following orders is no defence when those orders were illegal, whether you are a private soldier or a general. If you put that into the Bill, where does it leave the enlisted personnel? Where are they in the mix? When we sit down to write amendments, we need to consider that the Army has a chain of command, starting with private soldiers and working the whole way up to generals. If we are going to impose a set of rules on one part, the commissioned officers, those rules must also apply to the non-commissioned officers and enlisted personnel. From that point of view, I do not believe the Minister can accept amendment No. 22.</p>
+          <p eId="para_335"> There has been some discussion about deploying troops in circumstances where there is a commercial interest. This is something that comes up all of the time. I put a lot of my time into cybersecurity and the infrastructure that drives our cyber economy, that is, the cables coming in off the west coast of Ireland and the cables in our international waters. People say that we should let the companies that own them defend them. That is not practical. They have to be defended by military personnel. Our economy depends on it. </p>
+          <p eId="para_336"> While I understand that we should probably not deploy troops to look after commercial interests, I am acutely aware of what is currently happening in the Strait of Hormuz and the impact it has had on the world economy. There comes a time when you have to balance humanitarian needs against military needs.</p>
+          <p eId="para_337">Sometimes, the lines are blurred between the two, and sometimes, military personnel have to be dispatched in order that the world economy can continue to operate and people can be fed. For example, one of the things that comes through the Strait of Hormuz is fertiliser. One of the terms we have heard used here quite a lot is the "coalition of the willing". If both sides of the belligerents in that conflict decided to shut the Strait of Hormuz down altogether, and let us say that a coalition of countries came together and said that they had to open the Strait of Hormuz to ensure that that fertiliser got out to the wider world, one could argue that it was a commercial decision, but one could also argue that it was a humanitarian one. People have to be fed, but we cannot feed people unless we can grow crops and we cannot grow crops unless we have fertiliser.</p>
+          <p eId="para_338"> There is a very narrow line that we sometimes have to walk. I agree with all of my colleagues, in that if we are in a situation like that, then the Government has to discuss that in open Parliament. We have to be honest and straight and explain the rationale behind what we are doing. Regarding the group that is looking at the opening of the north Atlantic, for example, should we have an officer onboard a ship so that we are aware of what is going on with respect to the opening of the north Atlantic to Chinese ships coming into Europe? I do not know, but I know this much: if we are going to do that, we should discuss it openly in Parliament, and we should be unafraid of the consequence of the discussion. Open Parliament and open discussion are extremely important, and that is why words and locking ourselves into positions that may alter in time matter. The very legislation we are discussing is based on legislation from the 1960s. The world has moved on substantially since the 1960s, so from that point of view, I think we need to be very careful in what we wish for. Sometimes, we may be kicking ourselves or shooting ourselves in the foot.</p>
+        </speech>
+        <speech by="#JoanneCollins" eId="spk_140">
+          <from>Senator Joanne Collins<recordedTime time="2026-12-18T13:20:00+00:00"/></from>
+          <p eId="para_339">I am going to speak to amendment No. 67, which is essentially on safeguards. As it has been said so many times in this House and the Dáil, our neutrality is the cornerstone of our foreign policy and has been for a century. Our neutrality is at the core of what we are as a nation, and I am very proud that we are a neutral country, as I am sure the majority of our citizens are. That is what we are here to try to protect. The Minister can insist all she wants that it is not hitting our neutrality, but the Bill represents a serious threat, not just to our neutrality, but to our military neutrality. That is at the core of it. It removes important safeguards and creates a potential for future Governments to make decisions that fundamentally alter Ireland's position on an international stage without the consent of the Irish people. That is what is at the heart of this. It is about consent, trust and safeguards.</p>
+          <p eId="para_340"> The Minister insists that the Government remains committed to Irish neutrality. However, its actions and the provisions in this Bill tell a very different story. If that commitment is genuine, the Minister should accept some, if not all, of these amendments, especially the ones around protecting our safeguards, listening to the people and hearing what issues and fears they have. It feels as if the Irish people have not been listened to on this.</p>
+          <p eId="para_341"> The deployment of Defence Forces personnel overseas is a matter of enormous importance and it must be grounded in international law, peacekeeping principles and the strongest possible safeguards, so not accepting an amendment that asks for safeguards seems like we are going against that and sending our troops out without those safeguards. Our amendment is about ensuring that those safeguards remain in place. It is about preventing a gradual erosion of our neutrality through international agreements and military co-operation that could fundamentally change our foreign policy without any meaningful democratic mandate.</p>
+          <p eId="para_342"> Our independent policy has allowed us to build a reputation as a country that stands up for peace, diplomacy, international law and peaceful conflict resolution. I am not going to take up too much time because I know that there are a lot of speakers and there are five minutes left in this debate, but trust and safeguards are important. The trust of the Irish people is important. That has been eroded since April when the Defence Forces were sent onto the streets during the fuel protests. The Minister is asking those very same people to trust that same Government to send our troops overseas without the safeguards and without the triple lock. She is fooling herself if she thinks that the country has any trust left in the Government.</p>
+        </speech>
+        <speech by="#AliceMaryHiggins" eId="spk_141">
+          <from>Senator Alice-Mary Higgins<recordedTime time="2026-12-18T13:20:00+00:00"/></from>
+          <p eId="para_343">There is a crucial grouping here. Others have spoken in respect of cluster munitions and the question of the conscience of our forces. I want to highlight some of the key areas, which we will not have time to tease out, but I hope that the Minister will come back to discuss them because they were not addressed on Report Stage. The issue of colonialism was not responded to. The Minister may perhaps think of it as an old phrase that we are throwing out there and may wonder why we are talking about it. Colonialism is incredibly pertinent right now. We never got an answer in terms of whether we would serve. In fact, we got the answer that the Government was willing to serve alongside those who were illegally occupying a territory. What side are we on in those contexts? What signal do we send to the world?</p>
+          <p eId="para_344"> In terms of colonialism, we know that there is a deep underpinning in respect of this. In terms of the question of resources, we had a little trial run of how it will look into the future with the balancing of humanitarian concerns with economic ones. Of course, we recall the move from "primarily humanitarian" to "primarily security" that happened in the Mediterranean. Operation Irini now has economic purposes, and Operation Aspides has a specific mandate to protect commercial supply lines, with authorisation to use force in a credible manner where necessary.</p>
+          <p eId="para_345"> There is much that Ireland could be doing as a champion in the world. What we should do is be the voice for peace, international law and a UN where all human lives are treated equally and all countries have an equal voice, but with the language of interests that is creeping in, we are now looking at a two-tier multilateralism where there are the aspirational multilateral positions we take at the UN and then what we sign up to with the countries we prefer, some of whom we are reluctant to challenge on exactly points such as colonialism.</p>
+          <p eId="para_346"> I mentioned West Papua, which is somewhere the UN does not have access to right now. The UN human rights commissioner is not allowed access to West Papua, but the Minister was celebrating signing a trade deal with Indonesia that included massive extractive projects in West Papua. If the Minister takes one of our remaining amendments, amendment No. 28 states that there should be human rights observation. Human rights should be an anchor point on anything that we do because it is about universality. The only mission that did not have human rights observation on it was the mission in Western Sahara, and it was a disaster for that very reason. The human rights clauses that were previously ignored are now no longer being included in some of the trade deals that our Government has negotiated. Human rights should be an anchor, and the reason the colonial frame matters is because the Minister needs to be talking to the defence and foreign affairs committee. I know that Senator Clonan is next, and I will give him the last minute, but the defence and foreign affairs committee will be calling the Minister in for further questioning.</p>
+        </speech>
+        <speech by="#TomClonan" eId="spk_142">
+          <from>Senator Tom Clonan<recordedTime time="2026-12-18T13:20:00+00:00"/></from>
+          <p eId="para_347">I will be quick. British soldiers swear an oath of allegiance to the crown to fight the king's enemies. If we are under command in formations like that, an officer's oath of allegiance to Bunreacht na hÉireann is very important, and since the transmission of orders comes through officers, it is important that they have that thing.</p>
+          <p eId="para_348"> I do not take my advice from a community of decision-makers who have brought our Defence Forces to its knees. The Minister and colleagues are setting their faces against the will of the Irish people in guillotining this Bill. I ask them not to do it. The Irish people do not want to have our sons and daughters fighting foreign wars. This Bill will allow the Government without any reference to the Dáil to send up to 50 heavily armed troops off to any conflict it sees fit, and that will effectively end our neutral status. It is a catastrophic error.</p>
+          <p eId="para_349"> In the Minister's speech, she said that she understood everything.</p>
+          <p eId="para_350">She then went on to talk about peacekeeping, which is no longer possible. That is a contradiction in and of itself. This is a grave error. It is the wrong thing to do at precisely the wrong time. I apologise to the Irish people that we have been unsuccessful in making the Government do the right thing.</p>
+        </speech>
+        <speech by="#MarkDaly" eId="spk_143">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T13:30:00+00:00"/></from>
+          <p eId="para_351">Go raibh maith agat. As it is now 1.30 p.m., I am required to put the following question in accordance with the order of the Seanad of this day: "That amendment No. 22 is hereby negatived, Fourth Stage is hereby completed, the Bill is hereby received for final consideration and the Bill is hereby passed."</p>
+        </speech>
+        <debateSection name="division" eId="dbsect_8">
+          <summary eId="sum_29">Question put: </summary>
+          <summary title="division" eId="sum_30">The Seanad divided: Tá, <quantity refersTo="#ta" normalized="33" eId="qty_3">33</quantity>; Níl, <quantity refersTo="#nil" normalized="17" eId="qty_4">17</quantity>.</summary>
+          <debateSection name="ta" eId="dbsect_9">
+            <p eId="para_352">Tá</p>
+            <p eId="para_353">
+              <person refersTo="#GarretAhearn">Ahearn, Garret.</person>
+            </p>
+            <p eId="para_354">
+              <person refersTo="#NiallBlaneyIND">Blaney, Niall.</person>
+            </p>
+            <p eId="para_355">
+              <person refersTo="#ManusBoyle">Boyle, Manus.</person>
+            </p>
+            <p eId="para_356">
+              <person refersTo="#ParaicBrady">Brady, Paraic.</person>
+            </p>
+            <p eId="para_357">
+              <person refersTo="#CathalByrne">Byrne, Cathal.</person>
+            </p>
+            <p eId="para_358">
+              <person refersTo="#MariaByrne">Byrne, Maria.</person>
+            </p>
+            <p eId="para_359">
+              <person refersTo="#PatCasey">Casey, Pat.</person>
+            </p>
+            <p eId="para_360">
+              <person refersTo="#LorraineCliffordLee">Clifford-Lee, Lorraine.</person>
+            </p>
+            <p eId="para_361">
+              <person refersTo="#AlisonComyn">Comyn, Alison.</person>
+            </p>
+            <p eId="para_362">
+              <person refersTo="#JoeConway">Conway, Joe.</person>
+            </p>
+            <p eId="para_363">
+              <person refersTo="#MartinConway">Conway, Martin.</person>
+            </p>
+            <p eId="para_364">
+              <person refersTo="#TeresaCostello">Costello, Teresa.</person>
+            </p>
+            <p eId="para_365">
+              <person refersTo="#GerardPCraughwell">Craughwell, Gerard P.</person>
+            </p>
+            <p eId="para_366">
+              <person refersTo="#OllieCrowe">Crowe, Ollie.</person>
+            </p>
+            <p eId="para_367">
+              <person refersTo="#PaulDaly">Daly, Paul.</person>
+            </p>
+            <p eId="para_368">
+              <person refersTo="#AidanDavitt">Davitt, Aidan.</person>
+            </p>
+            <p eId="para_369">
+              <person refersTo="#MarkDuffy">Duffy, Mark.</person>
+            </p>
+            <p eId="para_370">
+              <person refersTo="#JoeFlaherty">Flaherty, Joe.</person>
+            </p>
+            <p eId="para_371">
+              <person refersTo="#ImeldaGoldsboro">Goldsboro, Imelda.</person>
+            </p>
+            <p eId="para_372">
+              <person refersTo="#MikeKennelly">Kennelly, Mike.</person>
+            </p>
+            <p eId="para_373">
+              <person refersTo="#EileenLynch">Lynch, Eileen.</person>
+            </p>
+            <p eId="para_374">
+              <person refersTo="#RayMcAdam">McAdam, Ray.</person>
+            </p>
+            <p eId="para_375">
+              <person refersTo="#PJMurphy">Murphy, P. J.</person>
+            </p>
+            <p eId="para_376">
+              <person refersTo="#MargaretMurphyOMahony">Murphy O'Mahony, Margaret.</person>
+            </p>
+            <p eId="para_377">
+              <person refersTo="#LindaNelsonMurray">Nelson Murray, Linda.</person>
+            </p>
+            <p eId="para_378">
+              <person refersTo="#EvanneNiChuilinn">Ní Chuilinn, Evanne.</person>
+            </p>
+            <p eId="para_379">
+              <person refersTo="#NoelODonovan">O'Donovan, Noel.</person>
+            </p>
+            <p eId="para_380">
+              <person refersTo="#FionaOLoughlin">O'Loughlin, Fiona.</person>
+            </p>
+            <p eId="para_381">
+              <person refersTo="#JoeOReilly">O'Reilly, Joe.</person>
+            </p>
+            <p eId="para_382">
+              <person refersTo="#AnneRabbitte">Rabbitte, Anne.</person>
+            </p>
+            <p eId="para_383">
+              <person refersTo="#DeeRyan">Ryan, Dee.</person>
+            </p>
+            <p eId="para_384">
+              <person refersTo="#GarethScahill">Scahill, Gareth.</person>
+            </p>
+            <p eId="para_385">
+              <person refersTo="#DiarmuidWilson">Wilson, Diarmuid.</person>
+            </p>
+          </debateSection>
+          <debateSection name="nil" eId="dbsect_10">
+            <p eId="para_386">Níl</p>
+            <p eId="para_387">
+              <person refersTo="#ChrisAndrews">Andrews, Chris.</person>
+            </p>
+            <p eId="para_388">
+              <person refersTo="#FrancesBlack">Black, Frances.</person>
+            </p>
+            <p eId="para_389">
+              <person refersTo="#TomClonan">Clonan, Tom.</person>
+            </p>
+            <p eId="para_390">
+              <person refersTo="#JoanneCollins">Collins, Joanne.</person>
+            </p>
+            <p eId="para_391">
+              <person refersTo="#NessaCosgrove">Cosgrove, Nessa.</person>
+            </p>
+            <p eId="para_392">
+              <person refersTo="#EileenFlynn">Flynn, Eileen.</person>
+            </p>
+            <p eId="para_393">
+              <person refersTo="#LauraHarmon">Harmon, Laura.</person>
+            </p>
+            <p eId="para_394">
+              <person refersTo="#AliceMaryHiggins">Higgins, Alice-Mary.</person>
+            </p>
+            <p eId="para_395">
+              <person refersTo="#SharonKeogan">Keogan, Sharon.</person>
+            </p>
+            <p eId="para_396">
+              <person refersTo="#AubreyMcCarthy">McCarthy, Aubrey.</person>
+            </p>
+            <p eId="para_397">
+              <person refersTo="#MariaMcCormack">McCormack, Maria.</person>
+            </p>
+            <p eId="para_398">
+              <person refersTo="#ConorMurphy">Murphy, Conor.</person>
+            </p>
+            <p eId="para_399">
+              <person refersTo="#MalcolmNoonan">Noonan, Malcolm.</person>
+            </p>
+            <p eId="para_400">
+              <person refersTo="#SarahOReilly">O'Reilly, Sarah.</person>
+            </p>
+            <p eId="para_401">
+              <person refersTo="#LynnRuane">Ruane, Lynn.</person>
+            </p>
+            <p eId="para_402">
+              <person refersTo="#PatriciaStephenson">Stephenson, Patricia.</person>
+            </p>
+            <p eId="para_403">
+              <person refersTo="#PaulineTully">Tully, Pauline.</person>
+            </p>
+          </debateSection>
+          <summary title="tellers" eId="sum_31">Tellers: Tá, Senators Cathal Byrne and Paul Daly; Níl, Senators Alice-Mary Higgins and Maria McCormack.</summary>
+          <summary title="decision" refersTo="#carried" eId="sum_32">Question declared carried.</summary>
+        </debateSection>
+        <speech by="#MarkDaly" eId="spk_144">
+          <from> An Cathaoirleach<recordedTime time="2026-12-18T13:40:00+00:00"/></from>
+          <p eId="para_404">Out of courtesy, I will allow the Minister to come back in. She spent 13 hours with us on Committee Stage, which is quite extraordinary. I am sure Senators will join me in thanking Martin Hughes and all the staff in Seanad Éireann and all the ushers. I wish you all and your families a very happy and peaceful Christmas and all the best for 2027. I thank the Minister for her commitment to Committee Stage and for being here for 11 hours. It was quite an extraordinary commitment to the Seanad and the debate.</p>
+        </speech>
+        <speech by="#HelenMcEntee" as="#Minister_for_Defence" eId="spk_145">
+          <from>Minister for Defence (Deputy Helen McEntee)<recordedTime time="2026-12-18T13:40:00+00:00"/></from>
+          <p eId="para_405">I thank the Cathaoirleach. I will be brief, because I do not want to detain people any longer. I thank colleagues in this House and in the Dáil for their engagement on this legislation. It is really important legislation. I think we can all agree on that. It is important to point to something said at the end of this debate. It was referenced by a former Member of this House yesterday, and I fully agree with her. She said that we are in a very dangerous position where the democratically elected Members of these Houses supposedly do not represent the views of the people. When we see that the vote was passed by 33 to 17, that is democracy. We as elected representatives represent the views of this House and the Lower House. It is important to say that.</p>
+          <p eId="para_406"> The overall objectives and purpose of this Bill has not changed throughout. The Bill is designed to make sure that the country and the democratically elected representatives of the people of this country decide where our peacekeepers serve, that we have a structure in place to ensure that we have a legal mechanism around suspensions, that we can support our Naval Service in its actions against drug smuggling and drug trafficking, that we can collectively - and where we have differed, we have differed honestly on this - continue, as a country, our proud tradition as a respected contributor to international peace, that we uphold and are true to our values and that we can take actions when needed. That is what we are trying to achieve here. I sincerely thank Senators for their engagement on this legislation.</p>
+          <p eId="para_407"> I want to conclude by thanking our Defence Forces personnel. I mentioned earlier that many are serving overseas in challenging environments, because all missions have their challenges. I thank them and their families for the contribution they make. Members of this House have contributed to our Defence Forces, and I thank them for their service. I thank the Cathaoirleach and all our staff, and I wish everybody a very happy Christmas. I hope you all have a wonderful break.</p>
+        </speech>
+        <summary eId="sum_33"> Cuireadh an Seanad ar athló ar 1.50 p.m. go dtí 1 p.m., Dé Máirt, an 26 Eanáir 2027.</summary>
+        <summary eId="sum_34"> The Seanad adjourned at 1.50 p.m. until 1 p.m. on Tuesday, 26 January 2027.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

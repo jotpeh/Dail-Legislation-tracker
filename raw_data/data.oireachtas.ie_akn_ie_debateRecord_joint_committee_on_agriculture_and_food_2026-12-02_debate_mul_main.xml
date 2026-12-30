@@ -1,0 +1,959 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_agriculture_and_food/2026-12-02/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_agriculture_and_food/2026-12-02/debate"/>
+          <FRBRdate date="2026-12-02" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_agriculture_and_food"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_agriculture_and_food/2026-12-02/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_agriculture_and_food/2026-12-02/debate/mul@"/>
+          <FRBRdate date="2026-12-02" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_agriculture_and_food/2026-12-02/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_agriculture_and_food/2026-12-02/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-30" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="AindriasMoynihan" href="/ie/oireachtas/member/id/Aindrias-Moynihan.D.2016-10-03" showAs="Aindrias Moynihan"/>
+        <TLCPerson eId="DannyHealyRae" href="/ie/oireachtas/member/id/Danny-Healy-Rae.D.2016-10-03" showAs="Danny Healy-Rae"/>
+        <TLCPerson eId="EileenLynch" href="/ie/oireachtas/member/id/Eileen-Lynch.S.2025-01-29" showAs="Eileen Lynch"/>
+        <TLCPerson eId="JoeCooney" href="/ie/oireachtas/member/id/Joe-Cooney.D.2024-11-29" showAs="Joe Cooney"/>
+        <TLCPerson eId="MartinKenny" href="/ie/oireachtas/member/id/Martin-Kenny.D.2016-10-03" showAs="Martin Kenny"/>
+        <TLCPerson eId="MichaelCahill" href="/ie/oireachtas/member/id/Michael-Cahill.D.2024-11-29" showAs="Michael Cahill"/>
+        <TLCPerson eId="MichaelFitzmaurice" href="/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10" showAs="Michael Fitzmaurice"/>
+        <TLCPerson eId="NatashaNewsomeDrennan" href="/ie/oireachtas/member/id/Natasha-Newsome-Drennan.D.2024-11-29" showAs="Natasha Newsome Drennan"/>
+        <TLCPerson eId="PaulLawless" href="/ie/oireachtas/member/id/Paul-Lawless.D.2024-11-29" showAs="Paul Lawless"/>
+        <TLCPerson eId="PeterChapCleere" href="/ie/oireachtas/member/id/Peter-'Chap'-Cleere.D.2024-11-29" showAs="Peter 'Chap' Cleere"/>
+        <TLCPerson eId="SeanKyne" href="/ie/oireachtas/member/id/Seán-Kyne.D.2011-03-09" showAs="Seán Kyne"/>
+        <TLCPerson eId="VictorBoyhan" href="/ie/oireachtas/member/id/Victor-Boyhan.S.2016-04-25" showAs="Victor Boyhan"/>
+        <TLCPerson eId="WilliamAird" href="/ie/oireachtas/member/id/William-Aird.D.2024-11-29" showAs="William Aird"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM THALMHAÍOCHT AGUS BIA</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Agriculture and Food</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-02">Dé Céadaoin, 02 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-02">Wednesday, 02 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 03:30 p.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 03:30 p.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#WilliamAird">William Aird</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#VictorBoyhan">Victor Boyhan</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#MichaelCahill">Michael Cahill</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#ParaicBrady">Paraic Brady</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#PeterChapCleere">Peter 'Chap' Cleere</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#EileenLynch">Eileen Lynch.</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#JoeCooney">Joe Cooney</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#MichaelFitzmaurice">Michael Fitzmaurice</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#MartinKenny">Martin Kenny</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_12">
+                  <person refersTo="#PaulLawless">Paul Lawless</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_13">
+                  <person refersTo="#NatashaNewsomeDrennan">Natasha Newsome Drennan.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">I láthair / In attendance: Deputies Danny Healy-Rae and Seán Kyne.</summary>
+          <summary eId="sum_5">
+            <person as="#Chair" refersTo="#AindriasMoynihan">Teachta / Deputy Aindrias Moynihan sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Common Agricultural Policy Post 2027: Discussion (Resumed)<recordedTime time="2026-12-02T15:30:00+00:00"/></heading>
+        <speech by="#AindriasMoynihan" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T15:30:00+00:00"/></from>
+          <p eId="para_14">Apologies have been received from Senator Paul Daly.</p>
+          <p eId="para_15"> I will first go through a note on privilege. Witnesses giving evidence from within the parliamentary precincts are protected by absolute privilege in respect of evidence they give to a committee. This means that a witness has a full defence in any defamation action for anything said at a committee meeting. However, witnesses are expected not to abuse this privilege and may be directed to cease giving evidence on an issue at the Chair's direction. Witnesses should follow the direction of the Chair in this regard.</p>
+          <p eId="para_16"> Witnesses are reminded of the long-standing parliamentary practice to the effect that, as is reasonable, no adverse commentary should be made against an identifiable third person or entity. Witnesses who are to give evidence from a location outside the parliamentary precincts are asked to note that they may not benefit from the same level of immunity from legal proceedings as witnesses giving evidence from within the parliamentary precincts. They may consider it appropriate to take legal advice on the matter. Privilege against defamation does not apply to the publication by witnesses, outside of the proceedings held by the committee, of any matters arising from the proceedings. We have one witness online today. All the other witnesses are present in the room.</p>
+          <p eId="para_17"> Members are reminded of the long-standing parliamentary practice to the effect that they should not comment on, criticise or make charges against a person outside the Houses or an official either by name or in such a way as to make him or her identifiable. Parliamentary privilege is considered to apply to the utterances of members participating online in a committee meeting where their participation is from within the parliamentary precincts. Members may not participate online in a public meeting from outside the parliamentary precincts and any attempt to do so will result in the members having their online access removed. All of the members participating at this stage are present in the room.</p>
+          <p eId="para_18"> I welcome everyone here today. The agenda for our session is the resumption of the discussion on the Common Agricultural Policy, CAP, post 2027. We have a number of groups of witnesses to hear from. Cuirim fáilte roimh na finnéithe go léir. On behalf of the Irish Farmers' Association, IFA, we have Ms Alice Doyle, Mr. Shane Whelan and Mr. Noel Banville. On behalf of Macra na Feirme, we have Ms Josephine O'Neill, Mr. James McElearney and Ms Rachel Donovan. On behalf of the Irish Cattle and Sheep Farmers' Association, ICSFA, we have Mr. Edmond Phelan, Mr. Sean Sherman and Mr. William Reid. On behalf of the Irish Natura and Hill Farmers Association, INHFA, we have Mr. Colm O'Donnell, Mr. Brendan Joyce and Mr. Joe Condon. On behalf of the Irish Creamery Milk Suppliers Association, ICMSA, we have Mr. Denis Drennan and Mr. John Enright.</p>
+          <p eId="para_19"> The witnesses' submissions have been sent in ahead of the meeting and members have had an opportunity to read over and digest them. I want the witnesses to have the opportunity to have their say on this, so I will allow five minutes per group to read the statements. I know some of the statements are a bit longer but when we have so many groups, I need to keep it to no more than five minutes. We will go to a questions and answers session from there. Those opening statements will last longer than 25 minutes. It means that Deputy Aird will take the Chair before the session opens for questions and answers, but I will be back again afterwards.</p>
+          <p eId="para_20"> I am very conscious that there are many different proposals out there at the minute on the CAP. There is a little bit of goalpost moving as well. I am very much aware of a more recent proposal from the European Parliament, namely, the Cowen proposal, about bringing €45 billion from the mid-term reserve forward and €48 billion to fully ring-fence 10% of the national and regional partnership plans, NRPPs, to see if there is a way of filling the gap in the current proposal. It looks like it could bring it in at around much the same levels as where we are with the combined €93 billion. I would be interested to hear witnesses' views on that Cowen proposal, whether they see it as a way forward, if it would be workable and if there is support for it.</p>
+          <p eId="para_21">I will open it to the first group, the Irish Farmers Association, IFA, to start.</p>
+        </speech>
+        <speech by="#" eId="spk_2">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T15:40:00+00:00"/></from>
+          <p eId="para_22">Go raibh míle maith agat, a Chathaoirligh, agus ag an gcoiste go léir. I thank the committee for inviting the IFA to address it today on this important issue for Irish farmers. I am joined by Mr. Shane Whelan, our senior policy executive, and online by Mr. Noel Banville, our European policy executive. </p>
+          <p eId="para_23"> To a group of experienced public representatives, many of whom are also farmers themselves or from farming families, I do not have to underline the strategic importance of a strong Common Agricultural Policy, CAP. CAP is a long-standing policy that is integral to the economic viability of thousands of family farms and rural areas throughout this country. It is a cornerstone to our broader economic, environmental and social sustainability ambitions, and a constant in our ever volatile and challenging operating environs. To put it bluntly, there is no more important policy to Irish farmers than a strong CAP, but regrettably, and as shared with many of the members at IFA’s CAP lobbying day last October and elsewhere in recent months, the construct and proposals we are presented with for CAP post-2027 are deeply concerning from multiple perspectives. </p>
+          <p eId="para_24"> The members will find in the accompanying appendix some of the key concerns with regard to other constituent components of the multi-annual financial framework, MFF. under negotiation, which we are happy to discuss if required. However, the most substantive issue and cause of concern we have is the proposed CAP budget, which, if passed, would mean CAP would constitute only 15% of the total EU expenditure, a fraction of previous levels, at a time a stronger CAP budget is needed more than ever, and an increased overall EU budget is projected. </p>
+          <p eId="para_25"> Without an adequate CAP budget, the delivery of meaningful supports toward income support, generational renewal, investments and environmental action, etc., may be seriously constrained. </p>
+          <p eId="para_26"> We must acknowledge, and we do, that Europe has new priorities now that were not as pertinent in the past, but the strategic importance of food security has never been more apparent. To paraphrase what the European Commissioner for Agriculture and Food, Mr. Christophe Hansen, said at our recent high-level food security conference, the threats to our food system are real, and they are already here. Food is being weaponised. Europe has the answer to these threats and the powers to withstand them, and it starts with a strong CAP. Food security must be recognised alongside energy in the EU's security and preparedness agenda.</p>
+          <p eId="para_27"> This is very much the IFA’s view, and that of the committee of professional agricultural organisations-general confederation of agricultural cooperatives, COPA-COGECA, of which IFA is a member, forming part of their current CAP Grows our Defence campaign which was launched at the IFA CAP rally in mid-November.</p>
+          <p eId="para_28"> To date, while key files have progressed during the Irish Presidency, the core issue remains. Many Irish and EU farmers will face significant cuts unless the CAP budget is restored. Clarifications with regard to the 10% rural target announced in the European Council President António Costa’s negotiation box extending to CAP interventions is somewhat positive, but in reality, the potential €93 billion from both the 10% rural target and frontloading of mid-term review funds need to be added to the current €293.7 billion ring-fenced CAP allocation and distributed via the CAP allocation key to yield significant dividend. This is something I know the EU Parliament is also considering. This would fully eliminate the €2.2 billion CAP funding deficit currently faced by Irish farmers and rural areas, and be the basis for further progress in meeting the inflationary pressures and increased demands potentially placed on CAP. </p>
+          <p eId="para_29"> While acknowledging we are not at the end point, the upcoming European Council Heads of State budget meeting in Brussels in mid-December will be of huge importance and significance. We need our Taoiseach to stand by CAP commitments he made at IFA’s AGM last spring when he said, "We cannot support a weakening of the CAP budget”. </p>
+          <p eId="para_30"> As things stand, based on the current CAP budget, IFA estimates core income support rates to Irish farmers are closer to minimum average levels than they are to the necessary maximum €240 per hectare. To demonstrate the potential economic consequences, IFA has lobbied strongly here at home and in Brussels with our elected representatives, and for our members we created our interactive IFA CAP hub, which the members are aware of, and which we have used to demonstrate the potential cuts to payments in each county that we are currently facing. The overwhelming sentiment among farmers is one of despair, disbelief and frustration at the proposed cuts. In isolation, these cuts are severe, but for many they follow significant and successive cuts in core income support payments in previous CAP reforms, together with reduced purchasing power given inflationary pressures. There are many anecdotal examples of family farms whose projected CAP receipts would represent but a small fraction of what they were in the past. On-farm resilience cannot be tested indefinitely. Farmers cannot do more with less. </p>
+          <p eId="para_31"> If agreement is reached in December, but full preservation of CAP funding not provided for, focus and attention will have to turn to the next phase; namely maximising funds from the unallocated national regional partnership, NRP, funds, and then to co-financing and the Exchequer to bridge any funding deficit. </p>
+          <p eId="para_32"> We have already seen in many member states that are perhaps somewhat more advanced in the NRP preparations than we are, the challenges of securing additional funding for agriculture when competing directly with other policy areas for a limited allocation of NRP and national funding. However, as a net contributor to the EU budget, receiving 75% of its EU receipts via CAP payments, we cannot concede or accept having to rely on domestic funds to deliver a strong CAP budget. </p>
+          <p eId="para_33"> There is less financial security for farmers for one thing, but of much more concern is that Ireland is projected to provide €5 billion per year at the end of the current EU budget, yet we are in line to get only €1.75 billion per year via NRP receipts. Farmers need the Taoiseach and our Minister for Agriculture and Food to stand up for agriculture now more than ever. Again, I go back to the €93 billion. It is very important that it is brought into the ring-fenced figure. </p>
+          <p eId="para_34"> The proposal to make the areas of natural constraint, ANC, scheme voluntary at member state level, together with the potential to limit levels of support and review existing ANC classifications----- </p>
+        </speech>
+        <speech by="#AindriasMoynihan" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T15:40:00+00:00"/></from>
+          <p eId="para_35">We will move onto Ms O'Neill, on behalf of Macra.</p>
+        </speech>
+        <speech by="#" eId="spk_4">
+          <from> Ms Josephine O'Neill<recordedTime time="2026-12-02T15:40:00+00:00"/></from>
+          <p eId="para_36">Cathaoirleach, Deputies and Senators, on behalf of Macra, I thank you for the opportunity to address the committee this afternoon. The next CAP will be instrumental in securing a future for Ireland’s young farmers. For generations, farmers have depended on CAP supports to underpin the economic viability of their farm enterprises. That remains true today, particularly against a backdrop of rising input costs and falling output prices. However, the next CAP must also address the challenges surrounding succession, actively incentivising, supporting and encouraging generational renewal.</p>
+          <p eId="para_37"> I intend to highlight the key supports Macra considers vital under the next CAP. Macra has repeatedly raised concerns regarding the proposed reduction in dedicated CAP funding. We are calling for a minimum allocation of €10.7 billion to be maintained for Ireland. We cannot accept a 24% cut to the CAP budget. Such a reduction would do untold damage to young farmers already established and, critically, those on the cusp of taking over the family farm. Every effort must be made to secure maximum European funding, followed by maximum national co-funding. Europe must deliver for Irish farmers, but so too must our Government. We welcome the proposals referenced today to maximise the funding available but the proposed €93 billion must be ring-fenced.</p>
+          <p eId="para_38"> Generational renewal can no longer be a talking point. It must become a defining priority of both the next CAP and this Government. Macra continues to call for the mandatory ring-fencing of 10% of CAP funding for young farmer measures. However, funding must be matched by ambition. Disappointingly, we have already seen ambition soften in how the European Commission’s proposed starter pack will be programmed. </p>
+          <p eId="para_39"> Ireland’s negotiating box proposes that member states select a minimum of three young farmer measures, yet Ireland’s current CAP strategic plan already provides for three: the complementary income support for young farmers, a higher rate of targeted agricultural modernisation scheme, TAMS, funding and the young farmer national reserve. </p>
+          <p eId="para_40"> With the young farmer top-up and installation aid now mandatory under the proposals, there is little incentive for member states to go beyond traditional young farmer supports. At a time we need to accelerate generational renewal, why are we negotiating down the very ambition intended to deliver it? Three measures must be a floor, not a ceiling. Macra is calling on the Government to fight for greater ambition under the starter pack. </p>
+          <p eId="para_41"> The next CAP must deliver meaningful progress, not simply repackage existing supports. Central to this is installation aid. Ireland remains the only EU member state not providing this vital starter capital at one of the most financially demanding stages of a young farmer’s career and let me be very clear: installation aid and TAMS are not the same thing. Most European countries provide both for their young farmers. Irish young farmers deserve a level playing field. Installation aid must remain mandatory.</p>
+          <p eId="para_42">Macra has long called for a succession scheme and has repeatedly been told that CAP post-2027 will deliver it. It must. With just 4.3% of Irish farmers aged under 35, we cannot afford further delay. Macra proposes three elements: installation aid, which is also known as the young farmer establishment grant as per the Commission on Generational Renewal in Farming's report; the young farmer top-up retained at the current CAP rate; and a generational renewal payment to the older farmer upon transferring 80% of farm assets to their successor. This is a three-pronged approach ensuring both generations are financially supported throughout the transition.</p>
+          <p eId="para_43"> Access to land remains one of the greatest barriers facing young farmers. Continued financial support for the Land Mobility Service is vital to unlocking opportunities and driving generational renewal. Macra’s CAP position paper also sets out clear definitions of the active farmer and young farmer. Those who take responsibility for the farming business, bear the financial and production risks and hold relevant qualifications or demonstrate experience must be supported. Regarding income supports, the minimum average degressive area-based income support, DABIS, payment must increase. Macra also welcomes the proposed abolition of historical entitlements allowing young farmers to compete on a level playing field. To improve work-life balance and facilitate maternity leave, Macra firmly supports subsidised farm relief. Crucially, these must be long-term commitments not once-off interventions. Young farmers need certainty and continuity. Providing supports only to subsequently withdraw them is neither fair, attractive nor sustainable.</p>
+        </speech>
+        <speech by="#AindriasMoynihan" eId="spk_5">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_44">I invite Mr. Phelan to make his opening statement.</p>
+        </speech>
+        <summary eId="sum_6">
+          <i> Ghlac an Teachta William Aird an Chathaoir.</i>
+        </summary>
+        <summary eId="sum_7">
+          <i> Deputy William Aird took the Chair.</i>
+        </summary>
+        <speech by="#" eId="spk_6">
+          <from> Mr. Edmond Phelan<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_45">I thank the Cathaoirleach and members of the committee for the invitation to address them today. The Irish Cattle and Sheep Farmers Association, ICSA, is very concerned about the direction these negotiations are taking. The money being proposed for agriculture is derisory with potentially disastrous consequences for Irish farmers, especially in the drystock sector where CAP payments essentially equate to farm income. Under the original Commission proposals, Ireland's ring-fenced allocation for CAP income support was estimated at €8.16 billion over seven years. That represented a headline reduction of approximately 24% at a time the MFF is proposed to increase by 50%</p>
+          <p eId="para_46"> The ICSA believes the Commission is using this budget reform to weaken agriculture's position within the EU budget. Moving agriculture funding into the wider national and regional partnership plans means it will have compete with other Government priorities. When there is a problem with health or housing, agriculture will move to the back of the queue. </p>
+          <p eId="para_47"> Funding for rural development will be cut substantially. This is the money that supports schemes like ACRES, Organics, ANC and TAMS. These are not minor extras and must not be allowed to fall away. There is also a proposed requirement for member states to provide at least 30% co-funding for certain schemes. Not every country has the same financial resources and farmers could end up receiving very little support. Ireland must be prepared to provide the funding needed to protect our schemes. The current CAP only costs around 34 cent per EU citizen per day. That represents fantastic value so there is no reason it should be cut. </p>
+          <p eId="para_48"> There is something fundamentally wrong when Europe talks about food security while reducing support for the people who produce its food. Farmers face more environmental and climate requirements yet the support needed to keep their businesses viable is being eroded. If farming is no longer economically viable, land will move into other uses be they forestry, solar developments or something else but solar panels do not produce food. Forestry does not produce food. We cannot replace productive farmland with other land uses and expect those lands to feed people. One could be mistaken for thinking this is EU policy in its mistaken belief that agriculture is the main cause of climate change.</p>
+          <p eId="para_49"> Other countries are investing in food production and reducing their dependence on imports. Europe should be doing the same. Food comes from farms. It does not come from supermarkets. Recent events have shown how international conflict can disrupt shipping and threaten food supplies. Is it wise for Europe to become increasingly dependent on imported food and the shipping routes needed to deliver it?</p>
+          <p eId="para_50"> For Irish farmers, particular issues must be protected. Direct payments must remain meaningful and reach active farmers. ANC payments must remain mandatory because they are vital for farmers in less productive and disadvantaged areas where incomes are lower. We also need proper recognition of the beef, sheep and suckler sectors. These are low-income sectors and many farmers depend heavily on CAP payments to keep their farms viable. These farmers are front-line food producers. We are also facing the possibility of a transitional period because of delays in agreeing the new CAP and putting the necessary systems in place. Farmers cannot not lose out because of this. We have to know how this is going to be funded. </p>
+          <p eId="para_51"> The Government cannot simply sit back and watch agriculture being pushed to the margins. Ireland must challenge the Commission's approach and fight for a properly funded CAP. Food security cannot be achieved by continually reducing the support available to food producers. We all recognise that defence is vital for Europe but food and agriculture are also part of our first line of defence. It is not just armies that march on their stomachs. Europe has more than 450 million citizens and the ability to produce food for them at home is a matter of security. A shiny new data centre is cold comfort if people are hungry. The just-in-time approach may work for car parts but it is not good enough when it comes to food. Europe must protect its own capacity to produce food.</p>
+          <p eId="para_52"> Finally, I want to make a point about young farmers and generational renewal. The ICSA's position is very simple. Farm viability equals generational renewal. We cannot encourage young people into farming while making it harder to earn a living. One can have all the young farmer schemes and grants one likes but if the farm itself is not viable, there will be no generational renewal. People will not leave jobs that pay well to go into a 24-7 job that is not paying. We need a CAP that recognises that farming is a business and that farmers must be able to make a living from that business.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_7">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_53">I invite Mr. O'Donnell to make his opening statement.</p>
+        </speech>
+        <speech by="#" eId="spk_8">
+          <from> Mr. Colm O'Donnell<recordedTime time="2026-12-02T15:50:00+00:00"/></from>
+          <p eId="para_54">The Irish Natura and Hill Farmers Association, INHFA, represents a very distinctive sector of Irish agriculture, including drystock farmers, hill farmers, commonage farmers and those farming extensive livestock systems and farmers with lands designated under the nature directives and have significant environmental, natural, and social importance. Our members farm land that produces a pristine agricultural product while also delivering exceptional value in terms of biodiversity, landscape preservation, water quality, carbon storage, cultural heritage, rural communities and the maintenance of traditional local farming practices.</p>
+          <p eId="para_55"> We believe that the future CAP must be adequately funded, fair in its distribution, practical in its implementation and capable of recognising extensive livestock farming as a contributor to food security and environmental sustainability and public and private good. The INHFA believes that this committee should examine the relationship between agricultural organisations’ funding structures, including levy-based arrangements, and the policy positions they advance on CAP. The INHFA again wishes to put on the record of the House that the committee should support a single definition of a "farmer". We have included it in our detailed submission and can go into it if there are any questions. </p>
+          <p eId="para_56"> The INHFA wishes to highlight that coupled payments do not do not bring additional money into the CAP budget. They simply redistribute existing funding. To finance coupled payments, money must be taken from the pockets of farmers across the country. This potentially means taking up to possibly 25% of every farmer's CAP payment to support selected production sectors. We should remember that this 25% cut is sliced off the ring-fenced budget for the DABIS scheme so it is robbing Peter to pay Paul. Should coupling be introduced, it represents a serious risk to continued supports under animal health and welfare measures that are currently in place like the suckler carbon efficiency programme, SCEP, and the sheep improvement scheme, SIS. Under the proposed DABIS scheme, the INHFA is calling for a uniform flat-rate payment per hectare for all farmers with further targeting, front loading and top ups for those most in need. </p>
+          <p eId="para_57"> Under the proposed farm stewardship scheme, standards replacing good agricultural and environmental condition, GAEC, must establish a clear and achievable minimum standard for all farmers receiving the DABIS payment applicable across all farming systems and land types, including lowland and upland areas. It must serve as the foundation not a barrier preventing farmers from undertaking additional environmental measures.</p>
+          <p eId="para_58">Under generational renewal, the INHFA favours the voluntary rather than the mandatory approach. Farmers should not be forced to retire based on reaching a specified age. Instead, decisions around retirement and succession should remain flexible and take into account the circumstances, while ensuring that effective incentives and opportunities are in place to encourage the transfer of farms to the younger generations. </p>
+          <p eId="para_59"> The INHFA strongly supports the European Commission's position to have the ANC scheme as a mandatory measure to sustain farming in disadvantaged areas. The scheme is based on scientific analysis of biophysical criteria that measure the level of disadvantage associated with these areas. We are also calling for support for a baseline payment associated with the specific requirement in implementing the nature directives, which is proposed under Article 9.</p>
+          <p eId="para_60"> Supports should be strengthened for organic farming so that all certified organic farms shall be deemed compliant with the farm stewardship minimum protective practices and, as commonage farmers deliver an equivalent standard to current organic certification, commonage lands should be eligible for an organic payment at a starting rate appropriate for land types. </p>
+          <p eId="para_61"> We are currently calling for a strong agri-environmental scheme that adequately rewards farmers for the environmental services they provide on an ongoing basis. Importantly, the proposed maximum transition payment under the voluntary transition towards resilient production systems shall not exceed the maximum maintenance payment available to farmers by more than 12%.</p>
+          <p eId="para_62"> The INHFA is calling on the agricultural committee to support a future CAP that is adequately funded, fair, inclusive, farmer focused and that recognises the value of all farming systems and protects the sustainability of family farms, particularly those operating in extensive and disadvantaged areas.</p>
+        </speech>
+        <speech by="#" eId="spk_9">
+          <from> Mr. Denis Drennan<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_63">I thank the committee for the opportunity to speak in front of it. I am going to buck the trend and save a few minutes. There is no point in repeating what has gone before. The ICMSA will call for the Government to advocate for: a substantial increase in the CAP budget; the maximum level of co-funding allowable under EU regulations must be enforced; the protection of direct income supports for active farmer; the introduction of a universal agri-environment scheme available to all farmers; stronger market intervention and risk management measures; and a legally robust definition of "active farmer".</p>
+          <p eId="para_64"> ICMSA rejects any proposal that effectively reduces funding available to active food producers while simultaneously increasing environmental and regulatory obligations. CAP is becoming less relevant as an income support and it is no surprise that active farmers who once saw it as a safety net each year are those who are most likely to exit the industry in the downward part of the boom-and-bust cycle in commodity markets. </p>
+          <p eId="para_65"> With the current CAP reform, simplification, generational renewal and livestock sustainability are seen as key priorities and the following priorities are important in the context of where our sector will go in the next decade. These priorities are protecting farm incomes and addressing volatility, supporting rural resilience, preserving food security, reducing administrative burdens and supporting active farmers. </p>
+          <p eId="para_66"> However, the Commission proposal plans to replace the existing CAP architecture with national and regional partnership plans. This will, in effect, mean that Irish farmers will be fighting with other Irish entities for the moneys outside of CAP. The proposal also plans to reduce guaranteed ring-fenced agricultural funding, merge Pillar 1 and Pillar 2 structures and leave substantial funding decisions to member states. </p>
+          <p eId="para_67"> ICMSA believes there is a contradiction between the stated objective of protecting farm incomes and a proposal that simultaneously reduces guaranteed agricultural expenditure. In respect of the budget, environmental and nature restoration obligations should not be financed from the CAP, additional EU funding instruments should finance new environmental obligations and CAP cannot continue being expected to finance every new environmental policy while simultaneously supporting farm viability. </p>
+          <p eId="para_68"> Members need to consider what has happened in the public sector over the past number of weeks where 10.75% has been awarded to public servants over the next two years and nine months whereas farmers are expected to take a 24% cut over the next seven years. At that, if we want to encourage generational renewal, and we all want that, we can add another 10% to that. We are looking at active farmers producing a lot of product for what is a €20.8 billion export industry. In many cases, a lot of our members have seen cuts of up to 60% in their single farm payment during the past ten years and now they are facing another 34% cut on top of that. We need to compare what is happening to other people in the country and see how our Government is protecting our farmers. It is imperative that this committee and the rest of the elected members fight for at a minimum, a retention of the budget from last time around, and it needs to be index-linked and increased in line with other sectors.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_10">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_69">I thank Mr. Drennan. Given the fact we are facing into a €2.2 billion deficit in the CAP, most of the questions will concern what effect that will have. I propose we have at least two rounds of questions: the first round of five minutes each and then we will have another round. Is that agreed? Agreed.</p>
+        </speech>
+        <speech by="#MichaelFitzmaurice" eId="spk_11">
+          <from>Deputy Michael Fitzmaurice<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_70">I thank the witnesses for coming in. I will do the questions and I ask them to write them down so that I am not delaying as I do not have much time. Ms O'Neill spoke about the young farmer scheme. Is she asking for installation aid on top of the scheme that is there at the moment? </p>
+          <p eId="para_71"> In relation to that, if there is a 24% cut that everyone, and rightly so, is talking about, in regard to women in farming and young farmers - and I acknowledge the need for young farmers - how does she anticipate we divvy out the loaves and fishes? Does she agree that if we end up when the dust is settled that we will have to back it up ourselves to make sure in this country if we are down in the deficit?</p>
+          <p eId="para_72"> My question for the INHFA, ICMSA and IFA concerns the €45 billion that is being talked about. Italy has said very clearly it is not new money but basically bringing money forward. What will happen in the latter end? What are their thoughts on that?</p>
+          <p eId="para_73"> What are the three organisation's definitions of an "active farmer"?</p>
+          <p eId="para_74"> Mr. Drennan referenced the paperwork and he is right in what he said. According to the IFA document, Teagasc figures show the reliance on dairy for income is at 27.3%, sheep is at approximately 120% and beef is at approximately 140%. If they keep hammering this, does the IFA see dairy farmers walking away from being involved in the payment system? </p>
+          <p eId="para_75"> One thing needs to be said to all of the organisations. This reminds me of the Bruce Springsteen song "Dancing in the Dark" for the simple reason that this will be decided in Europe. We can lobby Ministers but at the end of the day, this pot will be decided on in Europe. Ireland has given more money to Europe than it gets back. Let us be very clear on that. This is our taxpayer's money that is coming back to farmers and it is a damnable thing to see such a cut come and we will give €5.3 billion to Europe next year from our Exchequer, as well as getting a cutback to the farmers of this country for food. I would like the witnesses' thoughts on that.</p>
+          <p eId="para_76"> Will Ms O'Neill begin?</p>
+        </speech>
+        <speech by="#" eId="spk_12">
+          <from> Ms Josephine O'Neill<recordedTime time="2026-12-02T16:00:00+00:00"/></from>
+          <p eId="para_77">I thank the Deputy. First, on his question about installation aid and complementary income support for young farmers, we will be looking for both as per the succession scheme I outlined. That succession scheme includes installation aid for young farmers as a payment on beginning their farming career and then complementary income support for young farmers going forward. Not forgetting the older farmer who is transitioning out of the managerial role, the generational renewal payment will support them.</p>
+          <p eId="para_78"> Regarding the Deputy's comments on the 24% budget cut and how we divide the loaves and the fishes, first, we are not lying down and accepting that cut yet. It is up to our European representatives to fight for the maximum budget available to us in Europe. That has not been agreed as of yet and we need to fight for what we can. When we come to Irish shores, it will be up to everyone in this room and in our Government to ensure maximum co-funding for the supports needed to support the farming sector and especially generational renewal and young farmers.</p>
+          <p eId="para_79"> Next is the definition of the "active farmer".</p>
+          <p eId="para_80">We believe that the active farmer is the person who bears the financial and production risks. We have also proposed that our definition of "active farmer" be somebody who holds a relevant qualification or the necessary experience and we are prioritising the farmers who are producing food under our definition.</p>
+        </speech>
+        <speech by="#" eId="spk_13">
+          <from> Mr. Denis Drennan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_81">On the paperwork issue, we have in recent week put forward 20 proposals to the Department of agriculture. We received no response. They are 20 proposals that we think have no effect on our obligations under EU law. We got no response. That is only the start. We will come forward with more proposals.</p>
+          <p eId="para_82"> There was a question about whether dairy farmers will abandon CAP. I would say that dairy farmers will abandon farming with the boom-to-bust scenario that we have gone through. Even in the past five years, we have gone from 55 cent per litre down to 33 cent per litre. That might seem great to a lot of people but they do not understand that the cost of production has increased dramatically over recent years. Where 40 cent per litre might have seemed as if we were in the land of milk and honey a couple of years ago, at the moment we are not covering costs.</p>
+          <p eId="para_83"> Some 99% of full-time farmers probably do not have an off-farm income and are completely dependent on their farms to generate an income, to keep the farms afloat and to pay their bills. We cannot keep going with this boom-and-bust cycle. That is recognised at European level. Commissioner Hansen has said that we have to take income volatility out of the sectors because, with the commitments that are being asked of farmers, especially derogation farmers, under both environmental and regulatory commitments, the finance is just not there to make the necessary investment.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_14">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_84">That is fair enough. I thank Mr. Drennan. If the some of the Deputy's questions were not answered, he can come back in during the second round and ask for answers.</p>
+        </speech>
+        <speech by="#VictorBoyhan" eId="spk_15">
+          <from>Senator Victor Boyhan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_85">I welcome the farm representative bodies. They are always welcome. As always, the standard of submissions we had in advance was high. I have read them so we do not need to go over them again. Clearly and understandably, there are recurring themes. In summary, they are about protecting farm incomes, supporting rural resilience, preserving food security, reducing administrative burdens and supporting active farmers. We are all agreed on that so we need to move on.</p>
+          <p eId="para_86"> There are two things I always look for in a submission. What is the request? What are the outside bodies coming in here and asking of us? One important request jumped off the page and was repeated by the witnesses during the meeting. The Irish Nature and Hill Farmers Association's submission raised the issues of agricultural levies, funding structures and CAP policy. We are dealing with CAP now. It is not just about general and broad statements. It is about the documents that the witnesses presented to this committee for our consideration and shared with us. In its submission, the INHFA made a request. It stated, "The committee should examine the relationship between agricultural organisations' funding structures, including levy-based arrangements, and the policy positions they advance in CAP." In one minute, would its representatives give a response? Perhaps they could tease that out. Are there specific issues or concerns they have in mind that they wish to bring to the committee?</p>
+        </speech>
+        <speech by="#" eId="spk_16">
+          <from> Mr. Brendan Joyce<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_87">I will take that question. Mr. O'Donnell can step in if I need further explanation.</p>
+        </speech>
+        <speech by="#VictorBoyhan" eId="spk_17">
+          <from>Senator Victor Boyhan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_88">I ask Mr. Joyce to limit his response to one minute because I am under time pressure.</p>
+        </speech>
+        <speech by="#" eId="spk_18">
+          <from> Mr. Brendan Joyce<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_89">The background is that we are quite concerned about the report that emerged from this committee's first CAP meeting. It adopted a position of supporting a coupled payment. In fact, the recommendation was to enlarge above 25%. That was verbatim the meat industry's proposal. In fact, the agricultural bodies that came to this proposal were against coupling at that time. That was supported by some farm organisations. They are linked with the meat industry, as potentially is some of their income. We are asking a simple question. We are coming from an independent position. When we look at it, do the research and look at the figures, coupling does not benefit the majority of dry-stock farmers, going forward. A lot of drystock farmers do not want it. That is important. I will ask Mr. O'Donnell to finish that answer.</p>
+        </speech>
+        <speech by="#" eId="spk_19">
+          <from> Mr. Colm O'Donnell<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_90">The report that went from this committee to the EU Commission, the Parliament and the Council stated: </p>
+          <p class="indent_1" eId="para_91">Under Article 11, the Committee recommends that the Government must seek the maximum flexibility in terms of Coupled Income Support for suckler beef and ewe flocks, including advocating for higher thresholds than this Article, given their critical role in the national economy and landscape management.</p>
+        </speech>
+        <speech by="#VictorBoyhan" eId="spk_20">
+          <from>Senator Victor Boyhan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_92">May I cut across Mr. O'Donnell? I am conscious of my time limit. It would be helpful if he could flesh that out in some further correspondence to the committee when we have time on our side. It was a request to the committee and that is why I am coming back to the witnesses.</p>
+          <p eId="para_93"> I will turn to Macra na Feirme. Generational renewal was echoed through all of the documents. Everyone was talking about it. We know that the family farm is at the very heart of agriculture and rural sustainability, and that is where we want it. It was interesting that Macra touched on older farmers and generational renewal payments. Ms O'Neill might talk us through that. It is important. Of course, the older generation is reluctant to cede. Macra talks about 80% and not 100%. Ms O'Neill might tease that issue out because it is clearly an important issue for young people. I am asking about generational renewal and the transfer of land, responsibility and ownership, and even knowledge transfer. All of it is interlinked.</p>
+        </speech>
+        <speech by="#" eId="spk_21">
+          <from> Ms Josephine O'Neill<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_94">I thank the Senator for his question. For us in Macra, succession and generational renewal are all about the transition of the managerial role from the older farmer to the younger farmer. We see now, with only 4.3% of farmers under the age of 35, that there are significant difficulties around succession. That is why we propose the generational renewal payment to try to encourage and financially incentivise the transition of that land from older farmers to younger farmers to give them the start they need. We are conscious that some older farmers may want to stay actively engaged. We recognise and respect that they will play a very important role in supporting younger farmers. That is why we have put in the 80%.</p>
+        </speech>
+        <speech by="#MartinKenny" eId="spk_22">
+          <from>Deputy Martin Kenny<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_95">I thank the witnesses for their opening statements, which we have all read. I have just a couple of questions because time is quite short. The budget is one of the primary issues that we all have to think about. In its submission, the IFA referred to the 10% rural target, the mid-term review funds being front-loaded and the potential that may have. Of course, one of the issues is that front-loading funds is taking money from the future. It is not new money. That is one of the issues I have with that argument. We need new money to ensure that we have a future there. That is a critical issue.</p>
+          <p eId="para_96"> The other issue I wanted to mention relates to a definition. In several of the submissions, there was reference to the definitions of "active farmer" and "farmer", and how that will play out. There is a certain level of fear among many people who are part-time farmers. The reality is that if part-time farmers are taken out, there will not be many left because in many situations, they have to have a job off their farms in order to have an income. There needs to be recognition of that. What do the farm organisations feel is the definition of a "farmer", active or otherwise, and where does the active part come into it? What bar is going to be set around that? That is a matter we need to examine.</p>
+          <p eId="para_97"> Also in regard to farmer-----</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_23">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_98">I will ask the witnesses to answer and we will come back to the Deputy.</p>
+        </speech>
+        <speech by="#MartinKenny" eId="spk_24">
+          <from>Deputy Martin Kenny<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_99">That is fair enough.</p>
+        </speech>
+        <speech by="#" eId="spk_25">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_100">On the definition of "active farmer", we have made it clear from the beginning that it is, as our president has said regularly, a person who calves the cow, lambs the ewe and grows the grain. That covers farmers whether they are pensioners or part-time farmers, or whatever they are so long as they are doing that. All active farmers engaged in food production must be supported by the next CAP.</p>
+        </speech>
+        <speech by="#" eId="spk_26">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T16:10:00+00:00"/></from>
+          <p eId="para_101">I totally agree with the Deputy that the medium-term review is not new money. It is important to reiterate that. It is also important to reiterate that we are not limited to that 10%. There is a need for stronger CAP budgets.</p>
+          <p eId="para_102"> When we talk about the inflationary effect, we want to be closer to the €500 billion than where we are. Under the current construct, we are potentially facing a differential between the original Commission proposal of €8.2 billion and our current €10.7 billion allocation. However, if the available mechanisms, specifically the 10% rural target and the mid-term review, both of which can extend to agriculture and CAP interventions, were added through the distribution mechanism alongside the existing ring-fenced funding, it would benefit Ireland in bridging the €2.5 billion gap. It is also important to note that our analysis in that space shows it would also marginally bring up the ring-fenced allocation for all member states, with the exception of two, where the overall CAP contribution is relatively whole.</p>
+          <p eId="para_103">Mr. Banville has been engaging in the Brussels office with a number of delegations in recent times. If the Deputy would like, it would be good to get feedback from that perspective.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_27">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_104">Is the Deputy happy with that?</p>
+        </speech>
+        <speech by="#MartinKenny" eId="spk_28">
+          <from>Deputy Martin Kenny<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_105">There are other questions in regard to the other organisations.</p>
+        </speech>
+        <speech by="#" eId="spk_29">
+          <from> Mr. Edmond Phelan<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_106">The MFF is increasing by something in the order of 50% so why does the CAP have to be reduced? The CAP is not increasing in line with everything else. Why should there be a reduction?</p>
+          <p eId="para_107"> It is not just about supporting farm incomes. Farmers are the cornerstone of the food industry. They support a much wider industry. As Mr. Drennan said, if a beef farmer gives up, there will be no one to rear the dairy calf. The whole industry could collapse if it is not supported.</p>
+        </speech>
+        <speech by="#" eId="spk_30">
+          <from> Mr. Colm O'Donnell<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_108">To answer Deputies Fitzmaurice and Kenny on the active farmer, our position is that we should continue with what is currently in Ireland's CAP strategic plan. Our definition of an "active farmer" is in line with what is currently there. We propose that an active farmer shall be determined in such a way as to comprise farmers who exercise an agricultural activity on the agricultural area of their holding and actively contribute to food security, and that pluri-active or part-time farmers who are engaged in at least a minimum level of agricultural activity as set out by the member states and are also contributing to food security shall be considered active farmers. That is our definition and it is line with what is currently in the CAP strategic plan.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_31">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_109">I will bring Mr. Banville back in on the next question.</p>
+        </speech>
+        <speech by="#" eId="spk_32">
+          <from> Mr. John Enright<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_110">On the budget, we can talk about frontloading, backloading or whatever we like. At the end of the day, farmers will judge this by what they get in their payments in 2028, 2029, 2030, 2031 and 2032. We can play with figures, funds and everything else, but that is how farmers will judge it. At the moment, we are facing a 24% cut. Young farmers get another 10%, which is a 34% cut. With the full flattening of payments, a lot of farmers are facing a further cut on top of that. We need to be conscious of what we are talking about.</p>
+          <p eId="para_111"> The other issue we have completely ignored so far is income volatility. The milk price went from 34 cent to 41 cent and then to 50 cent. Beef and sheep prices have gone up and down. The cost of inputs has gone everywhere. There is nothing in the CAP to address these issues. For the person who is producing food, it is about how we can deliver a stable income in the long term, whether it be for old or young farmers. We can talk all we like, but young people will not get involved in the sector unless they have a stable, decent income.</p>
+        </speech>
+        <speech by="#JoeCooney" eId="spk_33">
+          <from>Deputy Joe Cooney<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_112">I thank the witnesses for coming in and for their opening statements. Any time there is change, there is concern and that is natural. I ask each organisation to consider the example of a typical farm-run suckler or dry-stock farm in my county of Clare. Based on the CAP proposals that are currently on the table, is that farmer likely to be better or worse off after 2027? This is important. What single change in the talks would make the greatest difference to his viability in the future? I will start with the IFA.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_34">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_113">I will let Mr. Banville in on that.</p>
+        </speech>
+        <speech by="#" eId="spk_35">
+          <from> Mr. Noel Banville<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_114">I will allow Dr. Whelan to answer the question on the average farmer, but we have to think about what might make a difference in the next few weeks. The final European Council meeting is coming up, the budget Council meeting, on 17 December. That is where the budget will potentially be decided. It is a little premature to talk about many of the aspects that have been discussed here today, such as the definition of "active farmer", because we have to know the full budget before we can have these conversations about it.</p>
+          <p eId="para_115"> On what could potentially bridge the gap, a number of people have mentioned the proposal that the mid-term review funds and the rural target would go into the CAP fund. The reason Ireland has always had a fairly decent allocation from the CAP was that Pillar 1 was allocated based on agricultural area. If we have more money within the CAP ring fence, it will benefit the Irish CAP allocation overall. If the €45 billion and €48 billion can go in, that could bridge the gap. We could get back to where we were, potentially with a simpler CAP regulation next time compared with the one we have, so the schemes could be simpler next time around. However, the primary focus has to be on the European Council meeting on 17 December. In the final week of December in Brussels there will be an AGRIFISH Council, a General Affairs Council and a budget Council. All the pressure has to go there to try to get more into the CAP fund to get more back for Ireland.</p>
+          <p eId="para_116"> Deputy Fitzmaurice made a decent point about Ireland's value for money and the taxpayer value for this. As Ireland receives a good bit of money back if there is more in the CAP pot, there will be value for money for the average taxpayer. More will come back to the country in the form of the CAP. It is important for the conversation to stay focused on the next few weeks and what can be done. It is encouraging to see the Parliament getting behind the proposal to get the €93 billion into the ring-fenced amount for CAP.</p>
+          <p eId="para_117"> I will leave Dr. Whelan to take the question on the farmer.</p>
+        </speech>
+        <speech by="#" eId="spk_36">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_118">Specifically, if we end up at the level of €130 per ha, no farmer will benefit from it. On the previous point, the flattening will kick in from 2028 and that impact will be direct. The average Pillar 1 payment, according to the CAP strategic plan 2025 annual report, which includes the BISS, CRISS and young farmers support scheme and a small amount for protein aid, is €245. Even on BISS alone, the minimum is €130. Guys at the maximum level will be at €285, plus the CRISS add-on of €40 per hectare for 30 ha, which is the size of the average operator. There will be significant falls across the board, regardless of what sector people are in, for the vast majority if we end up at the €130 per ha level. I know from the Irish negotiating box that there is provision that the €130, which was the minimum through the Commission, could potentially be lowered to €90 per ha on the rest of the area-based payment to appease some of the member states. As Mr. Banville rightly alluded to, the next few weeks must be 100% focused on the increase in the overall European budget, because a rising tide lifts all boats. If we secure that, we can deliver many good supports.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_37">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_119">Mr. Sherman would also like to say a word on that. Is that okay with Deputy Cooney, or does he want to ask another question?</p>
+        </speech>
+        <speech by="#JoeCooney" eId="spk_38">
+          <from>Deputy Joe Cooney<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_120">I want to get a response from all the organisations.</p>
+        </speech>
+        <speech by="#" eId="spk_39">
+          <from> Mr. Sean Sherman<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_121">The very nature of agriculture is concerning to everyone involved. Young people are not entering, never mind exiting. They are not getting the encouragement required. They cannot farm owing to lots of pressures. Their peers are in good jobs with time off and a good quality of life. We have to examine what is happening here in that context. Agriculture needs continuous guaranteed funding to protect the environmental measures we are all expected to farm with. The youngsters are caught up in their social standards and their available income will not come through in farming. There is a huge concern around succession and generational renewal. The people exiting are concerned because it is a huge asset, but it is turning around a very small margin on a daily, weekly or annual basis. We need to continue the funding in a streamlined manner at all costs to protect the sector.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_40">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_122">I will bring in Mr. Enright and Mr. Joyce to answer Deputy Cooney's question in the second round.</p>
+        </speech>
+        <speech by="#NatashaNewsomeDrennan" eId="spk_41">
+          <from>Deputy Natasha Newsome Drennan<recordedTime time="2026-12-02T16:20:00+00:00"/></from>
+          <p eId="para_123">I thank the witnesses for coming in. Like Dr. Whelan, I was at the meeting in Carlow. As I see it, if we stay at the 24% cut, someone will lose out. One quarter of that room probably will not be here in seven or eight years' time. Who will lose out? Will it be the pensioner who is farming? Will it be the young farmer? Will it be the full-time farmer who is on the farm every day? Will it be the part-time farmer? They all do the same job of putting food on our shelves at the end of the day. It is extremely important that we fight as hard as we can because if we do not fight now, in eight years' time some of those farmers will not be here the next time around. It is more than likely that it will be the young farmers who say that there is nothing here for them and that they cannot raise a family on that.</p>
+          <p eId="para_124">It is not just important to have the farmers still here. It is our food security. We talk a lot about defence and having our country secure. There is no point in having that if we cannot feed ourselves because what we will have is a bigger health budget down the road. We see the Brazilian beef coming in. We do not know what is in it and we cannot rely on the checks that are done on the meat because they are visual checks. You cannot tell what is in the majority of it by visual checks. My trust is definitely not in some of those imports. Farmers farm because they love it but love will not keep your family surviving.</p>
+          <p eId="para_125"> There are a couple of things. What is the Minister saying on the ANC? There is that issue of whether it is going to be up to each member state what they are going to do with it or it they going to keep it. If the witnesses want to come in on that, I might get back in again.</p>
+        </speech>
+        <speech by="#" eId="spk_42">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_126">Before touching on the ANC, I do not think we can accept a 24% cut in the first instance. The 24% cut is only top-line at a budgetary level. When you consider the fall on the flat-rate payment, that 24% could be significantly increased. At an individual farm level, it could be significantly more, and I would encourage farmers to look at the IFA hub on what the potential consequences would be.</p>
+          <p eId="para_127"> On the ANC, as has been alluded to, it was mandatory under the Commission proposal, which has subsequently moved to voluntary, and it is in line with the current CAP regulation. The Minister has said it is his ambition to deliver it, but of equal concern within the proposed regulation is an ability to review the ANC status of individual parcels but also the wording around the payment support component of it. Up to now, because it is pillar 2, it was typically cost-incurred income forgone. The wording in that regard has changed to pay in full or part cost-incurred income forgone. That is certainly something we also need to keep an eye on because it is a core payment for many of our sectors, particularly those more vulnerable sectors in uplands, and it is one we need to support.</p>
+        </speech>
+        <speech by="#" eId="spk_43">
+          <from> Mr. John Enright<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_128">If there is a 24% cut, whether you are a big farmer or a small farmer, everyone is going to lose. It is simple as that. Every farmer is going to lose based on the current policy.</p>
+          <p eId="para_129"> The ANC is currently a voluntary scheme. We would all like to see it compulsory but, under the current CAP, it is voluntary. We had the Minister at our AGM last Friday and he committed to continuing that scheme going forward.</p>
+        </speech>
+        <speech by="#" eId="spk_44">
+          <from> Ms Josephine O'Neill<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_130">I thank Deputy Newsome Drennan. First of all, we should not be talking about who is going to lose out because that gives up the fight. We have to fight for the budget; there is still potential there. For the young farmers, there is great potential in the current proposals but there has to be the ambition there to continue to see them delivered in the regulations. The likes of the delivery of a starter pack can open doors for young farmers and give them the key they need to start. The provision of installation aid could revolutionise Irish agriculture considering that we are the only country in the European Union that does not provide for our young farmers. To begin with, to allow for any of those proposals for our young farmers to be granted and supported, we need a budget and we need that to be 10% ring-fenced funding for young farmers under the next proposal.</p>
+        </speech>
+        <speech by="#NatashaNewsomeDrennan" eId="spk_45">
+          <from>Deputy Natasha Newsome Drennan<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_131">Yes, 100%. What work has been done? Are the witnesses happy with the work our Minister is doing in Europe? It is just a yes or no answer.</p>
+        </speech>
+        <speech by="#" eId="spk_46">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_132">We believe he is working hard but there is still a lot to be done in the next three weeks. I really need to say this: we believe that this is what we are here for today. This committee can exert the pressure. It has the power to exert the pressure on the Minister to do the utmost to deliver.</p>
+        </speech>
+        <speech by="#" eId="spk_47">
+          <from> Ms Josephine O'Neill<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_133">I agree with Ms Doyle. The fight is being done but our MEPs need to work as well to ensure the provisions can be settled for Irish farmers.</p>
+        </speech>
+        <speech by="#" eId="spk_48">
+          <from> Mr. Edmond Phelan<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_134">Basically, no. Last year, the Minister said a 24% reduction was a starting point. We are still at the starting point; we have got nowhere.</p>
+        </speech>
+        <speech by="#" eId="spk_49">
+          <from> Mr. Denis Drennan<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_135">I will tell the committee when we see the answer as regards what the budget is going to be.</p>
+        </speech>
+        <speech by="#" eId="spk_50">
+          <from> Mr. Brendan Joyce<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_136">On this issue, the job is still under way, so the judgment will be at the end of it for all of us in regard to the whole of the process. I think that is important. On the ANC, it is a vital payment.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_51">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_137">We will bring Mr. Joyce back in on the ANC later. We spoke about €2.2 billion being the funding deficit for Irish farmers at the moment, as we speak. We need to keep that in mind. There is no point in running away from that. What is the minimum level of funding Ireland must secure to protect existing farm payments and to prevent further cuts? Can anyone answer that as a quickfire question?</p>
+        </speech>
+        <speech by="#" eId="spk_52">
+          <from> Mr. Noel Banville<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_138">If we get back to where we were. Our position, obviously, is that we wanted an inflation-adjusted CAP, but if we can bring the money back through the €93 billion, you do have a simpler CAP regulation the next time round and that would make a difference in the programmes that could go out. The farmers would perhaps be able to engage with some simpler schemes but with a similar amount of money coming back. That is all dependent on what is decided at the end of December with regard to the budget. I know that is not an exact answer but it is contingent on the budget.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_53">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_139">I have a question for Ms Doyle. I will ask all the witnesses a question. What specific commitments does she want from the Taoiseach and the Minister for agriculture to secure at the December European Council negotiations to ensure the CAP funding is fully protected?</p>
+        </speech>
+        <speech by="#" eId="spk_54">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_140">That the €93 billion is back inside along with the €293 billion, and that it is ring-fenced for agricultural purposes.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_55">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_141">That is grand. I will ask Mr. Reid this question. If the EU fails to restore the CAP budget, what happens?</p>
+        </speech>
+        <speech by="#" eId="spk_56">
+          <from> Mr. William Reid<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_142">It would be a disaster for the country. The whole room is not really addressing the issue here. We are not making any money. The whole thing is gone borderline. There are people really struggling across all sectors but especially the livestock sector. Prices are up and down. We cannot cope with that. We cannot have €8 per kg last year that we badly needed dropping down to €6.60 per kg this year for cattle. In regard to grain, a couple of years ago, because of the war in Ukraine, it was €325 per tonne; it is way down at around €215 per tonne this year, I think. We cannot survive on that. We need CAP payments to be viable. Nearly nothing is viable any longer.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_57">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_143">In farming.</p>
+        </speech>
+        <speech by="#" eId="spk_58">
+          <from> Mr. William Reid<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_144">In farming. I want to emphasise this a bit, now that I am talking.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_59">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_145">I will let Mr. Reid back in. I am just trying to get an answer to these questions. Will Mr. Enright say what level of additional Exchequer funding would be required to bridge the shortfall and how realistic is this?</p>
+        </speech>
+        <speech by="#" eId="spk_60">
+          <from> Mr. John Enright<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_146">In the current proposals, we are getting €8.2 billion. In the last CAP, we got €10.7 billion over seven years. That is the gap. The question is whether they can legally top it up as well. You can top up certain schemes but not other schemes. That is the gap.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_61">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_147">Mr. Joyce, Mr. O'Donnell, or whoever, can answer the next question. How concerned are they that integrating CAP into the wider national and regional partnership plan would leave agriculture competing with other policy priorities and weaken the protection around the farming funding that the witnesses are here to speak about today?</p>
+        </speech>
+        <speech by="#" eId="spk_62">
+          <from> Mr. Colm O'Donnell<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_148">I agree with the sentiment of the question. If we are going to in any way get near to what is currently there, it will mean competing with other Departments within the confines of the Oireachtas for bits of additional money. When we had a ring-fenced CAP budget and a regulation for CAP isolated, it was a far better job for all farmers. Members are getting that quite clear from the room here today. I would definitely be in agreement with a ring-fenced budget for agriculture and a CAP programme in isolation.</p>
+          <p eId="para_149"> In the committee's own submission back to the Commission, in fairness, it proposed exactly this point, but the response it got back from the Commission was that the boat had sailed and it was going to be part of an NRPP, where each member state is allocated a pot of money and then it dishes it out.</p>
+        </speech>
+        <speech by="#" eId="spk_63">
+          <from> Mr. Noel Banville<recordedTime time="2026-12-02T16:30:00+00:00"/></from>
+          <p eId="para_150">It is a very fair point. One thing that I think is significant for Ireland is that we still do not have clarity on who has responsibility for the NRPP at a Government level. Next time round, the CAP will look like it will be a chapter within a broader agreement, so we do not know whether it is the Departments of Finance, public expenditure or agriculture that will lead on forming it. Our core point from the start has been that it is the responsible agriculture committees and Ministers who should have oversight on the NRPP to make sure a strong document comes out for Ireland on that.</p>
+          <p eId="para_151">There are member states that are very advanced in their preparations for the NRPP, and we do not know who is handling it yet at a Government level. That is a very important answer that we need immediately.</p>
+          <p eId="para_152"> The other thing I will add to that is the governance of the CAP. If you drive down any road in Ireland, you will see sheds funded by TAMS and fields and cover crops. It is often very clear where that money came from, such as if it was a TAMS investment. The CAP is easy expenditure to track. If we move to an NRPP model, there will be less clarity on where the money will be flowing within the NRPP overall. When you have a solid CAP, good governance of the CAP and good money going into it, you can see the results in the Irish countryside, in rural areas and in rural communities. That is a really important point on moving in this direction. The governance of the CAP is as important as the money at this point.</p>
+        </speech>
+        <speech by="#EileenLynch" eId="spk_64">
+          <from>Senator Eileen Lynch<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_153">I thank all the witnesses for being here with us and for their presentations. Things have changed quite a lot since they were last before us, and the picture they paint is quite stark, but I think all of us here are very much aware of it.</p>
+          <p eId="para_154"> Could I get the witnesses' views on the partial agreement which was reached in October? I note that someone said we have seen no progress since the witnesses were last here. That is simply not true. A lot was agreed in terms of flexibility and the interim agreement. I appreciate we are still a long way off when it comes to finalising the actual financial element. Even though we will have meetings going on from 16 to 18 December, and it is hoped that we will have a resolution by then, there is a real chance that this may not be fully negotiated by 1 January 2028.</p>
+          <p eId="para_155"> I have two questions. The first is the witnesses' views on the interim agreement which was reached in terms of active farmers and young farmers. Second, do the witnesses think we should be looking also at the need for transitional payments in the event that this is not fully signed off on by 1 January?</p>
+        </speech>
+        <speech by="#" eId="spk_65">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_156">In terms of the interim piece, and combining what has happened across Ireland and even the more recent Costa elements, flexibility is good in the context of keeping the negotiating on the road but, from a farmer perspective, flexibility adds a little more financial uncertainty to this. That is the construct we are coming from. I touched earlier on the fall in the minimum rate back to €90. That would be a concern. There were benefits as to what was brought forward around the degressivity threshold significantly increasing and, likewise, the capping levels increasing and, more recently, the exclusion of the young farmer from those calculations. That would be a positive, as would the move more towards the definition that is proposed, aligned with the current CSP. That would allow member states the ability to define more to their own individual measures but, as I said, there are also significant risks to it. We have touched on ANC already.</p>
+          <p eId="para_157"> Another area that would be probably a little more concerning is the extension of who the beneficiaries potentially are in terms of future payments in that there are a number where active farmers are specified but there are also a large number, including investments, agri-environmental climate measures, etc., that may be extended beyond active farmers. In the construct of a reduced budget, we need to avoid that scenario, although it is within the member state remit to decide where it falls. Particularly in the construct of a defined budget, CAP needs to be utilised for income support and active farmers predominantly.</p>
+        </speech>
+        <speech by="#" eId="spk_66">
+          <from> Mr. Joe Condon<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_158">I would like to draw out the concept that there are some vulnerabilities in the partial agreement as to how some of the definitions are handled in it and in some of the other legal documents coming from Brussels. Basically, the agricultural identity of our members' lands is being diluted by collective terms such as "carbon rich" and "peatland". These are non-agricultural terms. The land use regulation and the nature regulation also have the ability to displace the agricultural status from these areas. The INHFA proposes that this committee in its final report robustly support a definition of our land that is based on the agricultural forage grown and that the current full definition of permanent grassland, including permanent grassland established under local practices, be included.</p>
+        </speech>
+        <speech by="#EileenLynch" eId="spk_67">
+          <from>Senator Eileen Lynch<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_159">We have seen that Sweden is looking at taking money within its own budget from defence into agriculture. As one of the frugals, it is not something it is suggesting in terms of CAP money in the MFF, but do the witnesses think that is not only something we should be doing internally but also something we should be arguing for within the MFF? The argument here is that there is a shortfall of money. Even looking at whether we can get this €93 billion back, while it will reinstate it to what it was, allowing for inflation, it is not enough. Is there an argument there that we can look at other pots in terms of defence and, on the basis of the argument of food security, siphon some of that into CAP and ring-fence that for agriculture?</p>
+          <p eId="para_160"> Mainly to the IFA and to Macra but also to any of the other groups, what have their relation and interactions been with their European counterparts? For Macra, that is with CEJA, and for the IFA it is with other groups involved in Copa-Cogeca. If they are working and lobbying from that point of view, as well as doing this internally, are the witnesses working with other interest groups across the EU?</p>
+        </speech>
+        <summary eId="sum_8">
+          <i>Ghlac an Teachta Aindrias Moynihan an Chathaoir arís.</i>
+        </summary>
+        <summary eId="sum_9">
+          <i>Deputy Aindrias Moynihan resumed the Chair.</i>
+        </summary>
+        <speech by="#" eId="spk_68">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_161">I can take the question about whom we are working with and what we are doing out there. We have been engaging at European level since way back, since 2025, when this was brought up originally. We have been working at local level, national level and European level, particularly through Copa-Cogeca, which we are members of. We have been engaging with the other farming organisations right across Europe. We have engaged with our MEPs regularly. We have engaged with our Ministers here: our Minister for agriculture, our Minister for Finance, the Taoiseach and the Minister of State with responsibility for European affairs. At European level particularly, we have engaged with all organisations out there that are lobbying at that level as well as us lobbying, and we are supporting them. Mr. Banville might tell us whom he is engaging with daily out there.</p>
+        </speech>
+        <speech by="#" eId="spk_69">
+          <from> Mr. Noel Banville<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_162">I thank the deputy president and thank the Senator for the question. One of the important things in the next couple of weeks will be, as the Senator has highlighted, whom we are engaging with. We have to engage with member states that have similar perspectives as ours on the CAP. It was very significant after the last nego box came out, which was made by António Costa, the President of the Council, that President Macron in France said that he will accept not a euro less for the CAP the next time around. France is in a similar position to us in terms of its budget being down. At the level of the Heads of State, there needs to be a coalition of member states that want to get the CAP budget up. From an IFA perspective, we have briefed, I think, 13 organisations - our representatives, our counterparts within Copa - in the past week alone on further ring-fencing, how it could be achieved and what member states it could benefit. It is an important point. Ireland can sometimes be a small voice at the table, and you have to row in behind a coalition of member states that want the same thing and want an increased CAP budget.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_70">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-12-02T16:40:00+00:00"/></from>
+          <p eId="para_163">I welcome all our guests here. I was at an IFA meeting in Carlow on Monday night at which Dr. Whelan gave a very comprehensive presentation about the potential proposals. The very first page was so accurate:, that everything that is there at the moment is proposals and absolutely nothing has been agreed. Ms O'Neill very eloquently said there is a lot more fight left in this yet. That needs to be the message coming loud and clear from here.</p>
+          <p eId="para_164"> I will come to different organisations as I go along. I want to talk specifically about the Barry Cowen plan. I have worked very closely with Barry along with my Fianna Fáil colleagues on it. We all know the challenge with the current proposal that has been put forward, that the farm budget will be cut and that putting what is left into a bigger pot will mean that farmers will have to compete with health, housing, security, etc., for it. As regards Barry Cowen's proposal, for those who might not be aware, he is not just calling for more money. He has found €93 billion that is already in the EU budget and could go to farmers. It comes from two places. One is €48 billion in the rural share. Under the EU's latest draft budget, at least 10% of each country's national plan has to go on rural areas. As it stands, that could be spent on other rural projects, so Cowen is saying we should guarantee it for farmers on top of the CAP money. Then there is the €45 billion, the money held back. Part of each country's plan is held back as a reserve. Countries can put it into farming but they do not have to do so, and that is a challenge. There is no guarantee if it comes early. Cowen proposes to give it to farmers from day one and ring-fence it, so it sorts out the €93 billion.</p>
+          <p eId="para_165"> I am conscious of my time. I will focus just on three organisations at the start, if that is okay. I will start with the IFA. Its opening statement backs adding the €93 billion to the ring-fenced CAP and sharing it out in the CAP key, which is what Barry Cowen and other CAP negotiators have put directly to President Costa. How important is it that that money is shared out in the CAP way? That is my question to the IFA.</p>
+          <p eId="para_166"> I come to the ICMSA with a question. I will give the organisations a minute each to answer. The ICMSA has called for the CAP to be kept at least at today's level.</p>
+          <p eId="para_167">Does it see the Cowen proposal, which is moving existing money into the ring-fenced CAP, as a legitimate way to reverse the potential proposed cuts facing farmers?</p>
+          <p eId="para_168"> My last question is to Macra. Ms O'Neill said very eloquently that she wants Ireland's €10.7 billion protected. The Cowen proposal would bring Ireland back to approximately €10.8 billion. Would that give young farmers in particular the certainty they need? What should the priority be for that money? I wish to start with the IFA, then the ICMSA, and then Macra.</p>
+        </speech>
+        <speech by="#" eId="spk_71">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_169">I thank the Deputy for the question. As has been alluded to, we would very much support the ring-fencing of the €93 billion and distribution through the CAP allocation. To keep it very simple, in terms of the distribution of the CAP allocation, Ireland will potentially get 2.8%, but relative to it being done through the NRRP allocation, because of the farmland variables utilised, Ireland would be getting only approximately 1.5% through the NRRP envelope. This completely removes the €2.5 billion deficit that was ring-fenced and is probably relatively clean. It preserves the CAP budget itself overall, which will be important in terms of future iterations. There are other potential opportunities, delaying Next Generation EU, leveraging from other pillar supports, etc, but this is a clean, simple mechanism. The construct of the single fund itself was designed to minimise funding streams from different sources. Here we have an opportunity to build together-----</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_72">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_170">I take it that the IFA’s perspective is supportive of Cowen's proposal?</p>
+        </speech>
+        <speech by="#" eId="spk_73">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_171">Absolutely. It would fill the gap entirely.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_74">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_172">I thank Dr. Whelan.</p>
+        </speech>
+        <speech by="#" eId="spk_75">
+          <from> Mr. John Enright<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_173">Whatever proposal comes, at the end of the day, do we have at least the same amount of money as in the previous CAP? That is where the decision is going to be.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_76">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_174">Barry Cowen's proposal would allow for that.</p>
+        </speech>
+        <speech by="#" eId="spk_77">
+          <from> Mr. John Enright<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_175">The Heads of State would have to agree to that. That is the critical thing.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_78">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_176">Is it something the ICMSA is supportive of?</p>
+        </speech>
+        <speech by="#" eId="spk_79">
+          <from> Mr. John Enright<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_177">It is, but it has to deliver at least what we have today.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_80">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_178">Over to Macra.</p>
+        </speech>
+        <speech by="#" eId="spk_81">
+          <from> Ms Josephine O'Neill<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_179">Of course we would welcome an increase to the €10.8 billion, which the Deputy mentioned. However, would it give certainty to young farmers? We need the 10% ring-fenced funding to ensure young farmers have certainty in the proposals going forward. Otherwise, where is the money going to come from for the different strategies, starter packs and proposals that are outlined?</p>
+          <p eId="para_180"> The Deputy asked me where the priorities for the money would be, and considering we are nearly at Christmas, it is like a Santa list that I have: first, installation aid for young farmers, the delivery of a succession scheme with the three-pronged approach that we mentioned in our opening statement, schemes and payments that will actually support young farmers actively producing food, and subsidised farm relief service to help promote work-life balance and to help address maternity leave for female farmers. We welcome the proposal of the 85% TAMS grant. Along with all of this, for young farmers, we need simplification and concrete proposals that will provide continuity going forward.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_82">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_181">From where we are at now, in terms of what is proposed versus Cowen's proposal, is Macra broadly welcoming of Cowen's proposal in terms of the funding deficit?</p>
+        </speech>
+        <speech by="#" eId="spk_83">
+          <from> Ms Josephine O'Neill<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_182">Yes, but it must be ring-fenced for young farmers.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_84">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_183">I thank Ms O'Neill.</p>
+        </speech>
+        <speech by="#PaulLawless" eId="spk_85">
+          <from>Deputy Paul Lawless<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_184">I thank the witnesses. We all agree that we are hugely concerned about the deficit in terms of CAP. The fact that Ireland is second only to Germany when it comes to our net contribution to the European project needs to be highlighted, along with the fact that 70% of what we receive back from the European project comes via CAP. It is really clear that any impact of CAP is going to disproportionately affect Ireland given our serious agriculture-based economy and so on.</p>
+          <p eId="para_185"> I was in the Dáil earlier so I may have missed some of the discussion, but in terms of the definition of an active farmer, are all farm organisations in broad agreement in the sense of one single inclusive definition that would essentially encompass all farmers who are farming and have livestock or are producing food generally? Yes. That is very good. Okay.</p>
+          <p eId="para_186"> In terms of how the Irish Government and the Department are doing, are there any specific asks from the farm organisations regarding things they would like to see the Government, our MEPs, the Department, or indeed this committee do in terms of stepping up advocacy over the next number of months?</p>
+        </speech>
+        <speech by="#" eId="spk_86">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_187">I thank the Deputy. Yes, absolutely. It is very clear and we can we can summarise this in a couple of sentences. One of the reasons we are here to address this committee is because we know it can have influence. We have already been engaging and continue to engage at local, national, and European level. We believe this committee, in the next crucial couple of weeks coming up to that date in December, can put a lot of pressure on our Minister for Finance, Minister for agriculture and Taoiseach, who will be making those final decisions in December regarding the budget and making sure that €93 billion is ring-fenced within the CAP framework and we bring it back up near to where we are today. That is our ask. We cannot think far beyond that. We can talk about all the specifics we like here today, but we cannot make any decisions on them. You cannot go shopping until you know what budget and what money you have. It is so important that that CAP budget is delivered with that extra ring-fenced money, and then we can start talking about the specifics within. Our ask of the committee is to please put the pressure on the relevant people we have named and make sure that budget is delivered on 17 or 18 December.</p>
+        </speech>
+        <speech by="#" eId="spk_87">
+          <from> Mr. Denis Drennan<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_188">First, the budget is obviously key. That is the most important bit. We have to ensure the budget, and I do not think a target even of retaining the budget we have is enough. As I said earlier, and the Deputy might have been in the Dáil, the public sector received 10.75% over two years and nine months while we are looking at a 34% cut for farmers over the next seven years. Those facts are polar opposites to each other.</p>
+          <p eId="para_189"> As regards the active farmer, are we happy to continue with the scenario that somebody who has 50 acres, 30 sucker cows, 30 dairy cows, 100 ewes and is growing 50 acres of barley or whatever it is is entitled to the same payment as the person beside him or her with the same 50 acres who tops it once every two years and still qualifies for a CAP payment? That person produces no food. That is the situation we are in. We need to have a proper definition of an active farmer. The farmer who produces food and is adding to the €20.8 billion we export out of the country every year is the person it is important to keep in business. The current proposal as regards what the active farmer is is certainly not acceptable. We need to start targeting the money at the actual active farmer who is producing food. The rules as they are regarding the number of people who still get a CAP payment who cannot meet the minimum requirement livestock stocking rate have to change.</p>
+        </speech>
+        <speech by="#" eId="spk_88">
+          <from> Mr. Brendan Joyce<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_190">I thank Deputy Lawless for the question. Obviously the budget is the crucial element of it, and that has been dealt with by a good number of the speakers here. We share the requirement, and our position has been, that the budget needs to increase and reflect inflation. There is a lot more going on as well with the proposals that have come from both the Commission and the Council of Ministers as well as the trilogues. The active farmer is one of them but there are organisations which have proposed stocking rates that I cannot meet. I am a bloody active farmer in Connemara and I will defend that position. I am farming my land to the maximum capacity that land can carry and I have done it for multiple generations. To suggest that one farmer farming his land to his maximum, delivering an agricultural premium product be left outside some other notional active farmer definition is unacceptable. If members take nothing more out of this, we have to protect every single farmer who is farming his or her land in this country, be they young or old. We will defend that right to the end.</p>
+        </speech>
+        <speech by="#AindriasMoynihan" eId="spk_89">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_191">I wish to get a Brussels perspective on the on the Cowen proposal. Is Mr. Banville ale to tell us whether it is getting traction in Brussels or what is the perspective?</p>
+        </speech>
+        <speech by="#" eId="spk_90">
+          <from> Mr. Noel Banville<recordedTime time="2026-12-02T16:50:00+00:00"/></from>
+          <p eId="para_192">I thank the Chair for the question. To go back to the movement in the last nego box which was presented, it was committed to that the further rural target would have to go towards CAP interventions. However, the distribution mechanism is still not the CAP allocation key. There is movement happening at Council level in terms of bringing this towards guaranteed CAP interventions investment. What is significant about MEP Cowen's proposal is that it has also been backed by the other negotiators on the CAP, so MEP Nardella and MEP Lins.</p>
+          <p eId="para_193">There is a big enough coalition among agriculture stakeholders that supports bringing the €93 billion into the ring-fenced CAP, even for the sake of simplification. We hear the term "simplification" thrown around a lot. It would be simpler if all moneys that were to be directed towards CAP were distributed via the same key, located in the same fund and decided upon by the stakeholders who are most involved. It will be a very important proposal in the next couple of weeks. We need the Heads of State behind it. The Parliament will give consent to the budget, but it is going to be Heads of State who decide the actual quantum or amount of it. That should be the main focus. I hope that answers the question.</p>
+        </speech>
+        <speech by="#DannyHealyRae" eId="spk_91">
+          <from>Deputy Danny Healy-Rae<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_194">I am glad to get this opportunity. I welcome each and every one of the witnesses, especially those from Macra, for coming in here. It is great to see young people interested in farming. I attend a lot of meetings around my county and a lot of the people who are at them are elderly and still trying to carry on. It is great to see the witnesses from Macra here.</p>
+          <p eId="para_195"> I will start on the point Brendan Joyce was making about farming land to the maximum. When I started out, that was the idea. There were grants for reclaiming or draining land. We did our best to improve every bit that we had. We tried to make the farm produce more. Sadly, that is not the way things have gone now. They want fellas to produce less. There are environmental schemes and all of those kinds of things to help fellas not to farm. Those environmental schemes should not come out of the CAP. They should come from some environmental programme. They should not be eating up the money for farmers who are trying to continue to farm, because they are vital. We saw the Government cut the sheep welfare scheme a couple of weeks ago. It was cut by €4 million or €5 million, that is, by €1.50 a ewe. Those fellas are trying to farm in fierce conditions, on hills and bogland. They are trying to bring in sheep. To cut that scheme for them is a disaster.</p>
+          <p eId="para_196"> I hope I will touch on everything that every fella said. The IFA, the €2.2 million and food security are all entwined. We are an island nation, but if we are not going to farm and we are going to cut production every year through one scheme or another, such as different schemes for forestry and solar panels, which are all grand but we are cutting our food production and our population is increasing. There are problems. We had a problem with the export of weanlings a couple of months ago that is dragging on. Things happen when we are an island nation that run into trouble, and it could happen the other way coming in as well.</p>
+          <p eId="para_197"> On incomes, those Macra represents need the installation grant and there needs to be a scheme like there was to help the elderly farmers who are giving up. It is a big change. They may not qualify for the old age pension for one reason or another. The cows will not wait to be fed or to be milked if someone is not at them. At the same time, food must be put on the table. I appreciate young people. The one big problem I see facing every young person going into farming is that, if you go into a job, whether in industry, building or construction, you will be paid every week, but farming does not work that way. There may be years when you only barely survive. If young people build a house, they have to pay the mortgage or they are out on their ear. They have a different way of looking at it. I appreciate the witnesses' perspective, they are entitled to it and they have to survive. If they are going to go into farming, we will have to see after them and ensure they are paid a reasonable wage they can live on. As we know, that is not happening in farming. Deputies Aird and Cooney and I know that you could have a year when you make nothing. That will not do for youngsters who are rearing a family or trying to keep going.</p>
+          <p eId="para_198"> There is one serious thing I want to raise about the cuts. If the thing is going to be cut, I do not want to see happening again what was done before when the quota was cut. That got rid of all the smaller fellas who were milking. There should be no word of a cut for the fellas on small payments. The fellas who are on big payments can suffer it a bit more than the smaller fellas. Maybe I am hurting some fellas, but if it is to be cut, which I hope it is not, there should be no mention of cuts for the fella receiving under €30,000 who is actively farming and trying to stay farming. They are the fellas we have to see after and fight for. I will not agree to any cuts for them. I hope I get support for that.</p>
+        </speech>
+        <speech by="#" eId="spk_92">
+          <from> Mr. Denis Drennan<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_199">In general, I agree with exactly what Deputy Healy-Rae is saying. It is part of our submission that environmental and nature restoration obligations should not be financed from CAP funding. The CAP cannot continue to be expected to finance every new environmental policy while simultaneously supporting farm viability and food production. Additional EU funding instruments should finance new environmental obligations. If we look at our own Government contribution to nature restoration, we see that the only budget announced so far is €20 million. This is where we are looking. Whenever a new environmental or biodiversity crisis pops up, we all look towards CAP. It is not possible to fund them all from CAP.</p>
+        </speech>
+        <speech by="#SeanKyne" eId="spk_93">
+          <from>Deputy Seán Kyne<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_200">I thank the Chairman for letting me in. I acknowledge the work of the cross-party coalition of MEPs, including the EPP member and chair, Norbert Lins, who have made these presentations on the possibility of looking at an additional €93 billion of CAP funding. There is obviously nothing definite about that.</p>
+          <p eId="para_201"> I do not have a lot of time so I will ask some direct questions to the INHFA. I acknowledge its work on the acquisition of the Leenane hill research farm. I particularly acknowledge Brendan Joyce who contacted me and thanked the Minister, Deputy Heydon, and Frank O'Mara from Teagasc for their work. It is great to see that research farm is now in the ownership of the State and will get up and running in the next period of time. Mr. Condon was talking earlier about permanent grassland and the definition of land type. Will he continue on that point and clarify what he was saying?</p>
+        </speech>
+        <speech by="#" eId="spk_94">
+          <from> Mr. Joe Condon<recordedTime time="2026-12-02T17:00:00+00:00"/></from>
+          <p eId="para_202">Perhaps I could read out the nature law that was mentioned. There is an administrative error in the interpretation. It wrongfully misclassifies permanent grassland established under local practices. In the nature law, there is a clear segregation between agricultural ecosystems and Article 4 areas. The alternative interpretation of the text in Article 11(1) is supported by recital 54 and a specific line of text in recital 55, which reads "In the absence of a common method for assessing the condition of agricultural ecosystems that would allow setting specific restoration targets for agricultural ecosystems, it is appropriate to set a general obligation to improve biodiversity". In other words, it was not the intention of the EU to assess agricultural ecosystems through the lens of the nature restoration law definition of "good condition". I will not go into the definition of "good condition", although I have it here in front of me, but part of it requires a "high level of ecological integrity". Everyone knows that, if you farm land, that is not humanly possible. This was described by Dr. Andy Bleasdale of the Department of housing as an unattainable standard. If you set an unattainable standard on agricultural land, you are going to cause that land to fall into the degraded classification. That has already happened, as can be seen by anyone who is interested in looking into the draft nature plan. It can be therefore be interpreted that Article 4 applies to ecosystems that are not agricultural.</p>
+          <p eId="para_203"> We believe there is a compromise position. Land can have a dual diagnosis. It can have an agricultural assessment at farm level under the CAP. Permanent grassland established under local practice can be enshrined at EU level or at the national level. This would need to be supported by a Dáil motion. We have no safeguard for our land under the nature restoration law or the land use change regulation.</p>
+          <p eId="para_204">If this committee does nothing else, it can provide that safeguard for our farmers, our members. At a national level there can be an academic assessment of this land. We believe it does not apply to agricultural land. I do not know if that answers the Deputy's question. Those were a few notes I made.</p>
+        </speech>
+        <speech by="#SeanKyne" eId="spk_95">
+          <from>Deputy Seán Kyne<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_205">I thank Mr. Condon. I will certainly take up that point with the Minister, Deputy Heydon. I hope the committee takes it on board in the context of its report.</p>
+          <p eId="para_206"> Mr. Joyce talked about the active farmer. It is safe to say that you can be an active farmer but also, by requirement, be a part-time farmer. Those are not mutually exclusive. You can be farming your land to your maximum ability but you might not be making a living. You may have to supplement that income. That is not to say you are not an active farmer. It is not to say that you are not using the land to the best of your ability. It is not to say that you are not producing food.</p>
+        </speech>
+        <speech by="#" eId="spk_96">
+          <from> Mr. Brendan Joyce<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_207">I thank the Deputy. That is absolutely correct. We have put forward a single definition of an "active farmer". We stand by that. It represents the vast majority of farmers within this country. We must enforce it.</p>
+          <p eId="para_208"> The Deputy raised Leenane hill farm and his role. It is important that the Minister supported that Teagasc initiative. It is certainly an endorsement of upland and hill farming, and we welcome that investment.</p>
+        </speech>
+        <speech by="#SeanKyne" eId="spk_97">
+          <from>Deputy Seán Kyne<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_209">I will move to ANC. I raised this issue with the Minister, Deputy Heydon, in the Dáil last week and asked about his plans for the interim CAP period and thereafter. He is fully committed to it. He stated that other countries do not have ANC and, therefore, a mandatory requirement may be problematic. However, he and the Irish Government are fully supportive of the ANC, as I am. They are vital for Irish farmers.</p>
+        </speech>
+        <speech by="#" eId="spk_98">
+          <from> Mr. Edmond Phelan<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_210">I thank the Deputy. I will return to what Deputy Healy-Rae said. CAP funding cannot be used for nature restoration. It has to be new money. There are plenty of places from where money can be got. The major tech sector companies have enormous data centres. We saw a programme on the television the other night. Those data centres use 25% of the electricity of this country. They have to get their carbon credits from somewhere. Let them go into nature restoration and forestry in this country and pay farmers for it. There are also airlines and industrial conglomerates. Let money come from those sectors.</p>
+        </speech>
+        <speech by="#" eId="spk_99">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_211">I will come in on Deputy Healy-Rae's question about funding for environmental activity. Funding independent of CAP is needed for environmental actions. It has to be independent. It cannot be funded from our CAP source, either directly or indirectly. It must be funded separately.</p>
+        </speech>
+        <speech by="#MartinKenny" eId="spk_100">
+          <from>Deputy Martin Kenny<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_212">I will follow on from questions that were asked earlier. Ms Doyle mentioned that we cannot have a situation whereby a lot of the environmental measures are funded from CAP. That is paramount because CAP funding is there across Europe to support agriculture and food production. That is primarily what it is for, as well as to ensure a level of affordability for food, on the one hand, and a decent living for farmers on the other. Those are the parameters within which it has been put in place. While environmental measures are important and have a role to play, they must be funded separately and recognised as being funded separately. That needs to be clear in the context of all of this.</p>
+          <p eId="para_213"> That brings me to the point about the additional money that has been talked about, the rural target and the front-loading and all of this money. Obviously this money is not sitting on a shelf in Brussels with nothing earmarked for it. It is not as if someone wandering along could just take it because it would be nice for the farmers. Where is it coming from? What is it earmarked for? Where is it going to come from? Will we have a battle with somebody to get this money? What is the situation? That is a matter we need to get clarity on. I am quite certain that it will not be found behind the couch. The money will have been designated for something. If we are going to ask if it can be pulled in to supplement the CAP budget, which has been neglected, we need to find out where that money is.</p>
+          <p eId="para_214"> While some progress was made in respect of aspects of CAP over the term of Ireland's Presidency of the European Union, we would have expected progress on firming up the budget to establish where we are. To my mind, we have not made progress on that, which is a major disappointment and a failure of Ireland's Presidency of the European Union. I would like to get the witnesses' response in that regard. Were they expecting, as I was, more progress to have been made? Perhaps the representatives of the IFA would reply first.</p>
+        </speech>
+        <speech by="#" eId="spk_101">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_215">Dr. Whelan can come in. The Deputy asked about where the pot of money is and what it is going to be used for.</p>
+        </speech>
+        <speech by="#" eId="spk_102">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_216">I will be brief. It has been designated in terms of the rural target, per the Costa negotiating box, that that is now earmarked for CAP interventions. Previously, the medium-term review was directed towards either agriculture or rural areas. The Deputy is right that it is not new money, but it would give more financial security to farmers were it ring-fenced and added to the CAP overall allocation.</p>
+          <p eId="para_217"> In the context of environmental ambition, it is important to note that there are expenditure targets within the legislation overall and within the MFF. There is a 35% expenditure target for the environment and climate. Within the NRPP, through the last negotiating box, there is a 43% requirement. CAP naturally will filter in towards it.</p>
+          <p eId="para_218"> The Deputy is right about the construct. There is going to be a battle no matter proposal is on the table. We have seen the degree of negotiations ongoing, more recently last Saturday. There are going to be political battles in different quarters. We still have a cohort looking for a reduction in the overall budget. You can see the reduction over time, even though it is still up by 43% on previous levels. In that construct, CAP cannot be decimated as a result. On the other side of the account, a significant number of member states are looking to protect the CAP and cohesion funding.</p>
+          <p eId="para_219"> It is also important, as Mr. Banville touched on, to develop those collaborative arrangements. Even within those cohorts are countries looking to depress the overall European budget. We need to tap into preserving CAP in that context as best we can.</p>
+        </speech>
+        <speech by="#" eId="spk_103">
+          <from> Mr. Brendan Joyce<recordedTime time="2026-12-02T17:10:00+00:00"/></from>
+          <p eId="para_220">On the budget, the ultimate test of the CAP negotiation is whether we can deliver a full budget. Where the money comes from, as Mr. Enright said earlier, is irrelevant. The crucial aspect is that farmers have the full budget at the end of the process.</p>
+          <p eId="para_221"> I will make a point on designations and the CAP paying for environmental elements. Many people have said that we need to have a separate environmental budget. I have SAC and SPA land that was designated by Europe. It has told us that the only funding mechanism for it is the CAP. We have heard that the CAP is not going to fund that, going forward. I have no difficulty. I would support a big budget of some other kind. However, under no condition can I be sold out in the meantime. I am delivering 26 notifiable actions on my farm under the current Natura regulation every single day. Every single one of those must be considered before I open a ditch or put up a fence. Before I change the stock type on my farm, I must notify a ranger. That is the level of intrusion on my land today. The nature restoration law has fired another lot in. The only mechanism is CAP. I have heard people say in a vacuum that we must source another budget. There is no other budget. There are 35,000 farmers in this country listening to us today. We cannot survive without being party to that CAP. The State has signed up to these regulations on our backs. The funding is not for the designations. I remind the committee of that. We have never been paid for our designation and the level of cost. The same is true of the nature restoration law. That is even more imposing. We have yet to see it through. I have seen that on a day-to-day basis. I have no problem if we put another budget in place but do not talk about pulling money and taking away an environmental payment from farmers who have to live with the demands every single day. That is only a caution. It is not a knock to anyone. We all share. We can put a budget in place but do not talk about it in a vacuum. It is very important that the designations that are there and the farmers who are farming that land are not excluded. There is a lot of talk about active farmers and other terms. I am forced. I am at the maximum of what I am allowed to carry on my land. That is a crucial point.</p>
+        </speech>
+        <speech by="#" eId="spk_104">
+          <from> Mr. William Reid<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_222">Of course, we are disappointed with the progress being made. It is said it is only a 24% cut. To allow for inflation, it is actually 38% from where we begin. Going forward, that payment for the next years is going to be even worse. It is going to be worthless in a few years' time. It addresses nothing about generational renewal. Why would any young person want to farm in Ireland? I wish to read out something that may answer a little bit of what Mr. Joyce has been saying. Irish farmers have never been asked to more. Alongside producing safe high-quality food and contributing to food security, farmers are expected to reduce greenhouse gas emissions, improve water quality, restore biodiversity, protect animal health and welfare, protect soils, store carbon, maintain Ireland's landscape, support thriving communities, create the conditions for generational renewal and meet increasingly demanding regulations and standards. We simply need an awful lot more money to do it. We are already doing all that and it almost sounds like we are getting no thanks. What has gone wrong in Brussels and with the people who make the decisions is that they have grown accustomed to a plentiful supply of cheap food. They take it for granted. It can change very quickly.</p>
+          <p eId="para_223"> When the war began in Ukraine, the price of grain shot up around three times for every tonne. It has crashed again. We have seen the price of cattle go up and then it has crashed. The amount of money lost in farming in Ireland in the past couple of years is phenomenal. Anyone who bought a calf this spring, reared it and is selling it at the minute has lost money on a sook calf. What is happening out there is horrendous. I do not think any policymakers realise what is happening. I would almost give a warning to members to take back to wherever this report is going. There are only nine meals between civil society and anarchy. We have seen a lot of protests in Europe over the summer.</p>
+        </speech>
+        <speech by="#" eId="spk_105">
+          <from> Mr. Denis Drennan<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_224">As Mr. Joyce has said, we cannot forget that the man milking the cow has not made a bob for the past 14 months. On the environmental schemes, at the moment we are talking about nature restoration, biodiversity loss and habitat loss, the climate crisis and global warming, and CAP is going to be the solution. Thirty-five years ago, my parents were in the rural environmental protection scheme, REPS 1. The maximum payment was £5,000. If I am in ACRES at the moment, the maximum payment is €6,000 for an individual farmer. Thirty-five years later, it is the same payment. What other sector would tolerate that? We are supposed to be in a crisis now that we were not in back then.</p>
+        </speech>
+        <speech by="#JoeCooney" eId="spk_106">
+          <from>Deputy Joe Cooney<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_225">We are well aware that many farmers are operating on hills, commonage and designated lands. If we take the likes of the Burren in my own county of Clare, what would be a fair dedicated payment for SAC and SPA land? How should the next CAP, which is very important, ensure that a farmer is rewarded for maintaining these environmentally valuable landscapes rather than being disadvantaged by the restrictions attached to them? What are the INHFA's views on it?</p>
+        </speech>
+        <speech by="#" eId="spk_107">
+          <from> Mr. Colm O'Donnell<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_226">I thank the Deputy. What would be a fair payment for lands that are designated? It is not easy to answer it. A more prudent way would be to see what is available. In the Deputy's own area, there was the BurrenLIFE programme that gave a decent payment. We had REPS. Since that time, the environmental payments have decreased. There is an additional baseline cost with designations that has never been paid for or acknowledged by Ireland. Mr. Joyce talked about 26 actions requiring consent on his farm. That is a burden. If you go to a bank, your land is devalued from collateral if it an SAC or if it has a burden attached to it. These lands are the most pristine lands in Europe - valued lands - and yet this has not been acknowledged. Under Article 9 of the current draft regulation, there is an opportunity here for the first time to give a baseline payment to acknowledge those additional costs associated with the burden of the designation. We recommend that this committee would finally acknowledge that and recommend to the two Ministers associated with designations, the Department of agriculture and the National Parks and Wildlife Service, that they would acknowledge and pursue this. We are not looking for something extra. We are looking for something that is long overdue. I hope the committee will take that on board.</p>
+        </speech>
+        <speech by="#JoeCooney" eId="spk_108">
+          <from>Deputy Joe Cooney<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_227">It would be fabulous for these farmers who are involved in these areas to get something into the future where they have been disadvantaged in the past because of the number of restrictions that have been on their property.</p>
+        </speech>
+        <speech by="#" eId="spk_109">
+          <from> Mr. Colm O'Donnell<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_228">There was a payment in REPS, but when REPS finished, the designation remained. Your hands are tied behind your back. You do not have that freedom to farm your land. It has to be acknowledged. If there is a good scheme in there, a farmer might get a decent payment for a couple of years and then it is pulled, but the burden of the designation remains. That has not been acknowledged. We need to see that in Ireland's CAP strategic plan finally this time.</p>
+        </speech>
+        <speech by="#JoeCooney" eId="spk_110">
+          <from>Deputy Joe Cooney<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_229">Very good. I thank Mr. O'Connell. On the ANC scheme, the IFA will probably answer this question. It is very important for any farmers who work land with the natural constraints and limited scope to increase output. How concerned is the IFA that the changes to the ANC scheme could move support away from these farmers and what safeguard should Ireland seek in the final agreement?</p>
+        </speech>
+        <speech by="#" eId="spk_111">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_230">I thank the Deputy for the question. As we touched on previously, the current position is in line with the existing CAP strategic plan. As the Deputy fundamentally said, it is a core payment, particularly for the more vulnerable sectors and uplands. It is also one the easier schemes administratively to implement. We have a concern in the construct of what budget will available toward it. The ANC is probably one of the schemes for which previous budgets levels have not been reinstated. At a minimum, we would need that to be reinstated to the €300 million it would have been in the past plus allowing for inflationary pressures. The concern about the wording within the regulation is the ability to reclassify some ANC land and extend it to other categorisation of land. On the degree of support in terms of the wording, currently it is cost incurred and income foregone and that it would be limited to that. Now, the wording seems to be that it would be in full or part-payment of cost incurred and income forgone. From our perspective, the cost incurred and income forgone principle in and of itself does not allow pure income support, and certainly we do not by any means want it to do that in any regard.</p>
+          <p eId="para_231"> Regarding the SAC, there needs to be permanent compensation for the designation that is incurred on the lands given the significant challenges that they have with the devaluation, the management restrictions on it and the challenges with utilising land by way of on-farm investment and future generational renewal. The other consideration in the context of the environmental ambition is what happens with the eco payment, which traditionally would have been a core payment under Pillar 1. While that measure may be carried forward in the new agri-environmental measure, it is important that the 25% traditional Pillar 1 would be preserved for income support and that that would be factored in in terms of whatever flat-rate payment that materialises.</p>
+        </speech>
+        <speech by="#JoeCooney" eId="spk_112">
+          <from>Deputy Joe Cooney<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_232">Macra na Feirme might make a comment. I did not get a chance to get to it. My time is nearly up. I compliment all the organisations that are doing fabulous and fantastic work on behalf of the farming communities in this country. Ms O'Neill might have a few words to say.</p>
+        </speech>
+        <speech by="#" eId="spk_113">
+          <from> Ms Josephine O'Neill<recordedTime time="2026-12-02T17:20:00+00:00"/></from>
+          <p eId="para_233">I thank the Deputy for his kind words. Regarding the ANC, Macra is wary of the voluntary provision of ANC as a scheme. To touch on previous comments that I have not come in on around different areas that have been discussed, we talked about the partial agreement. That was also previously discussed. When that was agreed, Macra welcomed that the budget did not decline for the CAP, unlike other elements of the MFF. In fairness to the Irish Presidency, there was a lot of hard work done there. We were also heartened that the installation aid was retained as a mandatory element.</p>
+          <p eId="para_234">However, we were disappointed with certain features, such as the lowering of the ambition around the starter pack. We believe the starter pack should be packed with the tools a young farmer needs to get them started and should not be stripped back to the bare essentials. We cannot expect young farmers to begin their careers and build a future in European agriculture with an empty backpack to start their journey. They are important elements for us as an organisation. Our ultimate aim is that 10% ring-fenced funding must be provided as a mandatory measure and not as a recommendation, as it currently stands.</p>
+        </speech>
+        <speech by="#JoeCooney" eId="spk_114">
+          <from>Deputy Joe Cooney<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_235">As Deputy Healy-Rae said earlier, it is great to see young people like Ms O'Neill getting involved. Fair play to her.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_115">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_236">I have a couple of questions. The tone of the meeting has changed a lot. We started off-----</p>
+        </speech>
+        <speech by="#AindriasMoynihan" eId="spk_116">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_237">You were in the Chair.</p>
+        </speech>
+        <speech by="#JoeCooney" eId="spk_117">
+          <from>Deputy Joe Cooney<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_238">We were supposed to have seven minutes and he only gave us five.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_118">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_239">I should have given 12 altogether. On a serious note, farming organisations came here today. A letter came from the IFA asking that we would meet them and it was proposed and seconded. Then, the Chair wrote to all the other farming organisations to ask if they wanted to come in. We are talking here about a proposed cut of €2.2 billion. In my opinion, the mood has changed today that we are going to have another something in, let it be the Cowen - I do not care what it is called - and it is a way of solving this. I am a little bit nervous from the point of view that the reaction is going to go out that it is all done and dusted, the very same budget as the last time, all go home and everything is done and dusted. I will put my neck on the line; I do not think that is what is going to happen. This is a very important meeting, where, as we speak, it is €2.2 billion that will be taken from the Irish farmer. It does not matter what they are doing; it is the Irish farmer at the end of the day. At the end of the day who will decide where the cuts will be? Macra na Feirme wants 10% ring-fenced funding and I agree with that 100%. We are talking about where the funding for the regeneration scheme and all the other schemes will come from. That is why I am saying maybe we can all go home very happy this evening and say that everything is hunky-dory because it was proposed at the meeting here today. That is why I am saying, with my hand on my heart, that the mood of the meeting is changing but nothing has been solved. We are going to be down €2.2 billion. Can any farming organisation or individual tell me with confidence that this will not happen? Nobody is answering me. We have no guarantee. This is the importance of this meeting. The witnesses are telling us to go back to our chief negotiators, among them the Minister for Finance and the Taoiseach. They are the people who, at the end of the day, will sign off on this and say yea or nay. I have been told that it is an easy-fix situation. We have to be very careful with that, because everybody here has to make sure that as much pressure as physically possible is put on every politician to make sure this is delivered. That is where I am at and I have not changed.</p>
+          <p eId="para_240"> I was asking questions thinking we were going to get some cut. I am not going to say what it is. I do not want to be talking down. I want to talk up that we get more but I am concerned, because this is my meeting and I need these questions answered for the people I represent, who are the same as the people here today. What safeguards are needed to ensure that the smaller margin, disadvantaged farmers are protected from deductions in areas of natural constraint, ANC, payments when these become voluntary for member states? People are asking me this question every day. Maybe I am wrong, and if I am, I will admit it, but I am afraid that we are going to take a cut and I want to know from whose pocket the money will be taken. It is very simple.</p>
+        </speech>
+        <speech by="#" eId="spk_119">
+          <from> Mr. Edmond Phelan<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_241">I agree completely with the Deputy. The ANC payment is vital, especially in the western part of the country. It is probably more important in the west than the single payment was for a lot of people. As to where money can be found, it would be lovely if this €93 billion comes, but we do not know yet. A few weeks ago, we had public sector pay talks. There was €3 billion found down the back of the couch somewhere for the next two years. It can be found if the will is there. If those talks had started with the Government saying there would be a 24% reduction and it cannot pay any more, we would not be here today because the lights would not be on. That is the reality of the situation. Farming has to be taken more seriously.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_120">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_242">The other question-----</p>
+        </speech>
+        <speech by="#AindriasMoynihan" eId="spk_121">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_243">I have three of them keen to answer you.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_122">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_244">I know, but it is my time so I can ask the questions. We are talking about generational renewal on the one hand and then we are talking about cuts. That will affect the price of anything people are engaged in in farming, it does not matter if they are rearing hens, sheep, ducks, anything. What good is talking about ring-fencing money for something that there is not a week's wages in? We can see the pressures at the moment. What will happen if there is a reduction? It is very simple. Go ahead, whoever wants to answer.</p>
+        </speech>
+        <speech by="#" eId="spk_123">
+          <from> Mr. John Enright<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_245">From the ICMSA's perspective, I do not think our tone has changed. There is a massive challenge here in delivering a budget. There is a proposal, but at the end of the day, we are facing a 24% cut in our payments. We said earlier that a 24% cut will affect everybody. Deputy Aird mentioned no income from farming. The issue of volatility has been ignored in the CAP discussions. There is nothing there, let us be straight about it, from the point of view that if I am producing food today as a farmer, be it beef, dairy, tillage or sheep, there is nothing to address volatility in the marketplace. Our position is that we want to see the budget maintained at least at its existing level. If it is below that, choices will have to be made. That is the reality. Our tone has not changed. The responsibility is with the Government today to deliver the maximum possible budget to Irish farmers.</p>
+          <p eId="para_246"> The ANC will be a decision for the Government of the day to deliver that. It is an essential scheme for farmers.</p>
+        </speech>
+        <speech by="#" eId="spk_124">
+          <from> Ms Josephine O'Neill<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_247">To Deputy Aird's comments about the budget, we came here today in the knowledge that we had to fight for an increased budget. We do not leave here today with this positive sense that the problem has been solved. We are not resigned, however, to the fact that the budget is as it is. The fight is there. We are consistently engaging with elected representatives such as MEPs Norbert Lins and Maria Walsh to highlight the concerns of young farmers.</p>
+          <p eId="para_248"> It was previously asked about our engagements with our European counterparts. In CEJA we have engaged with the Commissioner for Agriculture and Food, Christophe Hansen. Just last week, the CEJA president, Peter Meedendorp, met Ursula von der Leyen regarding the key concerns of young farmers about the CAP. We will continue to fight for this. As has already been said, if the European element cannot fill the gap, the Irish Government will have to find the money and make sure our farmers do not pay the price of this proposed budget cut. Contrary to comments made here today, there are young farmers who want to farm. They are out in yards across the country every day with their shoulders to the wheel. It is now time that our elected representatives in Europe and Ireland put their shoulders to the wheel to make sure we have a future.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_125">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_249">Everybody was a young farmer once. I hope everyone understands that. I just want to say that we are €2.2 billion down. That is what I am terrified of.</p>
+        </speech>
+        <speech by="#" eId="spk_126">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T17:30:00+00:00"/></from>
+          <p eId="para_250">Absolutely, 100%. No one can leave here under any misconceptions. The focus for everybody has to be to bridge the deficit. What we brought forward in our proposal is the mechanism to do that. We have not said that it is being achieved. I do hope it is something the committee will bring forward. To date, our focus has been on the budget and it will be until that is received. As we mentioned in our opening statement, given that Ireland is already contributing €5 billion to the European budget, we have to get a return from that. As provided for at the moment, we will get €1.75 billion. We need to focus on the European budget before we go back and focus our attention on the Exchequer and the maximum co-financing. We will press that button when we need to. However, in the short term, the focus has to be on getting the European budget. We have developed our IFA CAP hub to show the potential impact at farm level. Our president, Francie Gorman, was at demonstrations last week in Strasbourg. He will be in Brussels at the time of the Copa-Cogeca meeting.</p>
+          <p eId="para_251">Also, the IFA has arranged demonstrations in three cities - Galway, Cork and Dublin - on 14, 15 and 16 December and we hope to see all the representatives there.</p>
+        </speech>
+        <speech by="#NatashaNewsomeDrennan" eId="spk_127">
+          <from>Deputy Natasha Newsome Drennan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_252">On what Deputy Aird was saying about farmers, it is not just them; it is our rural communities.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_128">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_253">Absolutely.</p>
+        </speech>
+        <speech by="#NatashaNewsomeDrennan" eId="spk_129">
+          <from>Deputy Natasha Newsome Drennan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_254">There are so many businesses this will affect so it is not just the farmer. The IFA's opening statement referenced the risk of further leakage of CAP funds from primary agricultural and other non-farming beneficiaries. Who were they talking about there?</p>
+        </speech>
+        <speech by="#" eId="spk_130">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_255">Within the proposed wording at the minute there are a number of schemes that are designated for active farmers specifically. I have the wording there somewhere if the Deputy needs it. There is provision that it is up to the member state to extend the beneficiary list, for example, for investment to forest holders and those involved in the processing and marketing of produce. It is extending the potential beneficiary list from what there would have been previously. Likewise, in terms of the agri-environment climate measures potentially being beyond an active farmer, our position, particularly in the context, as I said previously, of a reduced budget, is that CAP fundamentally has to be utilised to support active farmers and pay income support.</p>
+        </speech>
+        <speech by="#NatashaNewsomeDrennan" eId="spk_131">
+          <from>Deputy Natasha Newsome Drennan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_256">Has the IFA had conversations with the Minister on that?</p>
+        </speech>
+        <speech by="#" eId="spk_132">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_257">We have fed some of our observations through the CAP consultative committee. The next CAP consultative committee meeting will take place next Monday where we will reiterate those observations.</p>
+        </speech>
+        <speech by="#NatashaNewsomeDrennan" eId="spk_133">
+          <from>Deputy Natasha Newsome Drennan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_258">The Commissioner, Christophe Hansen, has said that threats to our food system are real, that it starts with a stronger CAP and that food security must be recognised. Then our Taoiseach said at the IFA's AGM that we cannot support a weakening of the CAP budget. Is it just a talking shop? They might mean it but just saying something is not enough. Where is the fight for it? We have had the European Presidency and we all would have liked to have seen the dial move. We are now here at the end of the Presidency and I do not see that dial moving. Who benefited from this because we just wined and dined? The only beneficiaries really were the people who organised the Presidency and fed the delegates. We really wanted to see that dial move and I am sure the witnesses did too. When we look at Micheál Martin and him saying how important the CAP budget is, what has he actually done other than just say those words? What do the witnesses know he has done or what more can he do? I will open that up to all of the witnesses to respond.</p>
+        </speech>
+        <speech by="#" eId="spk_134">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_259">I know what the Deputy's answer would probably be but I can maybe agree to some of it.</p>
+        </speech>
+        <speech by="#NatashaNewsomeDrennan" eId="spk_135">
+          <from>Deputy Natasha Newsome Drennan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_260">I can give the answer to Ms Doyle.</p>
+        </speech>
+        <speech by="#" eId="spk_136">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_261">I can guess it.</p>
+        </speech>
+        <speech by="#NatashaNewsomeDrennan" eId="spk_137">
+          <from>Deputy Natasha Newsome Drennan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_262">It is really like what Ms O'Neill was saying, let us not talk about the cut we have. Let us talk about how we can get to where we want to be. To just look for the CAP budget that was there last time is not enough because we see in every other job that wages are going up. There is a huge amount of pressure with inflation and that is no different in farming life than it is in any other industry.</p>
+        </speech>
+        <speech by="#" eId="spk_138">
+          <from> Ms Alice Doyle<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_263">Can I just bring Mr. Noel Banville in on that for the simple reason that the Deputy asked what we believe they have been doing, what we believe is happening and what is going to happen in Europe? Noel is at the coalface there so perhaps he would take that question for us, please.</p>
+        </speech>
+        <speech by="#" eId="spk_139">
+          <from> Mr. Noel Banville<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_264">I thank the deputy president. This would not be the first Oireachtas committee on agriculture meeting ahead of a CAP negotiation. If you go back to 2013 in the record, you will see very tough times for CAP negotiations then and how it was going to be financed. To try to answer the Deputy's question, a lot of things can change in the last minute, if this is to be the last Council, and a lot of money can be moved around at that time. However, we do need the Taoiseach to advocate for CAP there, which was the first thing he referenced in his doorstop at the last European Council meeting. There also have to be friends around the table who also want a similar thing, which is why I referenced earlier countries like France who have come out with very strong statements on defending CAP. There are also countries like Austria, Finland, and the other friends of cohesion, as they are called. It is about establishing an alliance to try to move the dial forward.</p>
+          <p eId="para_265"> In terms of the Presidency and the budget negotiations, the Irish Presidency brought forward a proposal on the budget that did preserve the funding that was there but it did not advance it further, which is what our ask was. The Presidency is no longer in charge of managing the budget. It is the President of the Council, António Costa, so the gloves can essentially be off for the Irish Government to try to advance this further and get further ring-fencing and money into the CAP.</p>
+          <p eId="para_266"> While the Presidency was useful in terms of leading the CAP negotiations, it is understandable to say Ireland had to keep everyone around the table. Now is the point where it is so important, as the deputy president said earlier. That is why we wanted to be here today and we requested this meeting be held so we could try to communicate the importance of the next couple of weeks. It is very difficult to underestimate how significant the next two weeks will be in forming the next EU budget. It will be an EU budget for seven years. It will affect Irish agriculture up to 2034. That is why we need all elected representatives to communicate back to their parties and to the Government that this CAP needs to be protected. I hope that answers the question in some way.</p>
+        </speech>
+        <speech by="#" eId="spk_140">
+          <from> Mr. Edmond Phelan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_267">The Commission first proposed the cut, so it is a bit rich for Mr. Hansen to say we need a stronger CAP. Going back over the past ten or 12 days, all we have been hearing on the news is about the health service. The Government is completely focused on that. That was one lady's job. I do not want to get into the ins and outs of it as I do not understand it, but we are talking about 120,000 jobs here.</p>
+        </speech>
+        <speech by="#NatashaNewsomeDrennan" eId="spk_141">
+          <from>Deputy Natasha Newsome Drennan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_268">We did not get any answers there either.</p>
+        </speech>
+        <speech by="#" eId="spk_142">
+          <from> Mr. Edmond Phelan<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_269">We are looking at 120,000 jobs on behalf of the farmers we collectively represent. More has to be done. The Government has to pull on the green jersey and pull it on properly now, because if it is not decided during the Irish Presidency, I do not know where we are going.</p>
+        </speech>
+        <speech by="#" eId="spk_143">
+          <from> Mr. John Enright<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_270">From our perspective, our position is that they should be indexing payments. They should be index-linked, to be quite honest. Mr. Drennan referenced REPS in 1995 and ACRES today. It is just ridiculous. We are aware there are a lot of discussions going on at European level about the negotiations, but at the end of the day, farmers will judge this on the first payment they get in the new regime: what my payment is in the new regime compared with what it is today. That is where it will be judged. We will have a difficult negotiation ahead because that will be critical to the structure we will have in farming going forward.</p>
+        </speech>
+        <speech by="#" eId="spk_144">
+          <from> Mr. Joe Condon<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_271">In relation to the cuts and some of the questions that were asked about safeguards, my reply to Deputy Kyne would be a safeguard if that could be taken on board here. I started that submission by speaking about vulnerability, and the vulnerability to hurt a certain group of farmers and the group of farmers we represent is how the definitions are applied, constructed and interpreted. That is vital, as is how you define the land and the soil type. We do not want our land defined by soil type. That is where those huge cuts can be applied and those farmers in those areas punished, if the budget cannot be increased or whatever. I see a huge vulnerability there.</p>
+          <p eId="para_272"> We are trying to put safeguards in place for those farmers, and if the particular document I have here and which was read out could be taken on board, I believe there is a strong safeguard there for those people. They will not be penalised just by the fact they are farming on a particular type of soil that is being misconstrued in a negative way on their behalf.</p>
+        </speech>
+        <speech by="#MichaelCahill" eId="spk_145">
+          <from>Deputy Michael Cahill<recordedTime time="2026-12-02T17:40:00+00:00"/></from>
+          <p eId="para_273">I apologise. I was at the meeting with the Taoiseach that the Cathaoirleach was also at earlier and which has only just finished. This is a very important committee meeting and I am glad to have made it. We have all known for quite some time now that the CAP negotiations were going to be extremely difficult. I do not want to politicise it but from where I am standing, sitting or coming from, Barry Cowen's proposal is the best one I have seen. The witnesses have probably discussed this already and made a decision on it; I do not know. I am talking about putting on the green jersey too on this one because it is hugely important we work together. There is a big gap there and it has to be closed, if we can close it. Barry Cowen's proposal is the best one I have seen so far anyway. That is my penny's worth.</p>
+          <p eId="para_274">We will keep fighting the good fight.</p>
+        </speech>
+        <speech by="#" eId="spk_146">
+          <from> Mr. William Reid<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_275">There is an article in yesterday's <i>Farming Independent</i> section which stated that both France and Germany have said that if this is not agreed on 17 and 18 December, it will not be agreed because there will be changes of government across Europe that are not sympathetic to farming at all. Whatever we have now is the best we are going to get. It is a very sad story. That view was expressed yesterday in the <i>Farming Independent</i> section. Macron said if he is not there come January, Merz is not there and the rest of them are going to the far right and they have no interest in farming.</p>
+          <p eId="para_276"> Like I have said before, they have grown accustomed to cheap, plentiful food and we cannot do it any longer. Farmers across the country are nearly broke. It is very serious. It is not just Ireland. It is the same when I talk to people in France or anywhere else I know people farming. Why do members think 30,000 people turned up in Athlone for the Mercosur protest? Their livelihoods were at stake. I think Micheál Martin just does not understand how badly off farming is across the board, in every sector. It does not matter whether the land is good or bad. If you are milking cows in the Golden Vale, the price is bad. I see it even in the west. Sheep, the whole thing, is all up in a heap. I do not think people realise how bad it is and how vital the single farm payment has been, but it is not what it used to be. It only buys a fraction of what it did. We are in a very bad place.</p>
+        </speech>
+        <speech by="#NatashaNewsomeDrennan" eId="spk_147">
+          <from>Deputy Natasha Newsome Drennan<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_277">They did not listen to us on the Mercosur trade deal. I feel they are not listening to us now either.</p>
+        </speech>
+        <speech by="#AindriasMoynihan" eId="spk_148">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_278">Could you conclude, please, Deputy? We need to wrap up. I thank everybody for taking part in the meeting.</p>
+        </speech>
+        <speech by="#DannyHealyRae" eId="spk_149">
+          <from>Deputy Danny Healy-Rae<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_279">Could I say something, Chair?</p>
+        </speech>
+        <speech by="#AindriasMoynihan" eId="spk_150">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_280">No, you had an opportunity a few moments ago. Do you want to speak?</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_151">
+          <from>Deputy William Aird<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_281">We have until 6 o'clock.</p>
+        </speech>
+        <speech by="#DannyHealyRae" eId="spk_152">
+          <from>Deputy Danny Healy-Rae<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_282">I thought you had forgotten to allow Deputy Cahill to ask some questions. I only asked-----</p>
+        </speech>
+        <speech by="#AindriasMoynihan" eId="spk_153">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_283">I have time to offer. I offered you an opportunity a few moments ago. There is time available to you. That is why I had the extra speaker. Go ahead.</p>
+        </speech>
+        <speech by="#DannyHealyRae" eId="spk_154">
+          <from>Deputy Danny Healy-Rae<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_284">I wear the green jersey as well as anyone. I do not mind whether it is MEP Cowen or who comes up with a proposal as long as it will help us because we are in dire straits. As has been said already, it is not just the farmers and the farming community; it is all the rural towns and villages that are depending on the farmers. If this 22% cut is going to materialise in 2027, as Mr. Reid said, the increased costs come to way more than that when we talk about inflation and the costs farmers have to contend with. Last week we found out a roll of plastic that will do 30 bales will cost €125. They are the kind of costs. Some genius comes up with these figures and the view is the lads will pay it. There is something new every day – the cost of diesel, fertiliser and every bloody thing. If we wait for the spring time, instead of it being cut 22% it should be increased by 22%.</p>
+          <p eId="para_285"> I am worried when I hear the Government will have to make up the difference because how can it do two things at the one time? It wants farmers to reduce their farming enterprises and it is paying fellas to go out of farming and into something else. We are honest with the witnesses. I will be honest with them. I am worried about food production. People are ringing me every day to say we could have a serious collapse at any time. We should be self-sufficient as much as possible. How can we ask the State or the Government of the day to make up the difference when the Government is aligned to reducing production? Where are we in the middle of it all? That is why we have to insist that any environmental schemes they come up with will have to come out of some other fund, full stop. That is it.</p>
+          <p eId="para_286"> The witnesses are asking us to help, and rightly so. We are doing that. We are behind them 100% - myself, Deputy Aird, and all the other members. Will the Government listen to us? That is what we are up against. I am delighted to hear some MEP's name mentioned in a positive kind of way because any time we heard their names being mentioned in the past, it was voting for the land restoration Bill or something that was going to adversely affect us. They have voted against what the farmers wanted several times. I am glad to hear one of them is working in a positive way for farmers now.</p>
+          <p eId="para_287"> We are at a serious crossroads. As the man from Clare here has said, he is farming to the best of his ability, and if his payments are cut, he will not be able to continue or he will have to get some other job to supplement his farm income. Not every fella will be able to do that. It will mean there will be a big exodus from farming again. Again I say to the witnesses, and I mean this from the bottom of my heart, if there is to be a cut, the small farmers cannot be cut – the fellas with the small payments. Maybe the bigger fellas will not like hearing me say that but some of them – the really big lads - may not have to pay as much tax. They might not be farmers at all but there are fellas in Ireland getting big payments who maybe are not farming at all. They are getting €150,000 and €200,000. There are fellas down my way who are asking me if there is any account of their payment and what they are getting is €6,000 or €7,000. Another fella told me Saturday night in the town of Killarney that he was getting €4,000 and it was held up, and he asked if I could help. They are the kind of fellas I am representing here. Those fellas have to put food on their tables as well and they have to survive. They cannot throw themselves down, fall asleep and die. They want to stay in the world as well as every other fella. I am serious about that. This must be relayed to the Government, that these small fellas cannot be cut any per cent, and no way in the world can it be 22%. I ask them to take off their coats and put on the green jersey. They must get working together. There are only a few weeks in it. In other words, they would want to buck up and let us know what they are doing. I do not think even the organisations that are here, and I appreciate every one of them for coming here, know anything about the Cowen proposal.</p>
+        </speech>
+        <speech by="#" eId="spk_155">
+          <from> Dr. Shane Whelan<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_288">No.</p>
+        </speech>
+        <speech by="#DannyHealyRae" eId="spk_156">
+          <from>Deputy Danny Healy-Rae<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_289">I welcome it but I did not hear about until now. I appreciate any fella-----</p>
+        </speech>
+        <speech by="#AindriasMoynihan" eId="spk_157">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_290">Mr. O'Donnell is keen to respond to Deputy Healy-Rae's point.</p>
+        </speech>
+        <speech by="#" eId="spk_158">
+          <from> Mr. Colm O'Donnell<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_291">It was not to respond to Deputy Healy-Rae. It is important to note that, earlier in the discussion, it was unclear who may have competency on the new NRPP plans that are proposed. Traditionally, we as farmers were dealing with the Department of agriculture. It is certainly a case of the devil you know is better than the devil you do not. We as farmers have a good track record with the Department of agriculture, and it is important that it would be the competent authority for the new NRPP. I just want to put that on the record.</p>
+        </speech>
+        <speech by="#AindriasMoynihan" eId="spk_159">
+          <from> An Cathaoirleach<recordedTime time="2026-12-02T17:50:00+00:00"/></from>
+          <p eId="para_292">Thank you. We are out of time on it. I need to bring the meeting to a conclusion.</p>
+          <p eId="para_293">I thank each of the witnesses for their contributions. If there are points they feel need to be raised, please do send them on in written format to the committee. The members will meet in private session later in the week and there will be an opportunity to review what was said today. That brings today's meeting to a conclusion. As there are no further matters for discussion, the meeting now stands adjourned.</p>
+        </speech>
+        <summary eId="sum_10"> Cuireadh ancomhchoiste ar athló ar 6 p.m. go dtí 3.30 p.m., Dé Céadaoin, an 9 Nollaig 2026.</summary>
+        <summary eId="sum_11"> The joint committee adjourned at 6 p.m. until 3.30 p.m. on Wednesday, 9 December 2026.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

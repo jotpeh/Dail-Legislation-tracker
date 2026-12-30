@@ -1,0 +1,610 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/comhchoiste_na_gaeilge_na_gaeltachta_agus_phobal_labhartha_na_gaeilge/2026-12-01/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/comhchoiste_na_gaeilge_na_gaeltachta_agus_phobal_labhartha_na_gaeilge/2026-12-01/debate"/>
+          <FRBRdate date="2026-12-01" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/comhchoiste_na_gaeilge_na_gaeltachta_agus_phobal_labhartha_na_gaeilge"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/comhchoiste_na_gaeilge_na_gaeltachta_agus_phobal_labhartha_na_gaeilge/2026-12-01/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/comhchoiste_na_gaeilge_na_gaeltachta_agus_phobal_labhartha_na_gaeilge/2026-12-01/debate/mul@"/>
+          <FRBRdate date="2026-12-01" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/comhchoiste_na_gaeilge_na_gaeltachta_agus_phobal_labhartha_na_gaeilge/2026-12-01/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/comhchoiste_na_gaeilge_na_gaeltachta_agus_phobal_labhartha_na_gaeilge/2026-12-01/debate/mul@.akn"/>
+          <FRBRdate date="2026-12-23" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="AengusOSnodaighSF" href="/ie/oireachtas/member/id/Aengus-Ó-Snodaigh.D.2002-06-06" showAs="Aengus Ó Snodaigh"/>
+        <TLCPerson eId="JoeConway" href="/ie/oireachtas/member/id/Joe-Conway.S.2025-01-29" showAs="Joe Conway"/>
+        <TLCPerson eId="JohnConnolly" href="/ie/oireachtas/member/id/John-Connolly.D.2024-11-29" showAs="John Connolly"/>
+        <TLCPerson eId="NaoiseOMuiri" href="/ie/oireachtas/member/id/Naoise-Ó-Muirí.D.2024-11-29" showAs="Naoise Ó Muirí"/>
+        <TLCPerson eId="SeanKyne" href="/ie/oireachtas/member/id/Seán-Kyne.D.2011-03-09" showAs="Seán Kyne"/>
+        <TLCPerson eId="ShaneCurley" href="/ie/oireachtas/member/id/Shane-Curley.S.2025-01-29" showAs="Shane Curley"/>
+        <TLCPerson eId="ShaneMoynihan" href="/ie/oireachtas/member/id/Shane-Moynihan.D.2024-11-29" showAs="Shane Moynihan"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>Joint Committee on the Irish Language, the Gaeltacht and the Irish-speaking Community</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Comhchoiste na Gaeilge, na Gaeltachta agus Phobal Labhartha na Gaeilge</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-12-01">Dé Máirt, 01 Nollaig 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-12-01">Tuesday, 01 December 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 11:00 a.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 11:00 a.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#JohnConnolly">John Connolly</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#JoeConway">Joe Conway</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#SeanKyne">Seán Kyne</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#ShaneCurley">Shane Curley</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#ShonaghNiRaghallaigh">Shónagh Ní Raghallaigh</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#GarretKelleher">Garret Kelleher.</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#NaoiseOMuiri">Naoise Ó Muirí</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#AengusOSnodaighSF">Aengus Ó Snodaigh.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">
+            <person as="#Chair" refersTo="#ShaneMoynihan">Teachta / Deputy Shane Moynihan sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+        <summary eId="sum_5">
+          <i> Tháinig an comhchoiste le chéile i seisiún príobháideach, cuireadh an suí ar fionraí ar 11.22 a.m. agus cuireadh tús leis arís i seisiún poiblí ar 11.24 a.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Measúnú ar Chumas Dátheangach Earcach don tSeirbhís Phoiblí: Plé<recordedTime time="2026-12-01T11:20:00+00:00"/></heading>
+        <speech by="#ShaneMoynihan" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T11:20:00+00:00"/></from>
+          <p eId="para_11">Inniu, déanfaimid ár mbreithniú ar an gcóras atá i bhfeidhm chun measúnú a dhéanamh ar chumas dátheangach na daoine a earcaítear agus a earcófar don tseirbhís phoiblí tríd an tSeirbhís um Cheapacháin Phoiblí. Cuirim fáilte roimh na hoifigigh ón tSeirbhís um Cheapacháin Phoiblí agus ón Roinn Caiteachais Phoiblí, Bonneagair, Athchóiriúcháin Seirbhíse Poiblí agus Digitiúcháin. Ón tSeirbhís um Cheapacháin Phoiblí, inár láthair inniu tá: Paul Geraghty Uasal, príomhoifigeach feidhmiúcháin; Amy Mitchell Uasal, ceannasaí fhoireann na Gaeilge agus oifigeach Gaeilge; Aaron O'Connell Uasal, aistritheoir; agus Michelle Noone Uasal, ceannasaí na straitéise um earcaíocht tallainne. Ón Roinn Caiteachais Phoiblí, Bonneagair, Athchóiriúcháin Seirbhíse Poiblí agus Digitiúcháin, tá: Fergal Costello Uasal, príomhoifigeach sa rannóg um acmhainní na seirbhíse poiblí; Marta Alvarez Uasal, príomhoifigeach cúnta sa rannóg chéanna; agus Taís Cadore, oifigeach riaracháin.</p>
+          <p eId="para_12"> Is mian liom a chur ar an taifead go bhfuil na finnéithe go léir ag freastal ar an gcruinniú ó sheomra coiste 3 taobh istigh de phurláin Thithe an Oireachtais. Sula leanaimid ar aghaidh, tá sé de dhualgas orm na rialacha agus na treoracha seo a leanas a leagan faoi bhráid na bhfinnéithe uile. Meabhraím dóibh a chinntiú go bhfuil a ngutháin shoghluaiste múchta le linn an chruinnithe mar is féidir leis na gléasanna sin cur isteach ar an gcóras craolacháin, eagarthóireachta agus fuaime. Tá an rogha ag comhaltaí freastal ar an gcruinniú go fisiciúil sa seomra coiste nó go fíorúil ar Microsoft Teams, ar an gcoinníoll, i gcás cruinnithe phoiblí, gur óna n-oifigí i dTithe an Oireachtais a dhéantar sin. Is riachtanas bunreachtúil é sin. Nuair atá comhaltaí ag freastal óna n-oifigí, ba chóir dóibh a bhfíseáin a bheith ar siúl an t-am go léir agus iad féin le feiceáil ar an scáileán. Baineann an coinníoll seo le finnéithe freisin agus iad ag freastal ar an gcruinniú go fíorúil. Chomh maith leis sin, ba chóir dóibh a chinntiú go bhfuil na micreafóin múchta nuair nach bhfuil siad ag caint.</p>
+          <p eId="para_13"> Cuirim ar aird na bhfinnéithe go bhfuil, de bhua Bhunreacht na hÉireann agus reachtaíocht araon, finnéithe faoi chosaint ag lánphribhléid maidir leis an bhfianaise a thugann siad don chomhchoiste chomh fada is atá siad lonnaithe laistigh de phurláin Thithe an Oireachtais agus an fhianaise sin á tabhairt acu. Is fíric é nach féidir leis na finnéithe brath ar an gcosaint sin agus fianaise á tabhairt acu lasmuigh de phurláin Thithe an Oireachtais. Molaim d’fhinnéithe a bheith cúramach agus fianaise á tabhairt acu, agus má ordaím dóibh éirí as fianaise a thabhairt i leith ní áirithe, ba chóir dóibh amhlaidh a dhéanamh láithreach. Ordaítear dóibh gan aon fhianaise a thabhairt nach fianaise í a bhaineann le hábhar na n-imeachtaí atá á bplé againn. Ba chóir dóibh a bheith ar an eolas go ndéanfar na ráitis tosaigh a chuir siad faoi bhráid an chomhchoiste a fhoilsiú ar shuíomh gréasáin an chomhchoiste tar éis an chruinnithe seo.</p>
+          <p eId="para_14"> Iarrtar ar fhinnéithe agus ar chomhaltaí araon cleachtadh parlaiminte a urramú nár chóir, más féidir, daoine nó eintiteas a cháineadh ná líomhaintí a dhéanamh ina n-aghaidh ná tuairimí a thabhairt maidir leo ina ainm, ina hainm nó ina n-ainm nó ar shlí a bhféadfaí iad a aithint. Chomh maith leis sin, iarrtar orthu gan aon rud a rá a bhféadfaí breathnú air mar ábhar díobhálach do dhea-chlú aon duine nó eintiteas. Mar sin, más rud é go bhféadfadh a ráiteas a bheith clúmhillteach do dhuine nó eintiteas aitheanta, ordóidh mé dóibh éirí as an ráiteas láithreach. Tá sé ríthábhachtach go ngéilleann siad leis an ordú sin. An nglactar leis na treoracha sin? Glactar.</p>
+          <p eId="para_15"> Anois, iarrfaidh mé ar Paul Geraghty ón tSeirbhís um Cheapacháin Phoiblí a ráiteas tosaigh a dhéanamh.</p>
+        </speech>
+        <speech by="#" eId="spk_2">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T11:20:00+00:00"/></from>
+          <p eId="para_16">Gabhaim buíochas leis an gCathaoirleach. I will ask my colleague Ms Mitchell to read the statement on my behalf.</p>
+        </speech>
+        <speech by="#" eId="spk_3">
+          <from> Ms Amy Mitchell<recordedTime time="2026-12-01T11:20:00+00:00"/></from>
+          <p eId="para_17">Gabhaim buíochas leis an gCathaoirleach agus le comhaltaí an chomhchoiste as an gcuireadh teacht os comhair an chomhchoiste chun plé a dhéanamh ar an gcóras atá i bhfeidhm chun measúnú a dhéanamh ar chumas dátheangach na ndaoine a earcaítear agus a earcófar don tseirbhís phoiblí tríd an tSeirbhís um Cheapacháin Phoiblí. Agus é ina chomhlacht lárnach earcaíochta agus measúnaithe do sheirbhís phoiblí na hÉireann, tá poistphoiblí tiomanta tacú le haidhm an Rialtais soláthar seirbhísí poiblí i nGaeilge a neartú agus a chinntiú gur féidir le comhlachtaí poiblí a ndualgais faoi Acht na dTeangacha Oifigiúla, 2003, arna leasú le hAcht na dTeangacha Oifigiúla (Leasú), 2021, a chomhlíonadh. Is gné thábhachtach d’obair poistphoiblí agus na Roinne caiteachais phoiblí é cur i bhfeidhm na straitéise 20 bliain don Ghaeilge agus an Phlean Náisiúnta um Sheirbhísí Poiblí Gaeilge 2024-2030 mar aon le cur i bhfeidhm an phlean gníomhaíochta a chlúdaíonn an tréimhse 2026 go 2028.</p>
+          <p eId="para_18"> Tugann an plean gníomhaíochta do sheirbhísí poiblí Gaeilge treoir do chomhlachtaí poiblí maidir le bailiú sonraí a bhaineann leis an sprioc earcaíochta 20% agus lena gcumas teanga ginearálta. I ngníomh 5.1.1 agus i ngníomh 5.1.2, leagtar amach sonraí ar leith a bheidh le tuairisciú i dtuarascálacha bliantúla comhlachtaí poiblí ó 2027 ar aghaidh. Lena chois sin, cheadaigh an tAire Forbartha Tuaithe agus Pobail agus Gaeltachta na dréachtchaighdeáin teanga le déanaí agus tá siad sin le seoladh chuig an gcoiste comhairleach um sheirbhísí Gaeilge mar chuid den phróiseas comhairliúcháin. Clúdaíonn na dréachtchaighdeáin tosaigh sin Ranna Rialtais, oifigí Rialtais, údaráis áitiúla agus comhlachtaí fóntais poiblí atá forordaithe faoin Acht.</p>
+          <p eId="para_19">Beidh céimeanna eile sa phróiseas comhairliúcháin ina dhiaidh sin, ina measc comhairliúchán le Ranna Rialtais, le comhlachtaí poiblí ábhartha agus leis an bpobal. Táthar ag súil go mairfidh an próiseas thart ar ocht mí. Nuair a fhoilseofar iad, tabharfaidh na caighdeáin teanga sin treoir do chomhlachtaí poiblí maidir le róil ar chóir tús áite a thabhairt dóibh i dtaca leis an sprioc earcaíochta 20%.</p>
+          <p eId="para_20"> Is é an ról atá againn ná próisis earcaíochta agus mheasúnaithe a dhearadh trína n-aithnítear iarrthóirí ag a bhfuil na hinniúlachtaí cuí, inniúlacht sa Ghaeilge san áireamh sa chás go bhfuil sí sin riachtanach don ról. Oibríonn muid go dlúth leis na Ranna agus na heagraíochtaí seirbhíse poiblí a bhíonn i mbun earcaíochta chun a chinntiú go léirítear riachtanais teanga go cuí i bhfeachtais earcaíochta agus go ndéantar na riachtanais sin a mheas ar bhealach cothrom, bailí, neamhchlaonta agus oiriúnach. Tá neart gairmeacha agus feidhmeanna éagsúla i gceist sa tseirbhís phoiblí. Dá bharr seo, bíonn riachtanais Ghaeilge éagsúla ag róil éagsúla. I bpoist áirithe, bíonn ardleibhéal líofachta agus an cumas gnó casta a dhéanamh i nGaeilge ag teastáil. I róil eile ansin, bíonn buneolas ar an nGaeilge nó an cumas seirbhísí a chur ar fáil i nGaeilge don phobal ag teastáil. Roghnaíonn muid an modh measúnaithe bunaithe ar éilimh teanga ar leith gach poist, mar sin, agus oibríonn muid go dlúth le TEG chun an leibhéal a bheadh oiriúnach don ról agus don chliant a shocrú.</p>
+          <p eId="para_21"> Le blianta beaga anuas, tá méadú tagtha ar an éileamh ó fhostóirí seirbhíse poiblí ar iarrthóirí a bhfuil scileanna Gaeilge acu, rud a léiríonn tionchar na riachtanas reachtúil agus go mbíonn daoine ag súil le níos mó i dtaca leis na seirbhísí Gaeilge a bhíonn ar fáil dóibh. Chun dul i ngleic leis seo, bíonn obair á déanamh ag PoistPhoiblí i gcónaí chun a mhodheolaíochtaí measúnaithe a neartú agus oibríonn sé le heagraíochtaí cliaint chun a chinntiú go ndéantar inniúlacht Ghaeilge a mheas ar bhealach láidir agus seasmhach.</p>
+          <p eId="para_22"> Tugadh le fios sa phíosa a bhí ar "Nuacht TG4" le déanaí nach bhfuil sé i gceist ag PoistPhoiblí monatóireacht a dhéanamh ar inniúlacht teanga gach iarrthóra a chuireann isteach ar chomórtais. I gcásanna ina mbíonn inniúlacht sa Ghaeilge riachtanach do róil ar leith, déantar iarrthóirí a mheas ar bhealach cuí agus tugann siad faoi thástáil neamhspleách, le TEG de ghnáth, ag an leibhéal oiriúnach. Tá na seirbhísí a chuireann muid ar fáil bunaithe ar éileamh na gcliant agus cuireann muid cainteoirí Gaeilge ar fáil do Ranna nuair a iarrtar orainn é sin a dhéanamh. Ní bhailíonn muid eolas faoi chumas Gaeilge gach iarrthóra faoi láthair. Bheadh muid in ann ceisteanna féindearbhúcháin a chur isteach i gcomórtais amach anseo, áfach. Ní bheadh sé praiticiúil iarraidh ar gach iarrthóir tabhairt faoi thástáil teanga agus muid ag cur scála na hearcaíochta agus costas na tástála san áireamh. Go dtí seo in 2026, rinne muid níos mó ná 79,000 iarratas a phróiseáil do níos mó ná 500 feachtas.</p>
+          <p eId="para_23"> Baineann muid úsáid as modhanna measúnaithe éagsúla faoi láthair ag brath ar an ról agus ar an leibhéal atá i gceist. Bíonn na modhanna seo a leanas in úsáid againn: measúnuithe bunaithe ar iarratais, cleachtaí scríofa, agallaimh struchtúrtha a reáchtáiltear i bpáirt nó go hiomlán i nGaeilge, measúnuithe ar an teanga labhartha, agus measúnuithe a bhaineann le róil ar leith ina ndéantar measúnú ar chumas an iarrthóra cumarsáid éifeachtach a dhéanamh i nGaeilge i gcásanna a bhaineann leis an ionad oibre. Mar bhonn faoinár gcur chuige, glacann muid leis gur chóir úsáid a bhaint as measúnuithe teanga chun inniúlacht phraiticiúil a mheas in ionad díriú ar ghnóthachtáil acadúil amháin. Déanann muid iarracht a fháil amach an bhféadfadh iarrthóirí tabhairt faoi dhualgais an róil trí Ghaeilge ag an leibhéal cuí, is cuma cé acu plé leis an bpobal, ábhar scríofa a ullmhú, páirt a ghlacadh i gcruinnithe, comhairle a thabhairt do pháirtithe leasmhara nó baill foirne a bhainistiú atá i gceist.</p>
+          <p eId="para_24"> Aithníonn PoistPhoiblí gur gá infheistíocht leanúnach a dhéanamh in earcú, i bhforbairt agus i gcoinneáil daoine a bhfuil Gaeilge agus Béarla acu sa tseirbhís phoiblí sna blianta atá amach romhainn chun go n-éireoidh linn spriocanna beartais teanga náisiúnta a bhaint amach. Níl san earcaíocht ach gné amháin den chóras níos leithne sin. Chun cumas inbhuanaithe Gaeilge a fhorbairt, beidh orainn díriú ar an bpleanáil don lucht saothair, ar réimse na foghlama agus na forbartha, ar chonairí gairme do chainteoirí Gaeilge agus ar thimpeallachtaí oibre a chruthú ina mbeidh deis ag daoine an Ghaeilge a úsáid agus a scileanna teanga a fhorbairt go praiticiúil. Tá muid tiomanta d’fheabhsú leanúnach na réimsí sin. Chun an feabhsú seo a bhaint amach, déanfaidh muid athbhreithniú ar mhodhanna measúnaithe de réir an dea-chleachtais, oibreoidh muid le saineolaithe teanga agus le heagraíochtaí cliaint, bainfidh muid úsáid as teicneolaíocht nuair is cuí, agus cinnteoidh muid go dtacaíonn ár bpróisis earcaíochta le riachtanais na n-eagraíochtaí seirbhíse poiblí agus na bpobal ar a bhfreastalaíonn siad, a bhíonn ag athrú de shíor.</p>
+          <p eId="para_25"> Cuireann muid fáilte roimh spéis an choiste sa cheist thábhachtach seo agus tá muid ag súil le plé a dhéanamh ar ár gcreat measúnaithe, ar na dúshláin agus na deiseanna atá romhainn maidir le daoine ag a bhfuil Gaeilge agus Béarla a earcú, agus ar an gcaoi ar féidir le PoistPhoiblí leanúint leis an obair atá á déanamh aige cheana chun tacú le baint amach spriocanna Gaeilge an Stáit. Gabhaim buíochas leis an gcoiste. Tá mé sásta ceisteanna a fhreagairt.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_4">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T11:30:00+00:00"/></from>
+          <p eId="para_26">Gabhaim buíochas le Amy Mitchell as an ráiteas tosaigh a dhéanamh. Anois, iarrfaidh mé ar Fergal Costello ón Roinn Caiteachais Phoiblí, Bonneagair, Athchóiriúcháin Seirbhíse Poiblí agus Digitiúcháin a ráiteas tosaigh a dhéanamh.</p>
+        </speech>
+        <speech by="#" eId="spk_5">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T11:30:00+00:00"/></from>
+          <p eId="para_27">Gabhaim buíochas leis an gCathaoirleach agus le comhaltaí an chomhchoiste as an deis teacht os comhair an choiste inniu chun plé a dhéanamh ar na córais atá i bhfeidhm chun cumas dátheangach na ndaoine a earcaíodh agus na ndaoine a bheidh le hearcú sa tseirbhís phoiblí tríd an tSeirbhís um Cheapacháin Phoiblí a mheas. Tá Marta Alvarez agus Taís Cadore liom anseo inniu.</p>
+          <p eId="para_28"> Is cuspóir tábhachtach de chuid bheartas an Rialtais é seirbhísí poiblí ar ardchaighdeán a sholáthar tríd an dá theanga oifigiúla agus is cuid lárnach é de chur chun feidhme na straitéise 20 bliain don Ghaeilge, an Phlean Náisiúnta um Sheirbhísí Poiblí Gaeilge 2024-2030 agus an phlean gníomhaíochta ghaolmhair don tréimhse 2026-2028. Tá an Roinn Caiteachais Phoiblí, Bonneagair, Athchóiriúcháin Seirbhíse Poiblí agus Digitiúcháin; PublicJobs; an Roinn Forbartha Tuaithe agus Pobail, agus Gaeltachta; agus comhlachtaí poiblí ar fud na seirbhíse poiblí i gcoitinne ag obair i gcomhar le chéile chun an obair seo a chur chun cinn.</p>
+          <p eId="para_29"> An uair dheireanach a tháinig muid os comhair an choiste, thug mé achoimre ar an gcreat earcaíochta don tseirbhís phoiblí, lena n-áirítear a bhunús reachtúil faoin Acht um Bainistíocht na Seirbhíse Poiblí, 2004; róil faoi seach an Choimisiúin um Cheapacháin Seirbhíse Poiblí agus PublicJobs; agus córas na gceadúnas earcaíochta lena gcuirtear ar chumas comhlachtaí poiblí aonair earcaíocht dhíreach a dhéanamh. Thug mé achoimre freisin ar ról ár Roinne maidir le beartas earcaíochta sa Státseirbhís, lena n-áirítear nithe amhail critéir incháilitheachta, leibhéil foirne, grádú, pá agus coinníollacha fostaíochta, agus é á aithint agam go bhfuil Airí fós freagrach as earcaíocht sna comhlachtaí atá faoi choimirce a Ranna. Ar mhaithe le ham a shábháil, níl sé i gceist agam dul siar go mion ar an ábhar sin inniu ach tá áthas orm aon cheisteanna a eascraíonn as a fhreagairt.</p>
+          <p eId="para_30"> Ón uair dheireanach a bhíomar i dteagmháil leis an gcoiste, tá dul chun cinn tábhachtach déanta maidir le tacú le cumas Gaeilge na seirbhíse poiblí. Go háirithe, tá dréachtchaighdeáin teanga ullmhaithe ag an Aire Forbartha Tuaithe agus Pobail, agus Gaeltachta. Nuair a bheidh siad tugtha chun críche, tabharfaidh siad soiléireacht bhreise do chomhlachtaí poiblí maidir leis na seirbhísí a mheastar a bheith le soláthar acu trí Ghaeilge agus leis an bpleanáil don lucht saothair is gá chun tacú le comhlíonadh na n-oibleagáidí sin. I gcomhthráth leis sin, tá dul chun cinn á dhéanamh maidir le feabhas a chur ar na socruithe maidir le bailiú sonraí agus tuairisciú faoin bplean gníomhaíochta, rud a thabharfaidh léargas níos soiléire ar chumas Gaeilge ar fud na seirbhíse poiblí sna blianta amach romhainn.</p>
+          <p eId="para_31"> Tá obair shuntasach ar bun freisin chun na bealaí earcaíochta atá ar fáil d’iarrthóirí a bhfuil Gaeilge acu a neartú. Áirítear leis sin tionscnaimh spriocdhírithe múscailte feasachta a fhorbairt, cuir chuige maidir le hearcaíocht leanúnach iarrthóirí a bhfuil Gaeilge acu a fhiosrú ag PublicJobs, agus obair chomhoibritheach tríd an bhfoghrúpa earcaíochta chun bealaí breise isteach i róil ina bhfuil Gaeilge ag teastáil ar fud na seirbhíse poiblí a shainaithint agus a mheas. I dteannta a chéile, tá na tionscnaimh seo ceaptha chun tacú le comhlachtaí poiblí cumas inbhuanaithe Gaeilge a fhorbairt agus dul chun cinn a dhéanamh i dtreo na gcuspóirí atá leagtha amach sa phlean náisiúnta.</p>
+          <p eId="para_32"> Maidir leis na córais shonracha a úsáidtear chun cumas dátheangach a mheas i bpróisis earcaíochta, tá freagracht oibríochtúil ar PublicJobs as na sásraí measúnaithe sin a dhearadh agus a riar. Thug Amy Mitchell achoimre orthu sin.</p>
+          <p eId="para_33"> Fáiltímid roimh an spéis leanúnach atá ag an gcoiste sa réimse tábhachtach seo agus táimid ag tnúth le plé a dhéanamh ar an dul chun cinn atá á dhéanamh, ar na dúshláin atá fós ann agus ar na deiseanna atá ann chun seirbhísí Gaeilge a neartú tuilleadh ar fud na seirbhíse poiblí. Gabhaim buíochas leis an gCathaoirleach. Beidh mé sásta aon cheisteanna a fhreagairt.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_6">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T11:30:00+00:00"/></from>
+          <p eId="para_34">Gabhaim buíochas le Fergal Costello as a ráiteas tosaigh a dhéanamh. Anois, táim chun glacadh le ceisteanna ó na comhaltaí. Beidh seacht nóiméad ag gach aon chomhalta. Tosóimid leis an Teachta Connolly agus ansin beidh an Teachta Ó Snodaigh.</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_7">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:30:00+00:00"/></from>
+          <p eId="para_35">Tá buncheist agam do PublicJobs. Más rud é go bhfuil folúntas in aon chuid den tseirbhís phoiblí, in aon eagraíocht Stáit, cén chaoi a thosaíonn sé leis an bpróiseas earcaíochta?</p>
+        </speech>
+        <speech by="#" eId="spk_8">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T11:30:00+00:00"/></from>
+          <p eId="para_36">Does the Deputy mind if I respond in English?</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_9">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:30:00+00:00"/></from>
+          <p eId="para_37">Yes, that is fine.</p>
+        </speech>
+        <speech by="#" eId="spk_10">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_38">If we have a vacancy in the public service how do we-----</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_11">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_39">Commence. Cén chaoi a dtosaítear an próiseas earcaíochta? An leis na finnéithe amháin an dualgas sin?</p>
+        </speech>
+        <speech by="#" eId="spk_12">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_40">We have an option for all candidates who apply for competitions to indicate their interest in being considered for Irish-language posts. In terms of the testing piece-----</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_13">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_41">Táimse ag caint i mbealach ginearálta. Ní hamháin le haghaidh post le Gaeilge mar riachtanas, ach i mbealach ginearálta.</p>
+        </speech>
+        <speech by="#" eId="spk_14">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_42">Ba mhaith liom an cheist a fhreagairt. Níl mo Ghaeilge sách líofa go fóill do chuspóirí an cruinniú seo agus mar sin táim chun labhairt trí Bhéarla.</p>
+          <p eId="para_43"> For all recruitment competitions the very first thing we do when a client comes to us with a particular request is to have a meeting with the client to discuss the request and the requirements of the post. Because we work on such a variety of competitions and some are single-vacancy while some are very large volume, we work quite closely with the Department of public expenditure in terms of the planning of the larger volume competitions, while for single-vacancy competitions or a lot of the specialist and technical roles we fill, the very first point is where we engage with the client to take a brief on the role and discuss their requirements.</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_15">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_44">Mar sin, is leo an gá cur síos a dhéanamh ar na scileanna a bheidh ag an iarrthóir rathúil. Níl mórán de ról ag seirbhís leis sin.</p>
+        </speech>
+        <speech by="#" eId="spk_16">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_45">Yes, we do. Our role as recruiter is to ensure we can assess the requirements for the role and that they are valid. We feed into that, but first we listen to the client in terms of the requirement and what they are looking for.</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_17">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_46">Cén sórt ról nach bhfuil riachtanas Gaeilge ann? Cén sórt ról sa tír seo, agus Gaeilge mar phríomhtheanga sa Bhunreacht, nach bhfuil aon ghá Gaeilge a bheith ag an iarrthóir?</p>
+        </speech>
+        <speech by="#" eId="spk_18">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_47">It is our intention for all future roles in the public and civil service to list Irish language capability as desirable. It is not the case that in every role in the public and civil service Irish is used on a daily basis, but I take the point the Deputy is making. It is our intention to make it a desirable skill in the future.</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_19">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_48">Nuair a thagann na heagraíochtaí seo chuig na finnéithe agus tá siad ag iarraidh próiseas earcaíochta a chur ar bun, an mbíonn na finnéithe ag caint leo maidir leis na háiteanna a bheidh na fostóirí lonnaithe?</p>
+        </speech>
+        <speech by="#" eId="spk_20">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_49">Yes. One of the first conversations we have is about who the target audience is and how we attract those people.</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_21">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_50">An mbíonn na hiarrthóirí lonnaithe san áit sa tír ina mbeidh siad ag obair?</p>
+        </speech>
+        <speech by="#" eId="spk_22">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_51">We divide regionally in terms of particular locations within the country for some of our large competitions. We have run individual competitions for some of the Departments where the requirement is very specific. We ran some with regard to the Gaeltacht in the last year or two for the Department of culture, but for all other competitions, generally the location tends to be open. It depends on where the actual office is based.</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_23">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_52">Más rud é go bhfuil an oifig sa Ghaeltacht nó ar imeall na Gaeltachta, an mbíonn sé mar ghnáthchaighdeán go bhfuil Gaeilge ag na hiarrthóirí?</p>
+        </speech>
+        <speech by="#" eId="spk_24">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_53">Yes. Generally that is the case. If a candidate is in a Gaeltacht location and that is where the office is based, it is essential that they are going to be able to operate at a certain level in the Irish language.</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_25">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_54">An dtugann na finnéithe faoi deara go bhfuil eagraíochtaí atá níos fearr leis seo ná eagraíochtaí eile? An dtugann siad faoi deara go bhfuil eagraíochtaí ann a mbíonn i gcónaí ag lorg go bhfuil scileanna Gaeilge ag na hiarrthóirí? An bhfuil cuid acu atá níos fearr ag lorg sin ná cuid eile?</p>
+        </speech>
+        <speech by="#" eId="spk_26">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_55">I do not know if I would say better than others or not. There are a number of different levels. Where it is absolutely essential, for example, in a Gaeltacht region or an organisation where Irish is the working language, that is an essential requirement. For a number of other organisations we look for Irish as desirable. That is not all the way across the board but for some we do. For other organisations it depends on the particular requirement and what the ask is. Generally it is to do more specifically with essential requirements for Irish. I do not know if that answers the question.</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_27">
+          <from>Deputy John Connolly<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_56">Déanfaidh sé cúis. Teastaíonn uaim fáil amach faoi chúrsaí le comhairlí áitiúla, go mór mór más rud é go bhfuil ceantar Gaeltachta san áit ina bhfuil comhairle. I gcomhthéacs mar sin an bhfuil dualgas ar na hiarrthóirí ardchaighdeán Gaeilge a bheith acu?</p>
+        </speech>
+        <speech by="#" eId="spk_28">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_57">Yes, there is.</p>
+        </speech>
+        <speech by="#AengusOSnodaighSF" eId="spk_29">
+          <from>Deputy Aengus Ó Snodaigh<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_58">Luadh sa dá ráiteas go bhfuil na dréachtchaighdeán teanga scaipthe. Tá siad ullamh. Níor chuala mé ón Aire go raibh siad ullmhaithe nó roinnte le héinne go dtí seo. Táimid ar bís ag fanacht leo. Cén staid ina bhfuil siad?</p>
+        </speech>
+        <speech by="#" eId="spk_30">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_59">Más féidir liom caint as Béarla, the Minister has prepared the draft standards. The Department of the Gaeltacht can speak more accurately to this but the legal requirement is that they go to the Irish language advisory committee ar dtús, and then there is a broader process of consultation with stakeholders to follow. We are starting the process of having them issued to the language advisory committee.</p>
+        </speech>
+        <speech by="#AengusOSnodaighSF" eId="spk_31">
+          <from>Deputy Aengus Ó Snodaigh<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_60">Tá súil agam go mbeimid ag cur ceist ar an Aire faoi sin go luath. Táimid ag dul i dtreo Gaeilge líofa nó inniúlach a bheith ag 20% dóibh siúd atá earcaithe. Conas is féidir linn sin a thomhais mura bhfuil a fhios againn cén leibhéal Gaeilge atá ag na daoine atá ag cur iarratas isteach mura gcuirtear an cheist ar an gcéad dul síos? B'fhéidir go bhfuil daoine le Gaeilge mhaith ag dul isteach sa chóras poiblí, ach mura bhfuil sé sin scríofa ar an CV nó luaite, ní bheidh a fhios againn. Caithfimid teacht ar bhealach éigin. An bhfuil cúrsaí ag bogadh sa treo sin?</p>
+        </speech>
+        <speech by="#" eId="spk_32">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_61">We are moving in that direction in two ways. It is our intention in PublicJobs to record Irish language competency in all major competitions. That will be a process of self-declaration with people being able to set out their qualifications and so on, but also as of next year it will be incumbent on all public bodies to declare in their annual reports the level of competency within their organisations. There will be audits done across every Government Department. We are building a bank of data, and for all of our large-scale competitions next year, we will begin to gather that data. A clearer picture will emerge.</p>
+        </speech>
+        <speech by="#AengusOSnodaighSF" eId="spk_33">
+          <from>Deputy Aengus Ó Snodaigh<recordedTime time="2026-12-01T11:40:00+00:00"/></from>
+          <p eId="para_62">Cén fáth go bhfuil béim ar eagraíochtaí “major” nó “large” amháin? Má tá an figiúr le bheith cruinn, ba chóir go mbeadh sé ar gach uile cheann. Is 20% san iomlán atá i gceist. Má tá rudaí speisialta i gceist, tuigim i gcásanna áirithe nach bhfuil gá le Gaeilge, ach mura bhfuil sé ar an liosta go bhfuil Gaeilge ag iarrthóir nó nach bhfuil, fiú mura bhfuil sé bainteach le post ar leith ach chun go mbeidh na figiúirí cruinn, caithfimid déanamh cinnte de go bhfuil sé luaite áit éigin agus go bhfuil duine éigin ag déanamh taifid ar an leibhéal Gaeilge i ngach uile chás.</p>
+        </speech>
+        <speech by="#" eId="spk_34">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_63">I am conscious of the breadth of competitions that we run in different styles. We run competitions for everything from medical consultants to quantity surveyors, engineers and so on. I am referring to our large-volume competitions when I say we can make changes to the application process to begin to capture that information. I take the point that it is a relevant piece of information to all of our competitions. Sometimes we run a competition to make a single appointment for just one job but our bread-and-butter work is large-scale recruitment for the Civil Service.</p>
+        </speech>
+        <speech by="#" eId="spk_35">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_64">An féidir liom rud eile a rá? In terms of the process, as the standards begin to emerge, there are two sides to it. One of them is the Department's articulation of what its needs are for Irish-language roles and being clearer about that and recruiting for it. That visibility in the broader population that there are opportunities for Irish speakers to come into public service organisations is important because the demand has not always been great. Part of building the demand is to show that these jobs are there.</p>
+          <p eId="para_65"> At the last committee meeting, when members spoke to the CSO there was a discussion about Gaeilgeoirí sa Ghaeltacht but there are Gaeilgeoirí lasmuigh den Ghaeltacht freisin. How do we encourage those people to see a future career in the Civil Service? As we see Departments articulate those front-line, client-facing roles which require Gaeilge, and as they hire on that basis and encourage demand afterwards, there is a virtuous circle or cycle we can get into. As someone said the last time we were here, there is a lot of complexity here because there are a lot of moving pieces and actors to bring with us. It is great that the standards are moving forward. I mentioned in a statement that the recruitment subgroup is kicking into action on foot of that. These are the issues we will be teasing through in the coming months. Hopefully we can look at solutions in that regard.</p>
+        </speech>
+        <speech by="#AengusOSnodaighSF" eId="spk_36">
+          <from>Deputy Aengus Ó Snodaigh<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_66">Tá sé tábhachtach má tá na figiúirí chun bheith cruinn faoi 2030. Ní gá go ndéanfar é seo an bhliain seo chugainn, ach faoi 2030. Má táimid chun tomhais ceart a dhéanamh an bhfuil ag éirí linn, caithfimid an t-eolas ar fad a bhailiú ionas go mbeidh sé cruinn. Ní gá go mbeidh an 20% sroichte - más 10% atá ann is 10% atá ann - ach ar a laghad bheimis in ann a rá gur 10% den iomlán atá i gceist.</p>
+          <p eId="para_67"> Tá ceist eile tar éis teacht chun cinn. Cén fáth a bhíonn moill go minic idir dhuine ag déanamh iarratas ar phost le Gaeilge agus iad ag tosú leis an obair? Cad í an fhadhb? Bíonn an t-agallamh agus gach rud eile déanta, glactar leo, faigheann siad fógra, ach ansin bíonn siad ag crochadh timpeall ar feadh roinnt mí ag fanacht ar an bpost sin. I gcásanna áirithe, cailleann muid iarrthóirí mar gheall ar an moill sin.</p>
+        </speech>
+        <speech by="#" eId="spk_37">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_68">It is not necessarily our experience that there is a delay. I think we cater very efficiently to the demand for Irish speakers. We have had plenty of appointments to the Department of Rural and Community Development and the Gaeltacht and other Departments recently. I am not aware that there is a wait. I cannot speak to specific cases. If the Deputy wishes to make me aware of particular instances when there were people waiting, I would like to hear about them.</p>
+        </speech>
+        <speech by="#AengusOSnodaighSF" eId="spk_38">
+          <from>Deputy Aengus Ó Snodaigh<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_69">Tá siad sa phost ó shin ach bhí duine amháin sé mhí ag fanacht.</p>
+        </speech>
+        <speech by="#JoeConway" eId="spk_39">
+          <from>Senator Joe Conway<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_70">Tuigim go rímhaith go bhfuil na finnéithe ag déileáil leis an earnáil poiblí ach, mar ábhar suime, an bhfuil aon rud ag borradh san earnáil phríobháideach? An mbíonn caidreamh ag na finnéithe le haon duine nó chomhlacht san earnáil phríobháideach? An bhfuil aon rud ag borradh san earnáil phríobháideach maidir leis an nGaeilge?</p>
+        </speech>
+        <speech by="#" eId="spk_40">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_71">I came from the private sector to the public sector. We have a lot of links to the private sector, particularly at senior level, in terms of a lot of the engagement and work we do, mainly in respect of attracting talent and attracting candidates. We have not really grown or developed the Irish-language area but that is definitely something we will do in terms of best practice and what is happening in the private sector and what it is doing.</p>
+        </speech>
+        <speech by="#JoeConway" eId="spk_41">
+          <from>Senator Joe Conway<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_72">Táim cinnte go bhfuil dream cuíosach mór san earnáil phríobháideach a bhfuil Gaeilge ar a dtoil acu agus is féidir iad a mheascadh isteach san earnáil poiblí mar shaghas "cross-fertilisation" mar a deirtear. Ar aon chuma, tá ceist eile agam atá an-difriúil ón méid a bhí idir lámha agam. Maidir le cúrsaí san Eoraip, chuala mé go bhfuil deacrachtaí earcaíochta ann i jabanna speisialta sa Bhruiséil, mar shampla san aistriúchán, agus i jabanna móra sa Chomhaontas Eorpach. An bhfuil sé sin fíor? An bhfuil locht orainn maidir leis na cúrsaí sin?</p>
+        </speech>
+        <speech by="#" eId="spk_42">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_73">As it happens, I used to work in the Higher Education Authority. We did some work when Irish was becoming an official and working language of the European Union. There was a grave deficiency of Irish speakers qualified to the extremely high standard to be able to manage legal translations and so on. Our colleagues in the Department of the Gaeltacht worked with us to put in place specific language-training programmes at third level. It took some time and some finances but they did succeed in producing the number of people required. We met the target goal. I imagine there are ongoing issues but we managed to overcome the big challenge that was there in 2015, 2016 and 2017. It is a positive story in the sense that some people thought there was no way we would ever get the number required. It took a lot of hard work, however, if that is an insight to the challenges we have now more broadly.</p>
+        </speech>
+        <speech by="#JoeConway" eId="spk_43">
+          <from>Senator Joe Conway<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_74">Chuala mé ráflaí go bhfuil jabanna atá folamh le fada ós rud é nach bhfuil an tsaineolas ann.</p>
+        </speech>
+        <speech by="#" eId="spk_44">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_75">It has been years since I was involved. There was an enormous target for qualified Irish speakers when we had hardly any at all. We had to get to a set level to make sure the European translation services could work. We met it but there could well be issues on an ongoing basis in terms of individual vacancies. I do not know a great deal about it.</p>
+        </speech>
+        <speech by="#JoeConway" eId="spk_45">
+          <from>Senator Joe Conway<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_76">A lán déanta ach a lán le déanamh.</p>
+        </speech>
+        <speech by="#" eId="spk_46">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_77">B’fhéidir.</p>
+        </speech>
+        <speech by="#JoeConway" eId="spk_47">
+          <from>Senator Joe Conway<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_78">Mar is gnách.</p>
+        </speech>
+        <speech by="#SeanKyne" eId="spk_48">
+          <from>Deputy Seán Kyne<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_79">Gabh mo leithscéal go raibh mé déanach, ach bhí mé ag lainseáil tuarascáil i Roinn na mara. Cuirim fáilte roimh na finnéithe.</p>
+          <p eId="para_80"> Tá ceist agam ar Fhergal Costello maidir lena ráiteas. Labhair sé faoi na dréachtchaighdeáin teanga atá ullmhaithe ag an Aire Forbairt Tuaithe agus Pobail, agus Gaeltachta. An bhfuil aon eolas aige faoi cén uair a bheidh siad foilsithe? Cén stádas atá ag na dréachtchaighdeáin sin? An mbeidh siad ag teacht os comhair an choiste seo le hiad a phlé?</p>
+        </speech>
+        <speech by="#" eId="spk_49">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_81">Níl mé cinnte faoi sin. A language advisory committee meeting is legally the first port of call under the Act to consider the standards. They are meeting in mid-December for consideration and the standards have already been out with them for review for a number of weeks. I can talk to my colleagues in the Department of the Gaeltacht and come back with more detail on that timeline but the intention is that there will be a very broad consultation, whether early in the new year or at some point in quarter 1 of next year.</p>
+        </speech>
+        <speech by="#SeanKyne" eId="spk_50">
+          <from>Deputy Seán Kyne<recordedTime time="2026-12-01T11:50:00+00:00"/></from>
+          <p eId="para_82">Sílim go bhfuilimid i bhfad ón sprioc 20%. Beidh dualgas ar chuile eagraíocht Stáit, comhairlí contae agus cathrach ina measc, an céatadán a ainmniú nó a chur in iúl sa ráiteas deireanach atá acu.</p>
+          <p eId="para_83">An bhfuil aon eolas ag na finnéithe maidir leis an sórt céatadáin atá ag a n-eagraíochtaí féin faoi láthair? Cén bhunlíne atá acu?</p>
+        </speech>
+        <speech by="#" eId="spk_51">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_84">We have done a number of surveys in the Department over recent years. We have not done one recently. That is partially because we have been awaiting the standards to work out exactly what questions we should ask and what sort of competency we should be looking for. I am afraid I do not recall the figure from the last survey. We can come back to the Deputy as to what we found.</p>
+        </speech>
+        <speech by="#SeanKyne" eId="spk_52">
+          <from>Deputy Seán Kyne<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_85">An bhfuil aon eolas ag Paul Geraghty faoi sin?</p>
+        </speech>
+        <speech by="#" eId="spk_53">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_86">We conducted a staff survey. We had practically a full response rate. Some 9% of PublicJobs staff would be comfortable using Irish in their work. Some 56% would like to increase their standard of Irish and 4% applied for an Irish course in 2026. We have had 67 people complete Irish courses since January 2024. We have a staff of about 300.</p>
+        </speech>
+        <speech by="#SeanKyne" eId="spk_54">
+          <from>Deputy Seán Kyne<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_87">Is é 9% an ráta laistigh den eagraíocht féin. Níl sé sin ró-dhona.</p>
+        </speech>
+        <speech by="#" eId="spk_55">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_88">Go raibh maith agat.</p>
+        </speech>
+        <speech by="#SeanKyne" eId="spk_56">
+          <from>Deputy Seán Kyne<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_89">An bhfuil níos mó dul chun cinn sna heagraíochtaí Stáit public-facing? Tá eagraíochtaí cosúil leis na comhairlí contae agus cathrach i gceist agam.</p>
+        </speech>
+        <speech by="#" eId="spk_57">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_90">We do not have the information and data the Deputy is looking for available to us. There is a sense that there is progress out there. I will articulate the role of PublicJobs in this area. We are here to support the demand for Irish speakers across the system. We are ready to respond to that. We are very keen to do everything we can in a facilitative role to push towards the target. There is a sense that interest is growing. I know the numbers are low at the moment but I am actually optimistic about the target. I am confident that we are in a place to support that.</p>
+        </speech>
+        <speech by="#SeanKyne" eId="spk_58">
+          <from>Deputy Seán Kyne<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_91">An bhfuil aon ról ag PublicJobs in eolas a chur amach sna scoileanna agus áiteanna mar sin? B'fhéidir go raibh sé sin clúdaithe san óráid tosaigh nó gur chuir duine éigin eile ceist ar an ábhar sin. An míneoidh Paul Geraghty an obair atá á déanamh?</p>
+        </speech>
+        <speech by="#" eId="spk_59">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_92">We are very strong in relation to our branding. All of our campaigns are bilingual. We are very active on social media. We meet people where they are. We will be participating in the schools fair FÍS 2027 in March. We will be reaching out to the Gaelcholáistí to make sure there is an awareness among that age group of PublicJobs and the opportunities within the public service and Civil Service. We will be advising those students on how to apply and how to register with our website. We are proactive in this area. I admit that we could do more. We do intend to do more in this space. All of our recruitment activity is now done on a bilingual basis. Ms Noone can correct me if I am wrong on this but, for Irish-speaking competitions, we give notice well in advance. We do our best to reach the Irish-speaking audience and give additional time to participate in competitions. Is that correct? Yes. We are doing an amount of work in this area.</p>
+        </speech>
+        <speech by="#" eId="spk_60">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_93">Tá rud beag eile le rá agam. In terms of recruitment channels, I would like to mention the apprenticeship system and the apprenticeship for Irish we have introduced. People leaving school are aware of this opportunity to learn Irish and directly enter the Civil Service. We are also looking at possibilities like internship programmes for graduates or people studying at third level. Such people might have an opportunity to come into the Civil Service for a short period of time. Again, this is an attempt to improve awareness.</p>
+          <p eId="para_94"> To go back to an earlier question regarding the national plan, I have some data on the overall numbers. In a survey that was carried out, 11% of public servants said they were competent in Irish and a further 13% were one level below and had the potential to become competent relatively quickly. That is just background information.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_61">
+          <from>Deputy Naoise Ó Muirí<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_95">Gabh mo leithscéal go raibh mé deireanach. Tá ceist agam faoin Roinn caiteachais phoiblí. Labhair mé féin agus Fergal Costello faoi seo cheana féin. An bhfuil aon dul chun cinn déanta ó thaobh spriocanna bliantúla a leagan amach chun go mbeidh plean againn leaindeáil áit éigin in aice leis an sprioc de 20% in 2030? An bhfuil uimhreacha leagtha amach? An bhfuil aon rud ag tarlú ó thaobh na pleanála sin de?</p>
+        </speech>
+        <speech by="#" eId="spk_62">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_96">I recall the Deputy asking that question the last time we were here. There is no plan I can give the Deputy today but it is one of the focuses of the recruitment subgroup we are establishing now that the language standards have moved into the draft stage for consultation. The standards give us a little bit more awareness and insight as to the requirements that will be in place for public bodies. That will help to shape the work of the recruitment subgroup. I hope we will have some further developments, perhaps including those numbers, to show the committee in the first half of next year.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_63">
+          <from>Deputy Naoise Ó Muirí<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_97">Tá sé an-tábhachtach go dtarlódh sé sin. Cé atá bainteach leis an ngrúpa seo? An é go bhfuil an Roinn caiteachais phoiblí amháin i gceist? An bhfuil grúpaí nó Ranna eile ag obair leis?</p>
+        </speech>
+        <speech by="#" eId="spk_64">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_98">The group is chaired by the Department of the Gaeltacht because of its role in the overall strategy. Our Department and PublicJobs are both on the group. Others may be drawn in as we work through.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_65">
+          <from>Deputy Naoise Ó Muirí<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_99">An é aidhm an ghrúpa sin spriocanna soiléire bliantúla a leagan amach ó thaobh uimhreacha le teacht chomh gar agus is féidir leis an 20%?</p>
+        </speech>
+        <speech by="#" eId="spk_66">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_100">I imagine that will have to be part of our work. As I was saying, there is a complexity to making sure we get all of the pieces of the process together. We want to create awareness, incentives and opportunities so that people will look for these jobs. If we set targets too quickly, it might scare people off. All of this is to be discussed in the subgroup. I cannot give the Deputy a more definitive answer at the moment.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_67">
+          <from>Deputy Naoise Ó Muirí<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_101">Tá sé an-tábhachtach go dtarlódh sé sin. Tá Fergal Costello ag rá gur féidir leis an Roinn faitíos a chur ar dhaoine sa Státseirbhís. Tuigim é sin ach is féidir leis an Roinn an Státseirbhís a thabhairt leis freisin mar tá ról lárnach aige ó thaobh caiteachais agus mar sin de. Tá sé tábhachtach go gcloisfimid ar ais ón ngrúpa sin, b'fhéidir sa chéad leath den bhliain seo chugainn. Má oibríonn sé sin, ar a laghad, beidh spriocanna leagtha amach idir seo agus 2030 agus beidh Ranna in ann tosú orthu.</p>
+          <p eId="para_102"> Bogfaidh mé go dtí PublicJobs. Tá na ráitis tosaigh an-dlúth. Amanta, bíonn sé deacair iad a léamh agus céard atá á rá a thuiscint. Is é sin mo thuairim féin ar an méid atá le feiceáil. Bhí ceist agam an uair dheireanach. Bhí plé ag an gcoiste seo roimhe seo faoin tús atá á dhéanamh ag PublicJobs. Tá sé ag earcú agus tá eolas aige faoi chumas an dreama atá ag teacht isteach anois. Ar a laghad, má tá an t-eolas sin againn ag tosú an bhliain seo chugainn, beidh bunús éigin ó thaobh na hoibre atá an grúpa seo chun a dhéanamh ó thaobh pleanála agus uimhreacha de. An féidir leis na finnéithe a rá linn arís céard go baileach atá á dhéanamh acu ó thaobh chumas Gaeilge duine éigin atá ag cur isteach ar phost ar bith sa Státseirbhís?</p>
+        </speech>
+        <speech by="#" eId="spk_68">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_103">I take full responsibility for the opening statement. I apologise if there were any-----</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_69">
+          <from>Deputy Naoise Ó Muirí<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_104">It is just an observation.</p>
+        </speech>
+        <speech by="#" eId="spk_70">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_105">Perhaps some nuance was lost in the translation. I take responsibility for that. I will let Ms Noone describe the current situation in respect of what we are doing to record Irish-language capability in the recruitment space.</p>
+        </speech>
+        <speech by="#" eId="spk_71">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T12:00:00+00:00"/></from>
+          <p eId="para_106">We use a number of different assessment processes. It depends on the level of the post and the role in question. Is that what the Deputy would like me to speak to? The first thing is that we work quite closely with TEG on the overall assessments. That is generally for competitions where Irish is essential and candidates will be going into Irish-speaking roles. That is very specific and involves spoken and written exams. The aistritheoir competition is an example of a competition that would be used for. We also do quite a lot of recruitment for the local government sector. Within the local government sector, we use assessments provided by Sova Assessment. These are pre-recorded videos. Candidates answer questions and then we assess those answers. We have the capability to do that in-house. For quite a number of local authority posts, candidates have an option to take a language test.</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_72">
+          <from>Deputy Naoise Ó Muirí<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_107">Níl an oiread ama fágtha agam. Táim ag iarraidh a bheith soiléir ó thaobh na ceiste. An aontaíonn na finnéithe go bhfuil bunfhadhb anseo? Is sprioc ghinearálta í an 20%. Táimid ag iarraidh go mbeadh cumas Gaeilge ag 20% den dream a earcófar ach tá na finnéithe ag rá go bhfuil an Ghaeilge ag teastáil do phoist ar leith. Ba cheart go mbeidís ag dul an treo eile. Ba cheart an cheist a chur cén cumas Gaeilge atá ag gach duine atá ag teacht isteach sa Státseirbhís. B'fhéidir go mbeidh daoine a thagann isteach i mbliana sásta bogadh isteach i bpoist a bhfuil an Ghaeilge riachtanach dóibh an bhliain seo chugainn nó an bhliain ina dhiaidh sin. Is sprioc ghinearálta í agus ba cheart go mbeadh sé sin á dhéanamh go ginearálta do gach éinne agus ní hamháin do phoist Ghaeilge nó Ghaeltachta. Céard a cheapann na finnéithe?</p>
+        </speech>
+        <speech by="#" eId="spk_73">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_108">I agree with the Deputy. Whereas it is not realistic to go through a very serious TEG test for all of our applications-----</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_74">
+          <from>Deputy Naoise Ó Muirí<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_109">Tuigim é sin.</p>
+        </speech>
+        <speech by="#" eId="spk_75">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_110">That is fine. However, I very much take the Deputy's point that it is important to assess a level of competence for everybody who comes in, particularly for our large volume competitions, in order to gather that bank of data. We will be doing that. We will be asking a series of questions for all of our new applications from January onwards. There will be an amount of self-declaration. People will be asked about their comfort levels in Irish. There are some very good examples of this from the Welsh civil service. I am talking about drop-down menus about how comfortable you speak feeling informal Irish, speaking Irish in a business setting and so on. That will give us the beginnings of the data. Coupled with the requirement for all Departments to begin reporting on the existing competency levels within their organisations that I mentioned to Deputy Connolly earlier, this will allow us to begin to build up a very strong bank of data. I take the point, however.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_76">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_111">Táim chun mo slot féin a thógáil anois. Ansin, gabhfaidh mé ag an Seanadóir Curley. Tuigim go bhfuil an Teachta Ní Raghallaigh ar líne. Ansin, tosóimid an dara babhta má tá comhaltaí toilteanach. </p>
+          <p eId="para_112"> Gabhaim buíochas leis na finnéithe as teacht ar maidin. Sheas rud amháin amach dom maidir leis an tuairisciú atá déanta ar an gceist seo le cúpla mí anuas. Níl a fhios againn cé mhéad de na gardaí a earcaíodh le bliain anuas a bhfuil cumas sa Ghaeilge acu. Is fadhb í sin ó thaobh na heagraíochta sin. Faoi mar a dúirt an Teachta Connolly, tá seans ann go gcuirfidh garda éigin isteach ar aistriú go ceantar Gaeltachta. Ní léir dom go bhfuil eolas againn ar líon na ngardaí le Gaeilge a earcaíodh le linn an fheachtais is déanaí. Cén fáth nach bhfuil an mhonatóireacht seo á déanamh ar líon na gcainteoirí Gaeilge? An é nach raibh aon duine á iarraidh san am a chuaigh thart? Cén fáth nach bhfuil sé sin ar eolas againn maidir leis An Garda Síochána, na daoine is mó a bhíonn ag déileáil le pobal na tíre? Má táimid ag iarraidh a bheith go hiomlán ionraic faoi, tá ceart bunreachtúil ag daoine dul i ngleic le gardaí trí mheán na Gaeilge. Cén fáth nach bhfuil an t-eolas sin ar fáil againn faoin nGarda Síochána agus faoi eagraíochtaí agus Ranna Rialtais eile?</p>
+        </speech>
+        <speech by="#" eId="spk_77">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_113">We actually do have some information in respect of Irish-language Garda training. Ms Noone might share that.</p>
+        </speech>
+        <speech by="#" eId="spk_78">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_114">For this year, we have actually collected data. We had an Irish stream in the Garda Síochána competitions. We collected data on that. The actual recruitment process is still being worked through with those candidates. We have a number of candidates panelled. I do not know what their appointments will be yet. We certainly have that data.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_79">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_115">Tá an t-eolas sin á bhailiú. Nuair a chuir na daoine sin isteach ar an bhfeachtas sin, bhí eolas á bhailiú. An é sin an chéad bhliain a rinneadh é sin?</p>
+        </speech>
+        <speech by="#" eId="spk_80">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_116">That is correct.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_81">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_117">Ní dhearnadh é sin riamh roimhe sin.</p>
+        </speech>
+        <speech by="#" eId="spk_82">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_118">It was not done for the Garda, no.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_83">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_119">Is é sin an chéad uair a rinneadh é. An bhfuil a mhacasamhail den chóras sin á húsáid sna Ranna Rialtais agus na cliaintchomhlachtaí eile atá ag an tseirbhís? An bhfuil an t-eolas sin á bhailiú do na Ranna Rialtais agus áisíneachtaí eile?</p>
+        </speech>
+        <speech by="#" eId="spk_84">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_120">We have Irish streams on the large value streams so it is, yes.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_85">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_121">I gceann cúpla mí, beidh a fhios againn cé mhéad duine a earcaítear tríd na large volume competitions a bhfuil Gaeilge acu, is cuma má chuireann siad isteach ar phost Gaeilge.</p>
+        </speech>
+        <speech by="#" eId="spk_86">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_122">Yes, we will. It should be borne in mind that the panels are in place for two years so it can sometimes take a bit of time for them to run through.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_87">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_123">Beidh an tseirbhís in ann tuairisciú dúinn ar na painéil atá ceaptha. Beidh painéil ceaptha i gceann cúpla mí agus beidh eolas ag an tSeirbhís um Cheapacháin Phoiblí ar líon na ndaoine ar na painéil sin a bhfuil cumas sa Ghaeilge acu a chuir isteach ar an gcomórtas ginearálta.</p>
+        </speech>
+        <speech by="#" eId="spk_88">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_124">Yes, we will.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_89">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_125">Is fíor é sin do na large volume competitions eile ar fad.</p>
+        </speech>
+        <speech by="#" eId="spk_90">
+          <from> Ms Michelle Noone<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_126">I need to check that.</p>
+        </speech>
+        <speech by="#" eId="spk_91">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_127">It is our intention to gather that data from January onwards for all large volume competitions.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_92">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_128">Thosaigh sé go luath leis an nGarda Síochána agus tá sé anois á leathnú amach go dtí na heagraíochta eile. Ag féachaint ar chúrsaí tástála, ba é an rud is mó a chuir iontas orm nuair a tháinig an t-eolas seo amach i mí na Samhna ná, nuair a chuireann daoine isteach ar phoist tríd an European Personnel Selection Office, EPSO, caithfidh siad a rá go bhfuil cumas acu in dhá theanga oifigiúla de chuid an Aontais Eorpaigh. Conas a dhéantar é sin a thástáil?</p>
+        </speech>
+        <speech by="#" eId="spk_93">
+          <from> Mr. Paul Geraghty<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_129">Does Mr. Costello have an insight into EPSO? I do not. I can get the answer to that but I do not have a huge insight into the workings of EPSO.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_94">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_130">Níl mé ag iarraidh a bheith awkward faoi seo ach is eiseamláir é EPSO ó thaobh tástáil a dhéanamh ar chúrsaí teanga. Ní léir dom cén fáth nach bhfuil sé sin in úsáid ag PublicJobs ná in aon tír ina bhfuil polasaí dátheangach nó trítheangach i gceist nó ina bhfuil teangacha oifigiúla difriúla ann. Sa ráiteas tosaigh, a bhí thar a bheith cabhrach, luadh go bhfuil an-chuid costas ag baint le hearcaíocht agus tástáil a dhéanamh trí mheán na Gaeilge. That is grand but tá dualgas reachtúil ar an Stát daoine a earcú trí mheán na Gaeilge. Ní cóir go mbeadh costas mar chúis gan é a dhéanamh. Táim ag súil go mór le freagra ó PublicJobs ar an gceist seo. An féidir eolas a roinnt faoin mbealach ina ndéanann EPSO é seo? An féidir an dea-chleachtas sin a chur i bhfeidhm in PublicJobs freisin? An féidir dea-chleachtas a thógáil ó EPSO mar tá taithí aige air seo a dhéanamh? Ní hamháin go bhfuil an dara teanga ag teastáil uaidh; le hardú céime a bhaint amach, tá an tríú teanga ag teastáil agus caithfear tástáil a dhéanamh ina leith sin. Ba mhaith liom freagra a fháil ó PublicJobs i gceann míosa nó mar sin faoi aon dea-chleachtas gur féidir a thógáil ó EPSO agus a chur i gcrích le PublicJobs. Tá taithí aige i gcúrsaí tástála. Ní dóigh liom go bhfuil sé sásúil a rá go gcuireann costas bac air. Aithním go bhfuil sé ráite ag Paul Geraghty go bhfuil sé de chuspóir aige cur le sprioc na Gaeilge. Cuirim fáilte mhór roimhe sin. Gabhaim buíochas leis as an uaillmhian sin ach caithfimid gach aon iarracht a dhéanamh leis an sprioc sin a bhaint amach.</p>
+          <p eId="para_131"> Tá ceist agam do Fergal Costello maidir le bailiú sonraí. Is cuimhin liom an freagra a thug sé an uair dheiridh maidir leis an suirbhé. Ba 11% an bhunlíne a bhí ann. Cé chomh rialta a bhailítear an t-eolas sin? Cé chomh rialta a dhéantar tuairisciú air? Chomh fada agus is cuimhin liom, dúradh go mbeidh an chéad bailiúchán eolais eile faoi lár na bliana seo chugainn. Cé chomh minic a thuairiscítear an t-eolas sin?</p>
+        </speech>
+        <speech by="#" eId="spk_95">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_132">There are a couple of different levels. The national one is done every five years. I think there is one due to come up shortly although I will defer to my colleagues in the Department of the Gaeltacht on that. Within the Department itself, we have done more local surveys periodically. As I have said, we have been awaiting the language standards in order to focus on what and how we should be surveying the next time around. I would imagine we will be carrying out a further survey of our staff in 2027. We will then look at the results of that.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_96">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_133">Molaim don choiste go n-iarrfaimid ar na daoine seo i Roinn na Gaeltachta teacht ar ais os ár gcomhair i mí na Bealtaine leis an gceist seo a phlé agus le dul chun cinn a mheas. Is cosúil go bhfuil rudaí ar siúl. An aontaítear leis sin? Aontaítear.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_97">
+          <from>Senator Shane Curley<recordedTime time="2026-12-01T12:10:00+00:00"/></from>
+          <p eId="para_134">I ráiteas tosaigh na Roinne, dúradh go bhfuil "freagracht oibríochtúil ar PublicJobs as na sásraí measúnaithe sin a dhearadh". Is é sin ó thaobh cumas dátheangach daoine a chuireann isteach ar phoist.</p>
+          <p eId="para_135">Ansin, dúirt PublicJobs nach mbailíonn sé eolas faoi chumas Gaeilge gach iarrthóir faoi láthair. Nach bhfuil fadhb ansin idir an dá ráiteas sin? Cé a dhéanann é? Cé acu a bhfuil an freagra? Deir an ráiteas go ndéanann TEG rudaí neamhspleácha ach ní dhéantar soiléir cé acu ar a bhfuil an fhreagracht as a bheith cinnte go bhfuil cumas Gaeilge ag iarrthóir do phost ina bhfuil cumas dátheangach riachtanach.</p>
+        </speech>
+        <speech by="#" eId="spk_98">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_136">Ní cheapaim gur fadhb í. The requirement for PublicJobs is to carry out the operations of recruitment for the public and civil service, which it does very well. In respect of particular jobs such as Irish-qualified, Gaeltacht or Irish-speaking, there is a requirement and, as is described, it does carry out specific assessments on that. For more general competitions where the Departments which are recruiting have not indicated a need for Irish proficiency, that would not happen. However, our colleagues are saying they are going beyond that in future and that they will do it in preparing for the 2030 target. I do not think there is a gap between us. We try to work from a policy and an operations perspective to cover the full picture.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_99">
+          <from>Senator Shane Curley<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_137">Ach, fiú maidir leis an rud a ndeartar, nach mbailíonn PublicJobs an data faoi láthair i ngach cás ina bhfuil cumas dátheangach riachtanach don phost, nach fadhb í sin don todhchaí, nuair atáimid ag iarraidh súil a chóiméad ar líon na gcainteoirí Gaeilge atá againn sa chóras go ginearálta? Tá seans ann go mbogfaidh duine ó phost amháin go dtí post iomlán difriúil agus ansin tá an duine sin caillte sa chóras. Níl an t-eolas ar fad ag PublicJobs mar deirtear anseo sa ráiteas nach mbailítear an data sin. Nach fadhb í sin leis an gcur chuige faoi láthair?</p>
+        </speech>
+        <speech by="#" eId="spk_100">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_138">It is absolutely an issue. At the last session, Dr. Aodhán Mac Cormaic was talking about the process we are undergoing in working towards this national strategy. Some of the issues we will be looking at in the recruitment subgroup and in other parts with the Department of the Gaeltacht is exactly these issues. Certainly, we do not have great data at the moment. That has come through. The intention next year is to start getting that data back from the Department as to where it stands and where the needs are. It is a good point in terms of tracing people as they move between Departments and that the Irish competency gets lost.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_101">
+          <from>Senator Shane Curley<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_139">Caithfidh nach fadhb GDPR é cumas Gaeilge duine. Is rud an-bhunúsach é. Ní rud pearsanta é.</p>
+        </speech>
+        <speech by="#" eId="spk_102">
+          <from> Mr. Fergal Costello<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_140">Everything can be a GDPR problem, in my experience. However, I think there are ways we can track this and identify it.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_103">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_141">Tosóidh muid leis an dara babhta má tá aon chomhalta ag iarraidh teacht isteach le ceisteanna?</p>
+        </speech>
+        <speech by="#NaoiseOMuiri" eId="spk_104">
+          <from>Deputy Naoise Ó Muirí<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_142">Díreach le rá go bhfuilimid buíoch de na finnéithe as ucht teacht ar ais.</p>
+        </speech>
+        <speech by="#ShaneMoynihan" eId="spk_105">
+          <from> An Cathaoirleach<recordedTime time="2026-12-01T12:20:00+00:00"/></from>
+          <p eId="para_143">Táimid buíoch do na finnéithe as ucht teacht isteach ar maidin. Tá sé i gceist ag an gcomhchoiste a bheith mar thacaíocht don obair atá ar siúl acu agus le léiriú don phobal go bhfuil obair ar siúl ina leith seo agus le muinín a chothú ann. Is é sin an fáth a bhfuilimid ag iarraidh na cruinnithe seo a bheith againn. Gan amhras, bhí an-chuid caint phoiblí ar chúrsaí tástála i leith na Gaeilge. Cuirim fáilte roimh an méid atá ráite ag oifigigh PublicJobs anseo, go mbeidh a fhios againn i gceann cúpla mí faoi na painéil atá á n-earcú faoi láthair. Is rud maith é sin. Tá ceachtanna le foghlaim ó thaobh an European Personnel Selection Office agus an cur chuige atá aici, agus caithfear é sin a thabhairt isteach anois. Tá an t-am ag druidim linn ó thaobh an sprioc seo a bhaint amach. Táimid ag iarraidh é a bhaint amach agus caithfidh gach áisíneacht Stáit é sin a dhéanamh. Beidh mé ag súil le hé sin a phlé leis na finnéithe amach anseo. Tá sé i gceist againn iad a thabhairt ar ais isteach i mí Bhealtaine na bliana seo chugainn le plé a dhéanamh ar chúrsaí tástála, ar chúrsaí earcaíochta agus ar na sonraí. Tá mé ag súil go mbeidh uimhreacha againn faoin am sin mar caithfear díriú isteach ar an straitéis seo. Níl ach trí bliana fágtha le hé a bhaint amach.</p>
+          <p eId="para_144"> Tá mé buíoch do na finnéithe as ucht a gcuid ama a chaitheamh linn inniu. Tá mé buíoch freisin do na comhaltaí as ucht rannpháirtíocht na maidine. Cuireann sé sin deireadh leis an seisiún seo. Gabhaim buíochas leis na finnéithe go léir as an bplé fiúntach agus tairbheach a bhí againn leo. Gabhaim buíochas leo ar fad. Molaim anois go gcuirfimid an cruinniú ar athló. An aontaítear leis sin? Aontaítear.</p>
+        </speech>
+        <summary eId="sum_6"> Cuireadh an comhchoiste ar athló ar 12.24 p.m. <i>sine die</i>.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>
