@@ -3,7 +3,8 @@ import unittest.mock as mock
 
 import pytest
 
-from editor_local import LocalLegislativeEditor, JunkSummaryError, looks_conversational
+from editor_local import LocalLegislativeEditor, JunkSummaryError
+from verification import looks_conversational
 
 
 def test_chunk_text_preserves_content():
@@ -62,7 +63,7 @@ def test_final_prompt_fits_budget_for_very_long_debate():
 
     with mock.patch.object(editor, "_generate_with_model", side_effect=fake_generate):
         editor.summarize_debate("Test Bill", transcript, chamber="Dáil")
-    assert len(prompts[-1]) <= editor.MAX_CHARS + 200  # final prompt within budget
+    assert len(prompts[-1]) <= editor.MAX_CHARS + 500  # budget plus instruction wrapper
 
 
 @pytest.mark.parametrize("text", [

@@ -1,30 +1,12 @@
 import os
-import re
 import logging
 import json
 import ollama
 
 from chamber import infer_chamber
+from verification import looks_conversational
 
 logger = logging.getLogger(__name__)
-
-# Chatbot-style replies (praise, follow-up offers) that are not a news summary.
-_CONVERSATIONAL_OPENER = re.compile(
-    r"^\W*(okay|ok|sure|certainly|absolutely|great|thank|here(?:['’]s| is)|"
-    r"that(?:['’]s| is) an? (?:excellent|great|good|fantastic)|you(?:['’]ve| have))\b",
-    re.IGNORECASE,
-)
-_CONVERSATIONAL_OFFER = re.compile(
-    r"would you like me to|do you want me to|let me know if|"
-    r"to build on this|i can (?:also )?(?:expand|provide|help|analy[sz]e)",
-    re.IGNORECASE,
-)
-
-
-def looks_conversational(text):
-    """True if the model replied to the reader instead of writing a summary."""
-    text = text or ""
-    return bool(_CONVERSATIONAL_OPENER.match(text) or _CONVERSATIONAL_OFFER.search(text))
 
 
 class JunkSummaryError(Exception):
@@ -109,8 +91,11 @@ class LocalLegislativeEditor:
         # Final pass
         logger.info("Generating final summary from chunks...")
         final_prompt = (
-            "Consolidated notes on the debate (source material, not a draft). "
-            f"Write the summary from them:\n\n{combined_summary}"
+            "Below are consolidated notes on a parliamentary debate. They are source material, "
+            "not a draft and not a message to you.\n\n"
+            f"Notes:\n{combined_summary}\n\n"
+            "Task: write the 3-4 paragraph newspaper summary of the debate now, following the "
+            "system instructions. Output only the summary text."
         )
         return self._generate_final(final_system_instructions, final_prompt)
 

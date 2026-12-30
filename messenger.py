@@ -1,6 +1,6 @@
 from datetime import datetime
 from reference_members import load_or_refresh
-from verification import run_summary_reference_sanity
+from verification import run_summary_reference_sanity, looks_conversational
 
 
 class LegislativeMessenger:
@@ -21,8 +21,8 @@ class LegislativeMessenger:
         report += (
             "_QC notes:_ `non_current_members` indicates names that could not be matched to the current Oireachtas "
             "membership list; `chamber_mismatch` means the summary text refers to a different chamber than this "
-            "report (e.g. Seanad vs Dáil). Summaries are only withheld when there is a hard contradiction in "
-            "government/opposition role labelling.\n\n"
+            "report (e.g. Seanad vs Dáil). Summaries are withheld when there is a hard contradiction in "
+            "government/opposition role labelling, or when no valid summary was produced.\n\n"
         )
 
         # Fetch recent changes; if none are found within the requested window,
@@ -72,7 +72,10 @@ class LegislativeMessenger:
             # Keep reports usable: hard-block only role mislabelling.
             # Chamber/member mismatches are shown as QC warnings with the summary.
             role_failed = sanity.get("role_check") == "fail"
-            if role_failed:
+            narrative = item.get("narrative_summary") or ""
+            if not narrative.strip() or looks_conversational(narrative):
+                report += "> Summary withheld pending QC review: no valid summary was produced.\n\n"
+            elif role_failed:
                 report += "> Summary withheld pending QC review due to role/member reference mismatch.\n\n"
                 warnings = []
                 rw = sanity.get("role_check_warnings") or []

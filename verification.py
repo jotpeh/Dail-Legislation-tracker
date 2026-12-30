@@ -378,3 +378,22 @@ def build_reference_roles_for_transcript(transcript, reference, cap=80):
             if len(out) >= cap:
                 return out
     return out
+
+
+# Chatbot-style replies (praise, follow-up offers) that are not a news summary.
+_CONVERSATIONAL_OPENER = re.compile(
+    r"^\W*(okay|ok|sure|certainly|absolutely|great|thank|here(?:['’]s| is)|"
+    r"that(?:['’]s| is) an? (?:excellent|great|good|fantastic)|you(?:['’]ve| have))\b",
+    re.IGNORECASE,
+)
+_CONVERSATIONAL_OFFER = re.compile(
+    r"would you like me to|do you want me to|let me know if|"
+    r"to build on this|i can (?:also )?(?:expand|provide|help|analy[sz]e)",
+    re.IGNORECASE,
+)
+
+
+def looks_conversational(text):
+    """True if the model replied to the reader instead of writing a summary."""
+    text = text or ""
+    return bool(_CONVERSATIONAL_OPENER.match(text) or _CONVERSATIONAL_OFFER.search(text))
