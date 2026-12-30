@@ -1,3 +1,4 @@
+from contextlib import asynccontextmanager
 from typing import Optional, List, Dict, Any
 
 from fastapi import FastAPI, HTTPException, Query, Depends
@@ -6,14 +7,15 @@ from persistence import LegislativeDB
 from messenger import LegislativeMessenger
 
 
-app = FastAPI(title="Oireachtas Legislative Tracker API")
-
-
-@app.on_event("startup")
-def startup_event():
+@asynccontextmanager
+async def lifespan(app: FastAPI):
     # Ensure tables exist on startup
     db = LegislativeDB(setup_tables=True)
     db.close()
+    yield
+
+
+app = FastAPI(title="Oireachtas Legislative Tracker API", lifespan=lifespan)
 
 
 def get_db() -> LegislativeDB:
