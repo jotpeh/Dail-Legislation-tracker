@@ -9,6 +9,13 @@ from persistence import LegislativeDB
 from brain import LegislativeBrain
 from editor_local import LocalLegislativeEditor
 from messenger import LegislativeMessenger
+from reference_members import load_or_refresh
+from verification import (
+    run_name_check,
+    run_role_check,
+    run_current_member_check,
+    build_reference_roles_for_transcript,
+)
 
 
 def setup_logging(debug_mode):
@@ -50,6 +57,11 @@ def main():
         type=int,
         default=7,
         help="Number of days to include in weekly reports",
+    )
+    parser.add_argument(
+        "--resummarise-all",
+        action="store_true",
+        help="Force re-summarisation of debates in the window (ignore existing summaries)",
     )
     args = parser.parse_args()
 
@@ -99,13 +111,17 @@ def main():
         if not new_content:
             logger.info("☕ No new relevant activity found.")
         else:
-            # Skip already-summarized debates
-            summarized_ids = db.get_summarized_debate_ids()
-            new_content = [
-                e for e in new_content if e.get("debate_id") not in summarized_ids
-            ]
+            # Skip already-summarized debates unless resummarise-all is requested.
+            if args.resummarise_all:
+                logger.info("♻️  Resummarising all matching debates in the window (resummarise-all enabled).")
+            else:
+                summarized_ids = db.get_summarized_debate_ids()
+                new_content = [
+                    e for e in new_content if e.get("debate_id") not in summarized_ids
+                ]
+
             if not new_content:
-                logger.info("☕ No new relevant activity found.")
+                logger.info("☕ No new relevant activity found after filtering already-summarised debates.")
             else:
                 # Optional debug limiter: summarize only the first N unique bills
                 if args.limit_bills and args.limit_bills > 0:
@@ -125,19 +141,42 @@ def main():
                     )
 
                 logger.info(f"✍️  Summarizing {len(new_content)} sessions...")
+                ref_members = None
+                try:
+                    ref_members = load_or_refresh()
+                except Exception as e:
+                    logger.debug("Reference members unavailable (name/role checks may skip): %s", e)
                 with timed(logger, "Summarize debates", args.debug):
                     for entry in new_content:
                         if args.debug:
-                            logger.debug(f"Summarizing debate for: {entry['title']}")
+                            logger.debug(
+                                "Summarizing debate for: %s (chamber=%s, stage=%s)",
+                                entry.get("title"),
+                                entry.get("chamber"),
+                                entry.get("stage"),
+                            )
                         summary = editor.summarize_debate(
-                            entry["title"], entry["transcript"]
+                            entry["title"],
+                            entry["transcript"],
+                            chamber=entry.get("chamber"),
+                            stage=entry.get("stage"),
+                            reference_roles=build_reference_roles_for_transcript(
+                                entry.get("transcript") or "",
+                                ref_members,
+                            ),
                         )
+                        qc_extra = {}
+                        qc_extra.update(run_name_check(summary, entry.get("transcript") or ""))
+                        qc_extra.update(run_role_check(summary, ref_members))
+                        qc_extra.update(run_current_member_check(summary, ref_members))
                         db.update_debate_summary(
                             debate_id=entry["debate_id"],
                             bill_id=entry["bill_id"],
                             summary=summary,
                             debate_date=entry.get("date"),
                             chamber=entry.get("chamber"),
+                            qc_flags_extra=qc_extra,
+                            raw_transcript=entry.get("transcript") or "",
                         )
 
         # 5. Repair historical chamber labels (for legacy runs)
@@ -153,7 +192,7 @@ def main():
         with timed(logger, "Generate reports", args.debug):
             for chamber in ("Dáil", "Seanad", "Committee"):
                 report_content = messenger.generate_weekly_report(
-                    bill_ids=limit_ids, chamber=chamber, days=args.days
+                    bill_ids=limit_ids, chamber=chamber, days=args.days, debug=args.debug
                 )
                 messenger.save_report(report_content, chamber=chamber)
         logger.info("✅ Process complete.")

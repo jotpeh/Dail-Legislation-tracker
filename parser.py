@@ -1,17 +1,44 @@
 import json
-import requests
 import os
 import sys
-from lxml import etree
+import xml.etree.ElementTree as ET
+
+import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
+# Timeout for XML fetches (seconds); avoids indefinite hang on stalled endpoints.
+XML_FETCH_TIMEOUT = 10
+
 
 class OireachtasParser:
     def __init__(self, raw_data_dir="raw_data"):
         self.raw_data_dir = raw_data_dir
+        # Ensure cache directory exists so XML writes do not fail.
+        try:
+            os.makedirs(self.raw_data_dir, exist_ok=True)
+        except Exception:
+            # Directory creation failure will be surfaced later via fetch errors,
+            # but should not crash import-time initialisation.
+            pass
         # The Oireachtas XML uses specific namespaces
         self.namespaces = {
             'ns': 'http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13',
             'xsi': 'http://www.w3.org/2001/XMLSchema-instance'
         }
+        # Shared session with retries/backoff so fetches don't hang and transient failures are retried.
+        self._session = self._make_session()
+
+    def _make_session(self):
+        session = requests.Session()
+        retries = Retry(
+            total=3,
+            backoff_factor=1,
+            status_forcelist=(502, 503, 504),
+        )
+        session.mount("https://", HTTPAdapter(max_retries=retries))
+        session.mount("http://", HTTPAdapter(max_retries=retries))
+        return session
 
     def load_json_record(self, date_str):
         """Loads the metadata JSON we fetched in Module A."""
@@ -24,21 +51,28 @@ class OireachtasParser:
 
     def fetch_and_cache_xml(self, uri):
         """Fetches XML transcript and saves it locally."""
-        filename = uri.split('/')[-1]
-        if not filename.endswith('.xml'):
-            filename += ".xml"
+        # Use a safe filename derived from the full URI to avoid collisions
+        # e.g. /akn/ie/debateRecord/seanad/2026-03-05/debate/mul@/main.xml -> seanad_2026-03-05_debate_mul_main.xml
+        safe_name = uri.replace("https://", "").replace("http://", "").replace("/", "_").replace("@", "")
+        if not safe_name.endswith('.xml'):
+            safe_name += ".xml"
             
-        local_path = os.path.join(self.raw_data_dir, filename)
+        local_path = os.path.join(self.raw_data_dir, safe_name)
 
         if os.path.exists(local_path):
             with open(local_path, 'rb') as f:
-                return f.read()
+                content = f.read()
+            return content
         
         full_url = uri if uri.startswith('http') else f"https://data.oireachtas.ie{uri}"
-        
+
         print(f"Fetching XML transcript: {full_url}")
-        response = requests.get(full_url)
-        
+        try:
+            response = self._session.get(full_url, timeout=XML_FETCH_TIMEOUT)
+        except requests.exceptions.RequestException as e:
+            print(f"Failed to download XML: {e}")
+            return None
+
         if response.status_code == 200:
             with open(local_path, 'wb') as f:
                 f.write(response.content)
@@ -47,29 +81,98 @@ class OireachtasParser:
             print(f"Failed to download XML: {response.status_code}")
             return None
 
+    def parse_debate_sections(self, xml_content):
+        """Extracts text organized by debate section ID."""
+        if not xml_content:
+            return {}
+
+        try:
+            root = ET.fromstring(xml_content)
+        except ET.ParseError:
+            return {}
+            
+        sections_map = {}
+
+        def is_tag(elem, local_name):
+            tag = elem.tag or ""
+            return tag.endswith(f"}}{local_name}") or tag == local_name
+
+        # Find all debate sections
+        for section in root.iter():
+            if is_tag(section, "debateSection"):
+                # Get ID - try 'eId' (Akoma Ntoso standard) or 'id'
+                sec_id = section.get('eId') or section.get('id')
+                
+                # Handle namespaced attributes if necessary
+                if not sec_id:
+                    for k, v in section.attrib.items():
+                        if k.endswith("}eId") or k.endswith("}id"):
+                            sec_id = v
+                            break
+                
+                if not sec_id:
+                    continue
+
+                # Extract speeches within this section
+                speeches = []
+                for elem in section.iter():
+                    if is_tag(elem, "speech"):
+                        # Extract speaker
+                        by_attrib = elem.get('by')
+                        speaker_name = by_attrib.replace('#', '') if by_attrib else "Unknown"
+                        
+                        paragraphs = []
+                        for p in elem.iter():
+                            if is_tag(p, "p"):
+                                text = "".join(p.itertext()).strip()
+                                if text:
+                                    paragraphs.append(text)
+                        
+                        text = "\n".join(paragraphs)
+                        if text:
+                            speeches.append(f"{speaker_name}: {text}")
+                
+                full_text = "\n\n".join(speeches)
+                if full_text:
+                    sections_map[sec_id] = full_text
+                    
+        return sections_map
+
     def parse_debate_xml(self, xml_content):
         """Extracts clean text from the Akoma Ntoso XML."""
         if not xml_content:
             return []
 
-        root = etree.fromstring(xml_content)
+        # xml_content may be bytes or str; ElementTree handles both.
+        root = ET.fromstring(xml_content)
         results = []
-        
-        speeches = root.findall('.//ns:speech', self.namespaces)
-        
+
+        # Be robust to namespace changes by matching on local tag names.
+        def is_tag(elem, local_name):
+            tag = elem.tag or ""
+            return tag.endswith(f"}}{local_name}") or tag == local_name
+
+        speeches = [elem for elem in root.iter() if is_tag(elem, "speech")]
+
         for speech in speeches:
             by_attrib = speech.get('by')
             speaker_name = by_attrib.replace('#', '') if by_attrib else "Unknown"
-            
-            paragraphs = speech.findall('.//ns:p', self.namespaces)
-            text_content = "\n".join([p.text for p in paragraphs if p.text])
-            
+
+            paragraphs = []
+            for p in speech.iter():
+                if is_tag(p, "p"):
+                    text = "".join(p.itertext()).strip()
+                    if text:
+                        paragraphs.append(text)
+
+            text_content = "\n".join(paragraphs)
+
             if text_content.strip():
                 results.append({
                     'speaker': speaker_name,
                     'text': text_content
                 })
-                
+
         return results
 
     def run(self, date_str):

@@ -13,7 +13,7 @@ def _seed_sample_data(db: LegislativeDB):
         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """,
         (
-            "1",
+            "2026-1",
             "/bill/2026/1",
             "Sample Bill One",
             "Enacted",
@@ -31,7 +31,7 @@ def _seed_sample_data(db: LegislativeDB):
         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """,
         (
-            "2",
+            "2026-2",
             "/bill/2026/2",
             "Sample Bill Two",
             "Current",

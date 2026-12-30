@@ -1,10 +1,19 @@
+import re
 import sqlite3
 from datetime import datetime
 
+from chamber import infer_chamber_from_uri
+
+
 class LegislativeDB:
-    def __init__(self, db_path="oireachtas_tracker.db"):
+    def __init__(self, db_path="oireachtas_tracker.db", setup_tables=True):
         self.conn = sqlite3.connect(db_path)
-        self._create_tables()
+        if setup_tables:
+            self._create_tables()
+
+    def close(self):
+        """Closes the database connection."""
+        self.conn.close()
 
     def _create_tables(self):
         cursor = self.conn.cursor()
@@ -39,10 +48,10 @@ class LegislativeDB:
                 debate_date TEXT,
                 transcript_content TEXT,
                 is_summarized INTEGER DEFAULT 0,
-            chamber TEXT,
-            qc_status TEXT,
-            qc_flags TEXT,
-            qc_notes TEXT
+                chamber TEXT,
+                qc_status TEXT,
+                qc_flags TEXT,
+                qc_notes TEXT
             )
         ''')
         # Backwards-compatible column add (if DB already exists)
@@ -56,6 +65,8 @@ class LegislativeDB:
             cursor.execute("ALTER TABLE debates ADD COLUMN qc_flags TEXT")
         if "qc_notes" not in existing_cols:
             cursor.execute("ALTER TABLE debates ADD COLUMN qc_notes TEXT")
+        if "raw_transcript" not in existing_cols:
+            cursor.execute("ALTER TABLE debates ADD COLUMN raw_transcript TEXT")
 
         # Table for party policies (architecture for future matching)
         cursor.execute(
@@ -90,6 +101,42 @@ class LegislativeDB:
         cursor.execute("CREATE INDEX IF NOT EXISTS idx_debates_date ON debates(debate_date)")
         cursor.execute("CREATE INDEX IF NOT EXISTS idx_bills_phase ON bills(lifecycle_phase)")
         self.conn.commit()
+        self._migrate_bill_ids_to_composite()
+
+    def _migrate_bill_ids_to_composite(self):
+        """One-off migration: rewrite legacy bill_id (billNo only) to composite {year}-{no}.
+        Prevents cross-year overwrites (e.g. 2026 Bill 12 overwriting 2025 Bill 12).
+        """
+        cursor = self.conn.cursor()
+        cursor.execute("SELECT bill_id, uri, date_initiated FROM bills")
+        rows = cursor.fetchall()
+        composite_re = re.compile(r"^\d{4}-\d+$")
+        updated = 0
+        for old_id, uri, date_initiated in rows:
+            if not old_id or composite_re.match(old_id):
+                continue
+            new_id = None
+            if uri:
+                m = re.search(r"/bill/(\d{4})/(\d+)", uri)
+                if m:
+                    new_id = f"{m.group(1)}-{m.group(2)}"
+            if new_id is None and date_initiated and len(str(date_initiated)) >= 4:
+                try:
+                    year = str(date_initiated)[:4]
+                    if year.isdigit():
+                        new_id = f"{year}-{old_id}"
+                except Exception:
+                    pass
+            if new_id is None:
+                new_id = f"0000-{old_id}"
+            if new_id == old_id:
+                continue
+            cursor.execute("UPDATE debates SET bill_id = ? WHERE bill_id = ?", (new_id, old_id))
+            cursor.execute("UPDATE bill_policy_matches SET bill_id = ? WHERE bill_id = ?", (new_id, old_id))
+            cursor.execute("UPDATE bills SET bill_id = ? WHERE bill_id = ?", (new_id, old_id))
+            updated += 1
+        if updated:
+            self.conn.commit()
 
     # --- Metrics & timelines -------------------------------------------------
 
@@ -197,7 +244,7 @@ class LegislativeDB:
 
         cursor.execute(
             """
-            SELECT debate_id, debate_date, chamber, transcript_content, qc_status, qc_flags
+            SELECT debate_id, debate_date, chamber, transcript_content, qc_status, qc_flags, raw_transcript
             FROM debates
             WHERE bill_id = ?
               AND is_summarized = 1
@@ -216,6 +263,7 @@ class LegislativeDB:
                     "summary": row[3],
                     "qc_status": row[4],
                     "qc_flags": row[5],
+                    "raw_transcript": row[6],
                     # diff_from_previous will be filled in below
                 }
             )
@@ -277,16 +325,41 @@ class LegislativeDB:
         ))
         self.conn.commit()
 
+    @staticmethod
+    def _compute_duration_days(date_initiated, date_enacted, min_debate_date):
+        """Compute duration in days from initiation to enactment (or now). Returns None if invalid."""
+        if not date_initiated:
+            return None
+        try:
+            start = datetime.strptime(str(date_initiated)[:10], '%Y-%m-%d')
+        except Exception:
+            return None
+        if min_debate_date:
+            try:
+                first_debate = datetime.strptime(str(min_debate_date)[:10], '%Y-%m-%d')
+                if first_debate > start and (first_debate - start).days > 180:
+                    start = first_debate
+            except Exception:
+                pass
+        try:
+            end = datetime.strptime(str(date_enacted)[:10], '%Y-%m-%d') if date_enacted else datetime.now()
+        except Exception:
+            end = datetime.now()
+        return (end - start).days
+
     def get_duration(self, bill_id):
         """Calculates duration: Current Age if active, Total Time if enacted."""
         cursor = self.conn.cursor()
-        cursor.execute("SELECT date_initiated, date_enacted FROM bills WHERE bill_id=?", (bill_id,))
+        cursor.execute(
+            """SELECT date_initiated, date_enacted,
+               (SELECT MIN(debate_date) FROM debates WHERE bill_id = b.bill_id AND debate_date IS NOT NULL)
+               FROM bills b WHERE bill_id = ?""",
+            (bill_id,),
+        )
         row = cursor.fetchone()
-        if not row: return None
-        
-        start = datetime.strptime(row[0], '%Y-%m-%d')
-        end = datetime.strptime(row[1], '%Y-%m-%d') if row[1] else datetime.now()
-        return (end - start).days
+        if not row:
+            return None
+        return self._compute_duration_days(row[0], row[1], row[2])
 
     def get_initiation_dates(self):
         """Returns a map of bill_id -> date_initiated for cached bills."""
@@ -328,8 +401,13 @@ class LegislativeDB:
         cursor.execute("SELECT debate_id FROM debates WHERE is_summarized=1")
         return {row[0] for row in cursor.fetchall() if row and row[0]}
 
-    def update_debate_summary(self, debate_id, bill_id, summary, debate_date=None, chamber=None):
-        """Upserts a summarized debate record."""
+    def update_debate_summary(self, debate_id, bill_id, summary, debate_date=None, chamber=None, qc_flags_extra=None, raw_transcript=None):
+        """Upserts a summarized debate record.
+
+        summary: LLM-generated narrative summary.
+        raw_transcript: full debate text used as model input (for QC).
+        qc_flags_extra: merged into heuristic QC flags.
+        """
         cursor = self.conn.cursor()
 
         # Basic heuristic QC flags based on summary text only (no transcript stored)
@@ -347,13 +425,15 @@ class LegislativeDB:
             "too_long": len(text) > 4000,
             "has_first_person": has_first_person,
         }
+        if qc_flags_extra:
+            flags.update(qc_flags_extra)
         qc_status = "unreviewed"
         qc_flags_json = _json.dumps(flags)
 
         cursor.execute(
             """
-            INSERT INTO debates (debate_id, bill_id, debate_date, transcript_content, is_summarized, chamber, qc_status, qc_flags)
-            VALUES (?, ?, ?, ?, 1, ?, ?, ?)
+            INSERT INTO debates (debate_id, bill_id, debate_date, transcript_content, is_summarized, chamber, qc_status, qc_flags, raw_transcript)
+            VALUES (?, ?, ?, ?, 1, ?, ?, ?, ?)
             ON CONFLICT(debate_id) DO UPDATE SET
                 transcript_content = excluded.transcript_content,
                 is_summarized = 1,
@@ -361,41 +441,21 @@ class LegislativeDB:
                 debate_date = COALESCE(excluded.debate_date, debates.debate_date),
                 chamber = COALESCE(excluded.chamber, debates.chamber),
                 qc_status = COALESCE(excluded.qc_status, debates.qc_status),
-                qc_flags = COALESCE(excluded.qc_flags, debates.qc_flags)
+                qc_flags = COALESCE(excluded.qc_flags, debates.qc_flags),
+                raw_transcript = COALESCE(excluded.raw_transcript, debates.raw_transcript)
             """,
-            (debate_id, bill_id, debate_date, summary, chamber, qc_status, qc_flags_json),
+            (debate_id, bill_id, debate_date, summary, chamber, qc_status, qc_flags_json, raw_transcript),
         )
         self.conn.commit()
-
-        # region agent log
-        try:
-            import json as _json
-            with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                _f.write(_json.dumps({
-                    "sessionId": "9c338e",
-                    "runId": "initial",
-                    "hypothesisId": "D2",
-                    "location": "persistence.py:update_debate_summary",
-                    "message": "debate_summary_upserted",
-                    "data": {
-                        "debate_id": debate_id,
-                        "bill_id": bill_id,
-                        "debate_date": debate_date,
-                        "chamber": chamber
-                    },
-                    "timestamp": int(__import__("time").time() * 1000)
-                }) + "\n")
-        except Exception:
-            pass
-        # endregion
 
     def get_weekly_changes(self, chamber=None, days=7):
         """Fetches bills that were updated or had new debates in the last 7 days."""
         cursor = self.conn.cursor()
         # One summary per bill + chamber: pick the most recently inserted summarized debate
         base_query = '''
-            SELECT b.bill_id, b.title, b.status, d.transcript_content as narrative_summary, d.chamber,
-                   b.date_initiated, b.date_enacted, d.debate_date, b.stage, b.sponsor
+            SELECT d.debate_id, b.bill_id, b.title, b.status, d.transcript_content as narrative_summary, d.chamber,
+                   b.date_initiated, b.date_enacted, d.debate_date, b.stage, b.sponsor, d.raw_transcript,
+                   (SELECT MIN(d2.debate_date) FROM debates d2 WHERE d2.bill_id = b.bill_id AND d2.debate_date IS NOT NULL) AS min_debate_date
             FROM bills b
             JOIN debates d ON b.bill_id = d.bill_id
             WHERE d.is_summarized = 1
@@ -414,51 +474,21 @@ class LegislativeDB:
             cursor.execute(base_query, (days_clause,))
         rows = cursor.fetchall()
 
-        # region agent log
-        try:
-            import json as _json
-            from datetime import datetime as _dt
-            debate_dates = [r[7] for r in rows if r[7]]
-            def _parse(d):
-                try:
-                    return _dt.strptime(str(d)[:10], "%Y-%m-%d")
-                except Exception:
-                    return None
-            parsed = [p for p in (_parse(d) for d in debate_dates) if p]
-            min_date = min(parsed).strftime("%Y-%m-%d") if parsed else None
-            max_date = max(parsed).strftime("%Y-%m-%d") if parsed else None
-            with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                _f.write(_json.dumps({
-                    "sessionId": "9c338e",
-                    "runId": "initial",
-                    "hypothesisId": "D1",
-                    "location": "persistence.py:get_weekly_changes",
-                    "message": "weekly_changes_result",
-                    "data": {
-                        "row_count": len(rows),
-                        "chamber": chamber,
-                        "days": days,
-                        "min_debate_date": min_date,
-                        "max_debate_date": max_date
-                    },
-                    "timestamp": int(__import__("time").time() * 1000)
-                }) + "\n")
-        except Exception:
-            pass
-        # endregion
-
         return [
             {
-                'bill_id': row[0],
-                'title': row[1],
-                'status': row[2],
-                'narrative_summary': row[3],
-                'chamber': row[4],
-                'date_initiated': row[5],
-                'date_enacted': row[6],
-                'debate_date': row[7],
-                'stage': row[8],
-                'sponsor': row[9]
+                'debate_id': row[0],
+                'bill_id': row[1],
+                'title': row[2],
+                'status': row[3],
+                'narrative_summary': row[4],
+                'chamber': row[5],
+                'date_initiated': row[6],
+                'date_enacted': row[7],
+                'debate_date': row[8],
+                'stage': row[9],
+                'sponsor': row[10],
+                'raw_transcript': row[11],
+                'duration_days': LegislativeDB._compute_duration_days(row[6], row[7], row[12]),
             } for row in rows
         ]
 
@@ -469,14 +499,7 @@ class LegislativeDB:
         rows = cursor.fetchall()
         updated = 0
         for debate_id, chamber in rows:
-            uri = (debate_id or "").lower()
-            new_chamber = None
-            if "/dail/" in uri:
-                new_chamber = "Dáil"
-            elif "/seanad/" in uri:
-                new_chamber = "Seanad"
-            elif "committee" in uri:
-                new_chamber = "Committee"
+            new_chamber = infer_chamber_from_uri(debate_id)
             if new_chamber and new_chamber != chamber:
                 cursor.execute(
                     "UPDATE debates SET chamber=? WHERE debate_id=?",
@@ -485,26 +508,6 @@ class LegislativeDB:
                 updated += 1
         self.conn.commit()
 
-        # region agent log
-        try:
-            import json as _json
-            with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                _f.write(_json.dumps({
-                    "sessionId": "9c338e",
-                    "runId": "post-fix",
-                    "hypothesisId": "F1",
-                    "location": "persistence.py:repair_chambers_from_uri",
-                    "message": "debate_chambers_repaired",
-                    "data": {
-                        "rows_scanned": len(rows),
-                        "rows_updated": updated,
-                    },
-                    "timestamp": int(__import__("time").time() * 1000)
-                }) + "\n")
-        except Exception:
-            pass
-        # endregion
-
     # --- QC helpers ---------------------------------------------------------
 
     def get_summaries_for_qc(self, status="unreviewed"):
@@ -512,7 +515,7 @@ class LegislativeDB:
         cursor = self.conn.cursor()
         cursor.execute(
             """
-            SELECT debate_id, bill_id, debate_date, chamber, transcript_content, qc_status, qc_flags, qc_notes
+            SELECT debate_id, bill_id, debate_date, chamber, transcript_content, qc_status, qc_flags, qc_notes, raw_transcript
             FROM debates
             WHERE is_summarized = 1
               AND (qc_status = ? OR (? = 'all'))
@@ -531,6 +534,7 @@ class LegislativeDB:
                 "qc_status": r[5],
                 "qc_flags": r[6],
                 "qc_notes": r[7],
+                "raw_transcript": r[8],
             }
             for r in rows
         ]

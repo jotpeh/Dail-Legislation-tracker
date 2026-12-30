@@ -89,37 +89,32 @@ class OireachtasHarvester:
                 break
         
         pbar.close()
-        # region agent log
-        try:
-            with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                _f.write(json.dumps({
-                    "sessionId": "9c338e",
-                    "runId": "initial",
-                    "hypothesisId": "B1",
-                    "location": "harvester.py:get_active_bills",
-                    "message": "get_active_bills_result",
-                    "data": {
-                        "bill_count": len(all_active_bills),
-                        "seen_ids": len(seen_ids)
-                    },
-                    "timestamp": int(__import__("time").time() * 1000)
-                }) + "\n")
-        except Exception:
-            pass
-        # endregion
         logger.info(f"✅ Harvested {len(all_active_bills)} unique active bills.")
         return all_active_bills
 
     def _format_bill_data(self, bill):
-        """Standardizes metadata for the local database."""
+        """Standardizes metadata for the local database.
+        bill_id is composite {year}-{no} so the same bill number in different years does not collide.
+        """
         uri = bill.get('billUri') or bill.get('uri') or "unknown_uri"
+        # Composite key: prefer year from API, else from URI, else 0000 to avoid cross-year overwrites
+        bill_year = bill.get('billYear')
+        bill_no = str(bill.get('billNo', '000'))
+        if bill_year is not None:
+            bill_id = f"{bill_year}-{bill_no}"
+        else:
+            m = re.search(r"/bill/(\d{4})/(\d+)", uri)
+            if m:
+                bill_id = f"{m.group(1)}-{m.group(2)}"
+            else:
+                bill_id = f"0000-{bill_no}"
         # Keep original initiation date if provided; avoid defaulting to today (which skews age calculations)
         init_date = bill.get('dateInitiated')
         stage = self._extract_stage(bill)
         sponsor = self._extract_sponsor(bill)
         
         return {
-            'bill_id': str(bill.get('billNo', '000')),
+            'bill_id': bill_id,
             'bill_year': bill.get('billYear'),
             'uri': uri,
             'title': bill.get('shortTitleEn', 'Untitled Bill'),
@@ -211,25 +206,6 @@ class OireachtasHarvester:
                 break
 
         logger.debug(f"Batch debate fetch returned {len(all_records)} records since {lookback}")
-        # region agent log
-        try:
-            with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                _f.write(json.dumps({
-                    "sessionId": "9c338e",
-                    "runId": "initial",
-                    "hypothesisId": "B2",
-                    "location": "harvester.py:get_recent_debates",
-                    "message": "get_recent_debates_result",
-                    "data": {
-                        "debate_record_count": len(all_records),
-                        "lookback_days": lookback_days,
-                        "limit": limit
-                    },
-                    "timestamp": int(__import__("time").time() * 1000)
-                }) + "\n")
-        except Exception:
-            pass
-        # endregion
         return all_records
 
     def _extract_stage(self, bill):
@@ -294,19 +270,21 @@ class OireachtasHarvester:
             current = bill.get("date_initiated")
             bill_id = bill.get("bill_id")
 
-            # If already known locally, avoid a per-bill API lookup
-            if not current and known_dates and bill_id in known_dates:
-                bill["date_initiated"] = known_dates[bill_id]
-                continue
+            # Prefer a fresh authoritative derivation from detailed legislation data.
+            # Only fall back to locally cached known_dates if we cannot derive one.
             if current:
+                # If the source feed already gave us a date, leave it alone here.
                 continue
 
             init = self.get_bill_initiation_date(bill)
+            if not init and known_dates and bill_id in (known_dates or {}):
+                bill["date_initiated"] = known_dates[bill_id]
+                continue
             if not init:
                 continue
 
             # Use authoritative initiation date whenever we can derive it
-            if init and init != current:
+            if init != current:
                 bill["date_initiated"] = init
                 updated += 1
 
@@ -362,11 +340,20 @@ class OireachtasHarvester:
         m = re.search(r"/bill/(\d{4})/(\d+)", uri)
         if m:
             return int(m.group(1)), int(m.group(2))
-        # Fallback if uri missing
+        # Composite bill_id is "YYYY-N"
+        bid = bill.get("bill_id") or ""
+        if re.match(r"^\d{4}-\d+$", bid):
+            y, n = bid.split("-", 1)
+            try:
+                return int(y), int(n)
+            except Exception:
+                pass
         by = bill.get("bill_year") or bill.get("billYear")
-        bn = bill.get("bill_id") or bill.get("billNo")
+        bn = bill.get("billNo")
+        if bn is None and bid:
+            bn = bid
         try:
-            return int(by), int(bn)
+            return (int(by), int(bn)) if by is not None and bn is not None else (None, None)
         except Exception:
             return None, None
 
@@ -439,10 +426,16 @@ class OireachtasHarvester:
             ev = ewrap.get("event") if isinstance(ewrap, dict) else None
             if not ev:
                 continue
+            # Events frequently include multiple dates (e.g. internal admissibility
+            # and later public introduction). For initiation we care about the
+            # *latest* date associated with this event.
+            local_dates = []
             for d in ev.get("dates", []):
                 dt = parse_date(d.get("date") if isinstance(d, dict) else d)
                 if dt:
-                    candidates.append(dt)
+                    local_dates.append(dt)
+            if local_dates:
+                candidates.append(max(local_dates))
 
         # 2) Direct fields (ordered by desirability)
         ordered_keys = [
@@ -480,6 +473,10 @@ class OireachtasHarvester:
 
         if not candidates:
             return None
+        # Use the earliest of our candidate initiation dates. Because event dates are
+        # normalised per-event to their latest associated date, this tends to select
+        # the first parliamentary introduction rather than earlier administrative
+        # timestamps.
         return min(candidates).strftime("%Y-%m-%d")
 
     def export_initiation_dataset(self, bills, path="active_bills_initiation.csv"):
