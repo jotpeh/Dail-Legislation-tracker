@@ -48,6 +48,21 @@ def test_summarize_debate_uses_chunked_path_when_long():
         assert gen.call_count >= 2
 
 
+def test_final_prompt_fits_budget_for_very_long_debate():
+    """Regression: many chunk summaries must be reduced before the final prompt."""
+    editor = LocalLegislativeEditor()
+    transcript = "Speaker X: Some argument.\n" * 6000  # ~156k chars, 13+ chunks
+    prompts = []
+
+    def fake_generate(model, system, prompt):
+        prompts.append(prompt)
+        return "S" * 8000  # each chunk summary is large, so the join overflows
+
+    with mock.patch.object(editor, "_generate_with_model", side_effect=fake_generate):
+        editor.summarize_debate("Test Bill", transcript, chamber="Dáil")
+    assert len(prompts[-1]) <= editor.MAX_CHARS + 200  # final prompt within budget
+
+
 def test_summarize_debate_uses_direct_path_when_short():
     """When transcript is under limit, single _generate_with_model call."""
     editor = LocalLegislativeEditor()

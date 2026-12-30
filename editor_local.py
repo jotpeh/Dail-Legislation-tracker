@@ -8,6 +8,9 @@ from chamber import infer_chamber
 logger = logging.getLogger(__name__)
 
 class LocalLegislativeEditor:
+    # Max prompt text per model call (~5k tokens, leaving room in the 8k context)
+    MAX_CHARS = 20000
+
     def __init__(self, model_name=None):
         # Allow override via env; default to the requested local model tag
         self.model = model_name or os.environ.get("OIREACHTAS_MODEL", "gemma3:latest")
@@ -54,8 +57,7 @@ class LocalLegislativeEditor:
         )
 
         # Check for length (approx 20k chars is roughly 5k tokens, leaving room in 8k context)
-        MAX_CHARS = 20000
-        if len(transcript_text) > MAX_CHARS:
+        if len(transcript_text) > self.MAX_CHARS:
             logger.info(f"Transcript too long ({len(transcript_text)} chars). Chunking...")
             return self._summarize_long_debate(bill_title, transcript_text, chamber, stage, reference_roles, system_instructions)
 
@@ -63,23 +65,37 @@ class LocalLegislativeEditor:
         return self._generate_with_model(self.model, system_instructions, prompt)
 
     def _summarize_long_debate(self, bill_title, transcript_text, chamber, stage, reference_roles, final_system_instructions):
-        chunks = self._chunk_text(transcript_text)
+        combined_summary = self._summarize_chunks(bill_title, transcript_text)
+
+        # Reduce hierarchically until the combined summaries fit the context budget
+        while len(combined_summary) > self.MAX_CHARS:
+            logger.info(
+                f"Combined summaries too long ({len(combined_summary)} chars). Reducing..."
+            )
+            reduced = self._summarize_chunks(bill_title, combined_summary)
+            if len(reduced) >= len(combined_summary):
+                # Model failed to condense; hard-cap so the final prompt still fits
+                logger.warning("Reduction did not shrink the text; truncating to budget.")
+                reduced = reduced[: self.MAX_CHARS]
+            combined_summary = reduced
+
+        # Final pass
+        logger.info("Generating final summary from chunks...")
+        final_prompt = f"Consolidated Debate Summaries:\n\n{combined_summary}"
+        return self._generate_with_model(self.model, final_system_instructions, final_prompt)
+
+    def _summarize_chunks(self, bill_title, text):
+        chunks = self._chunk_text(text)
         chunk_summaries = []
-        
         for i, chunk in enumerate(chunks):
             logger.info(f"Summarizing chunk {i+1}/{len(chunks)}...")
             chunk_prompt = f"Summarize this section of the debate on '{bill_title}'. Focus on key arguments and speakers.\n\nTranscript:\n{chunk}"
             # Use a simpler system prompt for chunks
             chunk_system = "You are a helpful assistant summarizing a section of a parliamentary debate."
-            summary = self._generate_with_model(self.model, chunk_system, chunk_prompt)
-            chunk_summaries.append(summary)
-            
-        combined_summary = "\n\n".join(chunk_summaries)
-        
-        # Final pass
-        logger.info("Generating final summary from chunks...")
-        final_prompt = f"Consolidated Debate Summaries:\n\n{combined_summary}"
-        return self._generate_with_model(self.model, final_system_instructions, final_prompt)
+            chunk_summaries.append(
+                self._generate_with_model(self.model, chunk_system, chunk_prompt)
+            )
+        return "\n\n".join(chunk_summaries)
 
     def _chunk_text(self, text, chunk_size=12000):
         chunks = []
