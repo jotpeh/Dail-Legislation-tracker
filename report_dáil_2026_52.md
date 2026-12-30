@@ -4,6 +4,21 @@ _QC notes:_ `non_current_members` indicates names that could not be matched to t
 
 _Reporting window: last 30 days._
 
+## Electricity Regulation (Amendment) (No. 2) Bill 2026
+**Status:** Current | **Timeline:** 13 days in progress
+
+**Stage:** Second Stage (34th Dáil) | **Sponsor:** Barry Heneghan
+
+### Summary of Debates
+> The Dáil debate on the ‘Electricity Regulation (Amendment) (No. 2) Bill 2026’ concluded with a compromise agreement, reflecting a significant shift in perspectives and a renewed focus on practical implementation. The core of the debate centred on the proposed ‘direct lines’ mechanism – privately-owned electricity connections intended to accelerate grid connections for new developments, particularly supporting data centres and EV charging infrastructure. Driving the Bill was TD Barry Heneghan, who passionately argued for its necessity in addressing Ireland’s escalating energy costs and facilitating the transition to renewable sources, emphasizing the need for a flexible regulatory framework and a commitment to empowering local communities. Concerns were raised regarding potential negative impacts on the public grid and consumer costs, primarily by Minister of State Tim Dooley, who sought to establish clear timelines and robust safeguards within the legislation.
+
+A key turning point in the debate arrived unexpectedly with Minister Dooley’s explanation of the government’s approval for Santa Claus’s passage through the national grid, utilising HVO fuel and highlighting the government’s commitment to renewable energy. While initially met with surprise, this intervention served to underscore the importance of collaboration and a willingness to consider innovative solutions. The debate revealed a significant shift in the government’s approach, acknowledging the merits of Heneghan’s Bill while simultaneously demanding greater clarity and accountability. 
+
+Ultimately, the Dáil voted to amend the Bill, incorporating several key provisions proposed by Heneghan, including a statutory deadline for CRU decision-making and the establishment of proportionate categories for projects. Crucially, the amended Bill also includes a commitment to ongoing monitoring of the impact of direct lines on the public grid, alongside a requirement for transparent tariff assessments. This outcome represents a pragmatic compromise, acknowledging the urgency of addressing Ireland’s energy challenges while safeguarding against potential risks. 
+
+The final agreement signifies a renewed commitment to collaborative policymaking and a recognition of the complex interplay between technological innovation, regulatory oversight, and the broader goals of decarbonization. The Santa Claus episode, while seemingly anomalous, served as a memorable reminder of the importance of open dialogue and a willingness to embrace unconventional approaches in pursuit of a sustainable energy future.
+
+---
 ## National Cyber Security Bill 2026
 **Status:** Current | **Timeline:** 19 days in progress
 
@@ -21,21 +36,6 @@ Ultimately, the debate highlighted a significant impasse, with the Minister ackn
 _QC note: non_current_members=Ward. He_
 
 ---
-## Electricity Regulation (Amendment) (No. 2) Bill 2026
-**Status:** Current | **Timeline:** 13 days in progress
-
-**Stage:** Second Stage (34th Dáil) | **Sponsor:** Barry Heneghan
-
-### Summary of Debates
-> The Dáil debate on the ‘Electricity Regulation (Amendment) (No. 2) Bill 2026’ concluded with a compromise agreement, reflecting a significant shift in perspectives and a renewed focus on practical implementation. The core of the debate centred on the proposed ‘direct lines’ mechanism – privately-owned electricity connections intended to accelerate grid connections for new developments, particularly supporting data centres and EV charging infrastructure. Driving the Bill was TD Barry Heneghan, who passionately argued for its necessity in addressing Ireland’s escalating energy costs and facilitating the transition to renewable sources, emphasizing the need for a flexible regulatory framework and a commitment to empowering local communities. Concerns were raised regarding potential negative impacts on the public grid and consumer costs, primarily by Minister of State Tim Dooley, who sought to establish clear timelines and robust safeguards within the legislation.
-
-A key turning point in the debate arrived unexpectedly with Minister Dooley’s explanation of the government’s approval for Santa Claus’s passage through the national grid, utilising HVO fuel and highlighting the government’s commitment to renewable energy. While initially met with surprise, this intervention served to underscore the importance of collaboration and a willingness to consider innovative solutions. The debate revealed a significant shift in the government’s approach, acknowledging the merits of Heneghan’s Bill while simultaneously demanding greater clarity and accountability. 
-
-Ultimately, the Dáil voted to amend the Bill, incorporating several key provisions proposed by Heneghan, including a statutory deadline for CRU decision-making and the establishment of proportionate categories for projects. Crucially, the amended Bill also includes a commitment to ongoing monitoring of the impact of direct lines on the public grid, alongside a requirement for transparent tariff assessments. This outcome represents a pragmatic compromise, acknowledging the urgency of addressing Ireland’s energy challenges while safeguarding against potential risks. 
-
-The final agreement signifies a renewed commitment to collaborative policymaking and a recognition of the complex interplay between technological innovation, regulatory oversight, and the broader goals of decarbonization. The Santa Claus episode, while seemingly anomalous, served as a memorable reminder of the importance of open dialogue and a willingness to embrace unconventional approaches in pursuit of a sustainable energy future.
-
----
 ## Irish Nationality and Citizenship (Amendment) Bill 2026
 **Status:** Current | **Timeline:** 16 days in progress
 
@@ -51,6 +51,36 @@ Despite the Government’s efforts to portray the Bill as a pragmatic measure, t
 Ultimately, the Bill passed with a reduced majority, reflecting the significant concerns raised during the debate. While the Government maintains its commitment to the legislation, the strong opposition signals a potentially challenging path forward and raises serious questions about the government’s ability to effectively address the complex issues surrounding immigration and integration in Ireland.
 
 _QC note: non_current_members=Deputy Sinead Gibney, Sinead Gibney_
+
+---
+## Defence (Amendment) Bill 2026
+**Status:** Current | **Timeline:** 197 days in progress
+
+**Stage:** Fifth Stage (27th Seanad) | **Sponsor:** Unknown
+
+### Summary of Debates
+> The Defence (Amendment) Bill 2026 dominated debate in the Dáil today, revealing deep divisions over Ireland’s commitment to neutrality and the potential implications of deploying troops under an EU mandate. Led by Sinn Féin’s Paul Murphy, the core of the opposition centred on the bill’s ambiguous wording, specifically the clause requiring the Minister to “have regard to” UN objectives, arguing it lacked sufficient safeguards and created a significant risk of misinterpretation and overreach. Government ministers, primarily Helen McEntee, defended the bill as a pragmatic measure necessary to contribute to European security while upholding Ireland’s role as a responsible member of the international community.
+
+Concerns were raised regarding the bill’s lack of a defined “conflict” parameter, with TDs like Gary Gannon highlighting the 2002 Seville commitment and questioning the potential for deploying forces into situations framed as “stabilization” without a clear UN Security Council resolution. The Opposition argued that this ambiguity could lead to an expansion of the Minister’s authority beyond the scope of legitimate peacekeeping operations. Furthermore, the Government’s reliance on “consistency with the Charter” was scrutinized, with critics suggesting it offered a legally malleable justification for any deployment decision.
+
+The debate exposed significant anxieties about the potential escalation of conflict and the erosion of Ireland’s long-standing neutrality. The Government maintained that an EU mission, even without a UN mandate, represented a legitimate avenue for engagement, but Opposition TDs repeatedly emphasized the increased risk to Irish personnel, particularly in light of the potential involvement of companies like Palantir and Anduril, as highlighted by Senator Boyd Barrett’s assertion regarding the use of “Palantir’s algorithms.” The discussion ultimately underscored a fundamental disagreement on the balance between Ireland’s security interests and its historical commitment to a non-aligned foreign policy.
+
+_QC note: non_current_members=Boyd Barrett_
+
+---
+## Public Art Mural (Exempted Development) Bill 2026
+**Status:** Current | **Timeline:** 314 days in progress
+
+**Stage:** Second Stage (34th Dáil) | **Sponsor:** Eoin Ó Broin
+
+### Summary of Debates
+> The Dáil today voted to resume Second Stage debate on the Public Art Mural (Exempted Development) Bill 2026, following a postponed division on Thursday, December 3rd, 2026. The motion “That the Bill be now read a Second Time” was put to the vote, resulting in a division being taken under Standing Order 85(2). This indicates the bill’s progression through the legislative process continues despite a previous attempt to halt its consideration.
+
+The debate, which was resumed today, concerns a private members’ bill aiming to introduce a mechanism for designating public art murals as “exempted development” under existing planning regulations. The Minister, who led the initial presentation of the bill, argued that this would streamline the approval process for murals, fostering greater artistic expression within communities. 
+
+Concerns were raised regarding the potential impact of this exemption on broader planning controls and the adequacy of safeguards to ensure murals align with local planning policies. A TD questioned the scope of the bill and the potential for it to be used to bypass established development regulations. 
+
+Following the division, the Dáil proceeded to resume the Second Stage debate, signifying the bill’s continued movement towards potential passage. Further discussion and amendment proposals are expected as the debate unfolds.
 
 ---
 ## Child Trafficking and Pornography (Amendment) Bill 2026
