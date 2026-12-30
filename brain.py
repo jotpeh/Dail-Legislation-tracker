@@ -1,6 +1,13 @@
 import logging
 import re
 import json
+from collections import defaultdict
+
+from chamber import infer_chamber
+from parser import OireachtasParser
+
+# Minimum length for a word to count as a title token (filters single-letter noise).
+_MIN_TITLE_TOKEN_LEN = 2
 
 logger = logging.getLogger(__name__)
 
@@ -8,6 +15,8 @@ class LegislativeBrain:
     def __init__(self, db_manager):
         self.db = db_manager
         self.dumped_unknown = 0
+        # Reuse a single XML parser instance for all debate transcripts.
+        self._parser = OireachtasParser()
 
     def find_relevant_content(self, harvester):
         """Identifies primary agenda debates using an aggressive deep-search."""
@@ -17,104 +26,153 @@ class LegislativeBrain:
         for b in active_bills:
             b["_norm_title"] = self._normalize_title(b.get("title"))
 
+        # Token-to-bill index: for fallback path, only consider bills whose title tokens appear in section/transcript.
+        token_to_bill_index = defaultdict(list)
+        for i, b in enumerate(active_bills):
+            norm = b.get("_norm_title") or ""
+            for token in self._tokens_from_normalized_text(norm):
+                token_to_bill_index[token].append(i)
+
         # Batch fetch debates once (30-day window)
         debates = harvester.get_recent_debates()
-        # region agent log
-        try:
-            with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                _f.write(json.dumps({
-                    "sessionId": "9c338e",
-                    "runId": "initial",
-                    "hypothesisId": "C1",
-                    "location": "brain.py:find_relevant_content",
-                    "message": "brain_inputs",
-                    "data": {
-                        "active_bill_count": len(active_bills),
-                        "debate_record_count": len(debates)
-                    },
-                    "timestamp": int(__import__("time").time() * 1000)
-                }) + "\n")
-        except Exception:
-            pass
-        # endregion
         pending_summaries = []
         bill_by_uri = {self._normalize_uri(b['uri']): b for b in active_bills if b.get('uri')}
         seen = set()
 
         for item in debates:
-            section_name, bill_refs = self._extract_metadata_robustly(item)
-            transcript = self._extract_full_text(item)
-            debate_uri = item.get("uri")
-            chamber = self._infer_chamber(section_name, transcript, debate_uri)
-
-            logger.debug(f"DEBUG: Found {len(transcript)} chars of text for {section_name}")
-
-            matched = False
-            # Stable debate key for de-duplication
+            # item is a debateRecord (day/sitting)
             debate_uri = item.get("uri")
             debate_date = item.get("date") or (item.get("context") or {}).get("date")
-            section_key = self._normalize_text(section_name)
-            base_key = debate_uri or f"{debate_date}-{section_key}"
+            
+            # 1. Get XML sections map (if available)
+            xml_sections_map = self._extract_transcript_sections(item)
+            
+            # 2. Get list of sections from JSON
+            json_sections = item.get('debateSections', []) or item.get('showDebateSections', [])
+            
+            # Fallback: if no sections, treat the whole item as one section
+            if not json_sections:
+                json_sections = [{'debateSection': item}]
+            
+            for section in json_sections:
+                sec_data = section.get('debateSection') or section
+                
+                # Metadata
+                sec_id = sec_data.get('debateSectionId')
+                section_name = (
+                    sec_data.get('showAs') or 
+                    sec_data.get('title') or 
+                    sec_data.get('sectionName') or 
+                    sec_data.get('heading')
+                )
+                
+                if not section_name:
+                    continue
 
-            # Prefer explicit bill references
-            if bill_refs:
-                # De-duplicate refs
-                for ref in set(self._normalize_uri(r) for r in bill_refs if r):
-                    bill = bill_by_uri.get(ref)
-                    if not bill:
-                        continue
-                    if self._is_primary_agenda(bill, section_name, bill_refs, transcript):
-                        debate_id = f"{base_key}-{bill['bill_id']}"
-                        key = (debate_id, bill['bill_id'])
-                        if key not in seen:
-                            seen.add(key)
-                            logger.info(f"🎯 Match Found: '{bill['title']}' in '{section_name}'")
-                            pending_summaries.append({
-                                'bill_id': bill['bill_id'],
-                                'title': bill['title'],
-                                'debate_id': debate_id,
-                                'date': debate_date or item.get('date'),
-                                'chamber': chamber,
-                                'transcript': transcript
-                            })
-                        matched = True
+                # Bill refs extraction
+                bill_refs = []
+                # Check direct bill object
+                if sec_data.get('bill'):
+                    b = sec_data['bill']
+                    ref = b.get('billRef') or b.get('billUri') or b.get('uri')
+                    if ref: bill_refs.append(ref)
+                # Check bills list
+                for b in sec_data.get('bills', []) or []:
+                     ref = b.get('billRef') or b.get('billUri') or b.get('uri')
+                     if ref: bill_refs.append(ref)
+                
+                # Transcript extraction
+                transcript = ""
+                source = "json_fallback"
+                
+                if sec_id and sec_id in xml_sections_map:
+                    transcript = xml_sections_map[sec_id]
+                    source = "xml_section"
+                else:
+                    # Fallback: extract from JSON section object
+                    transcript = self._extract_full_text(sec_data)
+                    source = "json_section_fallback"
+                
+                # Chamber inference
+                # Use section URI if available, else debate URI
+                sec_uri = sec_data.get('uri') or debate_uri
+                chamber = infer_chamber(text=f"{section_name or ''} {transcript or ''}", uri=sec_uri)
 
-            # Fallback: title-based match if no explicit refs
-            if not matched:
-                for bill in active_bills:
-                    if self._is_primary_agenda(bill, section_name, bill_refs, transcript):
-                        debate_id = f"{base_key}-{bill['bill_id']}"
-                        key = (debate_id, bill['bill_id'])
-                        if key not in seen:
-                            seen.add(key)
-                            logger.info(f"🎯 Match Found: '{bill['title']}' in '{section_name}'")
-                            pending_summaries.append({
-                                'bill_id': bill['bill_id'],
-                                'title': bill['title'],
-                                'debate_id': debate_id,
-                                'date': debate_date or item.get('date'),
-                                'chamber': chamber,
-                                'transcript': transcript
-                            })
+                # Matching Logic
+                matched = False
+                section_key = self._normalize_text(section_name)
+                # Use sec_id or section_key for uniqueness within the day
+                base_key = f"{debate_date}-{sec_id or section_key}"
 
-        # region agent log
-        try:
-            with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                _f.write(json.dumps({
-                    "sessionId": "9c338e",
-                    "runId": "initial",
-                    "hypothesisId": "C2",
-                    "location": "brain.py:find_relevant_content",
-                    "message": "brain_output",
-                    "data": {
-                        "pending_summary_count": len(pending_summaries)
-                    },
-                    "timestamp": int(__import__("time").time() * 1000)
-                }) + "\n")
-        except Exception:
-            pass
-        # endregion
+                # Prefer explicit bill references
+                if bill_refs:
+                    for ref in set(self._normalize_uri(r) for r in bill_refs if r):
+                        bill = bill_by_uri.get(ref)
+                        if not bill:
+                            continue
+                        if self._is_primary_agenda(bill, section_name, bill_refs, transcript):
+                            debate_id = f"{base_key}-{bill['bill_id']}"
+                            key = (debate_id, bill['bill_id'])
+                            if key not in seen:
+                                seen.add(key)
+                                logger.info(f"🎯 Match Found: '{bill['title']}' in '{section_name}'")
+                                pending_summaries.append({
+                                    'bill_id': bill['bill_id'],
+                                    'title': bill['title'],
+                                    'debate_id': debate_id,
+                                    'date': debate_date,
+                                    'chamber': chamber,
+                                    'transcript': transcript
+                                })
+                            matched = True
+
+                # Fallback: title-based match if no explicit refs (only check bills whose title tokens appear in section/lead).
+                if not matched:
+                    normalized_section = self._normalize_text(section_name)
+                    normalized_lead = self._normalize_text(transcript[:2000])
+                    combined = f"{normalized_section} {normalized_lead}"
+                    section_tokens = self._tokens_from_normalized_text(combined)
+                    candidate_idxs = set()
+                    for token in section_tokens:
+                        candidate_idxs.update(token_to_bill_index.get(token, ()))
+                    for i in candidate_idxs:
+                        bill = active_bills[i]
+                        if self._is_primary_agenda(bill, section_name, bill_refs, transcript):
+                            debate_id = f"{base_key}-{bill['bill_id']}"
+                            key = (debate_id, bill['bill_id'])
+                            if key not in seen:
+                                seen.add(key)
+                                logger.info(f"🎯 Match Found: '{bill['title']}' in '{section_name}'")
+                                pending_summaries.append({
+                                    'bill_id': bill['bill_id'],
+                                    'title': bill['title'],
+                                    'debate_id': debate_id,
+                                    'date': debate_date,
+                                    'chamber': chamber,
+                                    'transcript': transcript
+                                })
+
         return pending_summaries
+
+    def _extract_transcript_sections(self, item):
+        """
+        Fetches XML and parses it into a map of section_id -> text.
+        Returns empty dict if XML unavailable or fetch fails.
+        """
+        xml_uri = (item.get("formats") or {}).get("xml", {}).get("uri")
+        if not xml_uri:
+            return {}
+            
+        try:
+            xml_content = self._parser.fetch_and_cache_xml(xml_uri)
+            return self._parser.parse_debate_sections(xml_content)
+        except Exception as e:
+            logger.debug("XML section extraction failed for %s: %s", xml_uri, e)
+            return {}
+
+    def _extract_transcript_for_debate(self, item):
+        # Deprecated: kept for compatibility if needed, but find_relevant_content uses _extract_transcript_sections now
+        pass
 
     def _extract_metadata_robustly(self, item):
         """Aggressive search for the debate title + bill links in nested 2026 JSON."""
@@ -212,54 +270,11 @@ class LegislativeBrain:
         cleaned = cleaned.replace(" 2026 ", " ")
         return re.sub(r"\s+", " ", cleaned).strip()
 
-    def _infer_chamber(self, section_name, transcript, uri=None):
-        """Infer chamber using URI first, then section metadata and transcript text."""
-        text = f"{section_name or ''} {transcript or ''}".lower()
-        normalized_uri = (uri or "").lower()
-
-        # URI-based override (2026 API paths are reliable for chamber)
-        chamber_from_uri = None
-        if "/dail/" in normalized_uri:
-            chamber_from_uri = "Dáil"
-        elif "/seanad/" in normalized_uri:
-            chamber_from_uri = "Seanad"
-        elif "committee" in normalized_uri:
-            chamber_from_uri = "Committee"
-
-        # Text-based heuristic (fallback / cross-check)
-        if "seanad" in text or "senator" in text or "cathaoirleach" in text:
-            chamber_from_text = "Seanad"
-        elif "committee" in text or "select committee" in text or "joint committee" in text or "committee on" in text:
-            chamber_from_text = "Committee"
-        elif "dáil" in text or "dail" in text or "teachta" in text or "td" in text or "ceann comhairle" in text:
-            chamber_from_text = "Dáil"
-        else:
-            chamber_from_text = "Dáil"
-
-        final_chamber = chamber_from_uri or chamber_from_text
-
-        # region agent log
-        try:
-            with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                _f.write(json.dumps({
-                    "sessionId": "9c338e",
-                    "runId": "post-fix",
-                    "hypothesisId": "E1",
-                    "location": "brain.py:_infer_chamber",
-                    "message": "infer_chamber_decision",
-                    "data": {
-                        "uri": uri,
-                        "chamber_from_uri": chamber_from_uri,
-                        "chamber_from_text": chamber_from_text,
-                        "final_chamber": final_chamber
-                    },
-                    "timestamp": int(__import__("time").time() * 1000)
-                }) + "\n")
-        except Exception:
-            pass
-        # endregion
-
-        return final_chamber
+    def _tokens_from_normalized_text(self, normalized_text):
+        """Return tokens (words of length >= _MIN_TITLE_TOKEN_LEN) from already-normalized text. Used for bill titles and section/lead text."""
+        if not normalized_text:
+            return []
+        return [w for w in normalized_text.split() if len(w) >= _MIN_TITLE_TOKEN_LEN]
 
     def _normalize_uri(self, uri):
         if not uri:

@@ -1,16 +1,29 @@
 from datetime import datetime
+from reference_members import load_or_refresh
+from verification import run_summary_reference_sanity
+
 
 class LegislativeMessenger:
     def __init__(self, db_manager):
         self.db = db_manager
+    
+    def generate_weekly_report(self, bill_ids=None, chamber=None, days=7, debug=False):
+        """Builds a Markdown report for weekly activity, optionally filtered by chamber.
 
-    def generate_weekly_report(self, bill_ids=None, chamber=None, days=7):
-        """Builds a Markdown report for weekly activity, optionally filtered by chamber."""
+        debug=True: include heavy QC artefacts (source links, full transcripts).
+        """
         report_date = datetime.now().strftime('%Y-%m-%d')
         title = "Weekly Legislative Update"
         if chamber:
             title = f"Weekly {chamber} Legislative Update"
         report = f"# {title}: {report_date}\n\n"
+
+        report += (
+            "_QC notes:_ `non_current_members` indicates names that could not be matched to the current Oireachtas "
+            "membership list; `chamber_mismatch` means the summary text refers to a different chamber than this "
+            "report (e.g. Seanad vs Dáil). Summaries are only withheld when there is a hard contradiction in "
+            "government/opposition role labelling.\n\n"
+        )
 
         # Fetch recent changes; if none are found within the requested window,
         # fall back to a slightly longer window so that infrequent sittings
@@ -30,19 +43,70 @@ class LegislativeMessenger:
             return report + "No major legislative activity detected this week."
 
         report += f"_Reporting window: last {effective_days} days._\n\n"
+        ref_members = None
+        try:
+            ref_members = load_or_refresh()
+        except Exception:
+            ref_members = None
 
         for item in updates:
-            duration = self._compute_duration(item.get("date_initiated"), item.get("date_enacted"))
+            duration_val = item.get("duration_days")
+            duration = "Unknown" if duration_val is None else duration_val
             report += f"## {item['title']}\n"
             report += f"**Status:** {item['status']} | **Timeline:** {duration} days in progress\n\n"
             stage = item.get("stage") or "Unknown"
             sponsor = item.get("sponsor") or "Unknown"
             report += f"**Stage:** {stage} | **Sponsor:** {sponsor}\n\n"
+            if debug:
+                source_uri = item.get("debate_id")
+                if source_uri:
+                    report += f"**Source transcript (QC):** [{source_uri}]({source_uri})\n\n"
             
             # The Narrative Summary from Module 3
             report += "### Summary of Debates\n"
-            report += f"> {item['narrative_summary']}\n\n"
-            
+            sanity = run_summary_reference_sanity(
+                item.get("narrative_summary") or "",
+                ref_members,
+                expected_chamber=chamber,
+            )
+            # Keep reports usable: hard-block only role mislabelling.
+            # Chamber/member mismatches are shown as QC warnings with the summary.
+            role_failed = sanity.get("role_check") == "fail"
+            if role_failed:
+                report += "> Summary withheld pending QC review due to role/member reference mismatch.\n\n"
+                warnings = []
+                rw = sanity.get("role_check_warnings") or []
+                if rw:
+                    warnings.append(f"role_warnings={len(rw)}")
+                ncm = sanity.get("non_current_member_mentions") or []
+                if ncm:
+                    warnings.append(f"non_current_members={', '.join(ncm[:3])}")
+                cw = sanity.get("chamber_warning")
+                if cw:
+                    warnings.append(f"chamber_mismatch={cw[0]}!= {cw[1]}")
+                if warnings:
+                    report += f"_QC note: {'; '.join(warnings)}_\n\n"
+            else:
+                report += f"> {item['narrative_summary']}\n\n"
+                warnings = []
+                ncm = sanity.get("non_current_member_mentions") or []
+                if ncm:
+                    warnings.append(f"non_current_members={', '.join(ncm[:3])}")
+                cw = sanity.get("chamber_warning")
+                if cw:
+                    warnings.append(f"chamber_mismatch={cw[0]}!= {cw[1]}")
+                if warnings:
+                    report += f"_QC note: {'; '.join(warnings)}_\n\n"
+            # Full raw transcript (model input) for QC only in debug mode
+            if debug:
+                full_text = item.get("raw_transcript") or ""
+                if full_text:
+                    report += "### Full Transcript (QC)\n"
+                    # Use a fenced block so it's visually separated; this may be large.
+                    report += "```text\n"
+                    report += full_text
+                    report += "\n```\n\n"
+
             report += "---\n"
             
         return report

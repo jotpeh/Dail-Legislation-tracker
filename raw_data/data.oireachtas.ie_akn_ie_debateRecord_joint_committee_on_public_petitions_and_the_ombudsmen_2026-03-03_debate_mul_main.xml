@@ -1,0 +1,638 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-03-03/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-03-03/debate"/>
+          <FRBRdate date="2026-03-03" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_public_petitions_and_the_ombudsmen"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-03-03/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-03-03/debate/mul@"/>
+          <FRBRdate date="2026-03-03" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-03-03/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_public_petitions_and_the_ombudsmen/2026-03-03/debate/mul@.akn"/>
+          <FRBRdate date="2026-03-13" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="AubreyMcCarthy" href="/ie/oireachtas/member/id/Aubrey-McCarthy.S.2025-01-29" showAs="Aubrey McCarthy"/>
+        <TLCPerson eId="DavidMaxwell" href="/ie/oireachtas/member/id/David-Maxwell.D.2024-11-29" showAs="David Maxwell"/>
+        <TLCPerson eId="EoinHayes" href="/ie/oireachtas/member/id/Eoin-Hayes.D.2024-11-29" showAs="Eoin Hayes"/>
+        <TLCPerson eId="LouisOHara" href="/ie/oireachtas/member/id/Louis-O'Hara.D.2024-11-29" showAs="Louis O'Hara"/>
+        <TLCPerson eId="MartinDaly" href="/ie/oireachtas/member/id/Martin-Daly.D.2024-11-29" showAs="Martin Daly"/>
+        <TLCPerson eId="PatBuckley" href="/ie/oireachtas/member/id/Pat-Buckley.D.2016-10-03" showAs="Pat Buckley"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM ACHAINÍOCHA ÓN BPOBAL AGUS NA HOMBUDSMAIN</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Public Petitions and the Ombudsmen</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-03-03">Dé Máirt, 03 Márta 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-03-03">Tuesday, 03 March 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 11:00 a.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 11:00 a.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#PatBuckley">Pat Buckley</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#ChrisAndrews">Chris Andrews</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#MartinDaly">Martin Daly,*</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#AubreyMcCarthy">Aubrey McCarthy</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#EoinHayes">Eoin Hayes</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#MariaMcCormack">Maria McCormack.+</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#DavidMaxwell">David Maxwell</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#LouisOHara">Louis O'Hara.*</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">* In éagmais / In the absence of Deputies Brendan Smith and Louise O'Reilly, respectively.</summary>
+          <summary eId="sum_5">+ In éagmais le haghaidh cuid den choiste / In the absence for part of the meeting of Senator Chris Andrews.</summary>
+          <summary eId="sum_6">
+            <person as="#Chair" refersTo="#AlbertDolan">Teachta / Deputy Albert Dolan sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Business of Joint Committee<recordedTime time="2026-03-03T11:00:00+00:00"/></heading>
+        <speech by="#" eId="spk_1">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T11:00:00+00:00"/></from>
+          <p eId="para_11">We have not received apologies from any members. We will go into private session to deal with some housekeeping matters.</p>
+        </speech>
+        <summary eId="sum_7">
+          <i> The joint committee went into private session at 11.07 a.m.</i>
+        </summary>
+        <summary eId="sum_8">
+          <i> Sitting suspended at 11.23 a.m. and resumed in public session at 11.31 a.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_3">
+        <heading>Petition on Make Divorce Affordable: Discussion<recordedTime time="2026-03-03T11:30:00+00:00"/></heading>
+        <speech by="#" eId="spk_2">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T11:30:00+00:00"/></from>
+          <p eId="para_12">I welcome everyone to the meeting. I will go through some formal notices. I remind members of the constitutional requirement that they must be physically present within the confines of the place where Parliament has chosen to sit, namely, Leinster House, in order to participate in public meetings. I will not permit members to participate where they are not adhering to this constitutional requirement. Therefore, any member who attempts to participate from outside the precincts will be asked to leave the meeting.</p>
+          <p eId="para_13"> The first item of business is our engagement on Petition No. P00027/25 - Make divorce affordable, with Ms Vanya Uzunova and Ms Wendy O'Hora. Before I start, I wish to explain some limitations to parliamentary privilege and the practice of the Houses as regards references witnesses may make to other persons in their evidence. The evidence of witnesses physically present or who give evidence from within the parliamentary precincts is protected, pursuant to both the Constitution and statute, by absolute privilege. Witnesses are reminded of the long-standing parliamentary practice that they should not criticise or make charges against any person or entity by name or in such a way as to make him, her or it identifiable or otherwise engage in speech that might be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative that they comply with any such direction. Before we hear from our witnesses, I propose to publish their opening statement on the committee's website. Is that agreed? Agreed.</p>
+          <p eId="para_14"> On behalf of the committee, I extend a warm welcome to our witnesses, Ms Vanya Uzunova and Ms Wendy O'Hora. Ms Uzunova will read her opening statement, which should last no longer than ten minutes. We will then have questions and comments from members. Each member will have approximately ten minutes, depending on how many members wish to speak. Members may speak more than once. I call Ms Uzunova to make her opening statement.</p>
+        </speech>
+        <speech by="#" eId="spk_3">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:30:00+00:00"/></from>
+          <p eId="para_15">I thank the Chair and members for the opportunity to address the committee today. This petition arises from a growing and deeply concerning systemic problem, namely the fact that the cost of divorce and family law proceedings in Ireland has become financially devastating for ordinary people. My divorce process has brought me to breaking point, financially and emotionally, and many families across the country are facing the same overwhelming strain. Family law cases often involve vulnerable individuals, including victims of domestic abuse and parents of young children, yet the financial structure of the system places enormous pressure on those least able to bear it.</p>
+          <p eId="para_16"> Contested divorce in Ireland often begins with a relatively contained expectation. Individuals enter the process being told that a contested matter may cost in the region of €10,000 to €20,000. That is the expectation at the outset. The reality can be very different. In prolonged contested proceedings, people can end up with legal bills of €50,000, €60,000, €70,000 or significantly more in some cases. The amounts involved can move into six-figure territory once solicitor fees, counsel fees, expert reports and VAT are included. These figures are not isolated. They are increasingly reported in contested proceedings.</p>
+          <p eId="para_17"> Savings are depleted. Assets are reduced. Loans are taken out and repaid for years after the divorce is finalised. In many cases, once individuals realise the scale of cumulative cost, they abandon proceedings midway because they can no longer afford to continue. In other cases, people delay or avoid initiating divorce proceedings at all because the anticipated financial exposure is simply too great.</p>
+          <p eId="para_18"> In my proceedings to date, cumulative legal and professional costs are approaching €90,000 for approximately four years of litigation. The case remains ongoing in the Circuit Court. We have not progressed to the High Court. The marital asset pool is modest and average in value. It is neither high value nor complex by asset standards. The majority of the cost, approximately 75%, relates to the solicitor fees associated with the duration of the proceedings.</p>
+          <p eId="para_19"> These financial pressures have arisen alongside significant personal trauma and ongoing family distress. The cumulative emotional and financial burden over the past four years has been profound. Through engagement with other individuals navigating contested separation and divorce, it has become clear to me that significant cost escalation is not confined to a single case. Similar experiences have been shared by many people in comparable circumstances. In addition, multiple media reports in Ireland have documented contested family law cases resulting in substantial legal costs, reflecting the broader systemic issues outlined in this petition. The question that arises, therefore, relates to what drives the costs to escalate so dramatically.</p>
+          <p eId="para_20"> The escalation is not accidental; it is structural. The primary drivers are: time-based solicitor billing without enforceable ceilings; section 150 estimates that are not binding; contested litigation and non-co-operation; multiple procedural steps and adjournments; lack of mandatory deadlines; layered professional fees; VAT of 23% charged in respect of legal services; and the absence of structural cost-containment mechanisms. I will address each of these briefly.</p>
+          <p eId="para_21"> In family law proceedings, solicitor fees are time based. Under a time-based billing model of an hourly rate of between €300 and €600, billed incrementally in 15-minute units, even a single 15-minute charge at €300 per hour equates to nearly €100 once VAT is applied. Even brief correspondence, such as reviewing or responding to an email, is commonly recorded as a billable time unit. Over the lifespan of prolonged proceedings, those incremental charges accumulate significantly. As proceedings continue, costs increase. Where there are repeated mentions, correspondence, affidavits, contested disclosure, procedural applications and extended timelines, solicitor time accumulates and so do fees. There is currently no statutory cap, no complexity-based ceilings. Under an hourly billing model without enforceable ceilings, that incremental accumulation can continue without a defined upper limit. The issue is structural. It concerns the design of the current billing framework. Where remuneration increases with duration and there are no structural containment mechanisms, the system, by design, does not reward early resolution or cost efficiency.</p>
+          <p eId="para_22"> Section 150 of the Legal Services Regulation Act 2015 requires solicitors to provide cost estimates. In practice, clients may be advised that a contested case may fall within a projected range, such as €10,000 to €20,000. However, those estimates are not binding ceilings. They may be revised multiple times during the course of proceedings, often reflecting costs that have already accumulated as the case progresses. They are expressed as wide ranges. They do not trigger automatic review mechanisms when costs escalate significantly. Transparency without enforceable limits does not prevent cumulative exposure.</p>
+          <p eId="para_23"> Cost escalation arises primarily in contested proceedings. Where one party does not fully engage - through delayed responses, contested disclosure or procedural disputes - litigation becomes prolonged. Each additional procedural step generates further solicitor time. Under an uncapped time-based model, that directly increases cost. In highly contested divorces, the level of conflict is often at its highest during active litigation. Extended proceedings can intensify disputes rather than resolve them. Where children are involved, prolonged and high conflict proceedings can increase stress within the family environment and delay stability.</p>
+          <p eId="para_24">The longer proceedings remain unresolved, the longer children may remain exposed to uncertainty and heightened parental conflict. Therefore, duration has both financial and human consequences. Under the current structure, prolonged litigation increases solicitor time and cumulative cost, while simultaneously extending conflict within families. This is another reason that enforceable progression mechanisms and cost containment matter.</p>
+          <p eId="para_25"> Also a factor are procedural steps, adjournments and delays. Family law rules contain indicative deadlines. For example, there is typically a ten-day period in which to enter an appearance after service of a civil bill and a further ten-day period to file a defence. In practice, these timelines are frequently extended and are not accompanied by automatic enforcement consequences. The filing of appearances and defences can take many months before the matter is fully joined. Case progression itself can continue for years. There may be multiple mentions and adjournments during the case progression phase. Each adjournment extends duration and increases solicitor time input.</p>
+          <p eId="para_26"> The process of obtaining a final divorce hearing date can itself add significant delay. A party first needs to obtain a date for the list to fix dates, which can take several months. At that listing, a provisional hearing date may be assigned, which is often described as an at-risk date. Securing that date does not guarantee the case will be reached, particularly in contested matters. If the case is not reached, the parties need to seek another listing date, followed by another waiting period for a confirmed hearing date. When scheduling pressures and seasonal recess periods are considered, securing a final divorce hearing can take many months and, in some instances, approach a year.</p>
+          <p eId="para_27"> During this entire period, proceedings remain active, solicitor time continues to accumulate and costs continue to rise. VAT compounds the burden, with legal services attracting VAT at 23%. Every increase in solicitor or counsel fees is compounded further by taxation. A €50,000 bill becomes €61,500. An €80,000 bill approaches €100,000. For families already under strain, this significantly increases the total financial burden. If family law is regarded as an essential access-to-justice service, it is reasonable to ask whether the application of VAT at the standard rate should be reviewed or whether alternative mechanisms, such as reduced rates or targeted tax relief, could be considered.</p>
+          <p eId="para_28"> There is also the issue of layered professional fees. On top of solicitor fees, contested proceedings involve counsel fees, expert reports, section 32 and section 47 reports, property valuations and other professional assessments. In prolonged contested litigation, professional reports must often be updated repeatedly. For instance, section 32 reports, accountant assessments and property valuations may expire or become out of date as time passes and need to be refreshed, which adds materially to cumulative costs.</p>
+          <p eId="para_29"> When it comes to legal aid, there is a middle-income gap. Legal aid supports those on very low incomes. To qualify, a person's annual disposable income must generally be less than €18,000, with disposable assets required to be below a value of €100,000. This means many middle-income earners remain excluded even when they cannot afford private representation. They do not qualify for assistance, yet they cannot sustain prolonged contested litigation costs that escalate unpredictably. Access to justice should not depend on a capacity for financial endurance.</p>
+          <p eId="para_30"> Where there is domestic abuse, there may be an escalation of complexity. In cases involving domestic abuse or coercive control, prolonged divorce proceedings may run parallel to other legal matters such as protection orders, safety orders, interim applications or criminal proceedings. Each additional layer increases procedural complexity. Increased complexity increases duration, and increased duration increases solicitor time and, therefore, cost. The longer proceedings remain unresolved, the more likely it is that additional issues will emerge.</p>
+          <p eId="para_31"> For individuals experiencing domestic abuse, prolonged litigation is not just a procedural delay; it can mean extended uncertainty, ongoing fear and the emotional strain of remaining legally tied to a harmful situation. Where children are involved, that uncertainty can deepen instability at an already vulnerable time. Protective frameworks may provide immediate safety but long-term autonomy requires the ability to exit the relationship fully and secure legal and financial independence. Where the cost of contested proceedings is unpredictable and potentially overwhelming, the financial pressure often becomes a barrier to exit. Access to justice must include not only protective measures but also financially viable routes to permanent legal resolution.</p>
+          <p eId="para_32"> In its response to this petition, the Department of justice highlighted significant reforms in the area of domestic, sexual and gender-based violence, including an increased number of refuge spaces, enhanced judicial training and legislative measures focused on protection and accountability. It also referred to the Family Courts Act 2024, court reorganisation, the encouragement of active case management and the transfer of appropriate cases to the District Court, which may relieve some pressure on the Circuit Court lists. These reforms are welcome. They strengthen protective frameworks and improve court structure. However, they do not address the specific issues raised in this petition, which is concerned with cost escalation in contested family law proceedings. Encouragement of case management is not the same as enforceable progression deadlines. Redistribution of jurisdiction does not alter the time-based financial model under which contested litigation operates. While the reforms are welcome, the structural drivers of cost identified in this petition remain unaddressed.</p>
+          <p eId="para_33"> It is worth noting that alternative remuneration models already exist within the justice system. Under the legal aid system, in family law, solicitors operate within structured and scheduled payment frameworks rather than open-ended private hourly billing. The Minister for justice recently announced plans to introduce a flat-rate payment structure for criminal legal aid in the District Court, reflecting an acknowledgement that payment structures can influence the efficiency of case progression. These developments demonstrate that remuneration models are not fixed or untouchable. The policy question is whether elements of predictability and structural containment might also be examined in the context of contested private family law proceedings.</p>
+          <p eId="para_34"> Contested divorce in Ireland often begins with an expectation of a cost of €10,000 to €20,000. For many, it leads to a total financial liability of many times that amount. The structural drivers of that escalation are identifiable and are embedded in the current framework. Until they are addressed, financial risk in contested divorce will remain open-ended and increasingly complex over time. Possible reforms could include strengthening section 150 of the Legal Services Regulation Act 2015 to require clearer upper cost projections and review triggers, introducing complexity-based cost bands or caps in contested proceedings, requiring judicial approval before exceeding defined thresholds, implementing enforceable procedural timelines, and examining VAT reform or tax relief for family law legal expenses.</p>
+          <p eId="para_35"> The objective is not to penalise legal professionals. It is to introduce predictability and structural safeguards in a system under which financial exposure is currently open-ended. Even if only a proportion of divorces escalate to that level of cost, this does not diminish the seriousness of the issue. A justice system must be structured to protect individuals in the most difficult and contested cases, not only in straightforward ones. Access to justice must be predictable, transparent and financially sustainable. No person should face unlimited financial burden simply to resolve a family dispute.</p>
+        </speech>
+        <speech by="#" eId="spk_4">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T11:40:00+00:00"/></from>
+          <p eId="para_36">I thank Ms Uzunova and Ms O'Hora for joining us. Ms Uzunova has outlined clearly how quickly costs can spiral in a divorce case and the variance and level of issues that can arise. It is clear from what we have heard that there is a need for greater clarity and predictability in the system. I now open the floor to members. We will begin with Deputy Buckley.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_5">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:40:00+00:00"/></from>
+          <p eId="para_37">I welcome the witnesses and thank them for attending. As Ms Uzunova neared the end of her statement, I was waiting to hear what solutions she would suggest. To me, those solutions are a no-brainer.</p>
+          <p eId="para_38"> Ms Uzunova touched on the difference between free legal aid and the situation where somebody is paying cash. This is not a competition and I urge her to be relaxed in responding but, to her knowledge, has there ever been any research or survey done to see whether the timeframes differ as between those who receive free legal aid in a divorce case and those who do not? I suspect there is a difference and that people in receipt of free legal aid come in and, bang, it is done and they are out. I take Ms Uzunova's point that there is a money quango in operation.</p>
+          <p eId="para_39"> I was very interested to hear about the VAT issue. It is a very fair proposal to look at tax relief when the whole procedure is gone through. It seems to be the case that a double taxation penalty is being applied.</p>
+          <p eId="para_40">Ms Uzunova is talking about 20% VAT. That is 20% of the total bill. Her solicitor or barrister, or both, have their VAT paid, but she is paying it.</p>
+        </speech>
+        <speech by="#" eId="spk_6">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_41">Yes.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_7">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_42">They are not paying it.</p>
+        </speech>
+        <speech by="#" eId="spk_8">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_43">That is correct.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_9">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_44">That is a win-win for the barristers. Ms Uzunova mentioned bands or caps. The Department would argue that if it is a complex case that involves children and stuff, it cannot predict how long the case will run. Is Ms Uzunova trying to find a place where there is a statutory band on certain cases, if she knows what I mean? If it is a straightforward-----</p>
+        </speech>
+        <speech by="#" eId="spk_10">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_45">Yes.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_11">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_46">-----and amicable divorce and the couple has no kids, you would suspect that would go through amicably. I saw it with my own parents years ago. At that time, we had punts. It could have been done for IR£700.</p>
+        </speech>
+        <speech by="#" eId="spk_12">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_47">There is a do-it-yourself divorce for amicable situations. People are not obliged to have solicitors to represent them. Unfortunately, the issue is with contested divorces. With contested divorces, you cannot do it yourself.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_13">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_48">You cannot do it.</p>
+        </speech>
+        <speech by="#" eId="spk_14">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_49">It is way too complex.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_15">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_50">Ours was kind of messy that way. It could have been done for IR£700, but my dad contested it and it cost over IR£10,000 in the High Court. That was bonkers. That was instead of just biting the bullet, pardon the pun, and saying they could do it for IR£700 and sort out the other stuff afterwards. I see what Ms Uzunova means by contested. When a divorce is contested, it is complicated.</p>
+        </speech>
+        <speech by="#" eId="spk_16">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_51">It is complicated.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_17">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_52">How do you then set a timeframe for that? I am trying to think what Ms Uzunova is thinking. She would know a lot more about it. She has done far more research than I ever have. I am trying to get answers in order that the committee can come back and look at it because there has to be a legislative change. Every barrister in the country will fight against it if they are going to lose money. They have full control of time.</p>
+        </speech>
+        <speech by="#" eId="spk_18">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_53">It is more about solicitors. Barristers are not involved that much. They only step in when there is a hearing. Barristers represent people at hearings. It is the solicitors who do the majority of the work.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_19">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_54">They do the stringing out, as we call it.</p>
+        </speech>
+        <speech by="#" eId="spk_20">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_55">It is the solicitors' fees, and not the barristers' fees, that are the issue.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_21">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_56">Ms Uzunova may not know the answer to the following question. This is not a competition. Is there anywhere else in Europe that has bands or timeframes set out for divorce law? Are there any examples of such places? Is this the first-----</p>
+        </speech>
+        <speech by="#" eId="spk_22">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_57">From my knowledge, there are stricter deadlines in the process. For example, we currently have ten days to file an appearance after a civil bill is served. In other countries, the ten-day limit is an enforceable deadline. In Ireland, it is not.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_23">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_58">That is very interesting.</p>
+        </speech>
+        <speech by="#" eId="spk_24">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_59">The ten days can become months and years.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_25">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_60">Even that slight change, to make it mandatory, would speed up the process and cut down on fees and charges.</p>
+        </speech>
+        <speech by="#" eId="spk_26">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_61">That is exactly right. It all comes from the process.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_27">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_62">I am just pitching here. I will be brief. We could make a legislative change, or an amendment to a certain section of the legislation. Ms Uzunova mentioned the obligatory ten-day timeline. We could change that to a statutory requirement in order that it has to be done.</p>
+        </speech>
+        <speech by="#" eId="spk_28">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_63">Yes.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_29">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_64">That would be a good win for everyone.</p>
+        </speech>
+        <speech by="#" eId="spk_30">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_65">Yes.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_31">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_66">I will certainly bring back to my party the point about tax relief on the VAT. Those who are getting battered the most are paying the most. They are being punished by the State in the context of tax and punished by the system through the delays because the law says it is obligatory.</p>
+          <p eId="para_67"> When I saw this petition, I asked, to be honest, why I did not think of this 25 years ago. It makes absolutely perfect sense. I am going to do my own bit of searching to find out if there is a comparison or a link between free legal aid and the time it takes a case to go from A to B, compared with the time it takes where there is no free legal aid. I would be interested to find out.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_32">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_68">Like Deputy Buckley, when I was younger, my parents had a difficult marriage. However, there was no divorce. We were in and out of the High Court. The costs back then were colossal. It seems that not only if you contest the case but that if it is a difficult marriage and there is a need to try to work out custody and all of that, the only people who gain are the solicitors. In 1981, when I was ten years of age, court cases cost approximately IR£40,000. It was phenomenal. My heart goes out to Ms Uzunova. I also know what it is like to be caught in a situation that you cannot get out of.</p>
+          <p eId="para_69"> If I heard her correctly, Ms Uzunova said her case has cost nearly €90,000 so far.</p>
+        </speech>
+        <speech by="#" eId="spk_33">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_70">Unfortunately, my case is still ongoing. As a result, I will not be able to provide factual information publicly. All I will say is that to date, cumulative costs for counsel, accountants' reports, section 32 reports and solicitor's fees come to €90,000.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_34">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_71">What happens if you do not have the €90,000? Do you have to stay married?</p>
+        </speech>
+        <speech by="#" eId="spk_35">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_72">I entered the process four years ago with an expectation of a cost of €15,000.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_36">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_73">I see that.</p>
+        </speech>
+        <speech by="#" eId="spk_37">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_74">That was the reason I initiated the process. I have been asking myself a question. If I knew this process would break me financially to this point, would I have started it? I would probably not and would have stayed in the marriage. I have no way to go back now. I cannot go back. I need to continue.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_38">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_75">Ms Uzunova is too far in at this stage.</p>
+        </speech>
+        <speech by="#" eId="spk_39">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_76">I am too far in. I need to continue. My option is the same as all others who are in this situation. That is to take out loans and repay them for years after the divorce has been finalised. This is what happens to many people I have talked to. I have talked to others. I am part of groups with people who have gone through this. Many people, men and women, are in very difficult situations. They do not even have the €10,000. Many people-----</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_40">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_77">What happens to those people? That is what I am getting at. Is it the complexity of the cases that increases the costs or is it the legal system?</p>
+        </speech>
+        <speech by="#" eId="spk_41">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_78">It is a big circle. The legal system allows the costs to go up by allowing the process to drag on for years. It is not just about implementing strict deadlines. There are also the multiple adjournments. There could be five, six or seven adjournments of a certain interim order. If a divorce process take three years, many individuals need to go for interim orders, maintenance orders or access orders. Those only delay proceedings even more because you cannot continue with the actual divorce until the interim orders are done. Interim orders could be adjourned multiple times. These adjournments and delays not only accumulate solicitor time and, therefore, costs, they also prolong the process a great deal. There has to be an end. There has to be a rule. Two or three adjournments should be the limit, and there should be no more. Cases can continue forever.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_42">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_79">When you enter a legal agreement with a solicitor to sell your property, etc., he or she has to furnish you with the cost involved beforehand.</p>
+        </speech>
+        <speech by="#" eId="spk_43">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_80">Yes.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_44">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_81">Ms Uzunova was going into this process with an expectation of a cost of €10,000 or €15,000.</p>
+        </speech>
+        <speech by="#" eId="spk_45">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_82">Yes.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_46">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_83">Was she furnished with details of the costs? Is she allowed to discuss that?</p>
+        </speech>
+        <speech by="#" eId="spk_47">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T11:50:00+00:00"/></from>
+          <p eId="para_84">Section 150 of the Legal Services Regulation Act is the contract. That section outlines the projected costs. That was one of the issue outlined in my petition. These costs are not enforceable ceilings. In some cases, the section 150 could be updated multiple times. The contract with your solicitor could be updated multiple times during the divorce proceedings. Many of the people I have talked to had an initial expectation. If it is a straightforward consent divorce, the cost is up to €10,000. This is what people are told. The cost is up to €10,000. If it is contested, the cost is between €10,000 and €20,000.</p>
+          <p eId="para_85">No solicitor tells you in the beginning it is going to cost you €50,000. That is the issue. I have spoken to many people - I am not talking about my own solicitor or individuals here - and this is the norm. As regards contested and straightforward divorces, for straightforward cases it is up to €10,000, while contested cases cost between €10,000 and €20,000. That is what people were told.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_48">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_86">It is not true, though.</p>
+        </speech>
+        <speech by="#" eId="spk_49">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_87">A year later, a section 150 contract could be given to the client with an expectation of €30,000. In the following year, an updated section 150 could be given with an expectation of €40,000. You are already there; there is no going back. This is the issue with the section.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_50">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_88">Section 150.</p>
+        </speech>
+        <speech by="#" eId="spk_51">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_89">That section is not an enforceable protection.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_52">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_90">I see in other states, such as the United States, that people can do a DIY divorce. They literally go into a supermarket and buy the papers to do it themselves. As Deputy Buckley said, trying to cap legal fees would not go down well. I am wondering if there is somewhere in the middle where we can meet. Ms Uzunova has spoken to a lot of people. Has she encountered many cases where people simply abandon halfway through because they cannot afford to go on?</p>
+        </speech>
+        <speech by="#" eId="spk_53">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_91">I have heard of cases like that, but not many. The individuals are just broken. If someone is at a point in the divorce where they need to take out a loan, not many banks are willing to give a loan to people who are currently going through this. It is very difficult.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_54">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_92">I will finish up on this point. It seems the legal system, which is meant to resolve the disputes, actually sustains them.</p>
+        </speech>
+        <speech by="#" eId="spk_55">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_93">Yes, it intensifies them. When the litigation is active, the conflict is worse and additional issues arise.</p>
+        </speech>
+        <speech by="#AubreyMcCarthy" eId="spk_56">
+          <from>Senator Aubrey McCarthy<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_94">I thank Ms Uzunova.</p>
+        </speech>
+        <speech by="#" eId="spk_57">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_95">I will ask a few questions now. One thing I always think about, and I am sure the other members also see it, when we deal with constituents who have gone through this process is the devastating impact it can have on families, children, extended families and, in particular, finances. Marriage is a very complicated legal arrangement to untangle.</p>
+          <p eId="para_96"> I have always wondered about the Irish set-up and how we manage it. In America, it seems to be common practice to have prenuptial agreements, which state that if this partnership falls apart, there is a plan. In Ireland, we do not have prenuptial agreements and, as a result, nobody knows what expectations are in place if and when a marriage becomes no longer viable. Do the witnesses have opinions on whether there is a need for prenuptial agreements in Ireland? Would prenuptial agreements help in terms of having a pre-agreed roadmap people could follow if a marriage collapsed?</p>
+        </speech>
+        <speech by="#" eId="spk_58">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_97">In my opinion, this would work for individuals who have already established assets. In the case of a very young couple who have no houses or children and are happily married, I do not know how this would work. They do not know what they are going to build in their lives. If I was to marry now, I would definitely enter into an agreement like that, because I have already been through all of this and I have some established assets. However, I am not sure this would work for all families.</p>
+        </speech>
+        <speech by="#" eId="spk_59">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_98">Ms Uzunova feels that for young people starting out, a prenuptial agreement might be useless because they have not established anything they are going to lose-----</p>
+        </speech>
+        <speech by="#" eId="spk_60">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_99">Exactly.</p>
+        </speech>
+        <speech by="#" eId="spk_61">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_100">-----whereas it would be better for people who have established assets.</p>
+          <p eId="para_101"> I appreciate Ms O'Hora also being here, and I would love to hear her thoughts and opinions on the topic as a whole. We are talking here about making divorce more affordable. Is there anything that can be done to better mitigate costs or to ensure that when people sign up to an agreement with their solicitor, there are expectations as regards costs? I ask Ms O'Hora for her thoughts on that.</p>
+        </speech>
+        <speech by="#" eId="spk_62">
+          <from> Ms Wendy O'Hora<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_102">I am not an expert but I have listened to much of Ms Uzunova's submission and spoken to her about it, and I have some personal experience and have spoken to other women I know. A regards having some expectation of cost, people have some understanding of the level of complexity involved when they start talking to a solicitor initially about a divorce. There can be a lot of assets and the divorce may be highly contentious, or whatever. Those section 150 contracts could be a little more defined. Maybe they have to be challenged in some way. I do not know what that is from the legal perspective, but if people had a realistic expectation upfront, they would at least know where they stand.</p>
+          <p eId="para_103"> I definitely know people who got themselves into serious debt. They did not necessarily start out expecting that in the legal process. As it is a marriage, it is emotional and there are children involved, people just need to get through it in order to move on with their lives. People are left in limbo. </p>
+        </speech>
+        <speech by="#" eId="spk_63">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_104">There is also the sunk cost idea, in that once you have spent €20,000, then you had better spend €40,000 because you have got this far, and then you had better spend €60,000. People do not want to end up nowhere and you go down the rabbit hole then.</p>
+          <p eId="para_105"> Ms Uzunova mentioned the flat rate structure for criminal legal aid. Can she explain how something like that might help families going through divorce and separations, and how it could be applied in this case?</p>
+        </speech>
+        <speech by="#" eId="spk_64">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_106">I would not say there has to be one flat rate for all divorces. I appreciate more complex cases naturally take more time and money, but there could be three, four or five bands, ranging from less complicated to more complicated, for example, there are properties, children or there may be domestic violence involved, and there would be different bands or caps for this. I am not suggesting a flat rate in general, but a ceiling. If the cost escalates to the point where it is going to exceed the ceiling, it would be fair for that case to be reviewed by a judge to understand why it has taken so long and why it is costing so much. A judicial approval would then be required to extend that and increase the cost.</p>
+        </speech>
+        <speech by="#" eId="spk_65">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_107">The one thing I am taking from today is that the point at which cost significantly increases is where legal teams get involved because it then becomes their side versus the other person's side. Are there any services available for mediation between couples before the legalities of the divorce are finalised? Obviously, once the solicitors get involved, it can get contentious, with point-scoring and nitpicking. Is there much to be said for a mediation process before solicitors get involved to try to find common ground?</p>
+        </speech>
+        <speech by="#" eId="spk_66">
+          <from> Ms Vanya Uzunova<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_108">Yes, mediation is very important and many people go to it. Sometimes it works and sometimes it does not. Even solicitors initially advise clients they should go to mediation. Unfortunately, mediation rarely works in highly contested divorces. The truth is that mediation does not work for high-conflict situations.</p>
+        </speech>
+        <speech by="#" eId="spk_67">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_109">I have no further questions at present. I appreciate the witnesses' contributions. Does Deputy Maxwell wish to comment?</p>
+        </speech>
+        <speech by="#DavidMaxwell" eId="spk_68">
+          <from>Deputy David Maxwell<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_110">No, the Leas-Chathaoirleach asked the couple of questions I had.</p>
+        </speech>
+        <speech by="#" eId="spk_69">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:00:00+00:00"/></from>
+          <p eId="para_111">I thank Ms Uzunova and Ms O'Hora for coming in to speak with us today. This discussion has been very beneficial and informative for members. For the wider public watching at home, it will also have been very informative because this is an issue people do not talk about enough. That may be the reason it is not being tackled. It is something people maybe do not want to talk about publicly. They do not want to engage with the fact that so many people who we represent are going through this, quietly putting themselves in debt and compounding costs, as Ms Uzunova mentioned. This is a very important conversation.</p>
+          <p eId="para_112">We will now suspend for five minutes to allow the witnesses to leave.</p>
+        </speech>
+        <summary eId="sum_9">
+          <i>The joint committee suspended at 12.10 p.m. and resumed at 12.15 p.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_4">
+        <heading>Decisions on Public Petitions Received<recordedTime time="2026-03-03T12:10:00+00:00"/></heading>
+        <speech by="#" eId="spk_70">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:10:00+00:00"/></from>
+          <p eId="para_113">I thank members for their engagement on the very informative petition we considered before the suspension.</p>
+          <p eId="para_114"> I propose that we now deal with consideration of the public petitions that are before us. We must consider whether the petitions considered by the committee at this meeting and at previous meetings may be published and whether the replies from the Departments and the other bodies may also be published. Is that agreed? Agreed.</p>
+          <p eId="para_115"> We have four petitions for consideration. I will read through the petitions and the actions taken to date by the secretariat. I will subsequently go through what members' feelings are on each petition.</p>
+          <p eId="para_116"> The first is petition is P00072/25, to extend communications data retention for critical evidence, from Ms Jennifer Williams. This petition is to extend communications data retention or introduce mandatory preservation of electronic communication for critical evidence and calls for the Oireachtas to review the current 12-month communications data retention limit and to consider extending retention or mandatory preservation for cases involving domestic violence, stalking or coercive control, where investigations and court proceedings frequently exceed one year.</p>
+          <p eId="para_117"> Ms Williams states she is "petitioning the Oireachtas to review the 12-month limit for retention of mobile and communications data under the Communications (Retention of Data) Acts and related Garda procedures". She goes on to state:</p>
+          <p class="indent_1" eId="para_118">In cases of domestic violence, harassment, coercive control or breaches of protection orders, Garda investigations and court proceedings frequently last far longer than one year. Critical electronic evidence such as text messages, call records, or cell-site data is often deleted before a case reaches court. Gardaí also do not consistently request preservation of this data within the available time, or analyse metadata and sender details promptly, leaving victims without essential proof. I ask that the Oireachtas consider reform to:</p>
+          <p class="indent_2" eId="para_119">a. Extend data retention to at least six years for cases involving protective or restraining orders; and-or</p>
+          <p class="indent_2" eId="para_120">b. Create a statutory duty for Gardaí to request and preserve relevant communications data immediately when a complaint or protection order is filed.</p>
+          <p class="indent_1" eId="para_121">Such reform would apply to active criminal or protective proceedings and would protect victims' access to justice while remaining proportionate to privacy rights.</p>
+          <p eId="para_122"> That was the petition submitted. In respect of the actions that have been taken to resolve this petition in advance of submitting, the petitioner stated:</p>
+          <p class="indent_1" eId="para_123">I have previously raised related concerns with the Garda Síochána Ombudsman Commission. However, a broader systemic problem remains. In some cases, Gardaí fail to verify the sender of electronic communications or to issue preservation requests for critical evidence within the short data-retention period, resulting in court cases subsequently struck out. Once this happens, a complaint to the Ombudsman or other redress body is already too late, and victims are effectively denied justice. Legislative reform and clear Garda procedures are needed to prevent this recurring.</p>
+          <p eId="para_124"> I will note the actions taken by the secretariat to this point. On 7 November 2025, the secretariat wrote to the Department of Justice, Home Affairs and Migration seeking a response advising its views within 14 days. On 5 December 2025, the secretariat received a response from the Department. I recommend that we, as a committee, publish the correspondence and the response from the Department of Justice and forward it to the petitioner for comment within 14 days. Do members have any views on this petition?</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_71">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T12:10:00+00:00"/></from>
+          <p eId="para_125">I understand where the petitioner is coming from. It is a common-sense approach. A case might not get into court for a year and a half and the data, which is technically evidence, is not there.</p>
+          <p eId="para_126"> I see that the response from the Department states that it is in the programme for Government to commit to enacting new data retention legislation. I suggest that we write to the Department to find out where that new data retention legislation is and to seek an answer for the petitioner, if that is possible.</p>
+        </speech>
+        <speech by="#" eId="spk_72">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:10:00+00:00"/></from>
+          <p eId="para_127">Would the Deputy like to propose that?</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_73">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T12:10:00+00:00"/></from>
+          <p eId="para_128">I propose that. New data retention legislation is coming up. The committee can write to the Department to ask what stage that is at so at least we have an answer for the petitioner. I propose that the committee write to the Department.</p>
+        </speech>
+        <speech by="#" eId="spk_74">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:20:00+00:00"/></from>
+          <p eId="para_129">Do we have a seconder?</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_75">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-03-03T12:20:00+00:00"/></from>
+          <p eId="para_130">I second that.</p>
+          <p eId="para_131"> In terms of the specifics of the petition, the proposals within the data retention Bill as it will be introduced to the Oireachtas are on the retention of data specifically for these kinds of cases of domestic abuse or domestic violence. If there are ongoing investigations, it means there should be a higher bar for the deletion of data, specifically if that will be critical to the pursuit of justice.</p>
+        </speech>
+        <speech by="#" eId="spk_76">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:20:00+00:00"/></from>
+          <p eId="para_132">It has been proposed to write to the Department of justice to seek an update on the matter outlined in the programme for Government to update to legislation. I think we are in agreement about that. Is that agreed? Agreed. Is it agreed to forward the correspondence to the petitioner for comment? Agreed.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_77">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T12:20:00+00:00"/></from>
+          <p eId="para_133">I thank the Leas-Chathaoirleach.</p>
+        </speech>
+        <speech by="#" eId="spk_78">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:20:00+00:00"/></from>
+          <p eId="para_134">Our second petition today is P00076/25 - allow the exchange of EU driving licences that were originally issued in exchange. Mr. Numan Karahan petitions for allowing exchange of EU driving licences that were originally issued in exchange for certain non-recognised third countries, such as Türkiye, or provide a fair transitional route. He is an Irish citizen by naturalisation holding a valid EU driving licence issued from Poland that was self-issued in exchange for his original Turkish licence. The NDLS and RSA have refused his application for an exchange on the grounds that Ireland will not exchange his licence because the originating country is not on Ireland's recognised exchange list. As a result, despite years of safe driving here, he is required to restart the licensing pathway, learner permit, lessons and L and N plates, which causes hardship.</p>
+          <p eId="para_135"> He respectfully asks the Oireachtas to recommend that the Minister for Transport and the RSA review this policy and introduce a pathway that recognises demonstrable driving experience in Ireland and comparable licensing standards and considers transitional arrangements, such as a competency check or shortened test route, pending any EU-level updates on recognising exchanges from specific third countries. This issue affects many long-term drivers who are fully compliant and insured yet face unnecessary duplication and stigma. He has attempted to resolve the matter directly with the NDLS and the RSA and has contacted the Department of Transport. He now seeks the committee's assistance.</p>
+          <p eId="para_136"> The action taken by the petitioner was that he has contacted the Department of Transport. The actions taken by the secretariat to date include that on 7 November, the secretariat wrote to the Department of Transport seeking response within 14 days. On 28 November, it received a response. I propose that the committee publishes the response from the Department of Transport and corresponds with the petitioner to forward them on the correspondence and ask them for comment within 14 days. Do members have any views on that matter?</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_79">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T12:20:00+00:00"/></from>
+          <p eId="para_137">None, except to agree with it.</p>
+        </speech>
+        <speech by="#" eId="spk_80">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:20:00+00:00"/></from>
+          <p eId="para_138">Is that agreed? Agreed.</p>
+          <p eId="para_139"> Our next petition is P00082/2025 - Laois County Council granting quarry permission to exploit Slieve Bloom resources for no economic gain from Ms Katherina Phelan. It is about Laois County Council's decision to grant planning permission for the development of a 20-acre quarry in the Slieve Bloom Mountains, bordering both an SPA and an SAC and is home to the hen harrier project, which has received millions of euro in Government funding. It will generate €133,000 over ten years - a rate of €0.16 per tonne as the contribution to Laois County Council in return for 800,000 tonnes of material. It will lead to employment of one full time position, as per the planning application. On the transport route, materials will be hauled on local roads across Laois and Offaly, terminating in Kinnegad, County Westmeath, with over 50% exported to the UK and beyond.</p>
+          <p eId="para_140"> The economic return to County Laois is negligible, with massive environmental and infrastructural impact. The quarry's operations will place heavy transport demands on minor local roads, including single lane heritage bridges not designed for such use. There is no political or administrative scrutiny of this project's broader implications for residents' health and safety and heritage preservation. Given the lack of financial benefit to Laois - €133,000 over a decade - is negligible compared to the potential long-term environmental and infrastructural costs, the petitioner respectfully urges the committee to review the public interest, oversight and value for money aspects of this decision. She queries the alignment of planning approvals with national conservation objectives and economic justification for such developments in environmentally sensitive areas, as well as the transparency and accountability of the process by which such permissions are granted.</p>
+          <p eId="para_141"> She requests the committee considers examining this matter to ensure public funds, policies and natural heritage are being appropriately safeguarded. Community apathy and no political support from anyone means that their voices will not be heard if this is not highlighted for the ridiculous proposal it is. The cost to the area and counties involved for no economic gain just seems bizarre, if not addressed at some level. Ms Phelan asks whether it a case that councils must comply with Government demands, irrespective of the impact or loss to its communities. That was the contribution by the petitioner.</p>
+          <p eId="para_142"> When asked whether any actions were taken, the petitioner said none, other than submissions to Laois County Council and An Coimisiún Pleanála. The actions taken by our secretariat here involved writing to Laois County Council on 27 November 2025 seeking a response and advising of its views within 14 days. On 28 November, the secretariat received a response from Laois County Council. As a committee, we should publish the response from Laois County Council and the correspondence from Laois County Council should be forwarded to the petitioner for comment within 14 days. Is that agreed or do members have any views on this matter?</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_81">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T12:20:00+00:00"/></from>
+          <p eId="para_143">That is agreed.</p>
+        </speech>
+        <speech by="#" eId="spk_82">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:20:00+00:00"/></from>
+          <p eId="para_144">That is agreed, okay. I thank the committee. We will forward that for comment within 14 days.</p>
+          <p eId="para_145"> Our last petition of the day is P00083/2025 and is to save maternity services at Portiuncula University Hospital from the Portiuncula Maternity Alliance. I welcome Deputies Martin Daly and Louis O'Hara to the committee today. They are not on this committee but I know this is a matter very close to both of their hearts. I also welcome Councillor Evelyn Parsons to the Visitor's Gallery. Dr. Parsons is very welcome.</p>
+          <p eId="para_146"> I will read out the petition. It is quite long and there quite a lot of actions that have been taken to date but it is worth reading it all into the record and going through it in detail.</p>
+          <p class="indent_1" eId="para_147">Portiuncula Maternity Alliance submits this petition representing mothers, families, clinicians, healthcare workers, representatives, communities across eight counties, opposing downgrading maternity services Portiuncula (PUH).</p>
+          <p class="indent_1" eId="para_148">1. Want accountability and transparency - decision made without review findings report recommendation to downgrade.</p>
+          <p class="indent_1" eId="para_149">2. No medical evidence/objective analysis to justify decision.</p>
+          <p class="indent_1" eId="para_150">3. No consultation published risk/impact assessments or analysis of safety/capacity in receiving units.</p>
+          <p class="indent_1" eId="para_151">4. Without comparative data, [there is] no evidence other units are safer.</p>
+          <p class="indent_1" eId="para_152">5. Limits women’s choice creates barriers to equitable access and undermines rights under Public Sector Equality and Human Rights Duty (IHREC Act 2014), Patient Safety Act 2023. Disproportionately impacts rural women/families - highest deprivation and dependency.</p>
+          <p class="indent_1" eId="para_153">6. Fears high-risk women at higher/unexplored risks without robust analysis/independent review.</p>
+          <p class="indent_1" eId="para_154">7. UHG -no recent HIQA maternity-specific inspection; Mullingar’s 2025 inspection raised staffing safety concerns.</p>
+          <p class="indent_1" eId="para_155">8. No published analysis of impacts on mortality, emergency response times, ambulance availability, access barriers for rural women.</p>
+          <p class="indent_1" eId="para_156">9. No conclusive evidence that PUH is an outlier on clinical metrics.</p>
+          <p class="indent_1" eId="para_157">10. Publish all data, risk assessments, and equality impact analysis.</p>
+          <p class="indent_1" eId="para_158">11. Commission an independent review of the downgrade decision and examine the basis of broadening band of High-Risk maternity categories vs existing National Clinical Guidelines.</p>
+          <p class="indent_1" eId="para_159">12. Require HIQA maternity-specific inspections of receiving units/PUH.</p>
+          <p class="indent_1" eId="para_160">13. Support reinstatement of safe, resourced maternity services PUH, full implementation of Report recommendations.</p>
+          <p class="indent_1" eId="para_161">14. Liaise with Oireachtas Committees Health, PAC, Equality, Children who may have role and DPER - use of public resources.</p>
+          <p class="indent_1" eId="para_162">15. Safety of women and babies is non-negotiable. This decision must be scrutinised for public safety, accountability- access to safe maternity services PUH reinstated.</p>
+          <p class="indent_1" eId="para_163">There are manual files as well as the online petition of under 5000 signatures (plus approximately 10,000 signatures manual - 15,000 in total- which can be delivered to the Oireachtas Petitions Committee. Clinician concerns, health staff, ambulance, GPs re services for their patients and referrals. Absence of published data raised serious concerns. Without robust risk assessments, equality impact analysis, and independent review, there is no assurance that the decision improves safety. On the contrary, there are fears within the community that high-risk women may be placed at higher and unexplored risks, as the implications of increased travel times, emergency response delays, and capacity pressures in receiving units remain unexamined. PUH is the most accessible unit in the Country - 800 meters off the motorway. It is inevitable that emergencies, high risk, will attend and a fear that the unit will be left with inadequate resources. Due to its location, staff, resources and accessibility, PUH staff has saved many lives and treated emergency obstetric cases. Some high-risk women are refusing to go elsewhere. Where does the clinical responsibility rest for unintended consequences which may arise and how are staff supported to carry these risks. Among the maternity units in Saolta Group of Hospitals, PUH has the highest rating for Maternal Experience Satisfaction on repeated Surveys - 2020- and 2025 The community has sought clarity on clinical metrics, Serious Reportable Events, comparative analysis and HIQA inspection findings across all affected units. To date, these have not been disclosed. Decisions of this magnitude must be grounded in transparent, evidence-based analysis. Not assumptions or incomplete information.</p>
+          <p eId="para_164">That is the petition as it stands. I will now read out the actions that have been taken by the Portiuncula Maternity Alliance group in advance of submitting this petition:</p>
+          <p class="indent_1" eId="para_165">On behalf of the Portiuncula Maternity Alliance and the wider community, we oppose the downgrading of maternity services at Portiuncula University Hospital (PUH), a Saolta hospital serving women across eight counties in the West, Midlands, and Mid-West. This petition follows months of sustained engagement and advocacy.</p>
+          <p class="indent_1" eId="para_166">The Walker Report (2014-2018) issued 154 safety and infrastructural recommendations for PUH, including shared governance with Galway Maternity (UHG).</p>
+          <p class="indent_1" eId="para_167">Jan 2025 HSE West- announced their appointment of an 'External' Management Team to Maternity PUH reporting structure to HSE West while reviews into care at PUH Maternity -12 cases.</p>
+          <p class="indent_1" eId="para_168">9 July 2025: Downgrade of maternity services PUH by HSE West announced while only 5 of 12 maternity case reviews had concluded, no recommendation of a downgrade on report.</p>
+          <p class="indent_1" eId="para_169">22 July: PMA, Portiuncula Maternity Alliance, launched petition; 15,000 signatures gathered within weeks. 5 August: Public meeting in Ballinasloe (300 attendees).</p>
+          <p class="indent_1" eId="para_170">16 August: Protest march (3,500 participants).</p>
+          <p class="indent_1" eId="para_171">July, Sept: Media coverage, radio, papers (RTE, TG4), patient testimonials, and community lobbying to their public reps</p>
+          <p class="indent_1" eId="para_172">Sept: Motions passed at local councils and Regional Health Forum West; cross-party support in Dáil and Seanad; PQs and Health Committee interventions, Minister questions. Representation to PAC - questions to HSE CEO Repeated calls for transparency, risk assessments, equality impact analysis, and independent review, all unanswered by HSE. No reinstatement plan or commitment.</p>
+          <p class="indent_1" eId="para_173">Despite these efforts, the HSE has not provided full data disclosure or equality assessment. This decision disproportionately affects rural women in areas of highest deprivation and dependency, raising serious concerns under the Public Sector Equality and Human Rights Duty (IHREC Act 2014) and obligations in the Patient Safety Act 2023.</p>
+          <p class="indent_1" eId="para_174">We now seek the Committee’s intervention to ensure transparency, accountability, independent review, and reinstatement of safe, resourced maternity services at PUH.</p>
+          <p class="indent_1" eId="para_175">Legal References: IHREC Act 2014, Section 42, Equality and Human Rights Duty Patient Safety Act 2023, Duty of Transparency and Safety HIQA remit under Health Act 2007, Independent maternity inspections.</p>
+          <p eId="para_176"> As the members can all see, this is well-documented. It is also a petition that is close to my heart as I was born in Portiuncula and know so many people from my constituency who work there and contribute every day to offer an amazing service. Our job, as public representatives, is to support them.</p>
+          <p eId="para_177"> On the action taken by the secretariat, in December 2025, the secretariat wrote to the Health Service Executive seeking a response and advising of its views within 14 days. When we received the petition, it was sent to the Department of Health looking for a response within 14 days. On 24 December 2025, the secretariat received a response from the Health Service Executive. The correspondence from the Health Service Executive is to be forwarded to the petitioner for information. That is the first recommendation.</p>
+          <p eId="para_178"> In consideration of the response from the Health Service Executive and the closing remarks of the Cathaoirleach of the health committee on 17 December 2025 at the end of its exhaustive meeting with the Health Service Executive on the subject matter:</p>
+          <p class="indent_1" eId="para_179">I thank the HSE for its engagement on the matter. As I have said, given the context and the concerns regarding maternity services at Portiuncula hospital, we will keep this matter under consideration. We will also consider the new national strategy.</p>
+          <p eId="para_180"> and as a result of the fact that the health committee is keeping this matter under consideration, the petitions committee is not in a position, or the right place, to continue the consideration of this petition at this point. I recommend that we close this petition. We will advise the petitioner that the issues are before the health committee, and it will deal with this matter going forward.</p>
+          <p eId="para_181"> What is important here, and we discussed this in private session, is that we, as a committee, write to the health committee asking that the Portiuncula Maternity Alliance be invited before the health committee to have an opportunity to allow Members of the Oireachtas ask the alliance about its perspective on the unfolding matters and issues, including the review and the external management team review that is ongoing at Portiuncula.</p>
+          <p eId="para_182"> We have two recommendations. The first is that the response gets forwarded to the petitioner. The second is that, given this is before the health committee at the moment, which is the best place for it to be dealt with, the petition be closed. I have also put forward a third proposal that we write to the health committee to ask that it invites the Portiuncula Maternity Alliance before it. Do the members have any views?</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_83">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-03-03T12:30:00+00:00"/></from>
+          <p eId="para_183">It is a very important issue. The maternity services in Portiuncula serve pregnant women across seven different counties. Last summer, we had the decision to move a significant number of the high-risk pregnancies away from Portiuncula following a number of the case reviews. The petition sets out very well the concerns in relation to that, including the impact it will have on women and the barriers this decision has put in place for many women from rural communities in particular in terms of travel times and other issues that make it difficult to access maternity services elsewhere.</p>
+          <p eId="para_184"> I understand that, to date, five case reviews are ongoing, but of the reviews that have been completed, the vast majority of the recommendations have been implemented. The key actions set out in this petition on accountability, transparency, for an independent review of the decision, and ultimately the reinstatement of safe and resourced maternity services at Portiuncula and a full implementation of the report recommendations are very sensible actions and ones that I hope that we will see going forward.</p>
+          <p eId="para_185"> As I see it, the main concern is that neither the HSE nor the Minister have been able to commit to a plan to restore full maternity services at Portiuncula for the high-risk cases and for what is required for that to happen. People locally have legitimate concerns about the future of maternity services in the area and what they see as a downgrading of the services being provided at the hospital. We need clarity on the future and a road map to full restoration of services and what it is going to take to ensure that can be done in a safe manner and in a way that is in the best interests of all the people and all the women and children in the local community. I commend the Portiuncula Maternity Alliance on its work on this issue. As I said, it is an extremely important petition. I understand the Leas-Chathaoirleach's comments about the actions that are being recommended and I do hope that this is something the health committee can take up again and bring some further scrutiny to bear on.</p>
+        </speech>
+        <speech by="#" eId="spk_84">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:30:00+00:00"/></from>
+          <p eId="para_186">I thank the Deputy. I know this is something he has been working on locally as well. It is something all Deputies, Senators and councillors right across Galway and the wider eight counties that are impacted by the change at Portiuncula are very passionate about. Ultimately, we all want to see the best outcomes for the people we represent. Every mother across the west who has benefited from a fantastic service at Portiuncula needs to be able to continue to do so into the future. As public representatives, we have a responsibility to make sure they are safe, protected and that the service they get is top class.</p>
+        </speech>
+        <speech by="#MartinDaly" eId="spk_85">
+          <from>Deputy Martin Daly<recordedTime time="2026-03-03T12:30:00+00:00"/></from>
+          <p eId="para_187">I welcome the maternity alliance and Councillor Parsons. There are 12 case reviews - five ongoing - and I want to remember those mothers and their babies, some of whom were not delivered. We need to remember that. I also remember the staff who are involved in Portiuncula. There are many fine people involved in the maternity unit there who have been put under the spotlight and are working under extremely difficult circumstances.</p>
+          <p eId="para_188"> What is really important is that we have brought this under the spotlight. I have brought it to the floor of the Dáil and to the Taoiseach, Tánaiste and Minister for Health. We brought the HSE to the health committee on 17 December 2025. I was not entirely satisfied with everything we heard that day.</p>
+          <p eId="para_189"> I want to put this into context. First, the HSE west and north-west's approach to this was ham-fisted. There is no doubt about that. There was miscommunication. There was a poor handling of the situation, not just with the staff in Portiuncula maternity unit, but also in the way that information was given to the wider public and to the general practitioners in the area, and I made those views very clear.</p>
+          <p eId="para_190">There was also confusion about the implementation of the Walker report from 2018. It was absolutely clear when I read the Walker report and the first seven reviews of the Coulter Smith report that the Walker report had not been implemented. That was something that Mr. Bernard Gloster, CEO of the HSE, confirmed at a health committee meeting. He said that, in his view, if one went through the recommendations of the Walker report, it was clear to any independent observer that it was not fully implemented. The Minister took a different view, and the regional executive officer, REO, of HSE west and north-west took a different view. When we got to 17 December after those engagements on the floor of the Dáil, though, the HSE changed its position somewhat. Its position now was that Walker had been implemented but had not been sustained. More confusion, more obfuscation. That does not help a situation where there are apprehensive mothers who are planning to deliver and their families.</p>
+          <p eId="para_191"> Why are the communities in east Galway, Roscommon and the surrounding counties worried? They are worried about access to high-quality services. One of the key parts of the Walker report was the joint governance model. We had the HSE and the Department in talking about the national maternity strategy a number of weeks ago. They talked about networking, namely, networks of hospitals that would have joint governance. I still cannot get from HSE west and north-west information on who made the decision in 2023 to dissolve the joint governance model, with one hospital and two sides. We still do not have the rationale. It is simply not good enough for the REO to come before the health committee and say that it was not working. Why was it not working? Why was it not made to work? Is that not what good management is about? That is why we have ended up in this situation again.</p>
+          <p eId="para_192"> We only have seven of the reviews from the Coulter Smith report out of the 12. We should await the outcome of those reviews of the other five before any more decisions are made.</p>
+          <p eId="para_193"> There is also some confusion between the REO of HSE west and north-west and the Minister. In fairness, the Minister has said she is minded to change her position in relation to the movement of more complex pregnancies to UHG provided she is satisfied that all of the recommendations of the Coulter Smith report are implemented. However, the REO has a different position and does not envisage that happening. For example, when this was set out first, we were told that all women with gestational diabetes were going to be sent to Galway. It did not come out in a written form, but that was what was being communicated. That position changed. That affected 200 women who would deliver. Portiuncula hospital has an excellent gestational diabetic unit. We now have a commitment that those women will deliver in Portiuncula hospital and continue to have the management of their gestational diabetes at that unit.</p>
+          <p eId="para_194"> The issue around access to services is critical. East Galway and south Roscommon, particularly Ballinasloe, have high deprivation index figures. That means we have a focus of people. For example, according to a survey we did in Ballinasloe - Ballinasloe social services did a survey as well - the ownership of a car there is well below the national average. There is poor access to services. There are new communities in the Ballinasloe area. The real concern is not that complex cases will be sent to Galway, but that women who have normal pregnancies will not be able to access a service, and certainly will not go to Galway to access that. Herein lies the risk. Some of those women, who will be considered as coming from a deprived background with the least resources, will end up presenting at the hospital in late pregnancy without any previous care. We need to get the HSE west and north-west to put in place a logistical plan to make sure that that service is delivered and is accessible for those women.</p>
+          <p eId="para_195"> I am happy with the recommendations of the committee that have been outlined. We will be keeping a watching brief on this at the health committee. The Chairman, Deputy Rice, undertook to do that. I will be following up on that. I certainly would be happy to have the Portiuncula Maternity Alliance at that committee to outline its concerns around the whole handling of this issue.</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_86">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T12:40:00+00:00"/></from>
+          <p eId="para_196">I am well aware of the case. Obviously, I am not from Galway, as people can hear from the accent, but I suspect that there would be a few mirror images of this. I congratulate the petitioners on their fight. I have listened to the speakers. They have made extremely valid points. This is a common-sense approach to a common-sense solution to the issues, concerns and problems outlined in the petition. It is not rocket science to see where this should be addressed. I am very pleased at the direction of the Leas-Chathaoirleach and the wider committee to put this matter where it should be, namely, before the health committee, as it gives that committee's members the opportunity to bring the Department of Health or the relevant Ministers back in.</p>
+          <p eId="para_197"> It is very hard to make a cake when one does not have all the ingredients. If we are missing five reviews out of that 12, we do not have the full story or full evidence. We know the way they love evidence-based fact.</p>
+          <p eId="para_198"> I am very happy. In the petitions committee, absolutely anything could come in here. This committee is not political. We take a common-sense approach to what we want to do. It is for those who put their faith in this committee. If we can resolve it here, we will resolve it. If we cannot, we will put petitioners on a pathway to those who have more authority or capability to get answers for them. I welcome that the recommendation is to send this matter to the health committee. I wish everyone in the group the very best of luck. It is 2026, not 1906, and we are talking about serious complications that can be resolved. I am very proud that the front-line staff were mentioned and thanked. They never get thanked. I am black and blue from hearing it on all aspects when it comes to the HSE. Front-line staff are absolutely amazing. The problem always seems to be with managers.</p>
+        </speech>
+        <speech by="#" eId="spk_87">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:40:00+00:00"/></from>
+          <p eId="para_199">Gabhaim buíochas leis an Deputy Buckley. I thank Deputies O'Hara and Daly for their contributions. I thank Dr. Evelyn Parsons for being present from the Portiuncula Maternity Alliance.</p>
+          <p eId="para_200"> Members have had a chance to consider the petition and I have put forward three proposals. The first proposal is that we forward the HSE's response to the petitioners. Is that agreed? Agreed.</p>
+          <p eId="para_201"> The second proposal is to close the petition and advise the Portiuncula Maternity Alliance of same. Is that agreed? Agreed.</p>
+          <p eId="para_202"> The third proposal is to write to the health committee asking that the Portiuncula Maternity Alliance be invited in to speak to it. Is that agreed? Agreed.</p>
+          <p eId="para_203"> As Deputy Daly outlined, there is a lot of confusion out there. There are still a lot of questions to be answered about decision making, processes and appointments. Everything around this entire situation leads to more questions than answers at times. Our role as representatives is to help in any way we can, whether it is through parliamentary questions, oral parliamentary questions or freedom of information requests. Whatever way we can give our support to get the information that we need to the Portiuncula Maternity Alliance to support it in its endeavours, we are available to help and support.</p>
+          <p eId="para_204"> That concludes our consideration of public petitions. I invite members of the public to submit petitions via our online portal, which is available at <i>petitions.oireachtas.ie. </i> A petition may be addressed to the Houses of the Oireachtas on a matter of general public concern or interest or an issue of public policy.</p>
+          <p eId="para_205"> Moving on to the next business on the agenda, do members have any other issues they wish to raise?</p>
+        </speech>
+        <speech by="#PatBuckley" eId="spk_88">
+          <from>Deputy Pat Buckley<recordedTime time="2026-03-03T12:40:00+00:00"/></from>
+          <p eId="para_206">I thank the staff, committee secretariat and the case workers for this. We get the synopsis of it, but they have to do the bread-and-butter stuff. I thank them for their work.</p>
+        </speech>
+        <speech by="#" eId="spk_89">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-03-03T12:50:00+00:00"/></from>
+          <p eId="para_207">I thank our team here and our secretariat. All decisions have been dealt with.</p>
+        </speech>
+        <summary eId="sum_10"> The joint committee adjourned at 12.50 p.m. until 6 p.m. on Tuesday, 24 March 2026. </summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

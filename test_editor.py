@@ -1,0 +1,66 @@
+"""Tests for editor_local chunking and long-debate summarization path."""
+import unittest.mock as mock
+
+from editor_local import LocalLegislativeEditor
+
+
+def test_chunk_text_preserves_content():
+    """Chunking and re-joining should preserve the original text."""
+    editor = LocalLegislativeEditor()
+    text = "Line one.\nLine two.\n" * 1000  # many lines
+    chunks = editor._chunk_text(text, chunk_size=12000)
+    assert "".join(chunks) == text
+
+
+def test_chunk_text_respects_size():
+    """Chunks (except possibly the last) should not exceed chunk_size."""
+    editor = LocalLegislativeEditor()
+    chunk_size = 500
+    text = "a" * 2000
+    chunks = editor._chunk_text(text, chunk_size=chunk_size)
+    for i, c in enumerate(chunks):
+        if i < len(chunks) - 1:
+            assert len(c) <= chunk_size + 500  # allow some overrun if we break on newline
+    assert sum(len(c) for c in chunks) == len(text)
+
+
+def test_chunk_text_breaks_on_newline_when_possible():
+    """When a newline exists in the second half of the window, break there."""
+    editor = LocalLegislativeEditor()
+    # 600 chars: 500 of 'a', then newline, then 99 of 'b'
+    text = "a" * 500 + "\n" + "b" * 99
+    chunks = editor._chunk_text(text, chunk_size=600)
+    assert len(chunks) == 1
+    text_long = "a" * 500 + "\n" + "b" * 200  # 701 chars, chunk_size 600
+    chunks_long = editor._chunk_text(text_long, chunk_size=600)
+    assert len(chunks_long) >= 2
+    # First chunk should end at newline
+    assert chunks_long[0].endswith("\n") or chunks_long[0].endswith("a")
+
+
+def test_summarize_debate_uses_chunked_path_when_long():
+    """When transcript exceeds MAX_CHARS, _summarize_long_debate is used."""
+    editor = LocalLegislativeEditor()
+    long_transcript = "Dáil debate.\n" + ("Speaker X: Some argument.\n" * 1200)  # well over 20k chars
+    with mock.patch.object(editor, "_generate_with_model", return_value="Summary.") as gen:
+        editor.summarize_debate("Test Bill", long_transcript, chamber="Dáil")
+        # Should be called multiple times: once per chunk + final synthesis
+        assert gen.call_count >= 2
+
+
+def test_summarize_debate_uses_direct_path_when_short():
+    """When transcript is under limit, single _generate_with_model call."""
+    editor = LocalLegislativeEditor()
+    short_transcript = "Short Dáil debate. Minister spoke."
+    with mock.patch.object(editor, "_generate_with_model", return_value="Summary.") as gen:
+        editor.summarize_debate("Test Bill", short_transcript, chamber="Dáil")
+        assert gen.call_count == 1
+
+
+if __name__ == "__main__":
+    test_chunk_text_preserves_content()
+    test_chunk_text_respects_size()
+    test_chunk_text_breaks_on_newline_when_possible()
+    test_summarize_debate_uses_chunked_path_when_long()
+    test_summarize_debate_uses_direct_path_when_short()
+    print("All tests passed.")

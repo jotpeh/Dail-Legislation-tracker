@@ -1,0 +1,1247 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_education_and_youth/2026-02-25/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_education_and_youth/2026-02-25/debate"/>
+          <FRBRdate date="2026-02-25" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_education_and_youth"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_education_and_youth/2026-02-25/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_education_and_youth/2026-02-25/debate/mul@"/>
+          <FRBRdate date="2026-02-25" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_education_and_youth/2026-02-25/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_education_and_youth/2026-02-25/debate/mul@.akn"/>
+          <FRBRdate date="2026-03-04" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="AidanFarrelly" href="/ie/oireachtas/member/id/Aidan-Farrelly.D.2024-11-29" showAs="Aidan Farrelly"/>
+        <TLCPerson eId="AislingDempsey" href="/ie/oireachtas/member/id/Aisling-Dempsey.D.2024-11-29" showAs="Aisling Dempsey"/>
+        <TLCPerson eId="CathalCrowe" href="/ie/oireachtas/member/id/Cathal-Crowe.D.2020-02-08" showAs="Cathal Crowe"/>
+        <TLCPerson eId="DarrenORourke" href="/ie/oireachtas/member/id/Darren-O'Rourke.D.2020-02-08" showAs="Darren O'Rourke"/>
+        <TLCPerson eId="EmerCurrie" href="/ie/oireachtas/member/id/Emer-Currie.S.2020-06-29" showAs="Emer Currie"/>
+        <TLCPerson eId="EoinHayes" href="/ie/oireachtas/member/id/Eoin-Hayes.D.2024-11-29" showAs="Eoin Hayes"/>
+        <TLCPerson eId="GarethScahill" href="/ie/oireachtas/member/id/Gareth-Scahill.S.2025-01-29" showAs="Gareth Scahill"/>
+        <TLCPerson eId="JenCummins" href="/ie/oireachtas/member/id/Jen-Cummins.D.2024-11-29" showAs="Jen Cummins"/>
+        <TLCPerson eId="JenniferWhitmore" href="/ie/oireachtas/member/id/Jennifer-Whitmore.D.2020-02-08" showAs="Jennifer Whitmore"/>
+        <TLCPerson eId="JohnConnolly" href="/ie/oireachtas/member/id/John-Connolly.D.2024-11-29" showAs="John Connolly"/>
+        <TLCPerson eId="LindaNelsonMurray" href="/ie/oireachtas/member/id/Linda-Nelson-Murray.S.2025-01-29" showAs="Linda Nelson Murray"/>
+        <TLCPerson eId="MalcolmByrne" href="/ie/oireachtas/member/id/Malcolm-Byrne.D.2019-11-29" showAs="Malcolm Byrne"/>
+        <TLCPerson eId="PaDaly" href="/ie/oireachtas/member/id/Pa-Daly.D.2020-02-08" showAs="Pa Daly"/>
+        <TLCPerson eId="PaulineTully" href="/ie/oireachtas/member/id/Pauline-Tully.D.2020-02-08" showAs="Pauline Tully"/>
+        <TLCPerson eId="PeterRoche" href="/ie/oireachtas/member/id/Peter-Roche.D.2024-11-29" showAs="Peter Roche"/>
+        <TLCPerson eId="RuthCoppinger" href="/ie/oireachtas/member/id/Ruth-Coppinger.D.2014-05-23" showAs="Ruth Coppinger"/>
+        <TLCPerson eId="RyanOMeara" href="/ie/oireachtas/member/id/Ryan-O'Meara.D.2024-11-29" showAs="Ryan O'Meara"/>
+        <TLCPerson eId="ShaneCurley" href="/ie/oireachtas/member/id/Shane-Curley.S.2025-01-29" showAs="Shane Curley"/>
+        <TLCPerson eId="ShonaghNiRaghallaigh" href="/ie/oireachtas/member/id/Shónagh-Ní-Raghallaigh.D.2024-11-29" showAs="Shónagh Ní Raghallaigh"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM OIDEACHAS AGUS ÓIGE</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Education and Youth</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-02-25">Dé Céadaoin, 25 Feabhra 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-02-25">Wednesday, 25 February 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 12:30 p.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 12:30 p.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#RuthCoppinger">Ruth Coppinger</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#ShaneCurley">Shane Curley</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#JenCummins">Jen Cummins</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#LindaNelsonMurray">Linda Nelson Murray</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#EmerCurrie">Emer Currie</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#GarethScahill">Gareth Scahill</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#AislingDempsey">Aisling Dempsey</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#PaulineTully">Pauline Tully.</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#ShonaghNiRaghallaigh">Shónagh Ní Raghallaigh</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_12">
+                  <person refersTo="#RyanOMeara">Ryan O'Meara</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_13">
+                  <person refersTo="#DarrenORourke">Darren O'Rourke</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_14">
+                  <person refersTo="#PeterRoche">Peter Roche.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">I láthair / In attendance: Deputies Malcolm Byrne, John Connolly, Pa Daly, Aidan Farrelly, Eoin Hayes and Jennifer Whitmore.</summary>
+          <summary eId="sum_5">
+            <person as="#Chair" refersTo="#CathalCrowe">Teachta / Deputy Cathal Crowe sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+        <summary eId="sum_6">
+          <i> The joint committee met in private session.</i>
+        </summary>
+        <summary eId="sum_7">
+          <i> Sitting suspended at 12.59 p.m. and resumed in public session at 1.01 p.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Schools Building Projects: Department of Education and Youth<recordedTime time="2026-02-25T13:00:00+00:00"/></heading>
+        <speech by="#CathalCrowe" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:00:00+00:00"/></from>
+          <p eId="para_15">Apologies have been received from Senator Joe Conway.</p>
+          <p eId="para_16"> Everyone is very welcome. I ask those attending remotely to mute their microphones when not contributing so we do not pick up any background noise or feedback. As usual, I remind all those in attendance to ensure their mobile phones are on silent mode or switched off entirely.</p>
+          <p eId="para_17"> Members attending remotely are reminded of the constitutional requirement that in order to participate in public meetings members must be physically present within the confines of the Leinster House complex.</p>
+          <p eId="para_18"> As the officials are within the precincts of Leinster House, they are protected by absolute privilege in respect of the presentations they will make to this committee. This means they have an absolute defence against any defamation action for anything they say at the meeting. However, they are expected not to abuse this privilege. It is my duty as Cathaoirleach to ensure this privilege is not abused. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative that they comply with any such direction.</p>
+          <p eId="para_19"> Members are also reminded of the long-standing parliamentary practice that they should not comment on, criticise or make charges against a person or entity outside the Houses of the Oireachtas, or an official of the Houses, either by name or in such a way as to make him or her identifiable.</p>
+          <p eId="para_20"> There are two sessions in today's public meeting. The first item on the agenda relates to the current and future plans for the school building unit, with specific reference to, first, the school investment plan 2026-2030, and, second, delays in completing school extensions.</p>
+          <p eId="para_21"> I welcome the following officials from the school building unit of the Department of Education and Youth: Mr. Hubert Loftus, assistant secretary; Mr. David Skene, chartered engineer; Mr. Dermot Brown, principal officer; Ms Valerie Kirwan, principal officer; Ms Áine Cusack, principal officer; and Mr. Murty Hanly, principal officer.</p>
+          <p eId="para_22"> I call Mr. Loftus to make his opening statement, for which he will have five minutes. The opening statement will be followed by the questions from members of the committee. Each member will have a four-minute speaking slot.</p>
+        </speech>
+        <speech by="#" eId="spk_2">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:00:00+00:00"/></from>
+          <p eId="para_23">I am grateful for the opportunity to come before the committee today. I will use the opportunity of the opening statement to provide a high-level overview of our work, which may assist the committee in our discussions today. We have also provided the committee with an overview briefing note, which I hope the committee found helpful.</p>
+          <p eId="para_24"> The planning and building unit is based in Tullamore and consists of over 250 staff, whose role is to support the planning and delivery of a modern and sustainable infrastructure for the school system, which involves a school estate of close to 4,000 schools. Over recent years, significant work has been undertaken to review and streamline our systems, processes and procedures. This has ensured they are well positioned to deliver on our commitments under the national development plan, which continues to provide the framework for our work and direction of travel. These reforms support a strategic, co-ordinated and sustainable approach to school planning and delivery.</p>
+          <p eId="para_25"> We have a strong track record of delivery, with over €6.5 billion invested since 2020, which has delivered in the region of 1,400 completed school building projects and over 4,000 smaller scale improvement projects across the country. Through Project Ireland 2040, over €7.55 billion will be invested between 2026 and 2030 to expand capacity and to develop and upgrade school facilities across the country for the almost 1 million students and over 100,000 staff who learn and work in our schools every day. The NDP sectoral investment plan sets out how we will take that work forward, setting clear priorities, strengthening delivery and ensuring continued progress in providing high-quality learning environments for schools across Ireland.</p>
+          <p eId="para_26"> This €7.55 billion in funding is planned to be used in the following way. Some €5 billion will go towards priority projects that expand capacity and modernise school facilities, with a strong focus on special education included in all projects; €2.25 billion will support existing schools through maintenance, small improvement works, ICT grants, minor works grants, climate action programmes like the summer works scheme, and increased capital funding for the youth sector; and the remaining €300 million will be set aside as a contingency fund for the period from 2026 to 2030.</p>
+          <p eId="para_27"> In the near term, we expect strong project delivery across the school system. Construction will take place across about 10% of the school estate during 2026 and 2027. This includes completing some 300 projects that are already under construction and moving a further 80 large-scale and additional accommodation projects to tender or construction over the course of 2026 and 2027. These 80 projects include 45 projects that are already at the tender stage - stage 3 - and 35 projects that currently have planning permission and are at the pre-tender stage - stage 2b.</p>
+          <p eId="para_28"> Projects have been prioritised to meet urgent requirements from a special needs perspective or to provide additional capacity to cater for demographics or to address very significant condition issues at the schools. Alongside this, 25 priority projects will be delivered through the modular accommodation programme to support additional special educational needs, SEN, provision, and this number is expected to grow as more SEN classrooms are sanctioned. That has increased to 31 projects in recent days. The delivery of these projects will ultimately provide over 57,000 new and modernised school places, with a strong focus on special educational needs across all projects.</p>
+          <p eId="para_29"> In 2026, work will also take place across some 8% of schools to repurpose existing space so that more special classes can open for the 2026-27 school year. At the same time, smaller scale maintenance projects and climate-proofing works will be carried out across roughly 10% of the school estate. This will include the first phase of the climate action summer works scheme, involving over 290 projects, along with a range of other projects being delivered through our other climate programmes.</p>
+          <p eId="para_30"> Based on our ongoing prioritisation, some projects may be added to the recently published list over the course of 2026 and 2027, having regard to their prioritisation and urgency of need, and taking account of the ongoing ability to progress them to tender and construction within the parameters of overall funding. Where appropriate, we will also assess opportunities to undertake advance enabling works for the most urgent and complex projects to facilitate a smooth progression to construction in 2028 and beyond.</p>
+          <p eId="para_31"> As part of planning ahead for the next tranche of projects to progress to tender, the Department-led prioritisation process will continue over the course of 2026 and 2027 to assess and evaluate the progression of individual projects through the design pipeline, having regard to the continual need to maximise existing capacity and determine the prioritised needs going forward. This process will involve engagement with key stakeholders and individual schools, and will ultimately inform the next tranches of programme roll-out. That consultation process is envisaged to start in quarter 2 of 2026. The Department-led energy and condition survey of the school estate, which will be finalised later in 2026, will provide an additional evidence base for assessing priorities.</p>
+          <p eId="para_32"> The planning and building unit endeavours to manage the overall school building programme to ensure that projects are delivered in the shortest possible timeframe. However, each project must be seen in the context of an overall programme pipeline that must be managed within the parameters of our NDP funding, the capital works management framework and the infrastructure guidelines. It is also important to bear in mind that project-specific issues can arise from time to time, such as planning, procurement or site-related challenges, which can impact project progression.</p>
+          <p eId="para_33">Before I conclude, I wish to specifically reference the increased emphasis we are putting on supporting a strong maintenance regime for our schools. We have now provided clarity and certainty on the annual December and January payment timeline for the minor works and ICT grants. We have also indicated that we will be commencing our engagement with stakeholders later in 2026 on the approach for increasing the minor works grant at primary level and, for the first time, introducing a minor works grant at post-primary level. Both of these are envisaged to take effect from the period December 2028 to January 2029 and draw on data from the energy and condition survey that is due to be completed by the end of 2026.</p>
+          <p eId="para_34"> I thank the Chair, and we are happy to take questions.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_35">I thank Mr. Loftus very much. We are going to move to members' questions. There are two sessions happening today. This section of the meeting has to end at 2.20 p.m. We have all members wanting to contribute. We also have some non-members wanting to come in from various parties and non-parties. It is going to be four minutes per member. Usually, we allow time to drift over, but I will be a lot stricter with the time today to ensure we get that flow going. It is quite a specific focus. If members want stuff answered, I ask them to start going with questions so that we get the maximum amount of time for the answers.</p>
+          <p eId="para_36"> We will begin with Deputy Ní Raghallaigh. There will be no time for that 40 seconds overrun.</p>
+        </speech>
+        <speech by="#ShonaghNiRaghallaigh" eId="spk_4">
+          <from>Deputy Shónagh Ní Raghallaigh<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_37">Cuirim fáilte roimh na finnéithe ar fad, gabhaim buíochas leo as ucht a bheith anseo. I wish to raise two particular schools in my dáilcheantar of Kildare South. I raise St. Anne's Special School on the Curragh. It is in dire need of a new building. The demand for places is huge. It has 26 pupils on the waiting list once all the places are filled. The new building that it is waiting on will open up an additional 18 places. Currently, it has a leaky roof and mould. These are unacceptable conditions for any child but especially our most vulnerable. The schools is constantly having to put in an emergency works application and there are constant issues with that while it is waiting. The new building is currently at architectural planning stage 2b, detailed design. This includes the application for statutory approvals, which have been secured, and the preparation of tender documents. The Department received a stage 2b submission report from the design team in the autumn of 2024. It commenced a detailed review of this report by the multidisciplinary team. On completion of the review, the Department issued comments to the design team requesting clarification. It still has not got it. The school has been waiting to move to stage 3 for over a year.</p>
+          <p eId="para_38"> We have Scoil Mhuire National School in Allenwood. It is looking for temporary accommodation as a matter of urgency. I have had so many emails from parents about this school. These are families who have lived in the area for generations. They cannot send their kids to their local school. A lot of development has been happening across the county recently. The school is at stage 2b of an additional accommodation developed project. However, the need for additional space is at boiling point now.</p>
+          <p eId="para_39"> Kildare South is part of one of the commuter counties. It is fast growing but public services are not keeping up. Investment is happening, but it is too slow. I ask Mr. Loftus to explain the delays for my constituents.</p>
+        </speech>
+        <speech by="#" eId="spk_5">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_40">I thank the Deputy for her question. At the outset, we are very conscious that Kildare is a county that has very significant housing roll-out. It is one of the areas where we are putting a very strong emphasis on school provision roll-out. We have invested over €400 million in Kildare over the past six years, so it is very strong. There were 49 projects delivered during that period. We have seven projects at construction and a further 12 projects going to tender and construction in 2026 and 2027. There is a lot happening in Kildare.</p>
+          <p eId="para_41"> Regarding the two projects that the Deputy referenced, special schools are a particular priority for the Department, including the planning building unit. We recognise the importance of them. St. Anne's Special School is one of the projects on our prioritised list for progression in 2026 and 2027. As the Deputy said, it is at stage 2b. We would envisage that project progressing to tender in 2026 with a view to getting it to construction in 2027.</p>
+        </speech>
+        <speech by="#ShonaghNiRaghallaigh" eId="spk_6">
+          <from>Deputy Shónagh Ní Raghallaigh<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_42">I am trying to understand the delay. It seems to be quite a common thing to get from stage 2b to the next stage. Is this happening across the State? I am just trying to understand it. Is this the norm?</p>
+        </speech>
+        <speech by="#" eId="spk_7">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_43">During 2025, the Department of public expenditure initiated a review of the NDP that ultimately resulted in the NDP being published and finalised in the summer of 2025. That set the landscape for every Department in terms of its funding parameters going forward. Following on from that, each Department was tasked with essentially setting out what it was going to do and deliver under the NDP. From the Department of education's perspective, we have set out a very clear sectoral investment plan covering the full gamut of what we are delivering. As part and parcel of that, we have set out in very clear terms the first tranche of priority projects that we are progressing. St. Anne's Special School is one of those.</p>
+          <p eId="para_44"> Regarding the other school that the Deputy referenced at Allenwood-----</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_8">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_45">I apologise to Mr. Loftus. This is going to happen quite a lot. If there are questions answered or unanswered, I ask Mr. Loftus and his officials to come back to members beyond the meeting. I am conscious that we are about to be hitting the witnesses with a lot of questions.</p>
+        </speech>
+        <speech by="#" eId="spk_9">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_46">As a general point on schools like Allenwood that are applying and looking for accommodation, one of the first things that we check is if the school can maximise its existing capacity and if there is capacity in the neighbouring area that can manage that need as well.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_10">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_47">I thank Mr. Loftus very much.</p>
+        </speech>
+        <speech by="#" eId="spk_11">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_48">That is just a general comment that is relevant to particular applications.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_12">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_49">I thank Mr. Loftus very much for his presentation. He mentioned that €5 billion of the capital budget would be spent on priority projects with a strong focus and prioritisation of special education. Loughrea in east Galway has not got a single purpose-built special classroom at second level in a town and rural hinterland that cater for 24,000 people. First, can the Department stand over that? Second, there is a perception out there that there is an exercise to kick projects down the road and delay the stream of projects coming on stream. St. Brigid's College in Loughrea has an issue where it is trying to get past stage 2b. It has six special classrooms in its plan of 13 classrooms, which is a huge commitment to special education. The Department could do an awful lot more to help it get through the paperwork and the tedious stuff that is delaying the project. I ask for a comment on St. Brigid's College in Loughrea. Why is it being delayed so much?</p>
+        </speech>
+        <speech by="#" eId="spk_13">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_50">At the outset, we have invested a lot in Galway as a county over the years.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_14">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_51">I appreciate that. I am under time pressure. I need to stick to St. Brigid's College.</p>
+        </speech>
+        <speech by="#" eId="spk_15">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_52">On the first issue that the Senator raised regarding special classes in Loughrea, the National Council for Special Education, NCSE, is the statutory entity that determines what is needed where and when. We then work through what the accommodation solution is to achieve that. We work very closely with NCSE in that regard. That sort of determines how that moves forward.</p>
+          <p eId="para_53"> I would reject any suggestion that we are kicking a can down the road. We are proud of the very strong delivery record. We have put that on the record in the briefing note that we have provided to the committee. We have also set that out in our opening statement. We have an awful lot delivered. If one looks across the country as a whole and at all the different projects that we are delivering between large scale, modular, additional accommodation, summer works and repurposing, there are probably close to 1,000 projects that are going to be on site in 2026. That is a record level of delivery. It is really strong and good. We cannot do everything, though. We have to live within our NDP funding parameters and all of that.</p>
+          <p eId="para_54"> Regarding the additional pieces, do any of my colleagues want to come in on St. Brigid's College in Loughrea?</p>
+        </speech>
+        <speech by="#" eId="spk_16">
+          <from> Ms Áine Cusack<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_55">I acknowledge that there was an extension recently completed at St. Raphael's College in Loughrea to provide additional capacity. That was built in 2024. The project at St. Brigid's College is there as well. We will be looking at that in the context of-----</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_17">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_56">It is urgent at this stage. There is not a single purpose-built special education classroom in the town. It needs to be brought on stream quickly.</p>
+          <p eId="para_57"> In relation to Carrabane National School, the principal has spoken to a member of the Department's staff who said that senior management must give her permission to approve the school to issue the letter of intent to the contractor. Why is this taking so long, seeing as we are about a month on since the announcement of projects that are to go to stage 3? Can this be done immediately? We do not want the costs to rise, and God forbid, a contractor to pull out of that project for a second time. Can I get a commitment that will be done with immediate urgency?</p>
+        </speech>
+        <speech by="#" eId="spk_18">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:10:00+00:00"/></from>
+          <p eId="para_58">In terms of publishing our NDP, we have published a list of 105 projects for delivery over the course of 2026 and 2027. That number includes 45 projects at tender stage and 35 projects at stage 2b. For the 45 projects at tender, we see them going on site over the course of 2026 predominantly.</p>
+          <p eId="para_59">It is a month since we published our list and around 20% of those projects have moved forward on their journey.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_19">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_60">Carrabane had a roof that fell in during the summer. If that was during the school term, it could have been a lethal risk to child. Can I get a commitment that we will push Carrabane on? It is sitting there, waiting to go. The contractor is on site and ready to go. He just needs the green light.</p>
+        </speech>
+        <speech by="#" eId="spk_20">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_61">Yes, and our team is pushing hard on all of the deliverables. I note the comments of the Senator.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_21">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_62">Finally, could we get a direct line-----</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_22">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_63">I am sorry but I am going to have to move on. Deputy O'Rourke is next. The Senator can, as an ordinary member, flag cases with the Department and open correspondence on them.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_23">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_64">I hope the Department can answer now or else correspond in relation to Dunboyne junior and senior national schools in Meath, De Lacy College in Ashbourne and school places in Dunshaughlin generally. Dunboyne national school is home to the longest running school building project in County Meath. It has been going on for 17 years, if not more. There are huge issues, including most recently a subsided prefab floor that is awaiting emergency works. It is at stage 2b. It was further advanced at a previous point and the school is very disappointed that it is not on the list of 105 schools, as I am sure Mr. Loftus can imagine. What progress might we expect to see, given that planning permission is due to expire in August of this year?</p>
+        </speech>
+        <speech by="#" eId="spk_24">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_65">Just to say at the outset, we are making huge investments in Meath-----</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_25">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_66">I do not need the Meath figures, thanks.</p>
+        </speech>
+        <speech by="#" eId="spk_26">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_67">It is important to say in the context that we have 14 significant projects currently under construction in Meath. We have a further six projects within our list of priority projects that we are progressing. We cannot do everything all at once. The junior and senior schools in Dunboyne are at stage 2b. As the Deputy said, the schools have had a journey and challenges along the way. The schools are not on our prioritised list. We have made our judgments in relation to that, balancing the range of priorities that we have looked at and managing those within our NDP funding parameters. Wherever we have individual interim needs to be met, we will consider those.</p>
+          <p eId="para_68"> In terms of Dunboyne moving forward, no more than other schools that are not on the list, we will be commencing a stakeholder engagement process in quarter 2 of 2026, as I said in my statement. That will be working through the priorities for our second tranche of projects, project roll-out and moving forward.</p>
+          <p eId="para_69"> The situation in relation to De Lacy College in Ashbourne is the same.</p>
+          <p eId="para_70"> Regarding school places in Dunshaughlin in the context of the capital programme that we announced, Dunshaughlin Community National School and Coláiste Ríoga, which is a very significant campus project, are part of that and we are delivering on that.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_27">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_71">There will be a window in the second quarter of this year when schools can make their case to the Department that they should be prioritised for the next round of funding. Is that what Mr. Loftus is saying?</p>
+        </speech>
+        <speech by="#" eId="spk_28">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_72">What we will be doing is starting the consultation process with patrons and school management bodies initially and we will be kick-starting that in the second quarter of 2026. That will progress during 2026 and into 2027 and will ultimately work its way down to individual schools and school authorities. That will create a framework for working through the prioritisation process for the next tranches.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_29">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_73">The Department will engage with them. Specifically in relation to Dunshaughlin, there is a shortage of places for this September. It is my understanding that the Department has engaged with the local schools and asked for data on the demand, with PPS numbers and so on. The schools will, I know, come back with data proving there is an unmet need there, which could be somewhere in the region of 80 children. Is that going to happen very soon? If it does, is that going to trigger something in the Department to deliver extra places for September? What can parents expect?</p>
+        </speech>
+        <speech by="#" eId="spk_30">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_74">Ultimately, our job is to make sure that every child has a school place. We are doing those very significant projects at the community national school and Coláiste Ríoga. We are also doing that engagement with individual schools about the admissions process and how that is working through. We are also conscious that, for example, Dunshaughlin Community National School, though based in the town, has quite a wide enrolment catchment area. The primary school survey that we have done-----</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_31">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_75">I am sorry to interrupt but if there is an identified shortage of places for September, will the Department provide those spaces?</p>
+        </speech>
+        <speech by="#" eId="spk_32">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_76">Our job is to make sure that there are accommodation solutions.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_33">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_77">The Department will do that.</p>
+        </speech>
+        <speech by="#" eId="spk_34">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_78">Yes.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_35">
+          <from>Senator Gareth Scahill<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_79">I will get straight into it because of the time constraints. As has been mentioned previously, there are an awful lot of schools at stage 2b. It seems to be the hardest stage for schools to get over. Students of Scoil an Chroí Naofa in Ballinasloe are visiting Leinster House today and their school, luckily, moved from stage 2b to stage 3 in the last announcement. However, the design team is now dealing with the fact that requirements changed in September 2025. The team has to go back and revisit the package that it put together in its submission and incorporate the changes. I hope that is not going to cause a delay. Given the changes that were implemented in 2025 and all of the schools that are currently at stage 2b, is the Department going back to them now and asking them to update their plans to meet the new criteria it introduced in September of last year?</p>
+        </speech>
+        <speech by="#" eId="spk_36">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_80">I thank the Senator for the question. Regarding Scoil an Chroí Naofa, that is a long-standing project. There are significant condition issues at the school and Ballinasloe is an area of demographic pressure as well, so we are conscious of the importance of moving that forward. We will be working with the design team to enable that to work through and move forward.</p>
+          <p eId="para_81"> In terms of stage 2b projects, and the large-scale projects of which Scoil an Chroí Naofa is one, the prioritised ones that we worked with were those that had planning permission worked through. More generally, stage 2b covers the equivalent of about 2% of the school estate. That is the sort of cohort of projects at that stage. It generally takes about two years to fully work through a stage 2b process, including planning permission and all of that. That can get a bit elongated if it is a difficult and challenging planning permission, with appeals to An Coimisiún Pleanála and so on.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_37">
+          <from>Senator Gareth Scahill<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_82">I am sorry to interrupt but the Department introduced the changes in September 2025. Is it engaging with all of the schools that are at stage 2b now to upgrade their packages?</p>
+        </speech>
+        <speech by="#" eId="spk_38">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_83">That will be part of the normal process and will also be part of the consultation process that we will be looking at there. As we move forward on the consultation process, it will be about working through the priorities and making sure that projects in the next tranches are essentially shovel ready.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_39">
+          <from>Senator Gareth Scahill<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_84">They will not experience the delays. That is perfect.</p>
+          <p eId="para_85"> In relation to the climate action summer scheme, the Department has had a very successful PV installation programme. I think around 2,500 schools have had such installations completed. Of the schools that have not taken that up as of yet, has the Department noticed a correlation with those applying for summer works scheme funding to get their roofs fixed? Would that be one of the main barriers to the installation of solar panels?</p>
+        </speech>
+        <speech by="#" eId="spk_40">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_86">We are very proud of the solar scheme. It is very much a national roll-out. Obviously, there were some schools that already had solar installations. Where we knew that a roof was being replaced, it did not make sense to be putting solar panels on-----</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_41">
+          <from>Senator Gareth Scahill<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_87">That is my point. If schools have not taken up that scheme and have applied for funding for roof works, that is obviously a clear indication that the roof was not good enough to avail of the solar panel scheme. Are those schools being prioritised or is the Department even getting down to that granular level?</p>
+        </speech>
+        <speech by="#" eId="spk_42">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_88">We approved over 3,000 tenders for the solar scheme-----</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_43">
+          <from>Senator Gareth Scahill<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_89">The issue is the roof and the correlation. I am just curious as to whether the Department is looking at that. Some schools are not availing of one programme but are applying for funding under another. They obviously need the latter and are not just applying-----</p>
+        </speech>
+        <speech by="#" eId="spk_44">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_90">Yes. At the end of the day, we want a scenario in which our school estate is future-proofed from a climate perspective. As part and parcel of that-----</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_45">
+          <from>Senator Gareth Scahill<recordedTime time="2026-02-25T13:20:00+00:00"/></from>
+          <p eId="para_91">I would like to get an answer specifically on Ballyforan National School, if possible.</p>
+        </speech>
+        <speech by="#PeterRoche" eId="spk_46">
+          <from>Deputy Peter Roche<recordedTime time="2026-02-25T13:30:00+00:00"/></from>
+          <p eId="para_92">I apologise that I was absent for the statements. I had a question in the Dáil. No matter what constituency one represents, the needs are all the same. It is all about the need for new schools and so on. One of the things that I am always concerned about is parents and teachers describing schools as substandard in terms of overcrowding and stating that some special needs assistants are operating in hallways and, on occasion, in converted cloakrooms. How much of a priority are situations like that afforded in the context of newbuilds? It is quite complex in a scenario where we are invited to schools as elected representatives and we witness at first hand the plight of the teaching and other staff in trying to maximise space. In very many cases, they are reducing the size of or converting cloakrooms, general purpose rooms and staff rooms in order to facilitate the work to which I refer. This is all the more pressing now in the context of school meals, because they also have to be managed in the same space. Do the witnesses have any comments on that?</p>
+        </speech>
+        <speech by="#" eId="spk_47">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:30:00+00:00"/></from>
+          <p eId="para_93">That would be a question for the planning and building unit. We look at the national picture. In considering that and if we take primary schools as an example, because that is where the bulk of the schools are, we are very conscious of the direction of travel in terms of demographics and of the fact that we will see a reduction of over 100,000 in the number of pupils over the next decade or so. When we are making our investment decisions about individual primary schools, we must be conscious of forward planning and what the demographic projections look like in that space.</p>
+          <p eId="para_94"> More generally, in terms of the €7.5 billion we got as an NDP investment for the period 2026 to 2030, we are very conscious of maximising the outputs that we can achieve from that money. We are also very conscious of the importance of making schools maximise the existing capacity they have locally and making sure that enrolment policies align with local needs in terms of mainstream and SEN.</p>
+          <p eId="para_95"> One general point is that we are doing an energy and condition survey of the entire school estate. We expect to have that completed this year. It will be a rich source of data for us in terms of looking at the comparable picture for individual schools. Ultimately, it is always an evolving picture for us. It is not static. We always have to look at priorities and needs on the basis of the picture facing us, where the pressures lie in terms of enrolment, where the housing roll-out is and where the SEN requirements are. We work through those as best we can.</p>
+        </speech>
+        <speech by="#PeterRoche" eId="spk_48">
+          <from>Deputy Peter Roche<recordedTime time="2026-02-25T13:30:00+00:00"/></from>
+          <p eId="para_96">I have 45 seconds left. In the context of the survey Mr. Loftus just mentioned, if something stark sticks out in terms of the audit, how is it dealt with?</p>
+        </speech>
+        <speech by="#" eId="spk_49">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:30:00+00:00"/></from>
+          <p eId="para_97">If you look at the school system and the maintenance of it, traditionally, it is very much school led. For example, schools use the grants that we give for summer works, etc.. They apply for those and for emergency works. What this will do for the first time is provide the Department with a rich source of data. We will look at the different elements and at the overall condition in an innovative way. We will also look at energy profiles. That will help us to take a more proactive view regarding the maintenance of the school estate. That was an important priority for us in the context of the NDP.</p>
+        </speech>
+        <speech by="#PeterRoche" eId="spk_50">
+          <from>Deputy Peter Roche<recordedTime time="2026-02-25T13:30:00+00:00"/></from>
+          <p eId="para_98">Gabhaim buíochas le Mr. Loftus.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_51">
+          <from>Senator Pauline Tully<recordedTime time="2026-02-25T13:30:00+00:00"/></from>
+          <p eId="para_99">I want to mention three schools that are all in Cavan, where I am based. The first is St. Aidan's Comprehensive School in Cootehill, which has been seeking additional accommodation for a long time but which has been refused it. The school has been granted permission to proceed with an engineering unit, but it has been precluded from including anything else in the project. The school opened an autism class last year. It repurposed a classroom to do this. There is now demand for a second autism class but the school has no more classrooms to repurpose. What is it supposed to do? It is facing turning students away in September because it just does not have enough room any more. The school has the space for a newbuild, and it really does need it. The school does not have any space for a canteen, and there is no social space. Apparently there is no funding for that. The school will have to fundraise.</p>
+          <p eId="para_100"> Ballynarry National School near Kilnaleck in County Cavan is in the parish of Ballymachugh. It opened two autism classes. The hall has been repurposed as two general classrooms. As a result, the school has lost the use of the hall for other purposes. It wants the hall back for PE. The school applied for a newbuild in 2024. It waited almost a year only to be refused. It applied for two modular classrooms a year ago and still does not know if it can proceed. What is the school supposed to do in September when it has numbers coming in that it cannot accommodated?</p>
+          <p eId="para_101"> Milltown National School in Belturbet has also been waiting almost three years for a sanctioned build to proceed. Every time the school responds to the Department with whatever is required, it is somehow told that it needs something else and then something else. It seems to be a very long and convoluted process. Even if the school got the go-ahead today, what it needs would not built in time for September. That is when it will be needed as a result of the numbers in the class.</p>
+          <p eId="para_102"> We have many more schools like this. I wonder how the Department prioritises which schools get the go-ahead and which do not, because no school that I know of applies for additional space or replacement space unless it actually needs it, either as a result of numbers or the condition of the building.</p>
+          <p eId="para_103"> In another school with which I was in contact, a classroom was repurposed for an autism class. The Department spent over €300,000 on the project. That is an outrageous amount for repurposing a classroom. The same school repurposed another classroom. It spent €30,000 and the job done was better. That is not money well spent.</p>
+          <p eId="para_104"> I have heard that modular units cost in the region of €400,000. Is that true? If it is, are companies out there just taking the biscuit? These companies know that there is a huge need for modular space, especially to accommodate students with additional needs. Are they just saying "The Department has to spend this money, so let us take advantage"? If that is the case, something needs to be done.</p>
+        </speech>
+        <speech by="#" eId="spk_52">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:30:00+00:00"/></from>
+          <p eId="para_105">I thank Senator Tully for her comments. I will move through the individual schools to which she referred. The project at St. Aidan's in Cootehill is at stage 2b. As I said earlier, it is not on our prioritised list. No more than other schools, it will be part of the consultation process with patrons and management bodies that will commence in quarter 2. I know the school is looking for a bit more accommodation beyond what is in the design as well. Obviously, that will be part and parcel of the discussions. If there are interim needs, the school can interact directly with the Department in relation to them.</p>
+          <p eId="para_106"> Ballynarry applied for a classroom and special class space, among other things. That is being considered by the Department in terms of a modular build. We are also conscious that the enrolment projections in that general area are more on a downward curve than an upward curve, so we have to factor that into our decision-making in terms of the long-term requirements and how that works through.</p>
+          <p eId="para_107"> Milltown National School in Belturbet is in the earlier stages of our pipeline. We can go back separately to the Senator on the correspondence.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_53">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:30:00+00:00"/></from>
+          <p eId="para_108">Yes, it would be fantastic if Mr. Loftus could correspond with Senator Tully. I thank him. I am sorry about the time constraints.</p>
+        </speech>
+        <speech by="#RuthCoppinger" eId="spk_54">
+          <from>Deputy Ruth Coppinger<recordedTime time="2026-02-25T13:30:00+00:00"/></from>
+          <p eId="para_109">I thank the witnesses for their presentations. I want to refer to Dublin West. Mr. Loftus stated that school numbers are decreasing. That is obviously not the case in Dublin West and a number of other constituencies. Is Dublin West getting the level of service it needs?</p>
+          <p eId="para_110"> Mr. Loftus launched the development plan in Dublin West. I refer to the schools on the Navan Road. The area comprising Ashtown, the Navan Road and Pelletstown is growing, but a number of the schools there are quite old. People feel very aggrieved that two schools on the Navan Road were left out of the building programme. The two schools are Mary, Help of Christians Girls National School and St. John Bosco Senior Boys National School. They were not included, and the boards of management, the parents and former pupils have been contacting TDs. I just want to give Mr. Loftus an idea of some of the conditions in the schools. One past pupil said that there are rotting doorframes, deteriorating toilet flooring, learning environments compromised by a lack of natural light and storage heating units that are not energy efficient or capable of adequately heating classrooms. As a result of the latter, children struggle to stay warm enough to learn effectively.</p>
+          <p eId="para_111">On wet mornings, pools of water gather in the porch area. Those conditions constitute a serious health and safety concern. Does Mr. Loftus agree with that? Does he think it is good enough that in 2026 we have schools where children are cold and the buildings are not put on the priority list? Does he also agree - and this is something that has always struck me - that if any other group of workers or adults were asked to work or attend in those environments, there would be an outcry? Yet, it seems to be okay for children and school staff to do so.</p>
+          <p eId="para_112"> The school only has access to a shared hall once a week, which makes it very difficult to deliver the physical education programme. Outdoor activities are encouraged, but the yard surface is unforgiving and unsuitable for many forms of safe physical activity. The building is clearly at the end of its functional life. What does it take for a school to be included in the school building programme? The management of the school has engaged hugely around this. What is the position of both schools in the context of future phases? What is a realistic timeline for redevelopment or significant investment? Mr. Loftus mentioned that projects can be added to the programme throughout this year and next. What are the criteria for being added to the programme?</p>
+        </speech>
+        <speech by="#" eId="spk_55">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_113">In terms of the projects she referenced, they are at stage 2a of our design process. When we looked at the list of 105 projects, particularly the 80 large-scale and additional accommodation projects, our priorities were, first, that we wanted to clear the decks on the projects were already out to tender. There were 45 projects in that regard. We want to make sure that they move smoothly to construction and are delivered. We then added in another 35 stage 2b projects that had planning permission. The schools in this cohort included special schools, schools that did not have permanent accommodation, schools that had significant condition issues or demographic pressures-----</p>
+        </speech>
+        <speech by="#RuthCoppinger" eId="spk_56">
+          <from>Deputy Ruth Coppinger<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_114">Does Mr. Loftus not think that the conditions I read would merit the schools in question being included?</p>
+        </speech>
+        <speech by="#" eId="spk_57">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_115">Absolutely. In terms of our ambition, we have set out a very strong and clear vision in our national development sectoral plan to ensure modern facilities.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_58">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_116">I thank Mr. Loftus.</p>
+        </speech>
+        <speech by="#" eId="spk_59">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_117">One important point is that the list we have published is one aspect of our delivery streams. Separately, we have summer works schemes.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_60">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_118">I thank Mr. Loftus. We are well over time. I am up the next on the speaking roster. The clerk might give me a nudge when I am getting near the four-minute mark.</p>
+          <p eId="para_119"> As a general point to begin with, I do not buy into this whole idea of maximizing the use of space that much. When I visit schools I am being informed that the halla is being used for particular purposes. Partitions are being put up and school meals are being cooked alongside areas where special classes are happening. Pathetic little partitions that are four or five feet high are being used in this regard. The library shelves are being wheeled out and used as partitions. That is not right. It is not a good use of space.</p>
+          <p eId="para_120"> I want to reference a number of specific projects. The first is Gaelscoil Mhichíl Cíosóg Inis, one of the largest primary schools in Clare. It has a massive enrolment and is a proud Gaelscoil. It was initially promised five new classrooms in 2014. Two more classrooms were added to that brief. Eventually, it the project was altered from additional school accommodation to a major extension. It has languished there ever since. There has been correspondence over and back. The principal and I have looked at the criteria of some of the recent approvals regarding the list of 105 schools going to tender. They are incomparable. The enrolment and everything else at Gaelscoil Mhichíl Cíosóg Inis speak strongly to the fact that it should have been included.</p>
+          <p eId="para_121"> The next on is St. Joseph’s Secondary School, which is in Spanish Point in West Clare. The project relating to St. Joseph's has also stagnated at stage 1a. The school submitted a stage 1/2a report to the Department on 19 March of last year but has heard nothing back. It school is constantly being told that the report is with the technical people but then it hears no more. Of particular alarm for management is that there are just four toilet cubicles for the 220 girls who attend the schools. That is wrong by any metric and in any work or educational environment. I urge the Department to move on with that project.</p>
+          <p eId="para_122"> Clonmoney National School has a simple ask. It is a very progressive school. It has a long-standing application for a new SEN building. That needs approval. The school is in a very populated area. We are hoping the Department can give us some good news on that.</p>
+          <p eId="para_123"> I am looking for the Department to send out some officials to Scoil Mhichíl. It is in a place called Cahermurphy in West Clare. It is a wonderful school. There is a lot of good teaching and learning happening there, but the building is very old. I was quite alarmed by what I saw there. The fuse board is not safe. A teacher got burnt one day when trying to replaced a fuse. The SET lesson and support and literacy happen in the hallway. It is a two-storey building. The 14 or 15 children involved sit up on the stairs for their reading lesson. They sit on the steps and the teacher sits in the hallway. The teacher has to move each time a class or a teacher comes in or out.</p>
+          <p eId="para_124"> Those are four examples. I hope I have left the Mr. Loftus enough time to respond to some of them. I have provided details in writing if he needs to come back to me.</p>
+        </speech>
+        <speech by="#" eId="spk_61">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_125">As a general comment, in terms of maximising capacity-----</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_62">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_126">Do not mind that one; deal with the others.</p>
+        </speech>
+        <speech by="#" eId="spk_63">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_127">It is an important issue in terms of maximising what we can achieve in terms of the number of projects we deliver. That, in turn, will maximise the capacity of the existing school and the surrounding area in order to ensure that we deliver for the long term.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_64">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_128">Mr. Loftus might answer on the projects to which I refer.</p>
+        </speech>
+        <speech by="#" eId="spk_65">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_129">Absolutely. St Joseph’s is at stage 2a. It is with our technical team. We can follow through to see where that is at. It is in the earlier part of our pipeline relative to the projects that got there.</p>
+          <p eId="para_130"> In terms of Scoil Mhíchíl, my advice is that the school should get its own architect to look at what the critical needs are. We have an emergency works scheme that can deal with any immediate emergency issue that exists.</p>
+          <p eId="para_131"> On Clonmoney school and the SEN project, the needs there can be looked at in the context of where the priorities are for the NCSE, what is the biggest demand in terms of the-----</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_66">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_132">What about Gaelscoil Mhíchíl Cíosóg Inis?</p>
+        </speech>
+        <speech by="#" eId="spk_67">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_133">The Gaelscoil in Ennis is at stage 2b. There were a lot of projects at stage 2b. We had to make hard decisions in terms of prioritisation. The Gaelscoil did not make it as part of that, but we will be working through the next tranche of projects. The consultation process in respect of those will be starting-----</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_68">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_134">When Mr. Loftus delayed, for a second I thought he was going to announce something big. No such luck.</p>
+        </speech>
+        <speech by="#JenCummins" eId="spk_69">
+          <from>Deputy Jen Cummins<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_135">I thank the witnesses for being here. I want to refer to two schools in my constituency. There are more, but I am only going to bring up two because I only have four minutes. Our Lady of Wayside National School in Bluebell is currently at stage 2a. It took the school almost a year to get approval to go for planning, which is the previous stage. The school is worried about more delays. It is in desperate need of these building works and would love to know what the timeline will be. When I visited the school, I was struck by the fact that those there are warm of heart. There is a lovely sense of care in the school and the staff have a passion for teaching, learning and making sure every child succeeds. Unfortunately, the school building is outdated and draughty. It is difficult to work in those conditions.</p>
+          <p eId="para_136"> The second school is Scoil Mhuire gan Smál in Inchicore, which is having an absolutely horrific time with toilets overflowing and the things that come from them spewing out all over the corridors. The worst part is that this is happening on the second floor, so material is seeping down through the ceilings and onto the ground floor. The school is also in line for new building works. When it applied for emergency works twice, however, it was told "No". The board of management has written to the Department to ask why but it did not get a response.</p>
+          <p eId="para_137"> It will be ten weeks before the school can apply for further funding. It engaged a consultant who quoted it €7,000 for a Portakabin toilet block for the children for that ten-week period. The school community is at its wits’ end because, needless to say, it is totally unsanitary to work in those conditions. It is unfair for teachers, the principal, SNAs and others who work in the school to have and clean up toilets, particularly when we consider that two applications for emergency works have been unsuccessful.</p>
+        </speech>
+        <speech by="#" eId="spk_70">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_138">The first school she referenced is at stage 2b.</p>
+        </speech>
+        <speech by="#JenCummins" eId="spk_71">
+          <from>Deputy Jen Cummins<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_139">Stage 2a. It is Our Lady of Wayside National School in Bluebell.</p>
+        </speech>
+        <speech by="#" eId="spk_72">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:40:00+00:00"/></from>
+          <p eId="para_140">We will check that. Scoil Mhuire gan Smál school has applied to us for emergency works.</p>
+        </speech>
+        <speech by="#JenCummins" eId="spk_73">
+          <from>Deputy Jen Cummins<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_141">They were told "No" twice.</p>
+        </speech>
+        <speech by="#" eId="spk_74">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_142">One of the things we are very conscious of, and we explained it to the school, is that while we will support and facilitate emergency works at the school, it is important the parameters of what it applied for are within the parameters of the emergency works scheme. What was applied for went beyond what it was addressing. Emergency works, by their nature, are for emergency works and-----</p>
+        </speech>
+        <speech by="#JenCummins" eId="spk_75">
+          <from>Deputy Jen Cummins<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_143">Are toilets overflowing not an emergency?</p>
+        </speech>
+        <speech by="#" eId="spk_76">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_144">It is an emergency but-----</p>
+        </speech>
+        <speech by="#JenCummins" eId="spk_77">
+          <from>Deputy Jen Cummins<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_145">Does the school need to apply to something else then?</p>
+        </speech>
+        <speech by="#" eId="spk_78">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_146">No. The parameters of what it looked for went beyond the immediate need to be addressed. The emergency works scheme is about making sure the school can operate safely and dealing with that immediate need. Separately, wider needs can be addressed through the likes of our summer works scheme, or other schemes, in a more planned way. The emergency scheme is dealing with the emergency.</p>
+        </speech>
+        <speech by="#JenCummins" eId="spk_79">
+          <from>Deputy Jen Cummins<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_147">I will stop Mr. Loftus there. If the toilets are overflowing, they cannot teach or learn and they cannot be in the school because it is disgusting. I do not understand how that is not an emergency and the school does not either. It has not got a response from the Department, which is unacceptable. I do not understand. Whatever funding or stream the Department needs it to be - pardon the pun because I am talking about streams coming out of toilets - we need the funding for that school immediately. It needs to be rectified. They cannot be teaching in it and kids cannot be going into that school.</p>
+        </speech>
+        <speech by="#" eId="spk_80">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_148">Absolutely. I fully agree with the Deputy on the immediate need, the flooding issue and blocked pipes. That is the emergency works, but what was applied for went well beyond that. We are linking in with the school to make sure it focuses on the core issue and the immediate emergency. We will work with it to make that and work a solution around that.</p>
+        </speech>
+        <speech by="#JenCummins" eId="spk_81">
+          <from>Deputy Jen Cummins<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_149">I might need to link back with the Department with regard to whether the school needs to adjust what it applied for. Maybe it has not before.</p>
+        </speech>
+        <speech by="#" eId="spk_82">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_150">We would have explained that. In terms of the other project-----</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_83">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_151">The Department will have to come back in writing on the other project.</p>
+        </speech>
+        <speech by="#RyanOMeara" eId="spk_84">
+          <from>Deputy Ryan O'Meara<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_152">I apologise for having to slip out when Mr. Loftus was making his opening statement. I had a question during Questions on Policy or Legislation in the Dáil. He might need a pen and paper for the names I am about to go through with him.</p>
+          <p eId="para_153"> Nenagh Community National School needs some classroom space for September. There are discussions with the Department about a permanent build, which is very welcome. It has the space on a tight site and can do it but I am getting conflicting answers on whether it is a modular build or a permanent build. We are obviously not going to have permanent build for September but the school has a new class coming in. It is a vertical, growing school. I raised the matter of Ursuline Secondary School in Thurles with the Department and the Minister previously. It is at stage 2a. An enormous extension to that school was announced in 2022, yet we have not moved beyond stage 2a. Scoil Naomh Cualán in Borrisoleigh is at stage 1. Kyle Park National School in Borrisokane needs a modular building. There is also Coláiste Mhuire in Thurles, Coláiste Phobal in Roscrea and Rahealty in Thurles, which is at stage 2b. Scoil Naomh Chiaráin in Johnstown wants a modular unit for a special class and St. Anne's in Killaloe, which is in County Clare but also covers Ballina, County Tipperary, which I represent, wants to open special autism classes. These are desperately needed in that area but modular builds are needed to make that happen.</p>
+          <p eId="para_154"> We recently had the NDP announcement from the Department of 105 schools for 2026-27. One was announced for Roscrea in north Tipperary, which I welcome, but none of the schools I mentioned were included. A lot of them are waiting a very long time. A lot of them are in urgent need, for example, Nenagh Community National School. The Ursuline in Thurles, which I mentioned to Mr. Loftus previously, is a school built for approximately 600 students with over 900 attending. It has done everything it can, when it comes to its timetabling, to make that work. An entire autism suite is to be built there but it cannot be built until the entire extension is built. What do I tell these schools about when they will get any news on the next stage? Some of them need a modular build right now to get them through to September. Some of them want to provide special education. We want to provide that, but what do I tell them? Should they wait until the end of 2027 and then see what the next announcement is? What is the path for any of the schools in my constituency that I named?</p>
+        </speech>
+        <speech by="#" eId="spk_85">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_155">In the interests of time, I will give the general picture rather than go through the full details of each individual school. For those already in our design pipeline - stage 1a, stage 2a or whatever else - we will work them through that pipeline and assess them. Obviously, we will be conscious of the particular priorities we have to do in that regard in terms of demographics and special needs as we do that journey. For those schools that have applied to get into our pipeline for additional accommodation, for example, Nenagh Community National School, the team are linking in with the ETB around that. We are always looking to see where the demand is coming from, how much of it is a local need and how of much of it is coming from a further distance, to see what the real long-term need to be met in the local area is, in terms of mainstream and SEN, and working that through and prioritising it.</p>
+          <p eId="para_156"> For those that have real needs and have applications with us, we will be working them through to make sure the particular needs are addressed and ultimately make sure that every child has a school place. In terms of those that are in the pipeline-----</p>
+        </speech>
+        <speech by="#RyanOMeara" eId="spk_86">
+          <from>Deputy Ryan O'Meara<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_157">I will interrupt Mr. Loftus. Presumably, that means none of those schools will have any news before 2027, when the current 105 are being worked through.</p>
+        </speech>
+        <speech by="#" eId="spk_87">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_158">No. As we said, and as Deputy Coppinger indicated, when we published our NDP we clearly said that other projects may get on to that list where there is an urgent and real need. That could be a modular project. When we announced our list on 28 January, that was 25 modulars. That is now up at 31 and will grow further as more SEN classes are approved.</p>
+        </speech>
+        <speech by="#EmerCurrie" eId="spk_88">
+          <from>Deputy Emer Currie<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_159">I thank all the witnesses for being here. Ladyswell National School in Mulhuddart is at stage 2b. It fits all the Department's criteria, especially in relation to urgency. It includes special education provision. These are our children. They are some of the most vulnerable children in the country. Will Mr. Loftus let me know why that particular project for block A was not included?</p>
+        </speech>
+        <speech by="#" eId="spk_89">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_160">The job for us is to look at the priorities. As I said, we have 80 large-scale and additional accommodation scheme projects. With 45 projects already out to tender, we wanted to clear the decks on those and move them forward. That then left space for another 35 projects at stage 2b that had planning permission. The Ladyswell project, no more than other projects, would have been considered as part of that journey. Within that, the cohort of schools we were looking at were special schools, schools that had no permanent accommodation and schools that had very significant demographic or condition issues. There is many a school that may say that to us, but we were not able to pick up on every individual need. I am not particularly sure whether that individual project has planning permission yet; our team thinks not. We focused the stage 2b projects on those that had planning permission. </p>
+        </speech>
+        <speech by="#EmerCurrie" eId="spk_90">
+          <from>Deputy Emer Currie<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_161">It is with Fingal County Council planning department at the moment. If it passes that, will the Department look at it for the €300 million contingency? I invite Mr. Loftus to come out to have a look at block A. He would be hard-pressed to find an environment as challenging as this is anywhere in the country. The prefabs have long passed their sell-by date and the children need a comfortable environment in order to learn and give them the opportunities they deserve. The staff deserve a comfortable environment.</p>
+        </speech>
+        <summary eId="sum_8">
+          <i> Senator Gareth Scahill took the Chair.</i>
+        </summary>
+        <speech by="#" eId="spk_91">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_162">My job as head of the planning and building unit covers 4,000 schools, so I do not have the parameters to be able to go out to each individual school. I will make the point about the contingency that the €300 million is to cover us for the period from 2026 to 2030 to deal with unforeseen issues. We will certainly be managing that as best we can. No more than that school or other schools, it is a case of looking to see the next tranche of projects we will be announcing. We will be starting the consultation process on that and looking to see where those highest priorities are in terms of our particular needs as well.</p>
+        </speech>
+        <speech by="#EmerCurrie" eId="spk_92">
+          <from>Deputy Emer Currie<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_163">Somebody should come out to have a look at the school. It would answer Mr. Loftus's question in relation to where it should come with priority-----</p>
+        </speech>
+        <speech by="#" eId="spk_93">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_164">I was in Powerstown recently. </p>
+        </speech>
+        <speech by="#EmerCurrie" eId="spk_94">
+          <from>Deputy Emer Currie<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_165">Mr. Loftus is always welcome in Dublin West.</p>
+        </speech>
+        <speech by="#" eId="spk_95">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_166">Thank you, Deputy.</p>
+        </speech>
+        <speech by="#EmerCurrie" eId="spk_96">
+          <from>Deputy Emer Currie<recordedTime time="2026-02-25T13:50:00+00:00"/></from>
+          <p eId="para_167">Moving on to the school village project for Mary, Help of Christians and St. John Bosco schools. This is one of the most innovative designs we are going to see in the country. It is really needed for the Navan Road area. It has been languishing at stage 2a since 2024. An addendum report was submitted on 31 October 2025. Why is it stagnating in 2a? I know it is an important stage in terms of costings and detailed design.</p>
+          <p eId="para_168">This is a really ambitious project but there does not seem to be the momentum behind it that it requires.</p>
+        </speech>
+        <speech by="#" eId="spk_97">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_169">In regard to that particular project, it is a campus project. It is probably a restricted sort of site to be managed. I refer to working through the needs there and looking to 3c, what would need to be decanted as one is working through the progression of the project and things like that. It is trying to see what is the most efficient way for that project to get done and be worked through as part of that. I know there is a good team working on that and that will work its way through the design way in a normal manner.</p>
+        </speech>
+        <speech by="#EmerCurrie" eId="spk_98">
+          <from>Deputy Emer Currie<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_170">There are plenty of solutions on the table there so I would ask Mr. Loftus to again prioritise it.</p>
+        </speech>
+        <speech by="#AislingDempsey" eId="spk_99">
+          <from>Deputy Aisling Dempsey<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_171">I thank Mr. Loftus and the team for being here today. In 2003, a former Minister for education published the school building list for the first time for transparency and clarity. Today kind of proves the point of that exercise in that everyone knew where they were on the list, and that it was not then subject to political interference or what has happened here today, with people trying to push along to get onto that list. That is what I would like to advocate for here today as opposed to pushing my schools up the list.</p>
+          <p eId="para_172"> I just wanted to make that point but I will become parochial and ask the witnesses about Boyne Community School. It has been on the list for many years. It sits at stage 2a. It was bundled in 2022 as part of Project Lee with Scoil Mhuire and Gaelscoil na Bóinne. It still sits at 2a while they have progressed to stage 2b. The Department purchased a site of 22 acres to deliver those schools but, every year in September, Boyne Community School has those last-minute issues of no places of children because it has not received this extension of new-build. That is my first question.</p>
+        </speech>
+        <speech by="#" eId="spk_100">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_173">I thank the Deputy. I worked with her father when that list was being published 20-odd years ago.</p>
+          <p eId="para_174"> We certainly see value in having the list published and clarity for schools more generally, notwithstanding the disappointment that can create for individual schools that are not on the list but recognising that is the first tranche of the list and life will move on over the course of the NDP period.</p>
+          <p eId="para_175"> On Boyne Community School, that is at stage 2a and it is part of our National Development Finance Agency, NDFA, programme. The NDFA is a really strong delivery partner for us. When we look at the bundles it is dealing with, it has Project Nore, which are the projects currently at site, very well advanced or coming near their conclusion, and Project Boyne, which is on the list in regard to a cohort of projects. These are all part of a later bundle within that. We certainly see progress being made in regard to that particular delivery pipeline. On the prioritisation process, that consultation process we will be doing is certainly something where we will work through the priorities for Boyne Community School, no more than other schools as well. That is a journey that will be starting with patrons and management bodies in quarter 2 of 2026. That will be done over the course of 2026 and 2027. It is essentially an evolving type of process as we work through.</p>
+        </speech>
+        <speech by="#AislingDempsey" eId="spk_101">
+          <from>Deputy Aisling Dempsey<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_176">On emergency works, a number of schools have been in touch with me regarding applications that have been in for a very long time, which is obviously very difficult for them. I refer to Rathmore National School and O'Growney National School in Athboy. The one that really concerns me is St. Fiach's National School in Ballinacree. Its application is in over a year. It is on a busy road. It has no gate, only a turnstile, and its boundary wall is only a foot high in many places. It operates a very difficult special class situation there at the moment with a number of flight-risk children and it is making no progress in that regard.</p>
+        </speech>
+        <speech by="#" eId="spk_102">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_177">I have two general comments to make. I do not know the detail of every individual school but I have two general comments to make. We had the climate action summer works scheme announced and open for applications from all schools in the first half of 2025. The type of scenario the Deputy raised around the external environment would have been potentially something the school could have applied for. External works was a category of that.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_103">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_178">I thank Mr. Loftus. He might come back to the Deputy on that. We have another speaker with four minutes and a lot of others queuing to come in, unfortunately.</p>
+        </speech>
+        <speech by="#" eId="spk_104">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_179">Okay.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_105">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_180">I thank the Deputy.</p>
+        </speech>
+        <speech by="#LindaNelsonMurray" eId="spk_106">
+          <from>Senator Linda Nelson Murray<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_181">The witnesses are very welcome. It is a really good thing for us that we can sit here and ask questions about our schools. We are very lucky to be in a position to be able to do that.</p>
+          <p eId="para_182"> I am going to talk about three schools. The Ard Rí Community National School at the St. Ultan's campus in Navan, County Meath, was granted planning permission last July. It has been put on the Department's priority list, which is absolutely brilliant. I am on the board of St. Ultan's. Both schools are working out of horrendous conditions so it is great they are on that. Do we have a timeline on it? It is an incredible project. We are going to get 20 classrooms in Ard Rí, including four special classrooms, and 20 classes in St. Ultan's Special School.</p>
+          <p eId="para_183"> The next one, which I have been speaking to Mr. Kevin Mullen at length about, is Cannistown National School, again in Navan. It is on the list for seven mainstream classes, two special classes, two special education tuition rooms, one staff room and ancillary accommodation. It is at stage 2b, like most of the other projects being mentioned here today. They were so disappointed. My goodness; the email that came in when they saw they were not on the priority list. Like Deputy Currie said, all you need to do is take a look at that school and see what they are working out of. I am really hopeful and I would like to push for it to be put into what Mr. Loftus is talking about, that is, the quarter 2 projects, or looking forward to 2027. They are very concerned that the planning permission runs out in a year.</p>
+          <p eId="para_184"> The third is St. Joseph's Mercy Secondary School in Navan. It has planning permission and again, the principal, Mr. David McCormack, is very anxious to know. It is not on the priority list. I am here to advocate for that school as a past pupil of it and to see if we can get it on the list in the next year.</p>
+        </speech>
+        <speech by="#" eId="spk_107">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_185">I thank the Senator. The feeling is mutual, as officials, to be here before the committee as well.</p>
+        </speech>
+        <speech by="#LindaNelsonMurray" eId="spk_108">
+          <from>Senator Linda Nelson Murray<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_186">I thank Mr. Loftus.</p>
+        </speech>
+        <speech by="#" eId="spk_109">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_187">We are delighted. On Ard Rí and St. Ultan's, that is a campus. It is certainly on our list and it is something we will be moving forward with. We will be engaging directly with the education and training board, ETB, and the school on moving that project forward.</p>
+          <p eId="para_188"> On the other two projects, the Senator said the planning permission is running out on the first one and the other has planning permission. The prioritisation process we will be moving forward with for the further tranches of our NDP roll-out will be the mechanism for dealing with any of those individual schools. To be clear, the consultation process will commence with patrons and management bodies in quarter 2 of 2026 but it will be a rolling process over the course of 2026 and 2027. That will work its way through over time and we will see how that ultimately pans out in regard to the next tranche.</p>
+        </speech>
+        <speech by="#LindaNelsonMurray" eId="spk_110">
+          <from>Senator Linda Nelson Murray<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_189">To clarify, those whose planning permissions are expiring is taken as a key contribution to a decision.</p>
+        </speech>
+        <speech by="#" eId="spk_111">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_190">It is an important factor but, equally, the core factor is about the need in regard to demographics-----</p>
+        </speech>
+        <speech by="#LindaNelsonMurray" eId="spk_112">
+          <from>Senator Linda Nelson Murray<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_191">It definitely ticks both of those boxes.</p>
+        </speech>
+        <speech by="#" eId="spk_113">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_192">-----condition and all that. In regard to planning permission, we can certainly engage with the school, the local authority and so on in relation to that.</p>
+        </speech>
+        <speech by="#LindaNelsonMurray" eId="spk_114">
+          <from>Senator Linda Nelson Murray<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_193">Sorry, St. Joseph's Mercy Secondary School.</p>
+        </speech>
+        <speech by="#" eId="spk_115">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_194">I am sorry. I thought my general comments covered both.</p>
+        </speech>
+        <speech by="#LindaNelsonMurray" eId="spk_116">
+          <from>Senator Linda Nelson Murray<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_195">Mr. Loftus will have to talk about it specifically.</p>
+        </speech>
+        <speech by="#" eId="spk_117">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_196">I do not know whether any of the team wants to come in on that particular one. It has planning permission but it is not on our prioritised list. It is a question then of it being considered in due course for the next tranches.</p>
+        </speech>
+        <speech by="#LindaNelsonMurray" eId="spk_118">
+          <from>Senator Linda Nelson Murray<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_197">I thank Mr. Loftus.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_119">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_198">I thank the Senator. We have six people looking to use ten minutes. In the order that they have come in, I am going to let Deputy Malcolm Byrne in first.</p>
+        </speech>
+        <speech by="#MalcolmByrne" eId="spk_120">
+          <from>Deputy Malcolm Byrne<recordedTime time="2026-02-25T14:00:00+00:00"/></from>
+          <p eId="para_199">I thank the Leas-Chathaoirleach and the officials. I have been monitoring the discussion here. My constituency is very blunt; it is the Wicklow-Wexford constituency. There are plenty of schools in purgatory, otherwise known as stage 2b of the school building process. I want to ask a very general question as to why, under the most recent tranche of school building projects announced by the NDP, not a single school - primary or secondary level - in the Wicklow-Wexford constituency was included.</p>
+          <p eId="para_200">Under all the criteria listed, which included fast-growing areas and conditions of buildings, not a single school was deemed to meet the criteria, even though it is one of the fastest growing constituencies in the country. Bunclody Community College has only three mainstream classes that are not in prefabs. Even though it is an excellent school, it has quite a number of disadvantaged students. Coláiste Bhríde in Carnew, County Wicklow, has been waiting for its development for a very long period. Could Mr. Loftus tell me why our constituency did not deserve any school building programme?</p>
+        </speech>
+        <speech by="#" eId="spk_121">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_201">I would not agree with the view that stage 2b is purgatory. It is an important stage in our process and a key stage for the planning permission process, detailed design and tender documentation.</p>
+        </speech>
+        <speech by="#MalcolmByrne" eId="spk_122">
+          <from>Deputy Malcolm Byrne<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_202">A lot of schools have been at stage 2b for a long time. Why have no schools in Wicklow-Wexford, including the two I mentioned, been included in the latest programme?</p>
+        </speech>
+        <speech by="#" eId="spk_123">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_203">A total of 45 of the 80 large-scale and additional accommodation scheme projects were already at tender and we wanted to clear the decks on those and enable them to move forward to construction smoothly over the course of 2026.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_124">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_204">Mr. Loftus might come back to the Deputy directly with regard to that issue.</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_125">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_205">Temple Carrig School is awaiting sanction for an extension to go forward for planning permission. The school met with the Minister recently and she confirmed that there would be an update shortly. Could Mr. Loftus give me that update?</p>
+          <p eId="para_206"> The second issue I raise involves not a school but a much-needed facility, so it is not in the ether yet. Land in Newtownmountkennedy was zoned in 2002 for a school. Newtownmountkennedy is one of the fastest growing towns in the country, while Roundwood, which is a small village beside it, is also growing very quickly. We all know the capacity issues in north Wicklow. While I acknowledge that Greystones Community College is moving out of its modular school building into a fabulous new school building, the modular building will remain on site. It should be moved to Newtownmountkennedy to start a new secondary school there, where it is needed. Could Mr. Loftus tell me what is happening with this building and whether the Department will consider it for Newtownmountkennedy?</p>
+        </speech>
+        <speech by="#" eId="spk_126">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_207">I might ask one of my colleagues to come in on Newtownmountkennedy more generally. I was at the meeting with Temple Carrig School along with the Tánaiste and the Minister. It was only in recent days that we would have indicated that. We said we would be back within a two-week period regarding an update for Temple Carrig School's project and the sports side of things. That is the sort of timeframe that will work through on that. I will let my colleagues talk to the Deputy about Newtownmountkennedy more generally.</p>
+        </speech>
+        <speech by="#" eId="spk_127">
+          <from> Mr. Murty Hanly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_208">Newtownmountkennedy is within the Kilcoole school planning area and is served by Coláiste Chraobh Abhann in Kilcoole, where there is a project, at stage 2b, to increase its capacity to 1,000. Capacity would serve that area.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_128">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_209">Could Mr. Hanly come back to Deputy Whitmore on that?</p>
+        </speech>
+        <speech by="#JenniferWhitmore" eId="spk_129">
+          <from>Deputy Jennifer Whitmore<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_210">What is happening with the modular building?</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_130">
+          <from>Deputy John Connolly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_211">I raise the issue of two secondary schools in Galway city. I think Mr. Loftus might have heard a lot about one of them in recent times. It is St. Joseph's Patrician College, which is also known as the Bish. I understand that the stage 2b report is to come back to the Department in quarter 1 of this year. Has the review of that stage 2b report commenced? The review of stage 1 at Coláiste Muire Máthair has commenced. Is it being progressed?</p>
+        </speech>
+        <speech by="#" eId="spk_131">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_212">The Bish is at stage 2b. It is not on our prioritised list. The team in the Department and the professional and technical team is focused initially on the prioritised list. It is working through that and getting those projects put through.</p>
+        </speech>
+        <summary eId="sum_9">
+          <i> Deputy Cathal Crowe resumed the Chair.</i>
+        </summary>
+        <speech by="#JohnConnolly" eId="spk_132">
+          <from>Deputy John Connolly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_213">If that stage 2b report comes back, it will not be reviewed.</p>
+        </speech>
+        <speech by="#" eId="spk_133">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_214">It will be reviewed but it will be reviewed as part of our overall workload that we are managing. The team is prioritising the projects for roll-out and getting them progressed as quickly as we can-----</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_134">
+          <from>Deputy John Connolly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_215">My concern is-----</p>
+        </speech>
+        <speech by="#" eId="spk_135">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_216">-----and then working through the design pipeline projects as best we can and within the prioritisation list.</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_136">
+          <from>Deputy John Connolly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_217">In the Galway city school planning area, there is a very limited capacity within secondary schools. I think there was about 3% capacity above demand last year. The city planning area takes in pupils from outside the city's primary schools because people working in the city might bring their children to secondary school there even though they would have attended a primary school outside the school planning area, so there is some urgency with increasing demand for secondary school places in Galway city. The Bish could facilitate that. </p>
+        </speech>
+        <speech by="#" eId="spk_137">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_218">We are conscious of that but when we are looking at demand, we are looking across the school estate, not just at every individual school-----</p>
+        </speech>
+        <speech by="#JohnConnolly" eId="spk_138">
+          <from>Deputy John Connolly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_219">The school planning area.</p>
+        </speech>
+        <speech by="#" eId="spk_139">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_220">We are also looking at the opportunities to maximise existing capacity as best we can so that each school is taking its options.</p>
+        </speech>
+        <speech by="#AidanFarrelly" eId="spk_140">
+          <from>Deputy Aidan Farrelly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_221">When did Mr. Loftus and his colleagues become aware of issues at St. Patrick's Primary School in Celbridge?</p>
+        </speech>
+        <speech by="#" eId="spk_141">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_222">I am trying to think of the precise timeline. I suspect the most acute issues there probably would have been in quarter 4 of 2025.</p>
+        </speech>
+        <speech by="#AidanFarrelly" eId="spk_142">
+          <from>Deputy Aidan Farrelly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_223">Quarter 4 of 2025.</p>
+        </speech>
+        <speech by="#" eId="spk_143">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_224">Yes. That would be the most acute. As head of the planning and building unit, I do not get involved in the details of every individual project so the individual teams can be involved more directly at an earlier stage than I am. There were particular issues there that we were conscious of and we worked with the school to deal with those issues. One of our senior architects would have been out at that school, probably around November 2025.</p>
+        </speech>
+        <speech by="#AidanFarrelly" eId="spk_144">
+          <from>Deputy Aidan Farrelly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_225">Has Mr. Loftus seen the architect's report on St. Patrick's Primary School that was submitted in June 2025?</p>
+        </speech>
+        <speech by="#" eId="spk_145">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_226">I have seen that report.</p>
+        </speech>
+        <speech by="#AidanFarrelly" eId="spk_146">
+          <from>Deputy Aidan Farrelly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_227">When we hear about a report that says that the school is unsafe and poses a serious and immediate threat to the well-being, health and safety of its occupants and users, how can the Department stand over children still being in that building right now, at 2.20 p.m.?</p>
+        </speech>
+        <speech by="#" eId="spk_147">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_228">That would have triggered the need for a departmental peer review of that report to-----</p>
+        </speech>
+        <speech by="#AidanFarrelly" eId="spk_148">
+          <from>Deputy Aidan Farrelly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_229">Peer review is no good to the children or staff. Right now, the floors are rotten, which is a universal failing when it comes to fire safety. It is immediate. I do not think peer review will help. What will happen to St. Patrick's Primary School?</p>
+        </speech>
+        <speech by="#" eId="spk_149">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_230">Peer review is important because serious issues were raised in that report and it was important for the Department to be fully satisfied about the appropriate next steps given the nature and scale of the issues referenced.</p>
+        </speech>
+        <speech by="#AidanFarrelly" eId="spk_150">
+          <from>Deputy Aidan Farrelly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_231">What are those next steps?</p>
+        </speech>
+        <speech by="#" eId="spk_151">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_232">There are a couple of steps.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_152">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_233">We are very tight on time so the Deputy can correspond with the Department in writing or via a parliamentary question.</p>
+        </speech>
+        <speech by="#PaDaly" eId="spk_153">
+          <from>Deputy Pa Daly<recordedTime time="2026-02-25T14:10:00+00:00"/></from>
+          <p eId="para_234">I thank Mr. Loftus for taking this question at short notice, or without any notice really. I wish to mention two schools, both of which I have visited. The first is Scoil Réalta na Maidine, which is a boys' school in Listowel. It is 60 years old. The Brian McMahon Hall in the school is in urgent need of refurbishment. The roof is decaying and could collapse. There is mould and woodworm. Due to the way it was built, there is no internal membrane between the slates. Will the Department look at that as a matter of urgency because it is a vital part of the school building?</p>
+          <p eId="para_235"> The other school is Meán Scoil Nua an Leith Triúigh in Castlegregory. It is a more modern school but there are a number of rooms throughout the school with V-shaped ceilings because of the way it was built. Again, there are the same problems with water ingress. It is concerning, not only to the school staff and principal but also to the pupils. I know the school put in an application under the emergency works scheme and was then advised that it should be done under the summer works scheme. That was the advice given at the time. Would the Department consider it as a late entry to that scheme? Is any extra money available?</p>
+          <p eId="para_236">We have seen that extra money can be found when necessary. Would the Department consider finding some for those two vital pieces of infrastructure?</p>
+        </speech>
+        <speech by="#" eId="spk_154">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:20:00+00:00"/></from>
+          <p eId="para_237">The message for the school authorities of both those schools would be relevant to any school. It is that if they have particular issues with their roof or anything else, it is important they prioritise that as part of their applications to the Department for the summer works scheme. That had an opening window in the first half of 2025. That was the window for them to apply and it was the key priority for them.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_155">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:20:00+00:00"/></from>
+          <p eId="para_238">I apologise to everyone, but time is extremely tight. Members can correspond. This meeting has to end at 2.20 p.m. so Deputy Hayes has one minute for a question. I am sorry. I am trying to be fair to everyone.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_156">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-02-25T14:20:00+00:00"/></from>
+          <p eId="para_239">That is quite all right. I thank the Cathaoirleach for indulging me. I thank the witnesses for coming. It is helpful to have these exchanges.</p>
+          <p eId="para_240"> I will bring up one specific school, Ringsend national school. It is a DEIS school that was built in the 1960s, approximately. The boards of management has decided to merge the boys' and girls' schools. They contacted the Department in July to complain about a toilet plumbing issue. This toilet has overflowed several times. The school got an email on Monday which said it needed to apply to the summer works scheme. If a school asks for emergency works, what is the timeline in which it should get a response? Does the Department think it appropriate to say to a school that has a major plumbing issue, which is a sanitary issue, that it should wait over the course of a year for that issue to be solved?</p>
+        </speech>
+        <speech by="#" eId="spk_157">
+          <from> Mr. Hubert Loftus<recordedTime time="2026-02-25T14:20:00+00:00"/></from>
+          <p eId="para_241">Monsignor Dan O'Connor might be the chair of that school, if I am not mistaken. The Deputy raised emergency works. The key issue for the Department and the quickest way to get a turnaround from the Department is to focus on the emergency issue. If the school does so, generally, the Department will work through it fairly smartly. It is where the issue goes beyond the parameters of that scheme that there will be back and forth with the school. Ultimately, we have to make sure-----</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_158">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:20:00+00:00"/></from>
+          <p eId="para_242">I apologise. I sincerely thank all the witnesses. We bamboozled them with questions. Time was constrained. If members have additional questions, there are other avenues, but we appreciate them coming today. We will suspend for a few moments.</p>
+        </speech>
+        <summary eId="sum_10">
+          <i> Sitting suspended at 2.22 p.m. and resumed at 2.25 p.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_3">
+        <heading>Interim Additional Time Measures in 2026 State Examinations: Discussion<recordedTime time="2026-02-25T14:20:00+00:00"/></heading>
+        <speech by="#CathalCrowe" eId="spk_159">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:20:00+00:00"/></from>
+          <p eId="para_243">On the agenda for the second session of today's meeting is a briefing on the interim additional time measures for students with specific needs when sitting State examinations in 2026. I warmly welcome Ms Celeste O'Callaghan, principal officer at the Department of Education and Youth. From the State Examinations Commission, I welcome Ms Andrea Feeney, chief executive officer, Ms Deirdre Phelan, acting head of examinations and assessment, and Ms Róisín Collier, principal officer. I will call the officials to make their opening statements in the following order: we will have Ms O'Callaghan first and then Ms Feeney. They have five minutes each.</p>
+        </speech>
+        <speech by="#" eId="spk_160">
+          <from> Ms Celeste O'Callaghan<recordedTime time="2026-02-25T14:20:00+00:00"/></from>
+          <p eId="para_244">I thank the committee for the invitation to attend. I am principal officer in the curriculum and assessment policy unit of the Department of Education and Youth, and my remit includes responsibility for matters relating to State examinations. The Department's role here is a broad one of policy oversight, as distinct from the State Examinations Commission's, SEC, responsibility for the operation of the State examinations.</p>
+          <p eId="para_245"> The accommodations provided under what is known as the reasonable accommodations at certificate examinations, RACE, scheme are an important part of the SEC's operational remit. At the outset, it is important to say that maintaining the accessibility, fairness and integrity of the State examinations is of key concern to the Department, as it is to the SEC.</p>
+          <p eId="para_246"> The programme for Government commits to developing an appropriate mechanism to allow additional time for students with specific needs in certain circumstances and ensure that those who use assistive technology can do so in State examinations. This commitment has been considered in the context of the overall review of the RACE scheme, which is being led by the SEC and which is comprehensive and system wide. The interim scheme of additional time addresses this commitment. The Department is aware that the SEC has undertaken extensive analysis of how best to implement additional time, including how to determine eligibility criteria, recognising that the RACE scheme is needs-based rather than diagnosis-based. It has also given consideration to the practical operational arrangements. I understand SEC colleagues will address this in more detail in their opening statement.</p>
+          <p eId="para_247"> In developing the scheme, the Department understands that the SEC has sought to balance access for candidates with special educational needs with equity and fairness for all candidates undertaking their examinations. The Department welcomes the broad-based nature of eligibility for the interim scheme, as well as the SEC's intention to evaluate the impact of this additional time alongside other existing accommodations in order to provide an evidence base for planning for 2027 and beyond. The Department also welcomes the SEC's focus on research and stakeholder consultation as core elements of its overall review.</p>
+          <p eId="para_248"> I thank the committee. I will be happy to respond to any questions members may have.</p>
+        </speech>
+        <speech by="#" eId="spk_161">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:20:00+00:00"/></from>
+          <p eId="para_249">I am delighted to have the opportunity to talk to the committee again about the interim arrangements we have made for additional time at the 2026 State examinations. I am joined by my colleagues, Ms Róisín Collier, principal officer in charge of the RACE review, and Ms Deirdre Phelan, acting head of examinations and assessment.</p>
+          <p eId="para_250"> The State Examinations Commission has responsibility for the delivery of the State examinations RACE scheme, which provides access and support arrangements for candidates with special educational needs taking their examinations. The focus of the scheme is on removing barriers to access, while retaining the need to assess the same underlying skills and competencies as are assessed for all other candidates, and to apply the same standards of achievement as apply to all other candidates.</p>
+          <p eId="para_251"> Some 140,000 candidates sat leaving certificate, leaving certificate applied and junior cycle examinations in 2025. Of these, some 36,000 or 26% of the cohort, were provided with reasonable accommodations under the RACE scheme. In launching the 2026 RACE scheme in schools last October, the SEC made a commitment to introduce pilot arrangements for an expanded scheme of additional time for the 2026 certificate examinations for certain candidates already eligible for the RACE Scheme. That is a commitment we made to this committee when we met it on 2 October last.</p>
+          <p eId="para_252"> The board of the SEC has been acutely cognisant of the programme for Government commitment to develop an appropriate mechanism to allow additional time for students with specific needs in certain circumstances.</p>
+          <p eId="para_253">In late January, the SEC announced details of an interim additional time arrangement for the 2026 State examinations of ten minutes per written examination paper for candidates already eligible for certain accommodations under the RACE scheme. The interim arrangements arrived at for 2026, as with all aspects of the RACE scheme, seeks to balance on the one hand access for candidates with special educational needs and, on the other, equity and fairness for all candidates undertaking their examinations. The interim arrangements follow extensive consideration by the SEC and its board of commissioners of this complex issue in the context of an ongoing review of the scheme of reasonable accommodations as well as the arrangements that currently within that scheme in lieu of additional time. The complexity of this issue includes: how to assess eligibility for additional time in a scheme that is needs based and does not require a diagnosis; how to make changes to any aspect of the scheme when the research to inform the review process is under way; how to ensure that providing additional time for candidates with special educational needs is seen to be fair when time in the examinations is a valuable commodity for all candidates; how to ensure the reliability and validity of the examinations results and thus maintain the integrity of the State examinations; and how to ensure that any measure introduced would be manageable at school level and avoid a separate application process for schools and an additional administrative burden for school authorities.</p>
+          <p eId="para_254"> The interim additional time arrangement of ten minutes per examination will be available to all candidates already eligible for reasonable accommodations in the written examinations featuring a direct intervention, for example, a word processor, reading assistance and a spelling and grammar waiver, and who are not in receipt of additional time under the existing provisions of the scheme. Additional time at a rate of ten minutes per written examination paper will be available in all junior cycle, leaving certificate and leaving certificate applied examinations. The majority of accommodations provided in the written examinations will confer eligibility for additional time of ten minutes per examination paper. There are a small number of exceptions detailed in the circular. All other existing time arrangements will continue to be provided to candidates who are eligible.</p>
+          <p eId="para_255"> This is a major milestone in the provision of additional time under the RACE scheme. It is the first significant change to additional time arrangements in over 20 years and will ensure that 30,000 candidates with special educational needs are provided with additional time in all of their written examinations this year. This interim additional time measure is expected to increase the number of candidates eligible for additional time in the State examinations from 5% under the arrangements that existed up to this year to almost 95% of all candidates being provided with access and support arrangements under the RACE scheme.</p>
+          <p eId="para_256"> The SEC is fully committed to providing an examinations and assessment system with the highest possible standards of inclusiveness, equity and fairness and that enables all candidates to display their achievements. The interim arrangements will see a scheme of additional time that is broad in scope both in terms of number of candidates coming within the scope of the arrangements and the range of subjects in which additional time will be available, and takes a prudent and measured approach to the quantum of additional time.</p>
+          <p eId="para_257"> As part of its ongoing review of the RACE scheme, the SEC intends to build on these interim arrangements for 2027 and subsequent years, informed by evidence coming through research that has been commissioned by the SEC and is under way at this time. The research examines reasonable accommodations in Ireland and internationally, the impact of measures already provided in the State examinations in lieu of additional time, some of which are unique to this jurisdiction, extensive consultation with stakeholders and the wider public, and the evaluation of the 2026 interim arrangement. The public consultation will be live very shortly and the first stakeholder consultation event is being held in Dublin tomorrow.</p>
+          <p eId="para_258"> My colleagues and I are happy to respond to questions from the committee members.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_162">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_259">I thank Ms Feeney. We will now go to members' questions.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_163">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_260">I thank the group for the work done on bringing in some extra time in exams. It is welcome that there is some progress, even if it is not exactly what was called for. I have a few questions on the decision itself. Which experts were consulted? What were the criteria that led to the decision of ten minutes across the board? Would proportionality as a percentage of each exam not have made more sense? If you were doing a one-hour junior certificate exam, you might get ten minutes and if you were doing a three-and-a-half-hour leaving certificate exam, you might get a percentage of that. Why was ten minutes across the board the way to go?</p>
+        </speech>
+        <speech by="#" eId="spk_164">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_261">As I mentioned in my opening statement, the quantum of additional time is broad in scope in terms of the number of candidates encompassed within the scheme. I think we mentioned when we met previously the challenge of trying to make changes to the scheme while we were reviewing the underpinning nature of the scheme. Introducing ten minutes was an initial step that we intend to build on in future years, informed by evidence that will come through the review process. The consideration involved talking to the Department of education, the National Council for Special Education and the National Educational Psychological Service but ultimately the quantum of time was decided upon by the State Examinations Commission as an interim step, which we intend to build on.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_165">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_262">How much is the research commissioned by the SEC expected to cost? A 2009 expert commission recommended ten minutes per hour of an exam. Why was that recommendation, which had been sitting gathering dust for 17 years, not consulted?</p>
+        </speech>
+        <speech by="#" eId="spk_166">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_263">Three recommendations were made in relation to additional time in the 2009 report. One was introducing a broader scheme of additional time, another recommended removing the spelling and grammar waiver that exists in lieu of additional time, and another recommended removing the additional time that applied to all candidates in leaving certificate English, Irish, history and geography. The cost of the research we are undertaking at the moment is €150,000. It does not just include research. The body awarded the contract is also undertaking consultation and engagement with stakeholders. That includes focus groups, surveys and talking to parents, candidates, representative bodies, teachers and school authorities. It is very broad in the scope of work it is undertaking for the SEC.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_167">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_264">If I may say so, some of the opening statement has what I would call cold language. The SEC admitted that State exams brought with them time pressure when Ms Feeney said "time in the examinations is a valuable commodity", which shows there is time pressure. Why is the SEC persisting with time pressure in general if there is no extra cost to the State to just removing time limits from exams? The language used was "To ensure that extra time is restricted only to those who would achieve no advantage is well-nigh impossible". There should not need to be a time advantage. Is there any integrity in an exam that sets students up to fail in that way?</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_168">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_265">Briefly, please. I am just watching the clock.</p>
+        </speech>
+        <speech by="#" eId="spk_169">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_266">The Senator hit a lot of points. The language he quoted is from the 2000 advisory group report.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_170">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_267">It is from the opening statement.</p>
+        </speech>
+        <speech by="#" eId="spk_171">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_268">Not this one. Perhaps a previous one.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_172">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_269">It is there.</p>
+        </speech>
+        <speech by="#" eId="spk_173">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_270">I do not have "well-nigh impossible" in my opening statement.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_174">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_271">I apologise. We have to keep going.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_175">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_272">What informed the ten minutes across the board?</p>
+        </speech>
+        <speech by="#" eId="spk_176">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_273">What informed it was trying to do something as an interim step when we did not have the evidence that would underpin what a long-term approach should be. We really want to get it right in the longer term, so it is a step in that direction.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_177">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_274">From 5% to 95%. How did the SEC land on that?</p>
+        </speech>
+        <speech by="#" eId="spk_178">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_275">At the moment, 5% of students accommodated with RACE accommodations qualify for additional time. Under the new arrangements, 95% of students will qualify for additional time, most of them with the additional ten minutes. We ended up there because taking that very broad-based approach was essential. A campaign, which the Deputy is aware of, has been led by the dyslexia association but representations have also been made on behalf of students who have dyspraxia or dyscalculia. We have lots of students with lots of different needs and we are trying to make sure we are not having to distinguish one cohort from the another.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_179">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_276">It is interim. Where does it go from here? Ms Feeney said there would be progress in the years ahead. When will the SEC land on a formula that people can have confidence will endure?</p>
+        </speech>
+        <speech by="#" eId="spk_180">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_277">We want to have this in place for 2027. The work we are doing currently is to have the research finished and the consultation and engagement finished as much as they can be. It is broader than just additional time. We are looking at the broad RACE scheme, not just additional time. We want to have the additional time piece or question clarified in time for the scheme to be announced for 2027. That is really what we want from this process - that we can take confident decisions about the appropriateness of the amount of time and also how to actually make those difficult decisions so that we do not have too many queries in relation to why someone was on one side of a decision or another and we are really clear on the eligibility criteria. We cannot be so at the moment until we have concluded that process.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_181">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_278">Is Ms Feeney confident that that timeline is manageable and doable?</p>
+        </speech>
+        <speech by="#" eId="spk_182">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_279">That is what we have sought. We are due to have final reporting coming through to us in the late summer. We would typically announce our RACE scheme for the following year in October. That is what we are working towards.</p>
+        </speech>
+        <speech by="#DarrenORourke" eId="spk_183">
+          <from>Deputy Darren O'Rourke<recordedTime time="2026-02-25T14:30:00+00:00"/></from>
+          <p eId="para_280">What about submissions and consultations?</p>
+        </speech>
+        <speech by="#" eId="spk_184">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_281">I might ask Ms Collier to talk about consultation. We have a very significant event coming up tomorrow and we are launching our survey.</p>
+        </speech>
+        <speech by="#" eId="spk_185">
+          <from> Ms Róisín Collier<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_282">We have a big consultation event tomorrow with stakeholders, management bodies, teacher unions, parent representatives and student representatives. It will coincide with the opening of our wider consultation, procured separately using online accessible surveys and open submissions. We have done our damnedest to ensure that they are as accessible as possible so that the particular cohort we are trying to serve with reasonable accommodations feel that they can access them. We are hearing all of those voices.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_186">
+          <from>Senator Gareth Scahill<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_283">The officials are all very welcome back and I thank them for their opening statements. This has moved very fast since they came in the last time. Ms Feeney referred to what she said in October, namely, that the RACE 2026 instructions would be issued to schools in October and would not include specific changes on additional time, but that the State Examinations Commission was looking to see what it could do on a pilot basis for 2026. We took it on board that the SEC needed time to follow through on this. The example we were given was a pilot programme for visually impaired students that was being run at the time. Are they the 5% who were included in the RACE at that stage?</p>
+        </speech>
+        <speech by="#" eId="spk_187">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_284">They would have been. Under current arrangements up to this year, the students who were entitled to additional time included students with vision impairment. Blind and vision-impaired students had 15 minutes per hour.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_188">
+          <from>Senator Gareth Scahill<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_285">Previously, I think they were getting ten minutes per hour and then Ms Feeney told us that it was a big change to move up to 15 minutes per hour, and that it was the first change in 20 years.</p>
+        </speech>
+        <speech by="#" eId="spk_189">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_286">Yes.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_190">
+          <from>Senator Gareth Scahill<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_287">During a Private Members' motion in the Seanad, the then Minister told us that the accommodations would be available to all. That was in November, and it moved fast again. Now, we are hearing of ten minutes. Ms Sive O'Brien spoke at the committee's meeting of 2 October 2025, which was the meeting before the officials were here the last time. I think it was the Cathaoirleach who questioned her on her exams and her experience with getting additional time. The example she gave was of how, when the inspector announced there was 20 minutes to go, she got a fright because she had a lot more of the paper to do. The Cathaoirleach asked her what her experience was of additional time and she had never experienced it. We really have to welcome the additional time. Once this review is over, does the State Examinations Commission plan to look at that per hour or per subject?</p>
+        </speech>
+        <speech by="#" eId="spk_191">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_288">I do not want to pre-empt what we are going to do. All I can say is that we would see this as a first step. We have been clear in terms of building and developing more than a first step for future years. We need to be informed and to make evidence-based decisions here. We need to be informed by what is coming through the research and the consultation and engagement with stakeholders.</p>
+        </speech>
+        <speech by="#GarethScahill" eId="spk_192">
+          <from>Senator Gareth Scahill<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_289">Is that what is being announced tomorrow, an evaluation of the 2026 scheme?</p>
+        </speech>
+        <speech by="#" eId="spk_193">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_290">No. We are undertaking a broad RACE review led by a steering group. Additional time is one of the issues we are looking at, but we are also looking at other things, such as greater user of assistive technology in the examinations for students with special educational needs. We are also reviewing alternative formats of examination papers for students with special educational needs; we currently have digital papers but are considering building on that. It is a much broader review. We are looking at the application process, which is a paper-based process at the moment. We want to automate that. The review takes account of all of these things as well as additional time.</p>
+          <p eId="para_291"> What is being launched tomorrow is a consultation and engagement with representative bodies, parents and students, as Ms Collier has mentioned, on the whole RACE scheme. Additional time is one aspect of that. The research is already under way by our service provider and it is now stepping into the space of the consultation and engagement.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_194">
+          <from>Senator Pauline Tully<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_292">I know it is an interim measure that is going to be teased out with consultation and so on. Is there a chance that students who satisfy the criteria will get this extra ten minutes when they are sitting their junior certificate in 2026 but will not get it when they are doing their leaving certificate because it may have changed? This is being given to students who have a spelling and grammar exemption, people using word processors. They do not get any extra time as it is at the moment.</p>
+        </speech>
+        <speech by="#" eId="spk_195">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_293">They do from this year. The way the RACE scheme operates is that accommodations that are granted at junior cycle can automatically be reactivated at leaving certificate.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_196">
+          <from>Senator Pauline Tully<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_294">Would that be the case with this, then?</p>
+        </speech>
+        <speech by="#" eId="spk_197">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_295">I do not see us stepping back from this. This is the first step and then we need to see where it goes from there.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_198">
+          <from>Senator Pauline Tully<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_296">It should only increase, if anything. There should not be a decrease. Is it going to require many additional spacing arrangements in special centres or would a lot of those students already be in separate centres from the main exam centres anyway?</p>
+        </speech>
+        <speech by="#" eId="spk_199">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_297">It is a really good question, and one that we are working through at the moment in terms of implementation in schools. When students are undertaking their examinations, some students are sitting in special examination centres based on what they have already. A student with a spelling and grammar waiver, which the Senator mentioned, may just be in the main centre. We are working through the operationalising of the additional time with school authorities. We are preparing an implementation circular at the moment and we are due to meet management bodies to discuss the arrangements. Part of what we need to look at here is that challenge. We can say it is X amount of additional time. It then becomes a question of how that is implemented at school level. There are complexities associated with that in terms of the constraints on space in schools and the number of special centres and main centres that are currently there. We are working on implementing and operationalising those details.</p>
+          <p eId="para_298"> As part of the input into what we can do and how we can bring this forward, the evaluation of the arrangement this year and how all of that will actually work is part of what we will be reviewing to look at arrangements for future years.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_200">
+          <from>Senator Pauline Tully<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_299">We know that the number of students with additional needs who are attending mainstream schools and special settings is increasing. Not all of them may need RACE accommodations when it comes to exams but it is a possibility. We could see an expansion of the requirement for a lot of additional separate centres.</p>
+        </speech>
+        <speech by="#" eId="spk_201">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_300">Absolutely. Our number of special centres has increased. We are above 10,000 special centres now - close to 11,000 - compared to 6,000 main centres. Going back a number of years, that number of special centres might have been 8,000. It appears to be growing in a particular direction. The number of candidates is also growing, which increases that pressure. Those demographics will start to shift and come back, but I appreciate that it is likely that the number of students with special educational needs will continue to grow because of the support measures that being put in place at policy level to support young people with special educational needs undertaking their educational journey.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_202">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_301">I am up next myself. I thank the officials for coming in. I agree with Senator Scahill's point that this is generally to be welcomed. It is extra time and a lot of people are benefiting from it. I am also reminded of what Sive O'Brien said that day. She said there would be pages of her answer book unanswered. Is ten minutes enough for people with dyslexia, for people who will struggle with the paper and with getting their answers down on paper? When will the State Examinations Commission review this? In 2027, is it possible we could see ten minutes becoming 20 minutes? What does that do overall for examination timetabling when the day is getting longer and the exams are extended?</p>
+        </speech>
+        <speech by="#" eId="spk_203">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_302">There are a few things happening from 2027 on that are interesting in the context of the Cathaoirleach's question about the timetable. Under senior cycle redevelopment, nine revised and new subjects are being examined for the first time in the leaving certificate. Some of those exams will be shorter than the current exams. That will alleviate some of the timetable pressure.</p>
+          <p eId="para_303"> Is ten minutes enough? I suppose the answer to that question is "We do not know". That is why we need to undertake the process of review, conclude that research, conclude the engagement and then take those decisions that will create a sustainable scheme of additional time into the future. It is also about remembering our responsibility in trying to balance the needs of students with special educational needs and the needs of all students undertaking examinations who have an expectation of fairness in those examinations. There are some changes happening in the scheme. There are also changes happening in senior cycle that should alleviate some of the timetable pressures and perhaps make managing additional time at school level more sustainable.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_204">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_304">The officials have gone about it the right way - they have collected data, made informed decisions and thought about this. I would suggest that sample test papers be retrieved after the correction process just to see how many unanswered questions there were. From the student's point of view, that is the indicator as to whether this succeeded. I do not think it is all going to be borne out in points or grades at the end of the day. We had conversations with Sive O'Brien when that meeting ended. She has an abundance of knowledge and is a very smart person. She just needs extra time. It is a question of how that happens.</p>
+          <p eId="para_305"> What time will there be to review this? There is another class grouping watching this behind the current leaving certificate crop and they want to know when we will have some certainty about State examinations 2027.</p>
+        </speech>
+        <speech by="#" eId="spk_205">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:40:00+00:00"/></from>
+          <p eId="para_306">As I was saying to Deputy O'Rourke earlier, we are hoping to have the work done to feed into the 2027 scheme and to include that detail in determining what the quantum of additional time will be and what the eligibility criteria for that will be.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_206">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_307">What is the service provider that led out this research?</p>
+        </speech>
+        <speech by="#" eId="spk_207">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_308">The company is called AlphaPlus.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_208">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_309">Is it an Irish company?</p>
+        </speech>
+        <speech by="#" eId="spk_209">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_310">It is not an Irish company; it is a UK company.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_210">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_311">Does it understand the Irish education system?</p>
+        </speech>
+        <speech by="#" eId="spk_211">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_312">It understands the Irish education system. We have done a lot of work with it. We will continue to work with it. We are bringing in other experts it can engage with. It is carrying out the body of work. It has worked in this jurisdiction previously and has done work for other agencies in education.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_212">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_313">We have the contact details for Ms Sive O'Brien who has been before the committee previously. She is someone that should be brought on board for advice. It does not have to be agencies or statistics led. I know this is being done anyway but Ms O'Brien would be a very good person to bring in.</p>
+        </speech>
+        <speech by="#" eId="spk_213">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_314">There is a challenge with trying to engage the student voice. Even for our event tomorrow, we have tried to access students to come to the event because we are keen for them to be there but it can be difficult, particularly on school days, to get students to attend. We are very keen to do it.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_214">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_315">I understand.</p>
+        </speech>
+        <speech by="#AislingDempsey" eId="spk_215">
+          <from>Deputy Aisling Dempsey<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_316">I thank the witnesses for attending. A lot has already been discussed. Like many of my colleagues, I welcomed the ten-minute measure when it was first announced but, over time, I have been contacted by parents in my constituency. One mother in particular comes to mind. She said it will make absolutely no difference to her son and, if anything, it will be a negative for him because it is not enough time and he will feel even more of a failure for having been given this "help" without being able to achieve anything with it.</p>
+          <p eId="para_317"> For many parents who fought for this for a long time, it is not good enough, even as an interim measure. I have to agree with them when I listen to their experiences. The witnesses have said that we do not have the research and we need the data. We have had so many children through our system who have been identified with dyslexia and dyspraxia and we can get the research from them very quickly. I do not fully accept what has been said. The UK provides 25% extra time and France and Italy, respectively, provide 33% and 30% extra time. This is being done and there is research and years of development. Is part of the process to look at these other countries?</p>
+        </speech>
+        <speech by="#" eId="spk_216">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_318">On the students for whom ten minutes is not enough, we have been clear that it is an interim step. It is more than students had last year. We are bringing in a significant increase in the number of students who will have additional time. There will be some value to it, in terms of reading, reflection or completion time. It is not the end of the journey in terms of additional time in the State examinations. The research includes looking at practice internationally and at what is happening in other jurisdictions. It is also taking into consideration the Irish context and the measures we have in place with the spelling and grammar waiver. To a point this was unique, but I am not sure whether that is the case now because it was introduced in this jurisdiction in lieu of additional time. There are some cultural factors that need to be taken into consideration and they form part of the research, engagement and consultation also. I see this year as a first step and then we need to see where we are going to go in future years.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_217">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_319">In the previous round of questions Ms Feeney mentioned there was extensive engagement with stakeholders when arriving at the across-the-board ten-minute measure. Were teachers consulted? Were any of the teacher unions consulted? Were student bodies such as the ISSU consulted? Were parents or was any parents council consulted in the process that arrived at the ten-minute measure?</p>
+        </speech>
+        <speech by="#" eId="spk_218">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_320">Not in the interim step but they will be as part of the current engagement. We had meetings with Dyslexia Ireland, Dyspraxia DCD Ireland and representatives of students with visual impairments on additional time along the way, but not specifically on the scheme for ten minutes.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_219">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_321">I see it as extremely problematic that there was no student or teacher voice. I see these as the two most important stakeholders. I am not trying to be over-critical but I am not sure it was good practice to leave out of the entire process the two most important voices when arriving at the ten-minute measure.</p>
+        </speech>
+        <speech by="#" eId="spk_220">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_322">When we spoke to the committee back in October, one of the demands was for certainty and clarity on what would happen for 2026. I might have said the only way we could give this certainty and clarity was to do nothing for 2026 and not have any additional time. What we have done is a step in the right direction. It is a significant change to the scheme. There are, rightly, people who are dissatisfied with the quantum of additional time. The feedback we have received on the scheme has been quite positive, although not from all stakeholders and I completely accept that. I also completely accept the views of Deputy Dempsey's constituents on the quantum of additional time, but this is an interim measure and it needs to be seen in that light. We intend to do the work that Senator Curley described. We have started the process of consultation and engagement with the voices we need to listen to as part of it. We also need to do the research.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_221">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_323">The reason I ask whether students were consulted is that although Ms Feeney has said it is not the end of the journey and that there is more to go with regard to coming to a final conclusion, it is the end of the journey for this year's leaving certificate students. They were not consulted at any stage on what will happen to them in this year's leaving certificate. It is a missed opportunity.</p>
+          <p eId="para_324"> Going back to the strict view of integrity that seems to exist in the SEC, the written paper for music is one and a half hours, whereas for accounting, the written paper is three hours. Both sets of students will get an additional ten minutes. Ten minutes out of 90 is a huge additional measure compared to ten minutes out of 180. Does it bring into question the integrity of the exams if the same amount of time is given to students with the same learning difficulties in two exams, one of which has double the amount of time to be completed? Does it potentially bring into question the integrity itself? Would proportional measures not have made a whole lot more sense?</p>
+        </speech>
+        <speech by="#" eId="spk_222">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_325">I am not sure it questions the integrity of the exam because everybody benefits from additional time - sorry, that is an incorrect choice of word; they will not benefit but they will have additional time for the examination this year.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_223">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_326">Will music students get, in the SEC's view of integrity, an unfair advantage over students doing accounting as both sets of students will get the same amount of extra time in the exams, one of which requires double the amount of time to complete?</p>
+        </speech>
+        <speech by="#" eId="spk_224">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_327">My colleague has pointed out to me that music already has a component other than the final written examination. To go back to the Cathaoirleach's questions earlier about future years, one of the things happening in senior cycle redevelopment is bringing in additionality for work completed outside of the final exam hall in June. The completion of additional assessment components worth up to 40% takes away some of the time pressure. There are a lot of subjects out there that have components other than the final written examination.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_225">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_328">As a general policy, could we please look at why time limits exist and why there is time pressure as a concept generally? We have been told it is going to be cost neutral to the State to ask examiners to sit in the examination centre for an extra hour, or whatever it would take to remove time pressure from every student doing an exam. There would then be no lack of integrity and no question of one student getting any advantage over another. When I was in third level I never felt under pressure to finish an exam but I was pushed to the pin of my collar in every leaving certificate exam I did, and I would consider myself to be reasonably academic. As an overall policy, it is something that needs to be examined. If that could be done, I would appreciate it, as an overall measure heading into 2027. It is probably too late for this year, and that is a pity. I do not understand why we put pressure on students to complete a time pressured exam.</p>
+        </speech>
+        <speech by="#" eId="spk_226">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_329">It is not cost neutral as there is a cost to providing the scheme of additional time and there is a cost this year.</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_227">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_330">I am talking about asking an examiner in an exam centre to stay an extra hour. My understanding is they are paid by the day.</p>
+        </speech>
+        <speech by="#" eId="spk_228">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_331">These are special centres. We think we will have to set up additional special centres to fund-----</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_229">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_332">I am sorry; I might not be explaining myself well. There might be 30 students in a classroom or 200 students in a massive exam hall when doing the leaving certificate. If the examiner, invigilator or supervisor sits for an extra hour in the exam hall, my understanding is they are paid by the day and that an extra hour would not have any impact on the State coffers. To take away overall examination pressure would be cost neutral and remove this entire debacle. We could have a verifiable exam that tests what students know and not what they do not know, even if I have overall issues with the leaving certificate itself.</p>
+        </speech>
+        <speech by="#" eId="spk_230">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_333">Senator Curley's point is on time pressure and it is something that needs to be looked at. We are not testing time management. It is not part of the domain of assessment. It is something that is being-----</p>
+        </speech>
+        <speech by="#ShaneCurley" eId="spk_231">
+          <from>Senator Shane Curley<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_334">It is though, as I taught time management to my students when it came to the leaving certificate exams.</p>
+        </speech>
+        <speech by="#" eId="spk_232">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_335">Yes, they have to manage their time but it is something that is being reviewed.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_233">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T14:50:00+00:00"/></from>
+          <p eId="para_336">I do not have a question but I do have a short statement to make at the end of the meeting. We generally welcome this change. It is good and we hear that in feedback on the ground. It almost contradicts what we all sought but we must also make sure that students have enough time between the exam in the morning and the one in the afternoon so they can have a break. I remember from the leaving certificate that the break is very important. I remember going up to the local shop, getting something, reviving and going back down. We cannot cram everything into one day. It is almost a contradiction but the students also need to have enough time to revitalise and go back in again at their best.</p>
+        </speech>
+        <speech by="#" eId="spk_234">
+          <from> Ms Andrea Feeney<recordedTime time="2026-02-25T15:00:00+00:00"/></from>
+          <p eId="para_337">That is part of the evaluation. Even having more than ten minutes would exacerbate the issue in terms of the time students have after one examination to prepare for the next. As part of the process we have been undertaking, we are conscious of all those issues and will be reviewing and evaluating them as part of the 2026 arrangements.</p>
+        </speech>
+        <speech by="#CathalCrowe" eId="spk_235">
+          <from> An Cathaoirleach<recordedTime time="2026-02-25T15:00:00+00:00"/></from>
+          <p eId="para_338">I thank all the witnesses for their engagement. A member said to me some time ago about how so many people wake up in the middle of the night having dreamt about doing their leaving certificate examinations. I am sure the witnesses probably still have that dream. They are the people who set those examinations and it is great to talk to them. Good work has been done here. I commend all the committee members on their engagement. Senator Curley really took a personal interest in the issue and led on it, but all members have an interest in it. What has come out of our engagement over recent months has been good and has been welcomed by students. There is fluidity in the situation and I am glad a process is under way to keep an eye on all of it.</p>
+          <p eId="para_339"> As always, I thank the committee secretariat and the technical team for facilitating our meeting. The committee will meet again in public session next Thursday morning, 5 March.</p>
+        </speech>
+        <summary eId="sum_11"> The joint committee adjourned at 3.01 p.m. until 9.30 a.m. on Thursday, 5 March 2026.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

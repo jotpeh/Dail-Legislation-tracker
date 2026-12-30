@@ -3,20 +3,33 @@ import logging
 import json
 import ollama
 
+from chamber import infer_chamber
+
 logger = logging.getLogger(__name__)
 
 class LocalLegislativeEditor:
     def __init__(self, model_name=None):
         # Allow override via env; default to the requested local model tag
-        self.model = model_name or os.environ.get("OIREACHTAS_MODEL", "llama3.1:latest")
+        self.model = model_name or os.environ.get("OIREACHTAS_MODEL", "gemma3:latest")
 
-    def summarize_debate(self, bill_title, transcript_text):
+    def summarize_debate(self, bill_title, transcript_text, chamber=None, stage=None, reference_roles=None):
         """Generates a narrative using a local model."""
-        chamber = self._infer_chamber(transcript_text)
+        # Prefer explicit chamber if provided; otherwise infer from transcript text.
+        chamber = chamber or infer_chamber(text=transcript_text)
+        roles_text = ""
+        if reference_roles:
+            # Keep context compact to avoid prompt bloat.
+            sample = list(reference_roles.items())[:80]
+            roles_text = (
+                "\n\nReference role hints (only for names already in the transcript):\n"
+                + "\n".join([f"- {n}: {r}" for n, r in sample])
+            )
+        stage_clause = f" at the stage '{stage}'" if stage else ""
+
         system_instructions = (
             "Act as a senior political correspondent for a national Irish newspaper. "
             "Your task is to write a concise, objective summary of the following parliamentary debate "
-            f"from the {chamber}.\n\n"
+            f"from the {chamber}, on the bill titled \"{bill_title}\"{stage_clause}.\n\n"
             "Constraints:\n\n"
             "Structure: Use the \"Inverted Pyramid\" format. Start with the most significant development "
             "or the main decision, followed by the supporting arguments and context.\n\n"
@@ -25,90 +38,97 @@ class LocalLegislativeEditor:
             "Avoid \"first-person\" language (do not say \"I think\" or \"This summary shows\").\n\n"
             "Content: Identify the bill being discussed, the lead Minister/proposer, and the primary concerns "
             "raised by the Opposition. Use phrases like \"The Minister argued,\" \"Concerns were raised regarding,\" "
-            "or \"The House heard that.\""
+            "or \"The House heard that.\"\n\n"
+            "Grounding (strict): Only mention people who appear explicitly in the transcript (by name or title). "
+            "Do not infer that someone is \"Opposition\" or \"Government\" unless the transcript clearly states it "
+            "(e.g. \"Opposition TD\", \"the Minister\"). Every factual claim about names, roles, parties, or the "
+            "chamber must be grounded in the transcript; do not use external knowledge.\n"
+            "Use \"Opposition\"/\"Government\" labels only when BOTH are true: "
+            "(1) the label is explicit in the transcript, and "
+            "(2) the label matches the supplied reference role hints for that person. "
+            "If either condition is missing, use a neutral label such as \"a TD\" or \"a Senator\".\n"
+            f"The debate you are summarising took place in the {chamber}. You must not describe it as taking place "
+            "in any other chamber (for example, do not say it was in the Seanad if it is a Dáil debate, or vice versa). "
+            "If the transcript mentions another chamber in passing, treat that as background context only.\n"
+            f"{roles_text}"
         )
 
+        # Check for length (approx 20k chars is roughly 5k tokens, leaving room in 8k context)
+        MAX_CHARS = 20000
+        if len(transcript_text) > MAX_CHARS:
+            logger.info(f"Transcript too long ({len(transcript_text)} chars). Chunking...")
+            return self._summarize_long_debate(bill_title, transcript_text, chamber, stage, reference_roles, system_instructions)
+
         prompt = f"Debate Transcript:\n\n{transcript_text}"
+        return self._generate_with_model(self.model, system_instructions, prompt)
 
+    def _summarize_long_debate(self, bill_title, transcript_text, chamber, stage, reference_roles, final_system_instructions):
+        chunks = self._chunk_text(transcript_text)
+        chunk_summaries = []
+        
+        for i, chunk in enumerate(chunks):
+            logger.info(f"Summarizing chunk {i+1}/{len(chunks)}...")
+            chunk_prompt = f"Summarize this section of the debate on '{bill_title}'. Focus on key arguments and speakers.\n\nTranscript:\n{chunk}"
+            # Use a simpler system prompt for chunks
+            chunk_system = "You are a helpful assistant summarizing a section of a parliamentary debate."
+            summary = self._generate_with_model(self.model, chunk_system, chunk_prompt)
+            chunk_summaries.append(summary)
+            
+        combined_summary = "\n\n".join(chunk_summaries)
+        
+        # Final pass
+        logger.info("Generating final summary from chunks...")
+        final_prompt = f"Consolidated Debate Summaries:\n\n{combined_summary}"
+        return self._generate_with_model(self.model, final_system_instructions, final_prompt)
+
+    def _chunk_text(self, text, chunk_size=12000):
+        chunks = []
+        start = 0
+        while start < len(text):
+            end = start + chunk_size
+            if end >= len(text):
+                chunks.append(text[start:])
+                break
+            
+            # Try to find a newline to break on
+            last_newline = text.rfind('\n', start, end)
+            if last_newline != -1 and last_newline > start + (chunk_size // 2):
+                end = last_newline + 1
+            
+            chunks.append(text[start:end])
+            start = end
+        return chunks
+
+    def _generate_with_model(self, model, system, prompt):
         try:
-            # region agent log
-            try:
-                with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                    _f.write(json.dumps({
-                        "sessionId": "9c338e",
-                        "runId": "initial",
-                        "hypothesisId": "A1",
-                        "location": "editor_local.py:summarize_debate",
-                        "message": "summarize_debate_start",
-                        "data": {
-                            "model": self.model,
-                            "bill_title_len": len(bill_title or ""),
-                            "transcript_len": len(transcript_text or "")
-                        },
-                        "timestamp": int(__import__("time").time() * 1000)
-                    }) + "\n")
-            except Exception:
-                pass
-            # endregion
-
-            result = self._generate_with_model(self.model, system_instructions, prompt)
-
-            # region agent log
-            try:
-                with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                    _f.write(json.dumps({
-                        "sessionId": "9c338e",
-                        "runId": "initial",
-                        "hypothesisId": "A2",
-                        "location": "editor_local.py:summarize_debate",
-                        "message": "summarize_debate_success",
-                        "data": {
-                            "summary_len": len(result or "")
-                        },
-                        "timestamp": int(__import__("time").time() * 1000)
-                    }) + "\n")
-            except Exception:
-                pass
-            # endregion
-
-            return result
+            response = ollama.generate(
+                model=model,
+                system=system,
+                prompt=prompt,
+                options={
+                    "num_ctx": 8192,
+                    "temperature": 0.3
+                }
+            )
+            return response["response"]
         except ollama._types.ResponseError as e:
             msg = str(e).lower()
             if "not found" in msg or "unknown model" in msg:
-                logger.warning(f"Model '{self.model}' not found locally. Pulling it now...")
-                self._pull_model(self.model)
-                return self._generate_with_model(self.model, system_instructions, prompt)
+                logger.warning(f"Model '{model}' not found locally. Pulling it now...")
+                self._pull_model(model)
+                # Retry once
+                response = ollama.generate(
+                    model=model,
+                    system=system,
+                    prompt=prompt,
+                    options={
+                        "num_ctx": 8192,
+                        "temperature": 0.3
+                    }
+                )
+                return response["response"]
             # Other errors bubble up
-            # region agent log
-            try:
-                with open("/Users/joeran/Downloads/Dail-Legislation-tracker-main/.cursor/debug-9c338e.log", "a", encoding="utf-8") as _f:
-                    _f.write(json.dumps({
-                        "sessionId": "9c338e",
-                        "runId": "initial",
-                        "hypothesisId": "A3",
-                        "location": "editor_local.py:summarize_debate",
-                        "message": "summarize_debate_ollama_error",
-                        "data": {
-                            "error": str(e)
-                        },
-                        "timestamp": int(__import__("time").time() * 1000)
-                    }) + "\n")
-            except Exception:
-                pass
-            # endregion
             raise
-
-    def _generate_with_model(self, model, system, prompt):
-        response = ollama.generate(
-            model=model,
-            system=system,
-            prompt=prompt,
-            options={
-                "num_ctx": 8192,
-                "temperature": 0.3
-            }
-        )
-        return response["response"]
 
     def _pull_model(self, model):
         try:
@@ -117,16 +137,3 @@ class LocalLegislativeEditor:
         except Exception as e:
             logger.error(f"Failed to pull model '{model}': {e}")
             raise
-
-    def _infer_chamber(self, transcript_text):
-        """Infer chamber from transcript text: Dáil, Seanad, or Committee."""
-        if not transcript_text:
-            return "Dáil"
-        t = transcript_text.lower()
-        if "seanad" in t or "senator" in t or "cathaoirleach" in t:
-            return "Seanad"
-        if "committee" in t or "select committee" in t or "joint committee" in t or "committee on" in t:
-            return "Committee"
-        if "dáil" in t or "dail" in t or "teachta" in t or "td" in t or "ceann comhairle" in t:
-            return "Dáil"
-        return "Dáil"
