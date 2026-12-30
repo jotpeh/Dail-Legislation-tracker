@@ -3,6 +3,11 @@ import sqlite3
 from datetime import datetime
 
 from chamber import infer_chamber_from_uri
+from verification import looks_conversational
+
+
+def _is_usable_summary(text):
+    return bool((text or "").strip()) and not looks_conversational(text)
 
 
 class LegislativeDB:
@@ -451,7 +456,8 @@ class LegislativeDB:
     def get_weekly_changes(self, chamber=None, days=7):
         """Fetches bills that were updated or had new debates in the last 7 days."""
         cursor = self.conn.cursor()
-        # One summary per bill + chamber: pick the most recently inserted summarized debate
+        # One summary per bill + chamber: the latest usable summary in the window
+        # (see selection below); candidates are ordered newest first.
         base_query = '''
             SELECT d.debate_id, b.bill_id, b.title, b.status, d.transcript_content as narrative_summary, d.chamber,
                    b.date_initiated, b.date_enacted, d.debate_date, b.stage, b.sponsor, d.raw_transcript,
@@ -460,19 +466,25 @@ class LegislativeDB:
             JOIN debates d ON b.bill_id = d.bill_id
             WHERE d.is_summarized = 1
               AND date(d.debate_date) >= date('now', ?)
-              AND d.rowid IN (
-                SELECT MAX(d2.rowid)
-                FROM debates d2
-                WHERE d2.is_summarized = 1
-                GROUP BY d2.bill_id, d2.chamber
-              )
         '''
         days_clause = f"-{int(days)} days"
+        order = " ORDER BY d.debate_date DESC, d.rowid DESC"
         if chamber:
-            cursor.execute(base_query + " AND d.chamber = ?", (days_clause, chamber))
+            cursor.execute(base_query + " AND d.chamber = ?" + order, (days_clause, chamber))
         else:
-            cursor.execute(base_query, (days_clause,))
-        rows = cursor.fetchall()
+            cursor.execute(base_query + order, (days_clause,))
+
+        # Keep one row per (bill, chamber): the first usable summary, else the newest row
+        # (the report layer withholds unusable ones).
+        chosen = {}
+        for row in cursor.fetchall():
+            key = (row[1], row[5])
+            current = chosen.get(key)
+            if current is None:
+                chosen[key] = row
+            elif not _is_usable_summary(current[4]) and _is_usable_summary(row[4]):
+                chosen[key] = row
+        rows = list(chosen.values())
 
         return [
             {
