@@ -1,0 +1,788 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-03-04/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-03-04/debate"/>
+          <FRBRdate date="2026-03-04" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-03-04/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-03-04/debate/mul@"/>
+          <FRBRdate date="2026-03-04" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-03-04/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/select_committee_on_finance_public_expenditure_public_service_reform_and_digitalisation_and_taoiseach/2026-03-04/debate/mul@.akn"/>
+          <FRBRdate date="2026-03-13" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="CianOCallaghan" href="/ie/oireachtas/member/id/Cian-O'Callaghan.D.2020-02-08" showAs="Cian O'Callaghan"/>
+        <TLCPerson eId="ColmBurke" href="/ie/oireachtas/member/id/Colm-Burke.S.2011-05-25" showAs="Colm Burke"/>
+        <TLCPerson eId="EdwardTimmins" href="/ie/oireachtas/member/id/Edward-Timmins.D.2024-11-29" showAs="Edward Timmins"/>
+        <TLCPerson eId="ErinMcGreehan" href="/ie/oireachtas/member/id/Erin-McGreehan.S.2020-06-29" showAs="Erin McGreehan"/>
+        <TLCPerson eId="GeraldNash" href="/ie/oireachtas/member/id/Gerald-Nash.D.2011-03-09" showAs="Ged Nash"/>
+        <TLCPerson eId="LouisOHara" href="/ie/oireachtas/member/id/Louis-O'Hara.D.2024-11-29" showAs="Louis O'Hara"/>
+        <TLCPerson eId="MaireadFarrell" href="/ie/oireachtas/member/id/Mairéad-Farrell.D.2020-02-08" showAs="Mairéad Farrell"/>
+        <TLCPerson eId="MarkWard" href="/ie/oireachtas/member/id/Mark-Ward.D.2019-11-29" showAs="Mark Ward"/>
+        <TLCPerson eId="ShayBrennan" href="/ie/oireachtas/member/id/Shay-Brennan.D.2024-11-29" showAs="Shay Brennan"/>
+        <TLCPerson eId="SimonHarris" href="/ie/oireachtas/member/id/Simon-Harris.D.2011-03-09" showAs="Simon Harris"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole eId="Taoiseach" href="/ie/oireachtas/role/office/taoiseach" showAs="Taoiseach"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN ROGHCHOISTE UM AIRGEADAS, CAITEACHAS POIBLÍ, ATHCHÓIRIÚCHÁN SEIRBHÍSE POIBLÍ AGUS DIGITIÚCHÁN, AGUS AN TAOISEACH</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Select Committee on Finance, Public Expenditure, Public Service Reform and Digitalisation, and Taoiseach</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-03-04">Dé Céadaoin, 04 Márta 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-03-04">Wednesday, 04 March 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Roghchoiste le chéile ag 03:30 p.m.</summary>
+        <summary class="Center" eId="sum_2">The Select Committee met at 03:30 p.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2"/>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#ShayBrennan">Shay Brennan</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#ColmBurke">Colm Burke</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#SimonHarris">Simon Harris (Tánaiste and Minister for Finance)</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#ErinMcGreehan">Erin McGreehan</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#GeraldNash">Ged Nash</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#CianOCallaghan">Cian O'Callaghan</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#LouisOHara">Louis O'Hara,*</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#RyanOMeara">Ryan O'Meara</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#EdwardTimmins">Edward Timmins.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">* In éagmais / In the absence of Deputy Pearse Doherty.</summary>
+          <summary eId="sum_5">I láthair / In attendance: Deputy Mark Ward.</summary>
+          <summary eId="sum_6">
+            <person as="#Chair" refersTo="#MaireadFarrell">Teachta / Deputy Mairéad Farrell sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Estimates for Public Services 2026<recordedTime time="2026-03-04T15:30:00+00:00"/></heading>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_3">
+        <heading>Vote 7 - Office of the Minister for Finance (Revised)<recordedTime time="2026-03-04T15:30:00+00:00"/></heading>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_4">
+        <heading>Vote 8 - Office of the Comptroller and Auditor General (Revised)<recordedTime time="2026-03-04T15:30:00+00:00"/></heading>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_5">
+        <heading>Vote 9 - Office of the Revenue Commissioners (Revised)<recordedTime time="2026-03-04T15:30:00+00:00"/></heading>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_6">
+        <heading>Vote 10 - Tax Appeals Commission (Revised)<recordedTime time="2026-03-04T15:30:00+00:00"/></heading>
+        <speech by="#MaireadFarrell" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T15:30:00+00:00"/></from>
+          <p eId="para_12">Tá leithscéal faighte againn ón Teachta Doherty. Apologies have been received from Deputy Doherty.</p>
+          <p eId="para_13"> Is mian liom na riachtanais bhunreachtúla seo a leanas a mheabhrú do chomhaltaí agus páirt a ghlacadh acu i gcruinnithe poiblí. Caithfidh comhaltaí bheith i láthair go fisiciúil istigh de theorainneacha shuíomh Theach Laighean. Ní cheadóidh mé do chomhaltaí páirt a ghlacadh i gcruinnithe poiblí nuair nach bhfuil siad ag cloí leis an riachtanas bunreachtúil seo. Mar sin, má dhéanann aon chomhalta iarracht páirt a ghlacadh ó lasmuigh den suíomh, iarrfaidh mé orthu an cruinniú a fhágáil. Maidir leis seo, iarraim ar chomhaltaí a dheimhniú go bhfuil siad i láthair laistigh de phurlán Theach Laighean sula ndéanann siad aon ionchur sa chruinniú ar MS Teams.</p>
+          <p eId="para_14"> Fiafraítear de chomhaltaí cleachtadh parlaiminte a urramú, nár chóir, más féidir, daoine nó eintiteas a cháineadh ná líomhaintí a dhéanamh ina n-aghaidh ná tuairimí a thabhairt maidir leo ina ainm, ina hainm nó ina n-ainmneacha nó ar shlí a bhféadfaí iad a aithint. Chomh maith leis sin, fiafraítear díobh gan aon rud a rá a d’fhéadfaí breathnú air mar ábhar díobhálach do dhea-chlú aon duine nó eintiteas. Mar sin, dá bhféadfadh ráitis a bheith clúmhillteach do dhuine nó d'eintiteas aitheanta, ordóidh mé dóibh éirí as an ráiteas láithreach. Tá sé ríthábhachtach go ngéillfidh siad don ordú sin láithreach.</p>
+          <p eId="para_15"> I advise members of the constitutional requirement that they must be physically present within the confines of the Leinster House complex in order to participate in public meetings. I will not permit a member to participate where he or she is not adhering to this constitutional requirement. Therefore, a member who attempts to participate from outside the precincts will be asked to leave the meeting. In this regard, I ask any member participating via MS Teams that, prior to making their contribution to the meeting, they confirm that they are on the grounds of the Leinster House campus.</p>
+          <p eId="para_16"> Members are reminded of the long-standing parliamentary practice that they should not criticise or make charges against any person or entity by name or in such a way as to make him, her or it identifiable or otherwise engage in speech that might be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in respect of an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative that they comply with any such direction.</p>
+          <p eId="para_17"> The Select Committee on Finance, Public Expenditure, Public Service Reform and Digitalisation, and Taoiseach is meeting to consider the Revised Estimates, Votes 7 to 10, inclusive. The Estimates process is Dáil Éireann's method to allow the Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation to seek to withdraw funds from the Exchequer to meet most Government spending obligations. The Revised Estimates Volume, REV, for public services provides considerably more detail at subhead level, as well as performance metrics. Revised Estimates are the revised final proposed spending for the next year and form the basis for parliamentary scrutiny of allocated expenditure. Standing Order 217 requires Estimates to be considered in committee. It is well-established practice that they are referred to the relevant sectoral select committee. Once hearings conclude, committees send a message to Dáil Éireann, which generally approves Estimates without debate. Committees cannot amend Estimates and have no formal role in approving them. However, Standing Order 223 provides that committees may make a report to the Dáil in respect of their consideration of Estimates.</p>
+          <p eId="para_18"> I invite an Tánaiste to make his opening statement.</p>
+        </speech>
+        <speech by="#SimonHarris" as="#Taoiseach" eId="spk_2">
+          <from>Taoiseach (Deputy Simon Harris)<recordedTime time="2026-03-04T15:30:00+00:00"/></from>
+          <p eId="para_19">Go raibh míle maith agat, a Chathaoirligh. I am very pleased to have the opportunity to appear before the committee today to discuss the 2026 Revised Estimates.</p>
+          <p eId="para_20"> As Minister for Finance, I will be discussing the four Votes within the finance group of Votes: Vote 7 - the Department of Finance; Vote 8 - the Office of the Comptroller and Auditor General; Vote 9 - the Office of the Revenue Commissioners; and Vote 10 - the Tax Appeals Commission. The net funding allocation sought for the finance group of Votes for 2026 totals just over €685 million, which compares to a 2025 Vote group total of just over €628 million, an increase of almost €57 million.</p>
+          <p eId="para_21"> I propose to focus on the Department of Finance first. The Department is structured around one directorate, namely, the economic, fiscal, banking and financial services directorate. The mission of the Department is to lead in the achievement of the Government’s economic, fiscal and financial policy goals, having regard to the commitments set out in the programme for Government. The net allocation to the Department's Vote in 2026 is €58.1 million, of which €13 million is provided for a fuel grant scheme for disabled drivers. The Department’s allocation provides for both administrative and non-administrative costs. The single biggest cost remains payroll at €35.9 million, or 60% of the total Estimate. A further €6.5 million, or 11%, is provided to cover facilities and non-pay administrative costs. The remaining allocation funds other services, such as the Financial Services Ombudsman, legal costs and other necessary outlays.</p>
+          <p eId="para_22"> The allocation for Vote 8, the Office of the Comptroller and Auditor General, C and AG, is applied towards a single audit and reporting programme. The C and AG is an independent constitutional officer. The C and AG’s mission is to provide independent assurance that public funds and resources are used in accordance with the law, managed to good effect and are properly accounted for. The office assists the C and AG in his statutory functions and is staffed by civil servants. The C and AG’s financial audit role covers around 283 sets of accounts produced by public bodies. Together, those bodies had financial transactions with a value of over €399 billion last year. The net allocation for this Vote in 2026 is €12.3 million, which is an increase of approximately 6% on 2025. The 6% increase will fund higher staffing costs resulting from additional allocations for the public service pay agreement and the additional pay period that colleagues know exists in 2026.</p>
+          <p eId="para_23"> Turning to Vote 9, the Office of the Revenue Commissioners, as Ireland's tax and customs administration, this office plays a vital role in our economy by collecting taxes and duties due to the State and also by implementing customs controls. For 2026, Revenue has been allocated a net budget of almost €611 million. This is an increase of approximately €48 million on its net budget for 2025. Over three quarters of the total net budget allocation is related to payroll for an employment ceiling of 7,273 staff.</p>
+          <p eId="para_24"> In 2025, Revenue collected €157 billion in gross receipts for the Exchequer, including almost €35 billion collected by Revenue on behalf of other Departments and agencies. The total relative cost of administration remains low at 0.4% of collections and Revenue continues to maintain high levels of compliance for the taxes and duties under its care and management.</p>
+          <p eId="para_25"> As Ireland prepares to assume the Presidency of the Council of the European Union, Revenue will support my Department in its work at an EU level in relation to tax and customs matters while continuing to deliver effective administration for businesses and taxpayers at home.</p>
+          <p eId="para_26"> Revenue maintains its risk-based approach to managing instances of non-compliance. In circumstances where timely compliance or meaningful engagement was not forthcoming, Revenue continued to pursue those who did not meet their tax and duty obligations. In 2025, there were 291,616 risk management interventions carried out with a yield of €734 million.</p>
+          <p eId="para_27"> As 2026 progresses, Revenue will continue to respond to the challenges of international tax reform while implementing and supporting tax initiatives and collecting the taxes, duties and other charges on behalf of the Exchequer.</p>
+          <p eId="para_28"> Finally, Vote 10 – the Tax Appeals Commission, TAC, has a net budget allocation of €4.1 million, an increase of 4% on the previous Estimate. The 2026 Estimate is to provide for the appeals commission to advance its programme of modernisation and reform, address its caseload and meet its obligations as an independent civil service entity.</p>
+          <p eId="para_29"> I look forward to engaging with the members on this. Go raibh maith agaibh.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T15:30:00+00:00"/></from>
+          <p eId="para_30">Go raibh míle maith agat, a Thánaiste. I remind him that we need to have the written notes for the Revised Estimates in as soon as possible.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_4" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:30:00+00:00"/></from>
+          <p eId="para_31">Absolutely.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_5">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T15:30:00+00:00"/></from>
+          <p eId="para_32">It allows us to do the scrutiny.</p>
+        </speech>
+        <speech by="#ShayBrennan" eId="spk_6">
+          <from>Deputy Shay Brennan<recordedTime time="2026-03-04T15:30:00+00:00"/></from>
+          <p eId="para_33">The Tánaiste and his officials are very welcome. Under Vote 7's public policy impact, or outcomes, section, I am looking at the figures for State disposals of bank shares. We no longer hold any AIB shares as of June of last year and our Bank of Ireland shares are long gone, but we still have a holding in PTSB of approximately 57.4%. Will the Tánaiste update us on any timeline with regard to this disposal? Is the State holding out for a trade sale that is much talked about in the media? Is the State willing to look at a sale back to market as was done with some of the other institutions? Will the Tánaiste provide an update on that? What is the expected taxpayer take on that? How much are we likely to make on that?</p>
+          <p eId="para_34">Are there plans for the application of those funds?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_7" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_35">I am limited in what I can say on this because of the fact that there is a commercial process under way. Let me say, broadly, that the PTSB has made great progress. I commend it on that, and on building a very strong and competitive franchise. The bank's recent internal ratings-based, IRB, mortgage model approval is further evidence of the bank's ongoing transformation. I recently met its chief executive and the chair of the board of the bank. It has transformed into a much more competitive force in the Irish market. The new models will materially reduce the capital intensity of its mortgage lending.</p>
+          <p eId="para_36"> As the Deputy will know, and as well reported, there is a process ongoing and I do not wish to say anything to cut across that, as it is commercially sensitive. I will of course keep the committee up to date at the appropriate times.</p>
+          <p eId="para_37"> Factually, the State invested €4 billion in PTSB in 2011 to address the recapitalisation and needs of the bank. To date, total proceeds of €2.7 billion have been generated from disposals from investment income and liability guarantee fees. As the Deputy has correctly said, we now have a 57.4% equity stake, which is valued from a market point of view at around €900 million. The board of PTSB is currently undertaking a formal sale process, which presents the State with an opportunity to consider the next steps, but I am not in a position to comment further today.</p>
+        </speech>
+        <speech by="#ShayBrennan" eId="spk_8">
+          <from>Deputy Shay Brennan<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_38">In the same section, employment growth year on year has fallen slightly the last couple of years, although it is still very positive. I also note that the economy is pretty much at full employment. Has the Tánaiste any comments on the gradual fall in year-on-year employment growth? Digging into this area a little bit, we have close to full employment but there are problems in the youth employment area. Has the Tánaiste any statistics or updates on the trends in that regard?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_9" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_39">We will see monthly Exchequer returns later this afternoon and into this evening. I expect those to reaffirm a situation where the labour market remains strong.</p>
+          <p eId="para_40"> There is now an issue in relation to some degree of slowing in employment growth because of less labour supply. Our best analysis is that that is where we are currently at in the cycle. Where employment growth is strong, we predict significant additional jobs to be created this year. When the labour supply becomes less plentiful, though, then that obviously slows down the rate of growth. We have effectively been at full employment for a sustained period.</p>
+          <p eId="para_41"> The Deputy has made an interesting point about youth unemployment and it is one that I want to dig into a little bit further. Youth unemployment is certainly ticking up a little bit. We should not be flippant or complacent about that in any way but I am conscious that it covers quite a broad range period in terms of age. I am trying to learn about and challenge the data a little bit more to understand how much of that is people taking up full-time education, returning to education or further upskilling versus people who could be gainfully employed and are not in education, given that the figure covers such a significant range. It is an area that we are monitoring closely because, under the full employment label, that reality is also there and there has been a slight uptick in youth unemployment.</p>
+        </speech>
+        <speech by="#ShayBrennan" eId="spk_10">
+          <from>Deputy Shay Brennan<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_42">Yes. In terms of being at full employment, I note that the Tánaiste mentioned that there was a supply issue as opposed to a demand issue. There is potentially a supply in the youth market and we should be focused on trying to access that.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_11" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_43">Yes, that is correct. It brings us into, in the time ahead, an important conversation about underemployment in the Irish economy. I think we are all coming across in our own communities people who are finding themselves limited in terms of their ability to work based on things like access to childcare and the like. From a Department of Finance point of view, we very much see childcare as not just a social issue, which of course it is, but as a key economic issue. That is coming up more and more in our engagement with employer groups as well.</p>
+        </speech>
+        <speech by="#ShayBrennan" eId="spk_12">
+          <from>Deputy Shay Brennan<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_44">The EU Presidency is a line item. As expected, there is a jump in that figure, given that Ireland will take over the EU Presidency. I assume that figure, or at least part of it, is to facilitate a number of meetings. At this stage, and while I appreciate that it is early days, are there emerging themes as to what those meetings will be about, particularly from the perspective of the Department of Finance?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_13" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_45">The Deputy has asked a very good question because we are currently finalising this programme. The Government will decide shortly our priorities for the Presidency. A lot of consultation has been done on this with civic society and stakeholders by the Minister, Deputy McEntee, and the Minister of State, Deputy Byrne. There is an emerging theme around competitiveness and I expect that theme to be reflected in a lot of the work.</p>
+          <p eId="para_46"> There will effectively be three types of meetings. There will be Government-sponsored meetings, which means Minister to Minister, intergovernmental, EO official meetings. There will also be associated conferences or the like. In addition, we are seeing, and I am hearing more and more from them, stakeholders, business groups and interest groups that are likely to host their own conferences in parallel during that window.</p>
+          <p eId="para_47"> In terms of where I think our focus will be at this stage purely from the point of view of the Department of Finance, there is the savings and investment union, SIU. From my engagement with the Commission and with European colleagues, there is an expectation that the SIU file will be very live. We would like to make as much progress as we can during our Presidency. The digital euro is likely to be in trilogue. Again, I am saying all of this with the caveat that we have to see where the Cypriot Presidency gets to, but that will likely be in trilogue. The Deputy will note that the European Council has said it wants a multi-annual financial framework, MFF, budget for the EU agreed by the end of 2026.</p>
+          <p eId="para_48"> I must make one other point. Obviously, we are preparing for our Presidency at a time when the world is very different even today from where it was on Thursday or Friday of last week. I imagine that responding to the global economic situation that may well present itself at that time could well be a significant part of our workload.</p>
+        </speech>
+        <speech by="#ShayBrennan" eId="spk_14">
+          <from>Deputy Shay Brennan<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_49">My last question is on the global situation. Supports may be needed in terms of how this develops. Has the Department of Finance done any planning yet, albeit short-term, into where funding for those contingencies will come from?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_15" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_50">It is a very timely question. We are at very early days in relation to the situation. If this conflict or war goes on for a period of weeks or months rather than just days, then it is a very different economic outlook that may require a very different type of response. We are very much in the stage of carefully monitoring.</p>
+          <p eId="para_51"> I would make a non-partisan point. As a country, we have never been found wanting in trying to respond to various economic challenges that have come at us and, God knows, we have had enough come at us over the last number of years. It is too early to predict much beyond that. The economy is obviously approaching this moment of challenge from a position of relative economic strength. We have built up our buffers, surplus and long-term savings funds. I am going to Brussels on Monday for a Eurogroup meeting where the specific issue of energy affordability and supply is on the agenda. Shortly thereafter - from memory, I think it will be just after St. Patrick's Day - the Taoiseach will have a European Council meeting where I think there will be a very similar agenda item. When we have had to respond to or grapple with things like, say, the war in Ukraine, we have never done it alone. We have done it very much as part of European discussions and the like. That will be our first port of call because, as the Deputy will know, there is a safety from a whole variety of points of view in considering this at a European level in the first instance.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_16">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_52">Cuirim fáilte roimh an Tánaiste chuig an gcoiste.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_17" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_53">Gabhaim buíochas leis an Teachta.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_18">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_54">Does the Tánaiste think that 60 minutes is enough time for members to scrutinise the documentation that we were given for this meeting?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_19" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_55">No. Members should have got it much earlier. I am sorry that that happened, Deputy.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_20">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_56">In his opening statement, the Tánaiste mentioned the fuel grant scheme for disabled drivers. As he will be aware, the criteria for the scheme are quite old. There have been issues with the criteria for years in terms of a lot of people with disabilities not being able to access the scheme. The criteria were set out in 1994. There have been huge changes in how disabilities are viewed since then. It has been known for several years that the criteria need to be updated. When will that happen? What is the process involved? What has caused the delays in reforming the criteria?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_21" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:40:00+00:00"/></from>
+          <p eId="para_57">The Deputy has asked very fair questions. We share his view that the current scheme is outdated. There are many people whom all of us would like to see qualify for a level of support who do not quality for support currently.</p>
+          <p eId="para_58">The Government has not made a decision, but I will make a few points to be helpful. The Government will make a decision on this, certainly within the next three or four weeks. A decision is imminent. I want to make sure that anyone who is currently on our scheme will remain on it for their lifetime. I feel strongly about that. The disabled drivers' scheme might no longer be fit for purpose, but there are people on it who rely on the support provided. We would all like them to remain on the scheme.</p>
+          <p eId="para_59"> In parallel with that, we need to see a new scheme opened by the Department of Transport. I do not want to get ahead of colleagues, but the Minister, Deputy O'Brien, and Minister of State, Deputy Canney, have done a lot of work on this. I have seen the outline of that work. Over the course of the next three or four weeks, I expect that to come to the Cabinet. There will be a new scheme administered by either the Department of Transport or an agency it appoints. Ultimately, we will close our scheme once that scheme opens to new applicants. The direction of travel on this is long awaited; it will result in a better situation.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_22">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-03-04T15:50:00+00:00"/></from>
+          <p eId="para_60">The Tánaiste referred to Vote 7 and the Department of Finance's work in terms of the Government's economic, fiscal and financial policy goals. In the context of creating stable economic conditions and the pressures that people on low wages are under regarding the cost of living, we have a situation where low paid workers in a number of different areas are doing important work in the economy and society, as the Tánaiste will acknowledge. I recently raised with him the situation of home care workers who do incredibly important work supporting elderly people to stay in their homes by changing pads, applying creams, assisting them to get up, get dressed and go to bed, washing them, etc. This is incredibly important work. I am using these workers as an example. Those employed directly by the HSE are on a rate of about €22 per hour, but if the work is contracted out to a not-for-profit entity or a private company, those who carry it out earn just above minimum wage. In terms of economic stability, good management of the economy and dealing with cost-of-living pressures, should there not be sectoral wages for these low-paid workers in order to ensure that they can get a fair income? It is grossly unfair that some get the going rate from the HSE and some are being paid €14 or €15. What is the Tánaiste's view on that?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_23" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:50:00+00:00"/></from>
+          <p eId="para_61">As the Deputy rightly stated, he raised this matter with me in the Dáil previously. Objectively, we have made good progress on trying to address some of the parity issues that existed in relation to section 38 and section 39 organisations through pay agreements. We have dealt with the situation whereby people were making progress in the context of the gap being narrowed and their being aligned. There was a new pay agreement arrived at that I am fully behind. We have done good work as a State in relation to that. Some anomalies still exist. The Deputy highlighted one to me recently. I apologise, but I have forgotten the name of the organisation involved.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_24">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-03-04T15:50:00+00:00"/></from>
+          <p eId="para_62">Northside Home Care Services.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_25" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:50:00+00:00"/></from>
+          <p eId="para_63">Yes. Part of the funding to that organisation comes through a State grant and part of it does not. The State is willing to provide an uplift for the part that comes through State funding, but not for the other part. There are broader conversations to be had. Everybody wants people to have a decent wage and a decent living. However, these are conversations that sectors need to have because they fall outside the direct remit of pay agreements. For our part, we have literally put our money where our mouth is in terms of showing the value that we attach to people working in section 38 and section 39 organisations. There are still a number of people who are not captured by that. It is an interesting and important policy area to consider.</p>
+        </speech>
+        <speech by="#CianOCallaghan" eId="spk_26">
+          <from>Deputy Cian O'Callaghan<recordedTime time="2026-03-04T15:50:00+00:00"/></from>
+          <p eId="para_64">One of the challenges is that it can often be low-paid workers who, as an entire sector, are not very well organised. Therefore, their voice may not always be fully heard when it comes to pay agreements. They are getting left behind even though they are doing critical work.</p>
+          <p eId="para_65"> The Tánaiste referred to the EU Presidency and the savings and investments union. There are going to be a lot of changes in these areas, not just in Ireland but in other countries in the coming years in the context of where people are going to put their money. For example, increasing amounts of money are being put into crypto and stablecoin. There are economic issues with that investment not necessarily being available for smaller businesses in the form of loans from traditional banks and so forth. In the context of the Tánaiste's work in looking at this area, what sort of limitations need to be put in place in order to ensure that any moneys that people are being incentivised to put into savings or investments are going into productive parts of the economy? Will he be looking at trying to encourage that this money go into productive parts of the Irish economy, as happens in some other European countries? Does he think there is merit, as I very much do, that anything that should be done here should encourage investment in things that, for example, involve a public good? I refer here to affordable housing, infrastructure or areas in which we could use additional investment. What are the Tánaiste's thoughts on this matter?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_27" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:50:00+00:00"/></from>
+          <p eId="para_66">I do not want to get ahead of due process, but my position is that anything we do in relation to the space of incentivising savings and investments should not include the likes of crypto. That is the starting point I bring to the conversation. I have read the Deputy's proposal in this regard. I mildly complimented it on national radio recently in terms of the idea of trying to get investment in affordable housing. I hope that does not kill the Deputy's street cred. It is an interesting concept. I have been exploring this with officials, and I am happy to have a deeper engagement on it. My truthful view is if we are going to go down the path, which we are, of setting up ways, through the tax system, of assisting people in making their savings work for them, in the first instance, we need to have a product that should not be overly rigid. It needs to work. I am open to being proved wrong on this. I am looking at what they have done in Sweden, Canada, Japan and the UK and what they are about to do in Poland. The first step will be to get an account. It will not be called a savings and investment account. Ultimately, it will have a better name. Effectively, we will have a savings and investment account-type product that incentivises people who are setting aside money. It should be capped at a certain level. This is genuinely not a scheme about the uber wealthy, who are able to look after themselves. This is about trying to either help people who either have a tradition of saving small amounts and who realise it is not making much money for them or getting new people to begin to save and invest.</p>
+          <p eId="para_67"> There is another issue that I would be happy to explore in terms of savings schemes backed by the National Treasury Management Agency, NTMA, and the likes and whether it would be to use these in the context of the housing agenda, the public good and some of the infrastructural needs of our country. I intend to explore that in parallel. There are State-backed saving products that already exist and then there will be a new savings and investment account proposition. We are only at the stage of developing these proposals currently.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_28">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T15:50:00+00:00"/></from>
+          <p eId="para_68">The Tánaiste is very welcome. It is good to see him two days in a row. On employment and trying to fill the full employment gap, one issue that is relevant is the employment of people with disabilities. We are only at 32% in that regard, which is low in EU terms. We are near the bottom. The Government is conscious of it. I want to flag that in terms of helping to deal with the employment demands in the country and improving the quality of life of people with disabilities who would love to enter the workforce. The latter would give them more fulfilling lives.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_29" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T15:50:00+00:00"/></from>
+          <p eId="para_69">It is interesting that the Deputy mentions this matter. I am wearing this badge because on the way over I met some people from Down Syndrome Ireland who happened to be in to see the Taoiseach for World Down Syndrome Awareness Day. They made that point to me as well. Quite a number of them are studying in colleges and universities under an initiative called PATH 4, which is an important way of getting people with intellectual disabilities into university. It is transforming lives and has the potential to do a lot more. I would be completely misleading the committee if I suggested that we are anywhere near where we need to be when it comes to employment levels of people with disabilities. I should have mentioned that earlier in my exchange with Deputy Brennan when we talked about under-employment in the economy.</p>
+          <p eId="para_70"> Not to tell too many anecdotes, but I met a man recently who talked about the wage subsidy scheme. We need to do more on that. I have spoken to the Minister, Deputy Calleary, who is fully committed to doing more on it. We have already made a number of changes. I believe, and this is a view shared across Government, that there are quite a number of people, particularly, perhaps, with intellectual disabilities, who still find themselves, through no fault of their own, locked out of their employer or potential employer being able to avail of the wage subsidy scheme.</p>
+          <p eId="para_71">It is an area with minimal cost and with just a little bit on ingenuity, we could make a big difference. The Minister, Deputy Calleary, is going to give consideration to this. Deputy Timmins is right.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_30">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_72">I will focus more on specifics and go back to the old chestnut of increases. The total increase in Vote 7 is 15%. When the Taoiseach appeared before us last Thursday, I heard that a lot of Departments seem to automatically have double-digit growth. It is something of which I am very conscious. We might look at page 7 of the summary on training and development. This may look like a very minor allocation. The Estimate for 2025 was €500 million and the Estimate for 2026 is €500 million. The actual outturn the Tánaiste expects is €479 million. It is almost like there is a culture of expecting that increases will happen automatically. We should question every figure. If we thought it was €479 million in 2025, we should be saying it should be €479 million in 2026. We should not automatically assume it will go higher. I know that might seem a bit pedantic, but it is just a way of approaching it. When I see round numbers in projections, I get suspicious. It tells me we have not dug in or we do not have logic behind it or we are just rounding up. We should not be rounding up; this should be based on actuals for what our most accurate forecast should be.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_31" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_73">I heard the Deputy make this point yesterday. I am smiling because I saw the comments made by Miriam Lord today about the Taoiseach referring to the Deputy as the best boy in the classroom making these points. I am not sure whether that is just to provoke me because the Deputy is my constituency colleague. It is an important point, however.</p>
+          <p eId="para_74"> The Minister, Deputy Chambers, feels very strongly on this. We have to move beyond the conversations we tend to have; I do not mean in this committee but in this Oireachtas. I am sure we all have them, and I am sure I am as guilty of them as anybody else. It is the idea that writing a cheque solves every challenge and every problem. The people of Ireland are ahead of us on this. They want to see a reform agenda coupled with that. It is easier to ask people, agencies, Departments and the public service to reform at a time we are providing more.</p>
+          <p eId="para_75"> I assure the Deputy in relation to my own Department's training and development budget. The fact is that we have a multi-annual training plan. What the Department has actually done is mapped it out over quite a number of years to achieve value for money but also allow planning. The Deputy's broader point is one with which I fundamentally agree. The Irish Fiscal Advisory Council, IFAC, makes this point too. We have seen a very significant level of spending growth over the past number of years. Thank God, we have been in a position to do that as a country. The challenge for the next five years, however, not just for the Government but for the Oireachtas, will be to see that we are getting the impact on public service delivery for that. We do not want to look back on this period of relatively strong economic growth and see that opportunity missed.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_32">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_76">Similarly, in Vote 7 on page 8, for operational services increased by 52% from €1.1 million to €1.7 million. It lists out what that entails. That figure of 52% seems quite a large increase in one year. I am not sure there is anything new in there. Perhaps the officials might be able to shed some light on it.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_33" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_77">That is a fair point. It is a relatively large increase. It is down to the EU Presidency and the additional staff and additional costings of that. I can give the Deputy that wraparound sum as well. It is expected to provide for the additional costs we will incur in areas of printing, legal, translation and costs associated with the Presidency.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_34">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_78">This is similar to my earlier issue. On page 16, the fuel grant was €11.8 million last year. It is expected to be €13 million which is, again, a kind of round sum estimate. I suppose the Tánaiste expects a higher take-up on that and whether fuel prices increase will perhaps be a factor as well. Again, it is that round sum issue. I will not dwell on that, however.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_35" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_79">To be very honest and upfront with the Deputy on that, what we do as a Department every year there is - I would not want to say guess - our best estimate as to the level because it is a demand-led scheme. Then, if it comes in above that, we seek a supplementary or pay for it underutilisation of other parts of the Department's Vote. </p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_36">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_80">The Revenue Commissioners payroll has gone up by 13%. The Tánaiste can see that on page 23, regarding payroll costs of €472 million for this year. Last year, it was €417 million. I presume it is just down to extra staff, but extra staff will presumably give improved outputs.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_37" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_81">There is some for additional staff. Revenue this year has a sanctioned total of 7,237 full-time equivalents, but it is also down to the extra pay period. Therefore, €12.7 million of it is the fact that there is an extra pay period in 2026 relative to 2025. It is also factoring in the pay agreement in terms of the increase in pay and the increments that flow from that plus new recruitment. It is not, therefore, solely in relation to increasing the headcount.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_38">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_82">The headcount has gone up a little bit but, obviously, not 13%. I accept that we are going to have inflation and pay agreements-----</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_39" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_83">I am sorry to interrupt the Deputy; the headcount has gone up quite a bit. We have more than 400 people. We currently have 7,068 whole-time equivalents, and we are budgeting-----</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_40">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_84">Another 6% increase in headcount.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_41" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_85">-----for 7,263.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_42">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_86">I am getting towards the end with Vote 9. Page 46 of the original document we got before the detailed summary, that is, the Revised Estimates Volume, REV, deals with arrears of tax. This is historical. In 2023 to 2024, it went from 2.33% from 1.39%, which is a 68% increase. I am discussing arrears of tax on page 46 of the document.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_43" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_87">My colleagues are just looking for that sheet. The Deputy might continue while we check.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_44">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_88">The arrears of tax have gone up massively. It just jumped out at me. It is halfway down page 46. This relates to 2024. I do not know what 2025 is going to look like, but this is for 2024. In 2022, it was 1.33%. That was arrears of tax. That looks okay. It was 1.39% in 2023. It jumps to 2.33% in 2024. I do not know how, unless there is Apple money in there or something.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_45" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_89">The Revenue Commissioners are looking into it. We are going to get the Deputy a note to explain the rationale behind that if that is okay.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_46">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_90">It is to see what amount would be involved there. The tax take for 2024 was very high. It could be just timing and so on.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_47" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_91">We will get the Deputy a note on that.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_48">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_92">I do not know how quick the multinationals are paying corporation tax but they would hardly be in arrears of tax. It is a big number anyway, whatever it is.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_49" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_93">We are not aware of any particular challenge arising from it, but we will get the Deputy a detailed note and have it sent to the committee, of course.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_50">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_94">That is perfect.</p>
+        </speech>
+        <speech by="#EdwardTimmins" eId="spk_51">
+          <from>Deputy Edward Timmins<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_95">In fairness, it is historical.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_52">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_96">That is perfect. We look forward to receiving it.</p>
+        </speech>
+        <speech by="#ColmBurke" eId="spk_53">
+          <from>Deputy Colm Burke<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_97">I thank the Tánaiste. I will go straight into an issue that comes under a paragraph on page 14 in relation to the advisory committee and credit unions. It is a very small amount, but the question I want to raise is about credit unions and about how we could better use the funding that is there. My understanding is that they have assets of over €21.5 billion, with over €18 billion on deposit. This sounds like a very small amount in real terms. Can this advisory committee be used as regards future planning about how the moneys that are currently on deposit can be better utilised both for the benefit of members but also for the benefit of investment in the State?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_54" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:00:00+00:00"/></from>
+          <p eId="para_98">I thank the Deputy very much. The short answer is "Yes". We intend to develop - when I say "we", I mean I and the Minister of State, Deputy Troy - a national credit union strategy this year. I will attend the Irish League of Credit Unions annual conference in May where we intend to kick this process off. There is a real chance to get this right. The credit unions have come through a major period of transformation. They have come through a challenging period in some areas as well. However, they now have a very strong financial performance. Last year, we saw a loan book of €7.66 billion, and total assets of €22.5 billion. Interestingly, mortgage lending is a key driver of the growth and their mortgage book has more than doubled in the past two years.</p>
+          <p eId="para_99">It amounted to around €450 million in 2023 and stood at around €900 million last year. We revised Central Bank regulations last September to increase the total lending capacity of the sector as well. This year, we want to co-sponsor a project plan with the credit union sector. As I say to credit unions all the time, there is no point in the Department of Finance writing a strategy for the credit union sector. We need to write it with the sector. Credit unions do not want to be banks, we do not want them to be banks and they are not banks. They are, however, a really important part of the system.</p>
+        </speech>
+        <speech by="#ColmBurke" eId="spk_55">
+          <from>Deputy Colm Burke<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_100">Is there sufficient support for the advisory committee if we are going to expand the role of credit unions? In my area, Cork North-Central, there would not be a lot of money, yet a credit union there has over €100 million on deposit. It is about how we can better utilise that money for the benefit of members, but also for the benefit of the State. Are enough supports in place for the advisory committee to make sure the right decisions are taken by credit unions if we make some changes in that whole area?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_56" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_101">I think we do. That is the short answer. We are very happy, as we develop a new strategy, to look at how we resource and support the implementation of such a strategy. I assure the Deputy and other members that the credit union advisory committee is one way in which we provide that level of support. We are working more broadly with the credit unions, both in the Department and the Central Bank and in other parts of the State.</p>
+          <p eId="para_102"> I am very taken by how eager the credit unions are to get involved in the savings and investment account concept as well. They made that point to me in Cork last Friday. They have a lot of money on deposit. I met a grandmother, Mary, who comes in every Friday and puts €5 in the credit union accounts of each of her five grandchildren. She has been doing that since they were born. She is going to build up those accounts until they are 18 and give it to them on their 18th birthday. I would say there are many Marys across the country who are trying to do the right thing for their kids or grandkids. We have to help them make that money work for them. We want the credit unions to be a part of it.</p>
+        </speech>
+        <speech by="#ColmBurke" eId="spk_57">
+          <from>Deputy Colm Burke<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_103">I will move on to the digital capital investment plan and IT expenses, for which the allocation has gone up from €96 million to €102 million. In fairness to Revenue, it has been very good as regards the whole way it approaches queries that are raised. It is fast in dealing with queries and the general public. Could other Departments follow how Revenue has developed its whole digital platform?</p>
+          <p eId="para_104"> To take health, for instance, it seems to be very piecemeal. For example, the health committee discussed CAMHS this morning. The HSE is now talking about computerising the whole CAMHS system. All the various areas of the health service seem to be putting in a different computer system. For instance, when I asked a question last week about maternity services their computerisation system corresponds with the computerisation system that is going into the national children's hospital, I was told a lot of work has to be done to make sure they can fit together.</p>
+          <p eId="para_105"> In fairness to Revenue, it has got it right all along in relation to digitalisation. Other Departments, particularly the HSE, seem to have different companies doing different jobs in different sections. I am just wondering about the whole connectivity of the health service when we bring in the computerisation and also whether it is value for money, which is what the Department of Finance has to watch. Are we getting that value for money in the way we were doing digitalisation in health?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_58" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_106">We did not rename the Department of public expenditure and reform to make its title longer and harder to say. We added "digitalisation" to the title specifically because we recognised that, at the centre of Government, beyond individual Departments, we have to have a greater grip on the whole issue of digitalisation. It goes back to the point I made to Deputy Timmins in relation to not every challenge having a cheque. One of the areas where we can see huge reform and improvement in public services is through the digital agenda, whether that is AI or freeing up people to be front-line focused. I do not want to be critical of the Department of Health - I was a Minister there for long enough - and I will have a specific look at some of the points the Deputy has raised. The Department of public expenditure has been beefed up, for want of a better phrase, in terms of driving that agenda around digitalisation.</p>
+          <p eId="para_107"> There are two areas in the public service that I think are good. Obviously, I am going to say Revenue, as I am sitting here with Revenue officials, but I think it is. The Deputy has acknowledged that. Revenue has a capital budget for ICT capital investments of about €17.19 million in 2026. It has a proven track record of delivering projects in this area. The other area I would highlight is the passport service. I constantly meet constituents and people around the country who take a picture today in their kitchen and the passport comes a couple of days later. As Deputy Nash said, that is a real improvement. I credit the people working out in Balbriggan and in other places with the huge transformation there. I say that because we can do this as a State. There are examples of good practice, but they need to be embedded across the public service. If the Minister for Health was here, she would make the point that she sees digitalisation, investment in electronic health records and the like as key.</p>
+        </speech>
+        <speech by="#ColmBurke" eId="spk_59">
+          <from>Deputy Colm Burke<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_108">We are dealing with health though. The HSE funds 2,500 different organisations, all of which have their own system. That is another problem that we have to deal with as well. I am wondering about co-ordination in the health service. We have certainly done it very well with Revenue. We have lessons to learn. We need to make sure that is followed through in the Department as regards value for money, with the Department of Finance taking a particular look at it.</p>
+          <p eId="para_109"> I will move on to the EU Presidency, which has been touched on already. A figure of €1.7 billion has been allocated - my apologies, it is €1.7 million.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_60" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_110">The Deputy frightened us for a second.</p>
+        </speech>
+        <speech by="#ColmBurke" eId="spk_61">
+          <from>Deputy Colm Burke<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_111">Is there separate expenditure by other Departments in relation to the EU Presidency? Can we have an overall figure for all the Departments?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_62" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_112">It is just under €300 million. If it is okay with the Cathaoirleach, I will give the committee a detailed note. I am very happy to provide a detailed note for the committee on it. I do not have the figure in front of me but, from memory, it is just under €300 million across the whole of government for the delivery of the EU Presidency.</p>
+        </speech>
+        <speech by="#ColmBurke" eId="spk_63">
+          <from>Deputy Colm Burke<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_113">There is then the added cost of security. That will be a serious added cost, both from the point of view of the Defence Forces and An Garda Síochána. Can we have a breakdown of that?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_64" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_114">I am very happy to provide, on behalf of the Government, a note to the committee on that. To be blunt, the Presidency is going to cost money, but we are very eager. We had a very detailed memo on that from the Minister for Foreign Affairs and Trade at Cabinet this week. The Presidency will cost money. We want to run a good Presidency and it is important Ireland does so. There are significant benefits to Ireland and Europe getting a lot of files over the line and getting things done. There will also be a benefit to the Irish economy in the hosting of conferences and with people coming to the country. I do not just mean ministerial meetings or anything like that, but the profile the country will get. Having said all of that, we will be conscious of pegging the costs of the EU Presidency to those of countries that have held it recently. The one that springs to mind to me is Denmark, which held a very good Presidency recently. We will be watching to make sure the costs of our EU Presidency are in line with those of countries that have recently held the EU Presidency.</p>
+        </speech>
+        <speech by="#GeraldNash" eId="spk_65">
+          <from>Deputy Ged Nash<recordedTime time="2026-03-04T16:10:00+00:00"/></from>
+          <p eId="para_115">The Tánaiste and his officials are very welcome. I am pleased that he put on the record that a memo appears to be going to the Government shortly in relation to reforms of the disabled driver scheme. That is very welcome. The scheme, as Deputy O'Callaghan said, and others have said previously, is outmoded and anachronistic, quite frankly. It is welcome that there are going to be some necessary reforms there. I recall some time ago the Minister's predecessor, Paschal Donohoe, saying at this committee in the context of last year's Finance Bill that there were moves to develop the reformed scheme, with the Department of Transport. It is probably appropriate that the scheme would be housed in the Department of Transport ultimately, but that is to be worked out.</p>
+          <p eId="para_116"> Vote 7 relates to payroll and the EU Presidency. We read at the weekend in <i>The Irish Times</i> that it is the Government's intention to hire expertise in law and accounting from the private sector to assist with the EU Presidency functions over the next period. I have no difficulty with that, albeit I am disappointed to see that the expertise does not appear to exist within Departments.</p>
+          <p eId="para_117">Hopefully, that can be looked at in due course. One of the concerns I have in this regard is that it is quite easy to predict where that expertise might come from. There are large legal and accountancy firms operating in Dublin. Obviously, I have no difficulty with people coming in from the private sector to support the work of the civil and public service and Ministers during the course of the Presidency. What work is being done, insofar as the Minister is aware, to guard against any potential conflicts of interest? We could potentially be dealing with skilled staff coming into the public and civil service for a period of time and then going back to their firms. Those same firms will be actively involved in touting for consultancy work, for example, with individual Departments, as is their right. Is the Minister aware of any guardrails that are in place to protect Government Departments from a conflict of interest in a context like this?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_66" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_118">First, I thank the Deputy for his welcome that there will be, at least, progress on the disabled driver’s scheme and a replacement scheme. Of course, the Deputy will want to see the detail and we will want to scrutinise it in this House to get it right. The Department of Transport is working on a vehicular adaptation scheme. Considering the Deputy brought it up today, I wish to assure people currently on our scheme that they should be, for want of a better phrase, grandfathered in.</p>
+          <p eId="para_119"> On the Presidency, I am happy to get more detail because the Deputy’s point is a pertinent one. Anyone who comes to work in the public service for a period of time will obviously be bound by the likes of the Official Secrets Act. The code of standards forms part of that as well. There are well-established conflict of interest procedures but, perhaps, it is time to double-check the committee is satisfied with them. I am happy to provide a note in that regard.</p>
+          <p eId="para_120"> I assure the Deputy that we have significant expertise in the Department of Finance but we are beefing up our position. An additional 26 posts have been allocated in my Department for the Presidency. A total of 12 Department of Finance staff have been assigned to Presidency-related posts, mainly in Dublin, while four staff are on short-term postings to the Permanent Representation of Ireland to the EU in Brussels. In addition, we have 12 temporary policy officers on short-term contracts and four additional posts are being filled on a temporary basis via secondment from the Central Bank. In the first instance, we are utilising the skills that exist but we are also bringing in - this can be seen across the system - a range of bright and enthusiastic people to work for the first time, perhaps as graduates and the likes, in our public service. It is to supplement the expertise that exists.</p>
+        </speech>
+        <speech by="#GeraldNash" eId="spk_67">
+          <from>Deputy Ged Nash<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_121">I have one final question on Vote 7. It is around consultancy on subhead A4. The Minister may not know the answer to this and, if that is the case, it is fine. He can communicate with the committee again in this regard. It was mentioned a number of months ago at this committee by the former Minister, Paschal Donohoe – correct me if I am wrong – that the ESRI was being engaged this year to do some work with the Department on the broad question of wealth and capital taxes. Is that the case?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_68" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_122">That is correct. We have a research programme in place with the ESRI and, as part of its work programme this year, work is being carried out on the concept of a wealth tax. We will publish that once the work is done.</p>
+        </speech>
+        <speech by="#GeraldNash" eId="spk_69">
+          <from>Deputy Ged Nash<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_123">Is it due before the budget?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_70" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_124">I will try to provide the Deputy with a better sense of the timeline for the conclusion of that work.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_71">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_125">If the Minister wishes, that can be another matter he can come back to the committee on.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_72" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_126">Absolutely. The Cathaoirleach can take it as read that I will come back to her directly on everything I say here.</p>
+        </speech>
+        <speech by="#GeraldNash" eId="spk_73">
+          <from>Deputy Ged Nash<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_127">Vote 9 is an area of interest. It is an area of interest for the Minister as well. It relates to PAYE workers claiming their legitimate reliefs and so forth on an annual basis. I have looked at this every year for more years than I care to remember, and the numbers are sticky. Every year, it is probably the same cohort of people who are not claiming the reliefs they are eligible for. They are losing out on significant sums of money that are rightfully theirs. It would be useful if Revenue could do as much as it can to promote the fact that it is relatively easy to claim the reliefs people are entitled to.</p>
+          <p eId="para_128"> There has been a slight step change in recent years in people’s awareness of the reliefs they are capable of applying for. It would be useful if we were to have a high-profile campaign in this regard, especially given the cost-of-living crisis and difficulties that we are experiencing that are likely to become more challenging over the next period of time. We should be ensuring people are able to take home as much of their pay as possible, especially in the light of the circumstances we are in at the moment and the challenges we are likely to encounter over the next few months.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_74" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_129">It is a fair point. My gut is that the Deputy is right. We all know people who, every year, apply for what is rightfully theirs and get their credits back. There is probably then another cohort who do not engage. Revenue spends – the Deputy will see it in the Vote - over €1 million per year on advertising campaigns. A lot of that is in the space of encouraging people to know their rights in terms of reliefs.</p>
+          <p eId="para_130"> An interesting question we might look at alongside that is how we reach the harder-to-reach groups. Perhaps, we are talking to the same people on an annual basis. Let me take that point away. We have seen examples, such as the rent tax credit, where there have been low levels of uptake initially that increase to much higher levels. Sometimes, there is a lead-in time but the Deputy’s broader point is right; there are people who rightfully could be getting money back from the taxman who are not seeking that money.</p>
+          <p eId="para_131"> The process is easier than people think. People may think there is a level of complexity to it. Maybe we can encourage them to log on. We must also help people who need assistance. Let me talk to Revenue on foot of the Deputy’s suggestion on how we communicate, as opposed to running the normal advertising campaigns.</p>
+        </speech>
+        <speech by="#GeraldNash" eId="spk_75">
+          <from>Deputy Ged Nash<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_132">Yesterday, at the budgetary oversight committee, we had some brief engagement with regard to the €1 billion contingency available this year. We know things are going to get potentially more challenging for households and businesses over the next period of time. Clearly, the next milestone is the publication of the spring statement. That will give us a clearer picture of the fiscal position of the State and allow us to more clearly assess the difficulties that households and businesses are encountering or likely to encounter over the next few months.</p>
+          <p eId="para_133"> If I recall correctly, the Minister of State, Deputy Richmond, said on “The Tonight Show” on Virgin Media Television last night that everything is on the table in the context of budget 2027. He is right. Technically, a Minister or Minister of State will say that several months away from the budget and before the annual process starts. From what we know over the past couple of days, however, I hope the Minister will agree that there is a cold place in hell for retailers who decide to exploit members of the public-----</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_76" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_134">Correct.</p>
+        </speech>
+        <speech by="#GeraldNash" eId="spk_77">
+          <from>Deputy Ged Nash<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_135">-----with irrational, unacceptable and completely inexplicable price increases at the forecourt. There are cowboys and gougers trying to gouge the poorest people in our society who rely on home heating oil. There is a cold place in hell for those people. I think the Minister agrees with that.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_78" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_136">Yes.</p>
+        </speech>
+        <speech by="#GeraldNash" eId="spk_79">
+          <from>Deputy Ged Nash<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_137">A message needs to be sent out by the Government. I am not saying for one minute that the State and the taxpayer should be picking up the bill for appallingly bad and unacceptable behaviour from businesses that should know better but we have the spring statement in a couple of weeks’ time. We will have a clearer picture then. That is the next milestone. Is the Minister prepared to at least reflect on that and consider what will happen over the next period of time, such as the impact on fuel costs, increases on grocery prices and so on? Will he be prepared at that point to take another look at some of the potential measures we might be able to introduce in a targeted way that would not negatively impact on inflation? Will he do that at that point or is he simply going to wait until the budget in October to review the position?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_80" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:20:00+00:00"/></from>
+          <p eId="para_138">I absolutely agree with the strong language the Deputy used about people who engage in price gouging. It is opportunistic and despicable behaviour in the midst of a conflict while all of us in this House, across all parties, are working night and day to ensure we can get Irish citizens safely home from a region in which there are many Irish citizens. People are putting up prices because they think they can and they are blaming it on something that has not yet brought about a material difference.</p>
+          <p eId="para_139"> The longer this conflict goes on, the more likely it is that there will be an adverse impact on inflation and commodity prices, including oil and gas. That is true. It is also true that it takes time for that to work through at the pump, farmyard or backyard. We need to be extraordinarily vigilant when it comes to price gouging. Not only do we need to be vigilant but the work the Minister, Deputy Burke, is doing with the Competition and Consumer Protection Commission, CCPC, is important.</p>
+          <p eId="para_140">We need to take this step by step. We are five days into a conflict and no one knows whether it will last days, or weeks and months. The economic impact of those two scenarios is very different. There are measures coming in. A measure coming in next week will extend the fuel allowance - this was already planned - to 50,000 families on the working family payment and backdated to the start of January. That is a payment of up to €380. When we have acted in the past - I ask the Chair for a tiny bit of latitude - we did so in a European context. We also did not do it in one Department; we looked at these things as a whole Government. That is the sensible approach. I will meet European counterparts on Monday at the Eurogroup and a specific agenda item will be energy affordability. The honest answer is that we keep everything under review.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_81">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-03-04T16:30:00+00:00"/></from>
+          <p eId="para_141">I understand that one of the public policy outcomes the Minister is publishing is the at-risk-of-poverty rates. More people are at risk of poverty due to the cost of fuel. People in my constituency in Galway have been contacting me in recent days in shock at the jump in the price of home heating oil, petrol and diesel. I have seen reports of increases of 10 cent per litre of petrol and diesel, with 500 litres of home heating oil having gone from under €500 last week to well over €800 today in County Galway. Families were already under enormous pressure and now these companies are exploiting international events to squeeze even more profit out of households. The Minister has acknowledged that price gouging is taking place. What will he do about it?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_82" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:30:00+00:00"/></from>
+          <p eId="para_142">The Deputy makes an important point and I appreciate he and others acknowledging it and the Oireachtas speaking with one voice on it. There may well be economic challenges ahead for the global economy as a result of the difficult and concerning situation in the Gulf and Middle East region. However, these issues with prices should not be currently materialising. That is why the Minister, Deputy Peter Burke, wrote to the Competition and Consumer Protection Commission, CCPC, as recently as yesterday asking it to review these matters. I do not want to speak for the CCPC, but I would like to see these matters investigated. I would like to see the full rigours of the law applied and the Government certainly intends to further engage with companies and industry bodies on this. We cannot have a situation where people are being exploited. I have seen, as I am sure the Deputy has in his constituency, people getting text messages saying that to fill the oil tank last week would have cost this, to fill it next week will cost that and they had better get oil. That is not fair and it is not true, so people need to show a degree of ethical behaviour. There are also enforcement powers. The CCPC has powers and I expect it will take this matter seriously.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_83">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-03-04T16:30:00+00:00"/></from>
+          <p eId="para_143">The frustration is that, as people see it, these companies are not being held accountable for this. For a long time, the Government has resisted calls to empower the regulator in this regard. As the Minister said, outrageous price gouging is taking place, but we do not seem to be seeing any concrete actions on this, beyond the Government writing a letter. I think people would expect to see some firmer action on this in holding these companies to account. Will the Minister outline whether the Government will take specific actions using any enforcement powers against companies that are ripping people off?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_84" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:30:00+00:00"/></from>
+          <p eId="para_144">I assure the Deputy the Government intends to do a lot more than write a letter. The way the Government initiates contact with an agency is by way of a ministerial interaction. That is the appropriate conduct for any Minister. However, there will be more than that. We await the response from the CCPC about the next steps it intends to take. The Deputy will be aware that, separate from the situation in the Gulf, the Minister, Deputy Burke, is planning on beefing up further the powers of the CCPC. I hope we can work on that efficiently as an Oireachtas.</p>
+          <p eId="para_145"> I do not want to pre-empt where European discussions might go, but we have seen in the past Europe take action, for example, in the Ukrainian situation. We are not there yet in terms of economic impact; far from it. I am not applying this to this situation, but we also saw windfall tax legislation passed and underpinned by European regulations. At times of crisis, Europe has come together and brought in measures to make sure windfall profits and the like are not taken at the expense of consumers and businesses. We are at an early stage of this. We are five days into a conflict, but there will be significant European engagement. I will be going to the Eurogroup next week, specifically to discuss energy affordability.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_85">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-03-04T16:30:00+00:00"/></from>
+          <p eId="para_146">The other concern I am hearing from people is that the Government will make this crisis worse. In a few weeks' time, there are plans for an increase in the carbon tax on home heating oil, the price of which, as I just outlined, has increased massively in recent days. More increases are scheduled for petrol and diesel. Increases are scheduled all the way to 2030. In the context of the sharp increases in prices we have just seen, can the Minister give us any clarity that these increases in carbon tax will not go ahead in a few weeks' time?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_86" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:30:00+00:00"/></from>
+          <p eId="para_147">These measures were legislated for as far back as the Finance Act 2020 and there is a significant amount of research to show they have positively benefited lower income households, with the funding going into such things as retrofitting, fuel poverty and social welfare protections for people at risk of fuel poverty. However, importantly, the Deputy might recall the way it was profiled. The bit around non-auto fuels, which are effectively home heating oil, comes in from 1 May. The reason 1 May was chosen in 2020 was that more than 75% of home heating oil is purchased between October and April, so it will be done at a time when we are moving away from the depths of winter.</p>
+          <p eId="para_148"> There are other ways the Government has helped and will help with energy, such as by reducing the VAT rate on energy bills and expanding the fuel allowance scheme to 50,000 more people from next week and backdating that to January. As the Taoiseach, I and the whole Government have said, we will continue to review what more may be required. However, it would not be sensible, five days into this conflict, to try to predict the economic impact and how Ireland and Europe may need to respond in terms of economic action. We are monitoring this actively. We are working at a European level, but I reiterate that the economic impact of a period of conflict that lasts a period of days is vastly different from that of one that lasts weeks and months.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_87">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-03-04T16:30:00+00:00"/></from>
+          <p eId="para_149">Is it not out of touch for the Government to decide, at a time when people are dealing with the price of home heating oil almost doubling, 320,000 households are in arrears on their electricity bills - that figure rose by 20,000 in just one month - and the Government has removed the energy credits, that it will still proceed with these carbon tax increases? People simply will not be able to afford the cost of heating their homes. That is the reality. Does the Tánaiste not accept that? Can he not see that, in that context, these increases absolutely should not go ahead?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_88" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:30:00+00:00"/></from>
+          <p eId="para_150">What I can see is what my constituents and those of the Deputy are experiencing with price gouging is not in any way linked to the carbon taxation policy set out in 2020. There have been carbon tax profiles in primary legislation for many years. That funding is expended on measures to help people with fuel and energy costs, to help the people most in need, whether by way of retrofitting or, crucially, fuel poverty and fuel allowance payments. It is a measure that will come in on 1 May and we are having this conversation in early March when our primary focus is on trying to see a de-escalation and ending of the conflict and getting our citizens home. I have seen welcome developments in relation to commercial flights to Dublin in recent days. We are working at a European level. As the Taoiseach said in the Dáil today and I have said at the finance committee this evening, we continue to keep all measures to support people under review. However, any kind of knee-jerk decision now, five days into a conflict, may not be of best assistance to people. We have to monitor the economic impact of this in the hours and days ahead, and that is what I intend to do.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_89">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-03-04T16:30:00+00:00"/></from>
+          <p eId="para_151">The Minister said the carbon tax is ring-fenced for climate measures such as retrofitting and so on, but the Comptroller and Auditor General's report found that only 61% of carbon tax increases could be found to have been spent on the target climate schemes and programmes. That was discussed in the Committee on Public Accounts back in December. While the Government always makes great announcements that this revenue is ring-fenced and focused on these initiatives, that report highlighted that this is not actually happening and much of the time it is treated the same as general taxation. Why are people being misled on this? That is how that tax was always sold to people.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_90" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:30:00+00:00"/></from>
+          <p eId="para_152">I do not accept people are being misled on this at all. The Deputy should look at the amount we are putting into fuel allowance this year. Some 460,000 households are now benefiting from the fuel allowance and an additional 50,000 households will get it next week, with the payment backdated to January.</p>
+          <p eId="para_153">All of that will have to be factored into updated calculations and any scrutiny by the PAC of decisions by the Minister, Deputy O'Brien, in recent weeks to expand the range of grants available to households looking to get retrofitting work so that people do not have to go for the full monty option but can do it in a way that works better for them. There is a legitimate debate people can have about energy credits. The position we took was that there were people who, when inflation had fallen a lot from the double-digit period, no longer had a compelling need for an energy credit. Does any TD need an energy credit? Instead we decided to really increase the number of people in poverty and at risk of poverty receiving assistance with their energy bills. That is a progressive measure to take. It might not be a particularly popular measure to take but the other situation was not sustainable at a time when inflation had come down from double-digit levels to more normal ones. It is important we continue to do that. Even yesterday at this committee, we were having legitimate discussions about climate targets and fines that can arise from not meeting targets. We have to take action in terms of investing in a number of these areas too.</p>
+        </speech>
+        <speech by="#LouisOHara" eId="spk_91">
+          <from>Deputy Louis O'Hara<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_154">The Tánaiste just has to look at the events of the weekend, when people with disabilities were out protesting. They have been left €1,400 worse off than they were last year when the budgets are compared. As I mentioned, the Government has taken away the energy credits and scrapped the double child benefit payment. It is increasing the price of petrol, diesel and home heating oil through carbon tax, increasing student fees by €500, increasing local property tax and increasing road tolls. The list goes on and on and a huge number of households are in arrears because they cannot pay their bills. When is the Government finally going to acknowledge the pressure households are under? We should have a cost-of-living package in the here and now for households. People who cannot pay their bills or rent are constantly coming to my constituency office and the Government seems to have its head in the sand.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_92">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_155">Go raibh maith agat, a Theachta. If you could reply succinctly, Tánaiste.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_93" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_156">I will indeed. The other things we are increasing, which the Deputy left out, are the carer's allowance, the disability payment, the State pension and the national minimum wage. We are increasing investment in disability by more than 20%. We are increasing levels of spending in public services. A cost-of-disability payment will be devised. That has gone out to public consultation. We want to engage directly with people with a disability, their representative organisations and the Oireachtas to get this right. The Minister, Deputy Calleary, has been clear on that. This budget was an objectively progressive budget. It was assessed as being a progressive budget. Those who had the least benefited the most. That is progressive budgeting. However, we also had to be honest. It was not economically sustainable, and I cannot believe a finance committee would suggest it would be, to continue a situation of having effectively two budgets in an annual cycle. That was going to jeopardise the economic well-being of people. We were very clear, and politically the parties that formed the Government were clear before the election, that we had to move beyond one-off measures to permanent structural improvements in public services and costs that people face. That is the journey we are on.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_94">
+          <from>Deputy Erin McGreehan<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_157">I thank the Tánaiste and his officials. It is great to have them at the committee. It is really important we get a chance to discuss these issues.</p>
+          <p eId="para_158"> My first question is on the disabled driver scheme. I apologise for having missed the start of the meeting. Was there a timeline for that review and the reform? Quite often over many years when we raised difficulties with the scheme, we blamed the Department for holding things up. We want to ensure disabled drivers are looked after finally and that the antiquated scheme that was in place will be reformed positively.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_95" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_159">First, I wish to put on record that it was lovely to meet Theo, who is working with the Deputy, from ABACAS in County Louth.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_96">
+          <from>Deputy Erin McGreehan<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_160">He is brilliant.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_97" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_161">I am thankful for the time he and the Deputy gave me today. I assure her this is an area we are going to get resolved together as a Government. I was saying this evening that the plan over the course of the next few weeks - I hope within the course of the next three or four weeks, allowing for St. Patrick's Day and the Easter break - is that we will see a new scheme brought to Cabinet. That scheme is being led by the Department of Transport and the Minister, Deputy O'Brien, and the Minister of State, Deputy Canney, are doing a lot of work on that. The working title is the vehicular adaptation scheme. The timeline for the introduction of that will be a matter for them. I think it will require legislation. When that scheme is in place, we will close the disabled drivers scheme, which is viewed as no longer fit for purpose. However, I reassure people that if they are on the scheme, they will remain on it.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_98">
+          <from>Deputy Erin McGreehan<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_162">I thank the Tánaiste. The Tánaiste said the number of staff in Revenue is expected to increase. Which areas of the tax system will benefit most from additional capacity? Where are the gaps or will the staff be equally spread about? Many big financial accountancy and fund accountancy companies are reducing staff numbers because they are working through AI. Is Revenue looking at creating efficiencies through AI to make the organisation leaner? Is part of the €102 million being spent going to create efficiencies so that we can move Revenue staff into customs to ensure fuel, cigarettes and vapes are not being smuggled across the Border?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_99" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_163">"Yes" is the answer.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_100">
+          <from>Deputy Erin McGreehan<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_164">It is a very round question.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_101" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_165">It is an important question. We are increasing our staffing in Revenue. Since taking up this role, I have been absolutely convinced that, in light of the complexity of international tax law and all the reform that has gone on - the Deputy's point kind of chimes with this - there is going to be a need at least in the short term to really support a well-resourced Revenue because the need to get these things right and get the implementation correct and the like well outstrips any staffing costs. I know the Deputy shares that view. At the moment the targeted recruitment is in areas like ICT and data analytics, transfer pricing, tax and legal professionals but also customs and enforcement roles and compliance staff. I am sure everybody in the country will be delighted with this. The technology and transformation programme in Revenue is under way and it is certainly one of the leading agencies in the public service in this space of digitalisation and reform. We will see the staff being moved more to the likes of compliance and customs, which are areas where I think we all want Revenue to be well resourced.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_102">
+          <from>Deputy Erin McGreehan<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_166">Following up on other conversations about fuel prices, as a Border TD, fuel prices are very important to me. Consistently over many years, we have seen price differentials between North and South. You would see people queuing at petrol stations in the Republic and then going to the North. Over the past short time, though, we have seen consistently that prices are lower in the North. I understand there are real reasons for that, and a lot of it is government taxes like carbon tax, excise and all those. Has there been any work within the Department looking at the domino effect of consistently lower fuel prices in the North versus the South? I am thinking of towns like Dundalk, Cavan and Clones, right along the Border and up to Letterkenny. I see it. When people move because of prices, they then do their groceries and other shopping there. They are shopping in the North or shopping in the South. Dundalk shops see that. I see that when things are good and bad. We have both benefited and lost over the years and there is probably that ebb and flow. Nevertheless, on the increases in excise, etc., has anyone in the Department looked specifically at the Border region and worked with Northern counterparts on that?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_103" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_167">It is a very interesting point. My initial response is that, as the Deputy correctly says and knows better than I given that she lives in the region and represents it, it is not always apples with apples and oranges with oranges.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_104">
+          <from>Deputy Erin McGreehan<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_168">Absolutely.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_105" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:40:00+00:00"/></from>
+          <p eId="para_169">There are different pay rates and tax systems. This year, the ESRI published an interesting piece of work commissioned by the shared island unit and my Department about some of the economic differences North and South. The Chair is interested in this too. It is a really interesting piece of work. The ESRI is independent in its work but perhaps we could see if it wished to do a little more work on this with respect to standards of living and costs being encountered. If we all want to have an informed discussion about the future of the island on which we live, these are real issues. I am conscious, though, that especially when it comes to commodity prices, there are constant fluctuations, including in the exchange rate, that probably outstrip many of the individual policy decisions we make.</p>
+          <p eId="para_170">Let me engage with the shared island process in terms of the research work being done by the ESRI to see if there could be any added value to be had there.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_106">
+          <from>Deputy Erin McGreehan<recordedTime time="2026-03-04T16:50:00+00:00"/></from>
+          <p eId="para_171">I have a question on VAT on the purchase of houses. I know it is not technically within this. It is also a cross-Border issue. New houses being purchased in the North are VAT free which means first-time buyers are going north and getting cheaper houses for various reasons. We have reduced VAT for apartments but has there been any examination of cutting the VAT for first-time buyers and for new homes? We have the first-time buyers grant and equity schemes. The Government gives those supports. People get a mortgage and are paying back the Government that VAT over a 30-year mortgage. It is robbing Peter to pay Paul in a sense. Has that been looked at?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_107" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:50:00+00:00"/></from>
+          <p eId="para_172">I usually like to engage with some of these. On this one I am going to rule it out categorically. I do that to be helpful.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_108">
+          <from>Deputy Erin McGreehan<recordedTime time="2026-03-04T16:50:00+00:00"/></from>
+          <p eId="para_173">I do not want to cause-----</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_109" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:50:00+00:00"/></from>
+          <p eId="para_174">I know she does not. I also do it to be helpful. The Taoiseach and I very much share this view and I think it is correct. I do not want and we should not inject any uncertainty in any comments the Government makes on house building. We have taken a range of very significant and costly measures to try to stimulate housing supply. We have different views around the policy toolkit on this and that is okay. However, from a finance point of view, that is it. We now have certainty on the reduced VAT rate for apartments and the certainty with the living cities initiative. There are different views on the changes the Minister, Deputy Browne, has made with planning reforms, standards, rent pressure zones and rental reform. What I hear from the sector now is policy certainty. I am also not sure whether we can differentiate for different people on VAT rates. Leaving that aside, even if we could, the policy ground now needs to be certain for the next number of years. There are other certainties that are there to try to help first-time buyers, for example the help-to-buy scheme and the first home scheme. We remain committed to them for the lifetime of this Government.</p>
+        </speech>
+        <speech by="#MarkWard" eId="spk_110">
+          <from>Deputy Mark Ward<recordedTime time="2026-03-04T16:50:00+00:00"/></from>
+          <p eId="para_175">I want to talk about the increase in current expenditure in Customs. It will be no surprise that I am going to bring up the issue of nitrous oxide today, a matter I have been raising in the Dáil in one form or the other for last five years, mainly from a health perspective. The increase from €2 million to €3 million for waste management and the housing of nitrous oxide canisters is extremely worrying. I expect that this is just the tip of the iceberg because these are the canisters that are seized by Customs. These are not the ones found in parks or the ones the local authorities or waste management companies have been picking up.</p>
+          <p eId="para_176"> I had a meeting last week with the Chartered Institute of Wastes Management. I was told of a facility in Fermoy, County Cork, which has recycled 70,000 canisters in recent times. The technology that it has to use is mind blowing. It has to separate the nitrous from the oxide because if they are released into the atmosphere together, it can cause harmful greenhouse effects. It has the capacity to do 2,800 a week. If a company has put that much effort into trying to find a solution, it tells me that there is an issue.</p>
+          <p eId="para_177"> The Tánaiste's document today refers to approximately 250,000 canisters in last two years between the large canisters and the small canisters. It is no coincidence that what Customs are taking in and what we are finding in our local parks matches that. There has been an increase in the number of big canisters in a year and a decrease in the small ones, which are known as silver bullets. I think they are listed as ampules here. People walking in any of our local parks will see the large canisters discarded there. There is no legitimate use for these large canisters. They are not used by the HSE or in the medical industry. There is absolutely no legitimate use. They are actually starting to come in flavours in the same way as vapes. They are causing huge issues. I have raised it a number of times.</p>
+          <p eId="para_178"> The Tánaiste does not have to believe me; the Mater Hospital produced a report on the number of people presenting with mental health difficulties, spinal injuries and depletion of vitamin B12. In the last 18 months, 18 people who accessed the services of Tallaght Hospital now have lifelong debilitating neurological conditions following the misuse of nitrous oxide. Children as young as 12 have accessed the accident and emergency department at Crumlin's Children's Hospital with frostbite because it is cold compressed and unless it is used in a certain way it is causing frostbite on their lips and legs.</p>
+          <p eId="para_179"> Last month I introduced legislation on this and the Government decided to kick it down the road for nine months. I did not have these figures when the legislation was being discussed. I do not know if the Tánaiste was aware of these figures when the legislation was being discussed. Does the Tánaiste think there is a problem with nitrous oxide being misused? These figures suggest there is. What is the Government going to do about it? Will it review the decision to delay the progress of my Bill through the Houses of the Oireachtas for nine months? It is the same Bill now as it will be in nine months' time.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_111" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T16:50:00+00:00"/></from>
+          <p eId="para_180">I sincerely thank the Deputy for the work he is going on this. I have heard him speak passionately on a number of occasions and I fully appreciate his bona fides on this. Do I think there is a problem here? Yes, I do. I would need to go back and check if my memory is correct on the nine months' timed amendment. This is a Government with a majority. If we thought there was not a problem, we could just vote down the Bill. That we did not shows that we see merit in the policy objective the Deputy is trying to achieve. Often when a Bill is delayed for a period of time, it indicates that a Minister and his or her Department believe there is a piece of work that they want to get done to have the best legislation they can. Based on our exchange here today I will engage further with the relevant Minister. I would be happy to come back to the Deputy directly on that.</p>
+          <p eId="para_181"> I agree that there is a problem. The figures, which truthfully I only saw in preparation for this committee meeting today, show the scale of the challenge. The Deputy mentioned a number of figures. There have been large seizures of nitrous oxide gas since 2021. It is a gas that can be misused. It is particularly misused by teenagers for so-called recreational purposes. Since that year, Revenue has seized about 140,000 canisters and 131,000 of the small silver single-use containers. A backlog of canisters developed because prior to 2025 we had no facility in this country in which to safely dispose of them. It is shocking in many ways, but it is the truth. Previously the nearest facilities were in the UK or in the Netherlands. The Deputy rightly talked about the specific conditions that have to be utilised under the control of major accident hazards regulations.</p>
+          <p eId="para_182"> I do not need to defend those working in Revenue because the Deputy has not criticised them. I just want to say that I think they have done a very good job from their perspective, first in seizing and second in putting in place mechanisms to safely store these canisters. Considering that we are talking about the Estimates, the cost in 2025 was €2.05 million but higher disposal rates were initially applied in 2025 because of the set-up costs for the new processing facility. We want to move to a new State warehouse. We will have a contract to provide for that. The specific costs for that will be finalised in quarter 2 of this year. The increased provision for this year over last year is for a specific State warehouse.</p>
+        </speech>
+        <speech by="#MarkWard" eId="spk_112">
+          <from>Deputy Mark Ward<recordedTime time="2026-03-04T16:50:00+00:00"/></from>
+          <p eId="para_183">I got figures from the Chartered Institute of Wastes Management Ireland. In Europe in the last year alone nitrous oxide canisters exploding in waste management facilities have caused €65 million worth of damage. There have been a number of explosions in waste management facilities here but not to the same level that has been seen across Europe. That needs to be taken into consideration. Something needs to be done about it. It is not something I take on lightly.</p>
+          <p eId="para_184"> The Tánaiste knows my background. I work with people in addiction and have seen the issues it can cause. There has been a 175% increase in the number of young people who are accessing the HSE's adolescent addiction service in one year looking for help relating to nitrous oxide. I again say this is only the tip of the iceberg. These are the young people who either have self-identified with a problem or whose parents, teachers or people in a sports club have identified there is a problem. It does not cover cases where people have not identified a problem.</p>
+          <p eId="para_185">I ask the Tánaiste to urge the relevant Minister again to reconsider his decision to delay the Bill by nine months. I will be writing to him myself after this meeting.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_113" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_186">Please do. If the Deputy wants to copy me in, I am happy to engage with him on the issue. I know and acknowledge the Deputy's background. There are storage costs and physical damage costs, and the costs we cannot quantify in terms of the impact on life. We need to factor all those issues into a while-of-government and whole-of-society response from our point of view and that of Revenue. We are obviously trying to get a State warehouse, etc., but that is the tip of the iceberg. We need to tackle the scourge that this is. I am certainly happy to work with the Deputy in good faith in that regard.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_114">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_187">I have a number of questions but they do not weave into each other. I will start with the primary medical certificate. I came across a case that I thought was devastating. A young man lost an arm due to cancer treatment but because his other arm is functioning, he has been denied a primary medical certificate. I am sure the Tánaiste would share my sentiment that that is a shocking response to get. I would like him to consider and respond to that. It is important to share these stories to be able to bring them forward when any changes happen.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_115" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_188">I thank the Deputy. I can read out all the prepared notes and the rationale behind various schemes, but the Cathaoirleach has rightly highlighted the significant human impact of the rigidity of schemes if someone goes through the trauma of losing a limb and then finds, when he applies for a scheme, that he does not, for want of a kinder phrase, fit within it. There are, as the Cathaoirleach knows, six eligibility criteria set out in primary legislation. They are assessed by medical officers. In fairness to them, they are applying the criteria. I do not say this to be cold, but I have not yet given this area proper consideration. I ask the Cathaoirleach to allow me to reflect on what she has said and give some consideration to it.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_116">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_189">I would appreciate it. I appreciate that the Tánaiste is new in the role. As a result, I think it is helpful to share these stories-----</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_117" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_190">It absolutely is.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_118">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_191">-----so that he is aware. Of course, for a young man, this is a very difficult thing even to have to challenge.</p>
+          <p eId="para_192"> I will go back to something that was part of yesterday's discussion. The Tánaiste said yesterday that Ireland would be conducting a macroeconomic analysis of the impact of the US-Israeli attacks on Iran. There is no doubt they will have a huge economic cost, as well as causing huge disruption and huge loss of life. One thing that always stands out to me when a war starts and escalates is that certain companies profit. Those include companies that develop military technologies, for example Palantir. These attacks, whether we like to admit it or not, impact such companies' bottom lines. On Friday, Palantir shares shot up by $10 per share, which was a 7% increase. Unbelievably, despite our neutrality, the Tánaiste confirmed in December that the Ireland Strategic Investment Fund, ISIF, holds €1 million worth of shares in the company. This is an arm of the Irish State and it operates under the Tánaiste's watch. I find it very concerning because we are benefiting financially as a result. Will the Tánaiste take any necessary action to ensure that ISIF, and as a result we, stop benefiting from militarism and divest from Palantir?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_119" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_193">I thank the Cathaoirleach for the question. We are going to carry out the macroeconomic analysis. The Cathaoirleach is right that there clearly will be an economic impact from the conflict. The scale of the economic impact will, in blunt terms, depend on the duration and depth of the conflict. We need to monitor the next moment in time from the point of view of Ireland and the Department of Finance in terms of forecasting and endeavouring to consider the impact and put it into our projections. There will be the spring forecast at the end of this month.</p>
+          <p eId="para_194"> It is important to say ISIF has complete independence in implementing its investment strategy.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_120">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_195">I am aware.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_121" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_196">The primary legislation under which I operate is the National Treasury Management Agency, NTMA, Acts. They are clear and state that the investment company reports to the board of the NTMA as well. ISIF's investments in areas such as that referenced by the Deputy represent a very small proportion of its overall investments. The position of this country, the Government, the Opposition and the Oireachtas is clear about, for example, the genocide in Palestine and the likes. We also have to be truthful about divestment from these companies not meaning they will stop maintaining a presence in the occupied Palestinian territory. ISIF continues to monitor its holdings and makes sure that any investments are within its investment parameters. The companies it invests in operate all over the world. That is one of the complexities. As I said, however, these kinds of investments represent a very small proportion of ISIF's overall investments.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_122">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_197">We invest in one company whose CEO has responded to accusations and was quite clear about the company's relationship with Israel. I am aware that the Tánaiste is new as the Minister. I ask him to look at that specifically to see what can be done. I am aware the Tánaiste is not sitting down and planning ISIF's strategy - I am fully aware of that - but I ask him to take a look at the issue. I would appreciate it.</p>
+          <p eId="para_198"> I will move to the Revised Estimates under Vote 7 and the at-risk-of-poverty rates. I understand they have been mentioned by Deputy O'Hara. The committee had experts before it. This is a really useful issue to look at. One of the things those experts queried was the usefulness of such indicators. Many have argued that the at-risk-of-poverty indicator can be flawed. The statistics office of the EU, Eurostat, has stated that the at-risk-of-poverty indicator "does not measure wealth or poverty, but low income in comparison to other residents of that country, which does not necessarily imply a low standard of living". For context, the indicator would classify anyone with an income of less than €18,000 as at risk of poverty, but that has no bearing on the reality of poverty not only because the income is incredibly low but because the reality of poverty is far more complex than just income. What is the Tánaiste's opinion of the indicator? Does he think it provides an accurate depiction of poverty in the State?</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_123" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_199">It is a very interesting question. My truthful answer is that there is no one indicator that presents the full picture of what goes on behind a hall door, and what goes on in a childhood and a family. I said this yesterday at the Committee on Budgetary Oversight and I will say it again today. We, as a State and a Government, must produce as much useful information and data as we possibly can to track well-being, poverty and inclusion in our country. I do not know the Cathaoirleach's view, but one of the areas where a good effort is being made in respect of data and understanding in a more comprehensive way is the child poverty unit in the Department of the Taoiseach. I am not saying that to make a political point. I am making a point about the work being done by officials in that Department and the data being produced. My point is that we look at a lot of indicators and not just one indicator.</p>
+          <p eId="para_200"> We have the second most equal distribution of income in the OECD. We have a progressive tax system. We now have the second highest minimum wage in the European Union. There are lots of different indicators. Not to throw the question back, but to do so a little, I will say that if there are thoughts from the committee and others about other ways to do this or other indicators, I would be happy to engage.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_124">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T17:00:00+00:00"/></from>
+          <p eId="para_201">One of the things I find astounding is that the cost of housing is not included.</p>
+          <p eId="para_202"> I apologise, because I meant to do this earlier. I welcome Ms Emer Reilly, who is shadowing Deputy Joe Neville, and wish her all the best in her work experience here in the Dáil.</p>
+          <p eId="para_203">I am sure the Tánaiste echoes that.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_125" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T17:10:00+00:00"/></from>
+          <p eId="para_204">I do.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_126">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T17:10:00+00:00"/></from>
+          <p eId="para_205">That housing is not included is one of the things that shocks me. The cost of housing for so many people really pushes them into poverty. I wanted to add that because I am aware you are new to the Ministry and I would like to work collaboratively on it.</p>
+        </speech>
+        <speech by="#SimonHarris" eId="spk_127" as="#Taoiseach">
+          <from>Deputy Simon Harris<recordedTime time="2026-03-04T17:10:00+00:00"/></from>
+          <p eId="para_206">I hear that. I would, I think objectively, put forward the point that we are probably producing more indicators and data than ever before but I know from colleagues in the Department and through the budgetary process that we are eager to see what information can be usefully produced to help inform good policy-making in Ireland. I am happy to work with you collaboratively on that, too.</p>
+        </speech>
+        <speech by="#MaireadFarrell" eId="spk_128">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T17:10:00+00:00"/></from>
+          <p eId="para_207">Okay. Go raibh maith agaibh, unless there is anyone looking to come in for a second round. There is not. I thank the Tánaiste and I also thank the officials for coming two days in a row. Although these are separate committees, it takes a lot of work, so go raibh míle maith agaibh.</p>
+          <p eId="para_208"> The joint committee will meet at 6.30 p.m. in committee room 3.</p>
+        </speech>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_7">
+        <heading>Message to Dáil<recordedTime time="2026-03-04T17:10:00+00:00"/></heading>
+        <speech by="#MaireadFarrell" eId="spk_129">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T17:10:00+00:00"/></from>
+          <p eId="para_209">De réir Bhuan-Ordaithe 110, seolfar an teachtaireacht seo a leanas chuig an Dáil:</p>
+          <p class="indent_1" eId="para_210">Tá an Roghchoiste um Airgeadas, Caiteachas Poiblí, Athchóiriúcháin Seirbhíse Poiblí agus Digitiúchán, agus an Taoiseach tar éis a bhreithniú a chríochnú ar na Meastacháin Athbhreithnithe seo a leanas i gcomhair seirbhísí poiblí le haghaidh sheirbhís na bliana dar críoch an 31 Nollaig 2026: Vóta 7 - Oifig an Aire Airgeadais (Athbhreithnithe); Vóta 8 - Oifig an Ard-Reachtaire Cuntas agus Ciste (Athbhreithnithe); Vóta 9 - Oifig na gCoimisinéirí Ioncaim; agus Vóta 10 - An Coimisiún um Achomhairc Chánach (Athbhreithnithe).</p>
+          <p eId="para_211"> In accordance with Standing Order 110, the following message will be sent to the Dáil:</p>
+          <p class="indent_1" eId="para_212">The Select Committee on Finance, Public Expenditure, Public Services Reform and Digitalisation, and Taoiseach has completed its consideration of the following Revised Estimates for public services for the service year ending on 31 December 2026: Vote 7 - Office of the Minister for Finance (Revised); Vote 8 - Office of the Comptroller and Auditor General (Revised); Vote 9 - Office of the Revenue Commissioners (Revised); and Vote 10 - Tax Appeals Commission (Revised).</p>
+          <p eId="para_213"> Under Standing Order 102(1), this message is deemed to be the report of the committee.</p>
+        </speech>
+        <summary eId="sum_7"> The select committee adjourned at 5.11 p.m. <i>sine die.</i></summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

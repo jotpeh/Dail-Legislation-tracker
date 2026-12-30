@@ -1,0 +1,974 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_social_protection_rural_and_community_development/2026-02-18/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_social_protection_rural_and_community_development/2026-02-18/debate"/>
+          <FRBRdate date="2026-02-18" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_social_protection_rural_and_community_development"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_social_protection_rural_and_community_development/2026-02-18/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_social_protection_rural_and_community_development/2026-02-18/debate/mul@"/>
+          <FRBRdate date="2026-02-18" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_social_protection_rural_and_community_development/2026-02-18/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_social_protection_rural_and_community_development/2026-02-18/debate/mul@.akn"/>
+          <FRBRdate date="2026-02-25" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="AnneRabbitte" href="/ie/oireachtas/member/id/Anne-Rabbitte.D.2016-10-03" showAs="Anne Rabbitte"/>
+        <TLCPerson eId="EoinHayes" href="/ie/oireachtas/member/id/Eoin-Hayes.D.2024-11-29" showAs="Eoin Hayes"/>
+        <TLCPerson eId="JohnnyGuirke" href="/ie/oireachtas/member/id/Johnny-Guirke.D.2020-02-08" showAs="Johnny Guirke"/>
+        <TLCPerson eId="JohnPaulOShea" href="/ie/oireachtas/member/id/John-Paul-O'Shea.D.2024-11-29" showAs="John Paul O'Shea"/>
+        <TLCPerson eId="LouiseOReilly" href="/ie/oireachtas/member/id/Louise-O'Reilly.D.2016-10-03" showAs="Louise O'Reilly"/>
+        <TLCPerson eId="MariaMcCormack" href="/ie/oireachtas/member/id/Maria-McCormack.S.2025-01-29" showAs="Maria McCormack"/>
+        <TLCPerson eId="MarkWall" href="/ie/oireachtas/member/id/Mark-Wall.S.2020-03-30" showAs="Mark Wall"/>
+        <TLCPerson eId="PeterRoche" href="/ie/oireachtas/member/id/Peter-Roche.D.2024-11-29" showAs="Peter Roche"/>
+        <TLCPerson eId="SarahOReilly" href="/ie/oireachtas/member/id/Sarah-O'Reilly.S.2025-01-29" showAs="Sarah O'Reilly"/>
+        <TLCPerson eId="WilliamAird" href="/ie/oireachtas/member/id/William-Aird.D.2024-11-29" showAs="William Aird"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM CHOIMIRCE SHÓISIALACH, FORBAIRT TUAITHE AGUS POBAIL</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Social Protection, Rural and Community Development</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-02-18">Dé Céadaoin, 18 Feabhra 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-02-18">Wednesday, 18 February 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 09:30 a.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 09:30 a.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#WilliamAird">William Aird</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#NoelODonovan">Noel O'Donovan</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#JohnnyGuirke">Johnny Guirke</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#SarahOReilly">Sarah O'Reilly</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#EoinHayes">Eoin Hayes</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#AnneRabbitte">Anne Rabbitte</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#LouiseOReilly">Louise O'Reilly</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#NicoleRyan">Nicole Ryan.+</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#PeterRoche">Peter Roche</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_12">
+                  <person refersTo="#MarkWall">Mark Wall.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">+ In éagmais le haghaidh cuid den choiste / In the absence for part of the meeting of Senator Maria McCormack.</summary>
+          <summary eId="sum_5">
+            <person as="#Chair" refersTo="#JohnPaulOShea">Teachta / Deputy John Paul O'Shea sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+        <summary eId="sum_6">
+          <i> The joint committee met in private session until 9.39 a.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Citizens Information Service National Strategy 2025-2027: Discussion<recordedTime time="2026-02-18T09:30:00+00:00"/></heading>
+        <speech by="#JohnPaulOShea" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T09:30:00+00:00"/></from>
+          <p eId="para_13">I will read a note on privilege and housekeeping matters before we begin. Witnesses and members are reminded of the long-standing parliamentary practice that they should not criticise or make charges against any person or entity either by name or in such a way as make him, her or it identifiable or otherwise engage in speech that may be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative that they comply with any such direction I might make.</p>
+          <p eId="para_14">Members attending remotely are reminded of the constitutional requirement that to participate in public meetings, they must be physically present within the confines of the Leinster House complex. This is due to the constitutional requirement that to participate in public meetings, members must be physically present within the confines of or the place the Parliament has chosen to sit. In this regard, I ask any members participating via Microsoft Teams to confirm they are on the grounds of the Leinster House complex if they wish to contribute to the meeting. I remind all those in attendance to make sure their mobile phones are switched off or on silent mode.</p>
+          <p eId="para_15"> Today's meeting concerns discussions on Citizens Information Service National Strategy 2025-2027, Connecting Citizens. At the outset of this meeting, I thank the witnesses for attending to discuss this important publication. As a committee, we look forward to engaging with the witnesses and gaining insights into the services offered by the Citizens Information Service, CIS, both through in-person support and through the enhanced digital access. With that in mind, I welcome the following witnesses to the meeting. From the CIS, Ms Mary Watters, regional manager, north Dublin; Mr. Diarmaid O’Sullivan, regional director, south Connacht; and Mr. Martin Quinn, chair, north Munster. From the Citizens Information Board, CIB, I welcome Mr. Graham Long, chief executive; Ms Caroline Mitchell, head of division; and Ms Joan O’Connor, social policy and research executive. </p>
+          <p eId="para_16"> I invite the witnesses to make their opening remarks.</p>
+        </speech>
+        <speech by="#" eId="spk_2">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T09:40:00+00:00"/></from>
+          <p eId="para_17">I thank the committee for the invitation to address it today on behalf of the CIS network, to discuss the Citizens Information Service National Strategy 2025-2027, Connecting Citizens and the work of the CIS more generally. CIS is a of free, impartial, confidential information, advice and advocacy on a wide range of public services in Ireland. We help individuals understand and access their rights and entitlements. We can help members of the public with social welfare, employment, equality, housing, health, immigration, consumer and education questions. We advocate on behalf of members of the public, providing non-legal representation where necessary, for example, at social welfare appeals and Workplace Relations Commission hearings. Our vision is a society where everybody has access to free, impartial and up-do-date information, advice and advocacy to secure their rights and entitlements. Services are delivered by eight regional companies, from 89 centres across the country. Each company is run by a voluntary board of directors and is funded by the Citizens Information Board. </p>
+          <p eId="para_18"> In 2025, CIS celebrated their 50th anniversary and it was fitting that last year we published our first national CIS strategy, Connecting Citizens. The strategy sets out the agreed vision, mission and values for the network and identifies the key priorities for service delivery and development over the next three years. A key aim of in the strategy is to enhance joint working and co-operation and to ensure greater co-ordination in the delivery of services to the public. CIS is committed to the values set out in the plan - people centered, empowering, trustworthy, independent, accessible. These values inform everything we do.</p>
+          <p eId="para_19"> Members of the public can access CIS by calling into one our offices to speak to a trained information officer in person, or contact us by phone or by email. In 2025, CIS provided a service to 384,000 people and dealt with just under 709,000 queries. Some 70% of callers were personal callers. The delivery of services face to face is a critical feature of our service. With the increased move of public services online, CIS remains one of the few services where people can speak to someone face to face.</p>
+          <p eId="para_20"> The most common query topics we deal with are social welfare, followed by housing, health and employment. Other common query topics include taxation, immigration, education and consumer rights. CIS not only provides information and advice to the public, we also advocate on behalf of clients, actively supporting them to access their rights and entitlements. Advocacy cases can be highly complex and can often take months and in some cases years to resolve. Our service is available to everyone but we place a particular emphasis on supporting communities of need, including older people, people who are unemployed, low-income households, those with digital literacy needs, those who live and work on the Border, people with disabilities, refugees and asylum seekers and members of the Traveller community. We also provide services through Irish. Our prison in-reach programme provides advice and support to prisoners on issues such as social welfare and housing, which supports release planning and the reintegration of prisoners into society. We also have a range of other specialist services.</p>
+          <p eId="para_21"> CIS is committed to delivering the highest quality service possible to the public. Our staff and volunteers are well trained and work to a quality assurance system. Our customer satisfaction surveys consistently report high levels of satisfaction with our service. CIS is uniquely placed to provide feedback to Government on the effectiveness of public services. Through our social policy work, we highlight the need for change in how public services are provided. CIS has proved itself to be a flexible and responsive organisation, with the ability to develop innovative responses to emerging needs. Our digital help service, developed over recent years and now available from 34 centres nationwide, is designed to help users access online public services confidently, while building digital literacy.</p>
+          <p eId="para_22"> As a service, we are committed to delivering maximum public value by using every euro of funding responsibly, transparently and effectively to achieve measurable results. We have robust governance structures and service delivery standards in place across the network. Despite the efficient use of resources currently available, there is still significant unmet demand for CIS. Our annual national surveys show an unmet demand level of approximately 20%. Additional resources would enable us to meet this unmet demand and increase our face-to-face service offer, our outreach to vulnerable persons and to help more people solve their problems by providing them with the information advice and support they need.</p>
+        </speech>
+        <speech by="#" eId="spk_3">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T09:40:00+00:00"/></from>
+          <p eId="para_23">On behalf of CIB, I thank the committee for the invitation to attend today. We are very pleased to be able to join our colleagues from the CIS, and later from the Money Advice and Budgeting Services, MABS. Citizens Information has been working to keep the public informed for more than 50 years, while CIB was set up 25 years ago to provide information and to fund and support the local centres. Over the past 25 years our remit has expanded to include other organisations, like MABS, which has been operating for more than 30 years, as well as services for people with disabilities. As a State agency, CIB is supported by the Department of Social Protection.</p>
+          <p eId="para_24"> Our vision is an Ireland where everyone has access to a trusted, independent source of information, advice and advocacy. This remit goes beyond an administrative function and represents a cornerstone of democracy and social inclusion. CIB funds and supports 22 companies to provide services to people in Ireland. Alongside nine companies in the Citizens Information network and ten companies in the MABS network, there is also the National Advocacy Service for People with Disabilities, NAS, the Sign Language Interpreting Service, SLIS, and the Register of Irish Sign Language Interpreters, RISLI. These organisations can be lifelines for people making decisions, navigating challenges and looking for clarity at crucial moments. CIB oversees the 22 companies and works with the companies in a wide range of areas, including governance, social policy, elearning, advocacy development, ICT and case management systems.</p>
+          <p eId="para_25"> Our own core service to the public is the <i>citizensinformation.ie </i>website, which we run directly. Last year, the website welcomed more than 8.6 million users and recorded more than 27.4 million page views. CIB also runs the <i>mabs.ie</i> website. In this way, CIB plays a pivotal role in providing independent, trusted information.</p>
+          <p eId="para_26"> The information landscape has changed dramatically in recent years, with an ever-increasing range of information sources, an increase in misinformation and the widespread adoption of AI tools. For CIB, and for the companies we fund, these pressures place an onus on us to remain agile and to preserve the empathy and human connection of our services while seeking to embrace new and improved technologies.</p>
+          <p eId="para_27"> To take two examples in this balance, CIB soft launched our own AI tool, called AskCI, in late December. This provides a new way for users to interact with our website content. At the same time, we are working with the CIS to roll out the digital help service, which supports people at in-person clinics to engage with public services online.</p>
+          <p eId="para_28"> The CIS launched its new national strategy late last year while the MABS companies also operate to a shared strategy. CIB's current strategy will conclude in mid-2026, and we are engaging now with all the companies and with other stakeholders to develop a new strategy that will have an emphasis on service delivery and service design. We look forward to working with the companies to continue to deliver information, advice and advocacy that have positive impacts on people’s lives.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_4">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T09:40:00+00:00"/></from>
+          <p eId="para_29">I now invite members to contribute and remind those participating remotely to use the raise hand feature and cancel it when they have spoken.</p>
+        </speech>
+        <speech by="#JohnnyGuirke" eId="spk_5">
+          <from>Deputy Johnny Guirke<recordedTime time="2026-02-18T09:40:00+00:00"/></from>
+          <p eId="para_30">I thank the Chair and the witnesses for coming in today. I know the work their organisations do. It is very important work and helps out the most vulnerable people. I commend the 180 volunteers. It is brilliant to see. My county is Meath. How many centres are there in County Meath?</p>
+          <p eId="para_31">There is a huge challenge in the reliance on scheme workers and placements are frequently short term. It does not make sense that we are training people up to go into these jobs and they are gone out of them within a year. We can see that not just with the CIS but across the board where CE workers are moved on within 12 months. I would like to see the term increase to between three to five years.</p>
+          <p eId="para_32"> Do the witnesses see much of an increase in people coming into their offices in recent months given the cost of living and electricity and gas prices? The CIS saves the State a lot of money by filling out forms for people for appeals for social welfare and housing or whatever else. I know that because people come into my office also. I say "well done" to the witnesses. I thank them for all they do for the most vulnerable in the country.</p>
+        </speech>
+        <speech by="#" eId="spk_6">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_33">I will answer the Deputy's last point first, about the cost of living. We certainly have seen an increase in the number of clients coming through our doors who are struggling with the cost of living. We work with those clients to ensure they are availing of all of the benefits and supports that are available through the social welfare system and housing supports. We frequently undertake a benefit check with people to make sure they are accessing all of the available supports.</p>
+          <p eId="para_34"> The important thing is that people become aware of what they are entitled to, and then in certain situations we support them in making those applications. In situations where people have been refused or denied a payment, we can support them to appeal decisions. Sometimes, we take cases to the social welfare appeals office if necessary. Our main focus is on ensuring that people get access to those rights and entitlements that they need to support them in their lives and to meet the cost of living.</p>
+          <p eId="para_35"> In terms of some of the challenges that people are facing, housing is certainly a big challenge that we are seeing at the moment. The cost of rental accommodation is a big challenge for a lot of people. The current housing assistance payment, HAP, limits that are in place are not sufficient in certain circumstances, and can lead to situations where members of the public have to top up their rents at the expense of meeting other costs such as food and heating, etc. That is a real challenge that we are seeing coming through our doors at the moment.</p>
+          <p eId="para_36"> We also provide services to a lot of people with disabilities. It is perhaps one group in society that is particularly challenged at the moment in terms of meeting the costs of everyday life. We provide support to them to ensure they have the necessary supports. That might be a combination of a social welfare payment or secondary benefits such as housing supports. Some people are also looking to try to see if they can balance that, maybe by undertaking some amount of paid work as well. That is particularly complicated and difficult to navigate for people to ensure they can maximise their income. That is something we support those clients with at the moment.</p>
+          <p eId="para_37"> I will move to the Deputy's second question on scheme workers. We are heavily reliant on scheme workers across the country. We have a core paid staff and they are supported by community employment workers, by Tús workers and also by volunteers, as referred to by the Deputy. The challenge we find is that when many of these people come onto community employment schemes, for example, and are trained up by our services, it takes a lot of time and investment to ensure they have the skills necessary to deliver a quality service to the public. That can take anywhere between three and six months in some situations. For a certain number of our community employment workers, that placement can come to an end after a year. Not only does the service lose a lot of time that it has invested into those workers, but the individuals themselves do not get the opportunity to further develop those skills which, in turn, would provide them with the experience that might facilitate them to progress to paid work at a later stage. If it were possible to extend placements to somewhere between three to five years, that would be a huge benefit to our service in terms of sustainability. It would be a huge benefit to the individuals in question as well, in terms of building up their skills and abilities.</p>
+        </speech>
+        <speech by="#" eId="spk_7">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_38">Just in relation to the Deputy's query at the beginning about County Meath, there are three centres in the county, in Navan, Trim and Ashbourne. While my colleague, Diarmaid, and I represent north Dublin and south Connacht, my colleague who looks after north Leinster, which includes Meath, is in the Gallery.</p>
+          <p eId="para_39"> In terms of some of the queries that come in from the Deputy's constituency, the cases illustrate the breadth and depth of what we do. In terms of housing, we took a case for somebody in relation to medical priority. The person was living in private rented accommodation and had very significant medical needs and there was a very poor standard of living within the private rented accommodation. The service assisted them to update their application to the council. With the assistance of the CIS, and some of our other partners, including Age-Friendly Ireland, the person received keys to their new house just before Christmas 2025.</p>
+          <p eId="para_40"> Diarmaid has mentioned the benefit checks that we do. Another example is a gentleman in his 80s who came into one of the offices in Deputy Guirke's constituency with a query about a passport. It was discovered that his wife had passed away and he was not aware he was entitled to the living alone allowance because he had been on the pension. The service assisted him with the living alone allowance and also with the household benefits package. He received significant back money. One of the quotes from him, like other customers, is that there were things he did not know he was entitled to that he found out about when he came to the CIS. His life has been improved by the contact with the service.</p>
+          <p eId="para_41"> On the point about CE workers, we have 140 paid staff. It is quite a challenge to support all of our CE placements and volunteers with such a limited number of staff.</p>
+        </speech>
+        <speech by="#JohnnyGuirke" eId="spk_8">
+          <from>Deputy Johnny Guirke<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_42">I thank the witnesses very much. I have two more quick questions.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_9">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_43">I am sorry but Deputy Guirke does not have the time.</p>
+        </speech>
+        <speech by="#JohnnyGuirke" eId="spk_10">
+          <from>Deputy Johnny Guirke<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_44">Is the time up? Okay.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_11">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_45">Deputy Guirke can come back in again. I call Deputy Aird.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_12">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_46">I would like to be associated with the thanks to the witnesses for being here today. I thank them for the invaluable service they give to communities in County Laois. I sometimes think that we are nearly working in parallel. I am giving advice and they are giving advice but the problem I get the whole time is that they believe citizens information before they believe me. I thank the witnesses for everything that they do. I have a few questions for them. How will the new CIS national strategy for 2025 to 2027 measurably improve accessibility and awareness of information services for citizens, particularly citizens in rural and disadvantaged areas?</p>
+        </speech>
+        <speech by="#" eId="spk_13">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_47">A key focus of our three-year strategy is the delivery of a face-to-face service. Citizens information services have always been very committed to providing services locally in communities. My colleague, Mary, has referred to the limited staffing resources that we have at the moment. That can pose a challenge, but we believe that people should be able to access information on their rights and entitlements at a local level, and not have to travel large distances to a large city or town in order to do that. We are certainly committed to that.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_14">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_48">What specific plans are in place to ensure those without digital access or skills are not excluded?</p>
+        </speech>
+        <speech by="#" eId="spk_15">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_49">One of the main objectives of the plan is to continue to roll out our digital help service, which was developed in recent years. It is currently available in 34 centres, and we intend to expand it even further. The service provides support to people who might not have the digital skills to interact with the State online, so it provides them with support to access <i>mygov.ie</i>, Revenue, and so on. That is crucial in the current environment where the vast majority of public services are primarily delivered through digital platforms, and having that support is really crucial. We are confident that it will help individuals.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_16">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_50">I thank Mr. O'Sullivan very much. How will the 2025-27 strategy strengthen co-ordination between the Citizens Information Board and other State and community services to provide a seamless support for citizens?</p>
+        </speech>
+        <speech by="#" eId="spk_17">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T09:50:00+00:00"/></from>
+          <p eId="para_51">Currently, we work very closely with the Citizens Information Board and other service providers to ensure that people get access to the information they actually need. We frequently refer clients who come through our doors to other specialist services. Many people visit the citizens information website, which is provided by the Citizens Information Board. That is the channel through which people end up coming through our doors where people need additional advice and support.</p>
+          <p eId="para_52">We are keen to work in increased co-operation with CIB, other stakeholders and service providers and, indeed, the eight citizens information companies nationwide.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_18">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_53">What indicators will the CIS use to track the effectiveness of the 2025-27 strategy and how will it report progress publicly to maintain accountability?</p>
+        </speech>
+        <speech by="#" eId="spk_19">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_54">Obviously, one of the main metrics is the number of people we support - the number of people who are coming through our doors to avail of a service, and can avail of a service face-to-face in particular, but also the number of queries that are undertaken and the number of advocacy cases.</p>
+          <p eId="para_55"> I mentioned advocacy in our opening statement. That is a really important element of our service in that it means we provide hands-on support to people to avail of services and to get the services, and the social welfare entitlements, in particular, that they are entitled to. The amount of advocacy work that we undertake is an indicator.</p>
+          <p eId="para_56"> The rolling out of the digital help service that I referred to will be a key metric in terms of determining success.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_20">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_57">How have community organisations, local authorities and service users been engaged in implementing the strategy to ensure it meets the real needs of people who are going in through the CIS's door?</p>
+        </speech>
+        <speech by="#" eId="spk_21">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_58">In terms of our co-operation, I will mention that we deliver a number of joint services. Specifically, I will mention our work with the Irish Prison Service where we do in-reach into the prisons. This particular collaborative project has seen great results for people where there are huge challenges in accessing their rights and entitlements.</p>
+          <p eId="para_59"> In terms of the indicators of our service, we look at the impact as well. Within our service, it is more than just about numbers; it is about the individuals behind those numbers and the impact that our service has on those people.</p>
+          <p eId="para_60"> In terms of working with the local authorities, etc., we have engaged with the local councils and met with them to discuss how we can improve our services and work in collaboration and co-operation with them. We also are looking at some joint work with the likes of the community welfare officers in Wicklow, etc.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_22">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_61">When Ms Watters says the CIS is working with the county councils, the big area it would be working with is housing.</p>
+        </speech>
+        <speech by="#" eId="spk_23">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_62">Correct.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_24">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_63">The CIS is not involved in planning, roads or anything like that. It is housing. Down through the years, I spent a lot of time on a local authority. Filling in a housing application form at present is an onerous task. It is not made easy for people. If anything, it is more difficult. There are two or three places where you go. There are taxation certificates to be got, for example. You have to do it online. That is where the assistance would come in because most of the people would not be able to do it online themselves.</p>
+        </speech>
+        <speech by="#" eId="spk_25">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_64">A big area of our work is in assisting people by explaining what the requirements are and then helping them to fill out the forms. Some of our biggest challenges in relation to housing with the local authorities are particularly in relation to medical priority, and I mentioned that earlier. We assist people with applying for medical priority where they have specific circumstances. We have also assisted people where there have been challenges because the council has written to say that they have not applied or they are off the list, etc. We have helped people to appeal and get their places on the list. I agree absolutely with the Deputy that the forms are challenging, particularly for people who may have literacy difficulties or language difficulties.</p>
+          <p eId="para_65"> I would also make the point that my colleague has referenced the number of clients that we deal with every year. The challenges in relation to people's mental health have increased very much over the years and it can be particularly challenging for people who find themselves in difficult housing situations. That is an awful lot of our work.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_26">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_66">Is housing the big issue with the CIS?</p>
+        </speech>
+        <speech by="#" eId="spk_27">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_67">I would say housing is one of our big issues.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_28">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_68">What are the others?</p>
+        </speech>
+        <speech by="#" eId="spk_29">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_69">I would mention social welfare issues, such as people living with disabilities and people accessing supplementary welfare allowances. All of our work is dynamic. When something happens, for example, the floods or the Ukraine crisis, we respond to each and every event that happens. Our figures would show that social welfare is one of our big issues.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_30">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_70">What about the housing threshold? If you are €10 or even €5 above the threshold and you appeal, 99% of the time your appeal does not stand up.</p>
+        </speech>
+        <speech by="#" eId="spk_31">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_71">There are big challenges around the housing thresholds. There are big challenges around HAP limits, people paying top-ups on HAP, people being afraid to raise-----</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_32">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_72">What would Ms Watters do if she was Minister in the morning? That is my huge one.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_33">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_73">I am afraid Ms Watters is out of time. Maybe that is a good thing. I call Senator Rabbitte.</p>
+        </speech>
+        <speech by="#AnneRabbitte" eId="spk_34">
+          <from>Senator Anne Rabbitte<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_74">I thank the witnesses for their presentations and their opening remarks. I acknowledge the people who are here with them in the Gallery.</p>
+          <p eId="para_75"> Ms Watters started to answer on the in-reach service into prisons and I will go from there. Anybody who wants to do so can answer the question in relation to the in-reach service. Do they provide the in-reach service to all the prisons or is it easier to tell me which ones they do not provide it to?</p>
+        </speech>
+        <speech by="#" eId="spk_35">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_76">We do in-reach into seven prisons.</p>
+        </speech>
+        <speech by="#AnneRabbitte" eId="spk_36">
+          <from>Senator Anne Rabbitte<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_77">Could Ms Watters list them?</p>
+        </speech>
+        <speech by="#" eId="spk_37">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_78">Probably not, but I will start with some of them. We provide it at the Midlands Prison, Arbour Hill and Longford. I will come back to the Senator with a full list of the seven prisons. Last year, across those prisons we supported 754 individuals to access their rights and entitlements. One specific case that comes to mind is in relation to housing where a prison was on the housing list. He had a wife and a number of children but, because he was the primary applicant, they would not process the application for his wife and children. They ended up living in emergency accommodation and he could not speak to the council in question because he was incarcerated. The CIS in north Dublin represented him, spoke to the council, spoke to the wife, submitted the application in his wife's name and they receive local authority housing. I have been handed the full list of prisons, as follows: Portlaoise; Midlands Prison; Cork, in Dillon's Cross; Cloverhill; Castlerea; Arbour Hill; Mountjoy; Limerick; and Wheatfield.</p>
+        </speech>
+        <speech by="#AnneRabbitte" eId="spk_38">
+          <from>Senator Anne Rabbitte<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_79">That is good to know. When I visited Limerick Prison as part of the Oireachtas justice committee, we heard a really sad story about a lady who was in the female section of the prison. Her primary support was her mum. Her mum died suddenly. Unfortunately, because she was not at home and she did not have the primary care, her children were taken into care at 14 and 16 years of age, respectively. Also because she was not at home, she was not there to liaise with the council and she lost her house. When she came out, she was homeless and her children were in care. Unfortunate stories like that really exist. I welcome the fact that the CIS goes into prisons because sometimes a lot of our prisoners are there for a short period of time. I thank Ms Watters on that.</p>
+          <p eId="para_80"> In his opening remarks, Mr. Long spoke about the SLIS and the RISLI. How is the funding in relation to Irish sign language interpreting services going?</p>
+        </speech>
+        <speech by="#" eId="spk_39">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_81">The SLIS and the RISLI are both funded directly by the CIB. At present, the SLIS has well over €1 million in funding covering its core running operation as well as €400,000 for a voucher scheme for members of the deaf community.</p>
+        </speech>
+        <speech by="#AnneRabbitte" eId="spk_40">
+          <from>Senator Anne Rabbitte<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_82">Does that meet what is required in relation to court services - the interpretation that would be required to support people who need to do their advocacy?</p>
+        </speech>
+        <speech by="#" eId="spk_41">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_83">There is a concern at present. It is being addressed to some extent through the process of the human rights strategy around the number of interpreters in the country who are available to meet the needs of the deaf community. That strategy and a subgroup within that strategy are looking at methods by which the number of interpreters can be increased. It is quite challenging because it is a relatively small pool and there is a relatively small number of educational channels for people who want to become interpreters. As I understand it, that is a key constraint at present in the sign language community.</p>
+        </speech>
+        <speech by="#AnneRabbitte" eId="spk_42">
+          <from>Senator Anne Rabbitte<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_84">As part of the key constraints, was there an issue in the past 18 months where there was a fear in relation to the funding for the Irish sign language interpreters that they felt their existence was at risk?</p>
+        </speech>
+        <speech by="#" eId="spk_43">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_85">Not that I am aware of. In February 2024, there was some interest in the voucher scheme, particularly around a pausing of the voucher scheme while it was procured. However, we were able to overcome that process and the voucher scheme continued throughout.</p>
+        </speech>
+        <speech by="#AnneRabbitte" eId="spk_44">
+          <from>Senator Anne Rabbitte<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_86">That is welcome to hear.</p>
+          <p eId="para_87"> Deputy Guirke asked Ms Watters to name the CISs in his constituency. Deputy Roche and I are from the same constituency, Galway East, but I refer to County Galway as a whole. Do we have many CISs across our constituency?</p>
+        </speech>
+        <speech by="#" eId="spk_45">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_88">I will refer the Senator Rabbitte to Mr. O'Sullivan, who is the regional manager for Galway.</p>
+        </speech>
+        <speech by="#" eId="spk_46">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_89">In south Connacht, we have 11 centres. In County Galway, we have a centre in Galway city, one in Tuam, one in Ros Muc and one in Clifden. We provide some outreach services to Loughrea and Ballinasloe also. There is a citizens information centre in Athlone also, close by, and Roscommon, which would deal with some of north County Galway as well.</p>
+        </speech>
+        <speech by="#AnneRabbitte" eId="spk_47">
+          <from>Senator Anne Rabbitte<recordedTime time="2026-02-18T10:00:00+00:00"/></from>
+          <p eId="para_90">Last year when Storm Éowyn happened, it was not only Galway that was impacted.</p>
+          <p eId="para_91">It was the same with the floods just recently. Does the CIS have a risk register of vulnerable clients? When the witnesses come into contact with vulnerable clients who may not have been on any register, do they connect with the HSE, the ESB or any other body to put those clients on registers to ensure that if they have a disability or need, they will be supported during exceptional weather conditions?</p>
+        </speech>
+        <speech by="#" eId="spk_48">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_92">We do not have a risk register as such for those clients but we respond to the needs of those who come through our doors. We link in closely with the local authorities and the various forums at local authority level. When adverse weather events occur, there is a co-ordinated community response. We link in through the forums.</p>
+        </speech>
+        <speech by="#AnneRabbitte" eId="spk_49">
+          <from>Senator Anne Rabbitte<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_93">When the CIS first meets someone who is at risk, is there a mechanism in place? Even if there is not a severe weather event, is there a way of passing on the details of a person, with their consent, to have them identified? This is to ensure we can provide services to vulnerable individuals when we have severe weather events.</p>
+        </speech>
+        <speech by="#" eId="spk_50">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_94">There is no formal mechanism as such at this point, but we do ensure, where appropriate, that we refer clients to other specialist services and that they get access to as much support as possible. My colleague Ms Watters might want to come in on that.</p>
+        </speech>
+        <speech by="#" eId="spk_51">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_95">On vulnerable people, the utility companies and the HSE have lists of those who are vulnerable in severe weather events and so on. During Storm Éowyn, in particular, we worked with the Irish Red Cross, which was making visits to vulnerable people. It referred people to us whom we then assisted through the humanitarian assistance scheme programmes. Particularly in some counties in the west, there were people who were not aware that they were entitled to have hotel accommodation paid for when they were out of electricity. On foot of referral to us from other agencies, we were able to assist a particularly vulnerable elderly couple. As Mr. O’Sullivan has said, our service is based on being independent and on people coming to us. We do not hold details. The holding of a register will be for other bodies, but we work very closely with them.</p>
+        </speech>
+        <speech by="#MariaMcCormack" eId="spk_52">
+          <from>Senator Maria McCormack<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_96">I thank our guests for attending and commend them on the work they do. It is absolutely incredible. I have no questions about their accountability or ability to do their work. The customer satisfaction survey really speaks volumes. I am based in Laois and am very familiar with the services there, particularly the one in Portlaoise, and the constraints they are under. I am familiar with exactly what they highlighted in their opening statement about reduced opening hours, volunteers and the turnover of staff.</p>
+          <p eId="para_97"> I have a couple of questions that I want our guests to expand on so I can understand a little more. Reference has been made to a survey and the various categories people are put into. One is “distressed”. I cannot find the information now. There were quite a few in the category. What comes under it? It is different from categories related to mental health and everything else.</p>
+        </speech>
+        <speech by="#" eId="spk_53">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_98">The category of “distressed” would include people under a lot of pressure due to the circumstances they find themselves in. We spoke earlier about cost-of-living challenges. Clients we work with may face challenges in having sufficient money to pay the bills and put food on the table, and these can lead to a lot of stress and distress. The fact that people can come in and speak to somebody face to face and share their problems is an important dimension of our service.</p>
+        </speech>
+        <speech by="#MariaMcCormack" eId="spk_54">
+          <from>Senator Maria McCormack<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_99">So, much of what is included in the category of “distressed” relates to the cost of living. It could fall under mental health. Overall, a lot of work is being done regarding the cost of living, energy arrears and the number of people in energy poverty. I could not believe there were over 300,000 in energy arrears when I saw the figure. The service is crying out for additional resources. What could be done with additional resources is incredible.</p>
+          <p eId="para_100"> Deputy Aird asked what the witnesses' ask of the Minister is, but I see on the last page of the submission that the CIS has five requests. I hope the committee can work together on this and send the transcript of this meeting to the relevant people. Maybe more senior people here will know the best thing to do. We should be pushing as a committee for an increase in resources.</p>
+          <p eId="para_101"> My next question is on the 73,000 callers who are not dealt with when they present. This number is going to continue to grow. Could our guests state the impact if demand keeps growing at the current level, resulting in so many unanswered calls?</p>
+        </speech>
+        <speech by="#" eId="spk_55">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_102">On unmet demand, I should point out that the figure of 73,000 is an extrapolation based on an annual survey we carry out for a two-week period each year. However, we are confident it is realistic. It pertains to people who come to our doors, maybe for a drop-in session, only to find there is simply not the capacity for an information officer to see them. There simply are not enough staff. Others might call to our centres outside of drop-in hours. It is not to say that some of these people do not receive a service at a later point, but there is not capacity in the service to meet the demand at the first point of contact. It is a matter of the number of staff we have on the ground. We have 140 full-time-equivalent information officers right across the country and 89 centres, so that equates to about 1.5 information officers per centre, averaged out across the country. It is very challenging to continue to meet the needs of all the individuals who need our support.</p>
+        </speech>
+        <speech by="#MariaMcCormack" eId="spk_56">
+          <from>Senator Maria McCormack<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_103">With regard to the turnover of staff, if the many CE schemes last only one year and all the training has to be repeated each year, it makes absolutely no sense. I do not know if we can consider expanding the period to three or five years. This would obviously help in many ways. It would reduce the list in turn. There are many additional resources that are just-----</p>
+        </speech>
+        <speech by="#" eId="spk_57">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_104">Absolutely. Volunteers and CE workers play a fairly fundamental role in supporting the paid staff and delivering services, but nonetheless it is very challenging to meet the need. We only see the need growing over future years. Obviously, the population is growing.</p>
+        </speech>
+        <speech by="#MariaMcCormack" eId="spk_58">
+          <from>Senator Maria McCormack<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_105">Any time there is a crisis - for example, in Laois there was a crisis when Fastway workers were let go - CIS staff are absolutely outstanding and many volunteers give of their own time to help the affected individuals.</p>
+        </speech>
+        <speech by="#" eId="spk_59">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_106">On unmet demand, as Mr. O’Sullivan has said, we estimated that 73,000 people who came seeking our service could not see us last year. In addition to addressing that, and to go back to our strategy, we would like to be able to reach out to vulnerable groups or individuals. When we do talks for senior citizen groups, new communities and minority communities, they often say, “I did not know that." One key thing we would like to do if we had more resources would be to actively engage with people who may not be aware of some of their entitlements or rights. That is crucial in some of the communities we work in, where people are facing challenges and actually do not know where to go. There is a fear about raising issues with Departments or landlords because people believe it might affect them, even though it may not. Our organisation, as a trusted information provider and source of support, is very important. The figure for unmet demand is greater than the number of people who do not get through our doors.</p>
+        </speech>
+        <speech by="#" eId="spk_60">
+          <from> Mr. Martin Quinn<recordedTime time="2026-02-18T10:10:00+00:00"/></from>
+          <p eId="para_107">On what the Senator was saying about scheme workers, and as raised already by Deputy Guirke, from our point of view a critical part of what needs to be addressed is the fact that staff are trained into the job and then have to go. We have to ensure that everything can be done to extend their terms. That will not take from the fact that we do need additional resources in the form of paid staff. I am not taking from that in any way because that is a very important part of the service. CE and Tús scheme workers play an integral role in the service.</p>
+          <p eId="para_108">Often they are the front-facing people the customer will meet. It is important from our perspective that we put across the need for the extension of it, if at all possible.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_61">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-02-18T10:20:00+00:00"/></from>
+          <p eId="para_109">I thank the witnesses so much for coming. They do excellent and important work in communities across Ireland and I commend them, their teams and everyone who volunteers and works in the centres. I note in the report that one of the objectives is to enhance in-person delivery. I would like to get a sense of what that means and how that translates into centres, including how many centres the service has, whether it has additional ones and the number of centres available to people. There is also a question of staffing and funding. Will the witnesses give me a sense of the budget that has been allocated for staffing over the last five years in the centres? I am conscious the service is reliant on the CE scheme so perhaps the people from that could be excluded to focus on the information officers.</p>
+        </speech>
+        <speech by="#" eId="spk_62">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T10:20:00+00:00"/></from>
+          <p eId="para_110">We have 89 centres right across the country and in every county. As I mentioned, we have 140 whole-time equivalent information officers supported by community employment workers and volunteers. On the in-person face-to-face service people receive, we mentioned earlier there is a move of public services online and that is presenting a challenge for certain sectors of society who may not have the digital skills and literacy to enable them to interact with the State in that way. Our digital help service is a very important innovation on our part to meet that need. More fundamentally in terms of a face-to-face service, the ability of somebody to come into an office, sit down and speak to an information officer and get a comprehensive and holistic service is really important. People can certainly access information - maybe straightforward information - online, etc., but it is about being able to talk through the options that are available and also the consequences of taking particular courses of action. I referred earlier to people on social welfare payments considering taking up part-time employment. That can have real implications for retaining some or all of that entitlement, so these are important decisions in people's lives. It can impact on their eligibility for medical cards, social housing supports, etc., so it is important people can talk to an individual, discuss their options and make informed decisions. That is a fundamental part.</p>
+          <p eId="para_111"> I also mentioned earlier that our services are community-based. They have always been and it is really important that link remains so that people can avail of the service locally in their community. Obviously, we have finite resources. We cannot have a citizens information in every village in Ireland. However, the boards of the eight companies take very seriously their responsibility to deliver services at a local level and have to take strategic decisions to see how they can use those resources most effectively and most efficiently.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_63">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-02-18T10:20:00+00:00"/></from>
+          <p eId="para_112">That totally makes sense. I will raise a constituency issue with the witnesses if they do not mind. In 2022 the citizens information centre in Rathmines centre was closed when a tenancy agreement came to an end. That was merged with Meath Street and then reopened on Usher Street in 2024. There is still a small centre in my constituency in the Carmelite Community Centre but it is only open four hours a week. That is all the in-person services for the 125,000 people of the constituency. There is one just over the border of the constituency in Kimmage that is more available. I have invited in a volunteer who was in the Rathmines centre doing a lot of good work. She would tell the witnesses such wonderful stories about a diverse community, especially in Rathmine, where there are about 14,000 people, and the really important role that service played for so many people dealing with social welfare issues, housing issues and that kind of thing. I have been in contact with the Dublin south CIS and it has said it has no plans to explore any other premises in Rathmines. I struggle with the question of reducing the number of centres and not having sufficient hours for in-person engagement with citizens, especially older or vulnerable ones, in a constituency. I would like to hear from the witnesses what could be done to remedy that situation and in particular what sort of funding I should be asking the Minister for Social Protection for to ensure these things do not happen.</p>
+        </speech>
+        <speech by="#" eId="spk_64">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:20:00+00:00"/></from>
+          <p eId="para_113">Gabhaim buíochas leis an Teachta as an gceist. Rathmines closed, as he rightly said, because the building was sold. As for increasing the number of hours, if we had more staff, I am sure my colleague from Dublin south who is in the Gallery would be delighted to increase the number of hours in the Carmelite centre. I look after north Dublin. Across Dublin, people are quite well able to move. We have centres just across the Liffey on James Joyce Street and also on Green Street. We also offer people, if they have difficulty getting to a centre, the option to link in remotely so we can do video calls with them and so on. That is available if anyone in Rathmines is unable to get to the new centre on Usher Street. Usher Street is a very modern centre that is well staffed and has good opening hours. However, we would love to increase our opening hours. The Deputy asked about staffing and how we would increase our face-to-face service. In all our centres across the country there are people we cannot see. When a centre is open, be it on Usher Street or James Joyce Street, I could have two information officers on. We give about 20 to 30 minutes per person so that in three hours each of them can see about six to nine people, but we could have 30 people at the door when we open. If there was one thing members could do for us, it would be to ask for us to get more staff.</p>
+          <p eId="para_114"> With the centres there are lots of challenges about premises. We have to look at health and safety, appropriate accommodation and so on. However, there are something like 17 centres across Dublin that people can access. We will come back specifically about the opening hours. People can check every week. We update them on <i>citizensinformation.ie. </i>We are built on voluntarism. The contribution of volunteers is very much appreciated and acknowledged, especially in the current environment. We have 180 and we are recruiting more.</p>
+        </speech>
+        <speech by="#PeterRoche" eId="spk_65">
+          <from>Deputy Peter Roche<recordedTime time="2026-02-18T10:20:00+00:00"/></from>
+          <p eId="para_115">The witnesses are most welcome. Having listened to the contributions since I joined the meeting, I am a hell of a lot more aware of what it is that they do. I imagine, based on what Ms Watters just said, that there will be days when the service is just firefighting. Going back to what Mr. Quinn mentioned earlier, when you have somebody of value, be they from FÁS, Tús, the RSS or whatever scheme and they are providing a very essential service or support, it should not be a case of the witnesses begging for that person to be kept. That is where the rule changes need to apply. Given the mention of staff shortages, where somebody has been identified as valuable to the service and they are providing a critical support or intervention, the nonsense should be taken out of the reasons they cannot be kept. The criteria are a little too rigid and that is something we should all address going forward. I read with interest the testimonials or feedback on page 4 from the customers. It is nice to get that kind of feedback. What about the 25% who find it hard to get access to the services? That is a fair question to ask.</p>
+        </speech>
+        <speech by="#" eId="spk_66">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:20:00+00:00"/></from>
+          <p eId="para_116">Again, we would love to be able to serve that 20% and, as Mr. O'Sullivan said, sometimes they will come in to us again. On the point about CE, there are a wide range of schemes. The Deputy mentioned CE, Tús and the RSS. There is also jobs initiative and the work placement experience programme, which we have a number of people on. The challenge when people come to the end of those programmes - I mentioned earlier the skill level they have gained - is that they are back to the beginning again. None of our offices could open without those schemes and without volunteers.</p>
+          <p eId="para_117">We have nobody to sit at our front desk. Our information officers are back-of-house, so to speak, and this is very important. We simply could not survive without them. We would welcome any support on this.</p>
+          <p eId="para_118"> In terms of customer testimonials, for the 20% and the people in the vulnerable groups we have not been able to reach, it is important to point out that sometimes people do not appear to need the citizens information service but then something happens, such a bereavement, a sudden loss of income or an illness, and it is to these people, who do not know where to turn, that we would like to be able to promote the accessibility of our offices and the fact that the service is for everybody. Sometimes people see the citizens information service as only being for particular groups of people but it is a universal service. We hope those people have been able to receive the help they need. If we had more staff, we could do more.</p>
+        </speech>
+        <speech by="#" eId="spk_67">
+          <from> Mr. Martin Quinn<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_119">I want to make a point on volunteers. As we know, the service was built on volunteers and it remains that way. We should not forget that the boards are also made up of volunteers. We have eight companies with approximately eight directors on each board. We are speaking about another 64 people who are all volunteers. It is important not to forget this aspect of it. We who are part of the service are all volunteers as well. The voluntary aspect of citizens information is crucial to the service but also crucial are the extra staff resources.</p>
+        </speech>
+        <speech by="#PeterRoche" eId="spk_68">
+          <from>Deputy Peter Roche<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_120">I commend Mr. Quinn on that. If we took the voluntary effort out of what goes on in Ireland, there would be very little left in many ways, it has to be said. I am reminded that generally people are quite clumsy or challenged when they have to visit the citizens information service. It may be the first time they have reached out and, in many respects, the last time they will reach out. I can only imagine the level of empathy the staff would have to have to be able to manage a person pleading for support, whether that be for social welfare payments or housing. Any of these is a challenge for somebody who is not managing. I suppose the last thing they want to hear is that there is nothing there for them. Earlier one of my colleagues asked what the witnesses would do if they were the Minister. If there was one ask they had for the Minister to strengthen the service, what would it be? I know they will say "money", but what is the most critical thing they would reach out for?</p>
+        </speech>
+        <speech by="#" eId="spk_69">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_121">It is probably what Mr. O'Sullivan laid out in our opening statement. It is more staff. With more we could do more. What does this "more" look like? It is more support for people. In the case of people who come in to us, sáite i gcrobh an éadóchais, stuck in despair, we give them hope, options and guidance. With more staff we could do more of this. We would also say there are other things, such as access to language supports, clarity on eligibility for schemes, signposting schemes for people with disabilities, signposting when older people become eligible for schemes such as the living alone allowance and the household benefits package and challenges with the eligibility criteria for the fuel allowance. Fundamentally, the citizens information service in my region of north Dublin, as is the case for all my colleagues, has an average of 1.5 paid staff for each office. To reference the request of Deputy Hayes for additional hours, this does not allow us to do any more. It means that in every office throughout the country, and particularly in our busier areas, there are people every day saying they cannot get a service. We had a recent customer service survey, and somebody who took the time to fill it out said it had taken them 30 years to ask for help, and for the first time in 30 years they thought they would sleep that night. That probably says it all.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_70">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_122">I thank the witnesses for coming before the committee. I have a few questions. The website is in plain English and easy to understand, follow and navigate. It is excellent and I thank the witnesses for this service they provide. They might not be able to provide today, but they might be able to send in afterwards, the number of people on the WorkAbility scheme, CE schemes, Tús schemes and the RSS. Mr. O'Sullivan mentioned there are roughly 1.5 staff per centre so we can find out roughly how many paid staff there are. The issue of unmet demand has come up an awful lot today. The witnesses are meeting the committee to seek more resources. What is the annual budget? Has it increased in recent years?</p>
+        </speech>
+        <speech by="#" eId="spk_71">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_123">The overall annual budget for the Citizens Information Board is €69.432 million for this year. This is part of the Department of Social Protection's allocation. Of this, the grants to the citizens information service are expected to be €19.875 million. That is an increase over 2023 of 14.7%. We work closely with the Department of Social Protection on the grant process. We go through the same process as other public bodies with regard to the existing level of service and putting forward a business case for the following year.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_72">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_124">Is that through a service level agreement?</p>
+        </speech>
+        <speech by="#" eId="spk_73">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_125">The Citizens Information Board has a service level agreement with the citizens information service and it has an oversight agreement and a performance delivery agreement with the Department. This has been increasing. We have been engaging fruitfully with the Department and we feel there is a positive trend. We also have some premises funding this year, which is very welcome. We are pursuing premises in a couple of different locations where we have issues with notices to quit or health and safety matters. In terms of the breakdown of how it is used, which did come up earlier, across all of our companies roughly 78% of the grants provided is for staff salaries and about 9% is for rent. This means 87% goes on fixed costs of running the companies we fund. That may give the Cathaoirleach some sense of how they are structured.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_74">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_126">With regard to awareness campaigns for the services provided and encouraging volunteers such as Mr. Quinn into the service, as I know it is very volunteer led, have campaigns been done of late to encourage people to become citizen information officers or volunteers in the service?</p>
+        </speech>
+        <speech by="#" eId="spk_75">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_127">We did a local radio campaign in December 2024, supported by the Department, to promote the recruitment of volunteers across the citizens information service. On two occasions late last year, the Citizens Information Board ran campaigns rooted on our website <i>citizensinformation.ie</i> looking to bring back awareness of the brand and particular parts of services, such as the phone service, which is a critical component of moving from the website to in-person services through it.</p>
+        </speech>
+        <speech by="#" eId="spk_76">
+          <from> Ms Mary Watters<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_128">As Mr. Long said, the Citizens Information Board facilitated a campaign for volunteers. A number of the companies are recruiting volunteers and taking them on. My company is looking to take on ten volunteers. A critical piece is having the paid staff to support them. We have a very robust volunteer strategy and a volunteer induction and training programme but we have to have the paid staff. With our low number of paid staff and the figures we are dealing with, when we look at our advocacy cases, a single advocacy case could take 48 hours with 181 actions. There is an awful lot of work for staff who are already doing a drop-in service. We ask volunteers to do seven hours a week. This is something we need for consistency but it can be a challenge. The Cathaoirleach referenced the number of people on schemes. We have 173 people on schemes, which are predominantly community employment schemes with a small number on the Tús jobs initiative, the work placement experience programme and the RSS.</p>
+        </speech>
+        <speech by="#" eId="spk_77">
+          <from> Mr. Martin Quinn<recordedTime time="2026-02-18T10:30:00+00:00"/></from>
+          <p eId="para_129">To add to what Ms Watters has said on volunteers, we lost a lot of them during Covid so we were starting with a new plate.</p>
+          <p eId="para_130">It was really about going into it and trying to recruit volunteers to replace those who had departed from the service. The voluntary aspect is a cornerstone of the Citizens Information Service. From our perspective, getting the volunteers in is one step, but training them is another. As Ms Watters said, we cannot just bring in the volunteers and expect them to do whatever they have to without being adequately trained, and that takes a fair bit of work. It means that paid staff have to be resourced to do that.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_78">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T10:40:00+00:00"/></from>
+          <p eId="para_131">I thank Mr. Quinn. I see in the briefing notes that there was the soft launch of the CIB AI tool, AskCI. How is that going and how can we access it?</p>
+        </speech>
+        <speech by="#" eId="spk_79">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T10:40:00+00:00"/></from>
+          <p eId="para_132">It is available at <i>askcitizensinformation.ie </i>or from the main menu on the website. We soft launched it very deliberately so that we could check its accuracy over time with growing numbers, etc. It seems to be going very well. We are running a daily test check on a sample of questions and answers produced by AskCI. It is limited to our website, so that is the extent of its knowledge base. We have had about 5,200 questions asked of it since 23 December 2025.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_80">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T10:40:00+00:00"/></from>
+          <p eId="para_133">And the accuracy?</p>
+        </speech>
+        <speech by="#" eId="spk_81">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T10:40:00+00:00"/></from>
+          <p eId="para_134">It seems to be very high, because it is very high in terms of where it is taking its information from. With other AI tools, we found that they would take some information from the Citizens Information Service, <i>gov.ie</i> and other sources, a couple of which would be less well regarded. We were getting a mix of sources coming in from that, whereas when we are using our own, we are finding the accuracy is very good.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_82">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T10:40:00+00:00"/></from>
+          <p eId="para_135">I thank Mr. Long very much. We have only four minutes left. I am going to give the time to Deputy Wall.</p>
+        </speech>
+        <speech by="#MarkWall" eId="spk_83">
+          <from>Deputy Mark Wall<recordedTime time="2026-02-18T10:40:00+00:00"/></from>
+          <p eId="para_136">I am sorry for being late. I was in the Chamber earlier debating legislation on remote work.</p>
+          <p eId="para_137"> I am sure every member has contributed regarding the website. I am going to put on the record that, after being in public service for 25 years, it is the number one tool that I use day in and day out. I hope the Government is paying big time for it, because without it, every public representative in the country would struggle. It is the best service for any public representative that I know of out there.</p>
+          <p eId="para_138"> I have a few questions. We worked very closely in our constituency office in Athy with the local citizens information centre. Unfortunately, it is not there any more. We had a very collaborative approach. It would refer cases to us and <i>vice versa</i>. The witnesses mentioned that there had been an increase in phone calls, but in-person contact with people is important. How is that affecting the branch network? What is the impact of the reduced number of branches around the country? It is a huge issue for many people whom I deal with day in and day out.</p>
+          <p eId="para_139"> I read about appeals in the introduction. I think there was a reference to a person who said they were going to give up but the CIS actually helped them to go ahead with the appeal. A huge issue for many people and this committee is to make it more doable for people to negotiate and complete appeals. Was it found that there was a huge increase in appeals and the service was helping many people?</p>
+          <p eId="para_140"> Is AI a threat to factual information? It is for me, and I see it as such. It is and can be a great tool. My questions concern in-person contact, the website and what the CIS is doing to negate any misinformation that may be put out there through AI?</p>
+        </speech>
+        <speech by="#" eId="spk_84">
+          <from> Mr. Diarmaid O'Sullivan<recordedTime time="2026-02-18T10:40:00+00:00"/></from>
+          <p eId="para_141">To answer the Deputy's first question in relation to face-to-face services, we have seen an increase in the number of face-to-face clients over the last number of years. Currently, about 70% of our clients are seen face to face, and that is the result of a very deliberate decision on the part of the service to prioritise face-to-face service delivery over phone or email engagement. We spoke earlier about the fact that more public services were available online and digitally, so we remain one of the few places where people can speak to an individual and talk through their problems. It has been a very deliberate strategic decision on our part to prioritise face-to-face service delivery.</p>
+          <p eId="para_142"> To jump to the Deputy's comment in relation to AI, I think that is going to be a challenge for us in future. We are a trusted source of information. People come to us in the knowledge that we are going to refer to the facts, the primary legislation, the regulations, etc., and can provide them with comprehensive information in that respect. That will increase the importance of citizens information services in the years ahead, and I think this is really critical.</p>
+        </speech>
+        <speech by="#" eId="spk_85">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T10:40:00+00:00"/></from>
+          <p eId="para_143">There is quite a bit in the discussion on AI and misinformation. AI is a very powerful misinformation tool and a very powerful information tool as well. We have been working with a number of other organisations and we had an event at the end of last year with Commissioner McGrath in relation to trusted sources of information. Looking at that as being a key counterpoint to misinformation, we have been providing a trusted source of information for 50 years in the case of the CIS and 25 in the case of the CIB. It is hard to modernise that a little bit, because we do see that people are using AI tools. We were at the Joint Oireachtas Committee on Artificial Intelligence last month and we referred to a fall in the number of users of our website. They are not leaving a search engine to come to our website because they are getting the answer in an overview. People are using AI tools and getting responses that are or seem plausible, one or the other. We are very interested in how we can help people to access a similar type of process but just using our content and website, which is where AskCI comes in. It takes chat technology and just limits its sources to our website itself and no other sources.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_86">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T10:40:00+00:00"/></from>
+          <p eId="para_144">I thank Mr. Long very much. Unfortunately, we are out of time. I thank all of our witnesses, particularly those from the Citizens Information Service: Mr. O'Sullivan, Mr. Quinn and Ms Watters. I thank everyone in the Public Gallery who attended as well. They are departing now. The witnesses from the CIB are going to stay with us for the second session with the Money Advice and Budgeting Service, MABS. I thank all of the witnesses for participating this morning. They certainly provided us with invaluable information to progress our deliberations.</p>
+          <p eId="para_145"> We will now suspend to facilitate the change of witnesses.</p>
+        </speech>
+        <summary eId="sum_7">
+          <i>Sitting suspended at 10.46 a.m. and resumed at 10.52 a.m.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_3">
+        <heading>Social Policy: Discussion<recordedTime time="2026-02-18T10:50:00+00:00"/></heading>
+        <speech by="#JohnPaulOShea" eId="spk_87">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T10:50:00+00:00"/></from>
+          <p eId="para_146">We move to our discussion on social policy, including social welfare issues, with representatives from Money Advice and Budgeting Service, MABS, and the Citizens Information Board, CIB.</p>
+          <p eId="para_147"> Before we begin, I will read a note on privilege and housekeeping matters. Witnesses and members are reminded of the long-standing parliamentary practice that they should not criticise or make any charges against any person or entity by name or in such a way as to make him, her or it identifiable, or otherwise engage in speech that would be regarded as damaging to the good name of the person or entity. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be asked to discontinue their remarks. It is imperative that they comply with any such direction that I might make.</p>
+          <p eId="para_148"> Members attending remotely are reminded of the constitutional requirement that, to participate in public meetings, they must be physically present within the confines of the place where Parliament has chosen to sit, namely, the Leinster House complex. In this regard, I ask any members participating via Microsoft Teams to confirm they are on the grounds of the Leinster House complex if they wish to contribute to the meeting. I remind all of those in attendance to make sure their mobile phone is switched off or in silent mode.</p>
+          <p eId="para_149"> I thank the witnesses for attending to discuss social policy, with reference to social protection and welfare issues. As a committee, we look forward to engaging with them and to gaining their insights into a range of social policy issues, with MABS actively supporting this. The meeting also affords an opportunity to discuss the key issues and trends presenting before and across MABS services at this time.</p>
+          <p eId="para_150"> From MABS, I welcome Mr. Ger O'Brien, national development officer, and Mr. Michael Doherty and Ms Michelle O'Hara, regional managers. From the Citizens Information Board, I welcome Mr. Graham Long, chief executive, Ms Caroline Mitchell, head of division, and Ms Joan O'Connor, social policy and research executive.</p>
+          <p eId="para_151"> I invite Ms O'Hara to make her opening remarks.</p>
+        </speech>
+        <speech by="#" eId="spk_88">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T10:50:00+00:00"/></from>
+          <p eId="para_152">MABS welcomes the opportunity to contribute to the committee’s deliberation on the topical issues and trends presenting to our front-line services, and-or any policy issues impacting on clients, specifically including the cost of living and energy poverty, social welfare supports and income maximisation, financial inclusion and financial literacy, adult literacy and digital literacy, and budgeting advice and supports. My colleagues and I are conscious that the Citizens Information Service, CIS, also attended this committee this morning.</p>
+          <p eId="para_153"> MABS is Ireland’s national, State-funded organisation dedicated to providing free, confidential and independent support to individuals experiencing financial difficulty. We were established in 1992 in response to rising levels of personal debt and financial exclusion. MABS has developed into a central component of Ireland’s social support infrastructure. We operate through a nationwide network of offices and are funded by the Citizens Information Board, ensuring accessibility of services for individuals and families across the country. These services are provided in person at MABS offices nationwide as well as through our national helpline and our website.</p>
+          <p eId="para_154"> MABS was restructured in 2018 from 51 local offices into eight regional service delivery companies and two support companies, which are MABS Support and National Traveller MABS. Since our foundation, MABS has focused on promoting financial stability and preventing over-indebtedness among vulnerable households. Initially designed as a community-based response to growing consumer debt, the service has expanded significantly over the past 34 years. Our role has evolved from providing basic budgeting services to delivering specialised money advice, advocacy and support for our clients, navigating increasingly complex credit and lending environments. Today, we are widely recognised as a client-centred service that contributes not only to individual financial recovery but also to broader financial inclusion in Ireland.</p>
+          <p eId="para_155"> In 2025, 16,526 new clients presented to MABS for assistance with money management and debt advice. The issues clients presented with are wide and varied. In 2025, the most frequently cited reasons for presenting to MABS were utility and rent arrears at 26.2% of cases, mortgage arrears at 23.3%, personal debt at 22.6%, and budgeting assistance at 13.6%.</p>
+          <p eId="para_156"> We have a client-centred and client support approach to our service delivery. A defining feature of our service is its holistic, client-centred and non-judgmental approach. Our free services are delivered with an emphasis on independence, confidentiality, respect and trust. Advisers work collaboratively with clients to build financial capability, ensuring that clients not only address immediate debt concerns but also develop the skills required for effective money management in the future. Early management with MABS is strongly encouraged, as timely intervention can significantly improve financial outcomes and reduce the risk of long-term over-indebtedness. In brief, our strategy is focused on supporting financial well-being and preventing problem debt through accessible, free, client-centred services.</p>
+          <p eId="para_157"> Our approach is built around several key priorities. The first is early intervention, encouraging individuals to seek help before financial difficulties escalate. The second is debt resolution, working with creditors to establish affordable and sustainable repayment arrangements. The third is financial inclusion, ensuring that vulnerable or socially excluded groups can access essential financial services and supports. Overall, our aim is to reduce over-indebtedness, strengthen financial capability and promote long-term financial stability and independence for individuals and households. The fourth is social policy, which involves enhancing research outputs, improving data collection and undertaking policy engagement processes. Our work in this area ensures that the lived experience of MABS clients is at the fore of advocacy initiatives as in the recent research on families living in mortgage arrears and living in homes with defective concrete blocks.</p>
+          <p eId="para_158"> In terms of today's discussion, we outline how MABS operates across several priority areas and the impact of these supports on client well-being. The first is cost of living and energy poverty. MABS actively supports households experiencing financial strain due to rising living expenses and energy costs. Cost-of-living increases are manifest under many headings.</p>
+          <p eId="para_159">Of clients presenting in 2025, 16.4% cited utility arrears as their main issue of concern, 9.8% cited rent arrears as their concern and a further 1.8% came because they had no food, no money or stated poverty was their reason for coming to MABS. Some 13.6% of those presenting specifically sought support with budgeting, clearly an indicator they were having difficulty in making ends meet. Collectively these categories represent 7,461 new clients in 2025. Total utility debt amounted to €3.74 million. While working with clients in 2023, €4.3 million was accessed from the hardship funds put in place by the energy providers. In 2024, this figure was circa €1 million, excluding Bord Gáis, which could not make MABS-specific figures available. In all, 2,126 utility bills were managed. Almost 1,600 payment plan solutions were put in place.</p>
+          <p eId="para_160"> From information circulated by the Commission for the Regulation of Utilities, it is noted that although increasing, only a small percentage of those in arrears are in repayment arrangements and successful completion rates of these plans are poor. MABS contends that repayment plans need to be affordable to the household to increase the success rate of these plans. </p>
+          <p eId="para_161"> On social welfare supports and income maximisation, income maximisation is central to the MABS service model. Advisers conduct comprehensive financial assessments to determine whether clients are receiving their full entitlement. By way of example, in analysing data of active clients in one region in 2026, 15% of active clients were assisted in accessing entitlements and other income supports. This is a significantly high percentage of clients who prior to coming to MABS were not availing of the supports available to them.</p>
+          <p eId="para_162"> When low-income households seek help, they can encounter gaps or delays in the social support system. Community welfare officers administer additional needs payments, ANPs, one-off supplementary payments for people who cannot meet exceptional expenses such as high utility bills, appliances, or urgent costs. Given our role in assisting clients in preparing documentation to support ANP applications, when the need is urgent MABS strongly supports the additional needs payments system as a vital safety valve for those in crisis and we recommend that the system is continuously monitored so that any administrative hurdles or delays are identified and then eliminated so that a person in energy arrears avoids falling into debt or loss of supply.</p>
+          <p eId="para_163"> On financial inclusion and financial literacy, MABS promotes financial inclusion by supporting individuals who may have limited access to mainstream financial services. This includes people on low incomes, those with a history of debt, or individuals who may be excluded from traditional banking systems. In 2025, MABS delivered 507 money management education events nationwide, including 302 education sessions reaching over 12,000 people directly and an estimated 45,000 individuals overall through public events, expos and media engagement. This achieved strong national coverage, with engagement among second and third level students, community groups, adult learners and individuals experiencing financial vulnerability.</p>
+          <p eId="para_164"> Education sessions consistently focused on budgeting, borrowing and cost of credit, savings promotion, scam and fraud awareness and improving understanding of MABS services. Targeted delivery ensured access for groups at higher risk of financial exclusion, including low-income households, migrants and IPAS residents, Travellers, people with disabilities, older people, prisoners, homeless service users and those experiencing mental health or addiction challenges.</p>
+          <p eId="para_165"> Feedback from MABS front-line services highlights that financial education must be accompanied by structural and policy supports to achieve lasting financial inclusion. Advisers report growing pressures linked to housing insecurity, energy poverty, rising borrowing costs and increased reliance on high-cost credit and buy-now-pay-later products, particularly among marginalised communities with limited access to mainstream banking and affordable financial products.</p>
+          <p eId="para_166"> The recommendations set out in section 2 of our pre-budget submission emphasise a preventative, inclusion-focused approach, including stronger homelessness-prevention measures, enhanced energy affordability protections, improved access to affordable credit and banking and reforms to debt resolution supports. These proposals align closely with the objectives of the national financial literacy strategy, recognising that improved financial knowledge must be matched with accessible, fair and consumer-friendly financial systems. </p>
+          <p eId="para_167"> On adult literacy and digital literacy, we adopt an inclusive communication style, ensuring that financial information is explained clearly and accessibly. Where literacy or digital challenges are identified, clients may be supported in completing forms, understanding financial documentation, or accessing online platforms. MABS also collaborates with complementary support services to ensure clients receive the additional educational assistance they may require.</p>
+          <p eId="para_168"> On financial influencers, the growing reliance on finfluencers reflects a shift away from traditional financial advice, partly because professional services are perceived as less accessible. However, the evidence suggests this trend can increase exposure to misinformation, heighten financial risk and contribute to poor outcomes. Finfluencers and influencer-style promotions are contributing to a shift in how Irish consumers access financial guidance, but the data points to substantial risks especially where advice is unregulated, promotional or fraudulent. Our belief in improved financial capability not only helps clients resolve immediate financial challenges but also reduces the likelihood of recurring debt, supporting long-term economic participation.</p>
+          <p eId="para_169"> On budgeting advice and supports, notably since Covid-19 increasing numbers of clients are presenting to MABS for support with budgeting. In 2025, 2,390 clients sought assistance to enhance their budgeting skills. This number was an 18% increase on 2024 and continues the increasing trend since the pandemic. This trend is a very welcome development as prevention is better than cure. Good budgeting skills enable clients to exit and-or avoid over indebtedness. As part of the MABS process all clients are provided with budgeting advice and guidance. </p>
+          <p eId="para_170"> Finally turning to high-cost credit and financial exclusion, at the lower end of the income spectrum, many individuals cannot access mainstream credit at all due to impaired credit history. They often turn to high-cost credit providers, who in Ireland can legally charge interest up to 48%, or to newer forms of high-cost credit like buy now, pay later, BNPL, services. There is an increasing trend in that direction. While these might cover a short-term need the interest rate eats up any income they might have, necessitating borrowing again, so that people get into a particular cycle. Certain marginalised groups have higher exposure to these forms of credit, partly due to financial exclusion. The “It Makes Sense” loan scheme through credit unions is something we seek to promote further. However, it is one product and MABS position is more needs to be done to provide affordable credit alternatives. Financial education can help, but education alone will not solve the problem if someone simply lacks the opportunity to access credit at a lower cost.</p>
+          <p eId="para_171"> MABS adopts an holistic and preventative approach to financial support, recognising that financial hardship is often interconnected with broader social and economic factors.</p>
+          <p eId="para_172">Through targeted interventions in areas such as today's topics, MABS empowers clients to achieve greater financial stability. We have a proven and trusted money advice process that encompasses education, advocacy and personalised guidance and positions MABS as a critical support to those within Ireland’s framework experiencing financial vulnerability.</p>
+          <p eId="para_173"> I thank members for the opportunity. We welcome any questions they might have.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_89">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_174">I thank Ms O'Hara for the comprehensive statement.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_90">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_175">I thank Ms O'Hara for the comprehensive report. I do not think there was anything left out. I could not see that there was anyway. I thank the witnesses for the work they do. From the local authority point of view, they recommend loads of people to go to talk to MABS, as does everybody else. It should be widely circulated that some interest rates could be up to 48%. It would not be known to the majority of people in this country that something like that can happen. It is interesting to see the buy now pay later one. That can be a recipe for disaster for people. The earlier MABS comes in, the better it is for all of us. That is something the witnesses should keep out there for people because it is the most important thing.</p>
+          <p eId="para_176"> What is the average waiting time for an initial face-to-face appointment with an adviser across the various offices?</p>
+        </speech>
+        <speech by="#" eId="spk_91">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_177">It is about a week to get an appointment, from the first contact to an appointment being set up.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_92">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_178">Even if someone walks in off the street.</p>
+        </speech>
+        <speech by="#" eId="spk_93">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_179">Yes.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_94">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_180">Well done. Fair play to the service. If there are delays in certain areas, what steps are taken to reduce waiting times?</p>
+        </speech>
+        <speech by="#" eId="spk_95">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_181">I can only speak to the region I have. If we have a longer waiting time in one region, we can use support from a different office to support people and reduce the waiting time. We also give clients the opportunity to deal with the service remotely. Although the majority of clients prefer face to face, some avail of that opportunity.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_96">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_182">Can a person use any MABS office in a county?</p>
+        </speech>
+        <speech by="#" eId="spk_97">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_183">Anywhere in the country.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_98">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_184">This can be very embarrassing for people, so that is great.</p>
+        </speech>
+        <speech by="#" eId="spk_99">
+          <from> Mr. Ger O'Brien<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_185">We have a national helpline as well.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_100">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_186">That is grand. In terms of debt relief notices or personal insolvency arrangements made by MABS, does it have a mechanism for measuring their success?</p>
+        </speech>
+        <speech by="#" eId="spk_101">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_187">There is a small take-up of the insolvency options, particularly the debt relief notice, which deals with lower levels of unsecured debt, and the debt settlement arrangement, which deals with amounts over €35,000 of unsecured debt. Once the debt relief notice is approved and goes through, there is a supervision period of three years, which we have advocated to be shortened. It is out of kilter with, say, bankruptcy, where the supervision period is 12 months. The success rate for those that go through is very high. Almost all of them go through and are successful.</p>
+          <p eId="para_188"> The difficulty arises where we identify clients who may be entitled to apply for a debt relief notice. Only about a third follow through to completion of the insolvency arrangement. About a third do not proceed by choice, generally because of risking access to credit. That is a significant barrier, as is the three-year supervision period. Most people are optimistic and believe their circumstances will improve. They would be required to make additional payments into the arrangement if that happened. The middle third do not follow through the process. That is our experience.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_102">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_189">How amenable are creditors to entering into arrangements? How often are these cases successful?</p>
+        </speech>
+        <speech by="#" eId="spk_103">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_190">In terms of unsecured debt, we find creditors are generally amenable to looking at arrangements and putting them in place. Progress is being made on utilities. A number of years back, customers would be given a very short window to try to address arrears. There is some movement to lengthen the period, which makes arrangements more successful.</p>
+          <p eId="para_191"> The mortgage side is about 25% of our clients. The code of conduct on mortgage arrears lists about 13 solutions. We would like to see all lenders having to offer all those solutions. What happens is they pick and choose and a solution that might work in a particular case may not be available from a particular lender. Then we are into the mortgage being unsustainable. We think some movements will happen there.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_104">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_192">Regarding rent arrears in local authorities, the first point of call is talking to MABS. Is MABS happy with the affiliation between local authorities, itself and the client?</p>
+        </speech>
+        <speech by="#" eId="spk_105">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_193">Our experience is it can vary from local authority to local authority. We try to build good working relationships with all local authorities but some are more successful than others.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_106">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_194">Has MABS seen cases where clients return having not successfully completed a previous arrangement?</p>
+        </speech>
+        <speech by="#" eId="spk_107">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_195">Yes. We looked at that last year in our region and found that about 50% of the people who return had not completed the process in the first instance. It is positive that they come back. We are doing a pilot in our region. We have a lot of documentation that we have in the past front-loaded. We are looking at putting that further down the process so the first meeting or two is about listening to what the client wants from MABS.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_108">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_196">The rate of return is high. Are there any trends behind that such as addiction to gambling or alcohol or whatever?</p>
+        </speech>
+        <speech by="#" eId="spk_109">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_197">No. That is probably something we need to look at. Last year we looked at those who came back. The main reason was they did not follow through the process in the first place but we have not analysed the underlying reasons.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_110">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_198">The Central Bank has recorded a downward trend in mortgage arrears for primary dwellings, which is welcome. Would MABS support that?</p>
+        </speech>
+        <speech by="#" eId="spk_111">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_199">There is a number of factors in there. The overall trend is certainly down in the number of arrears. There are 56,000 restructured mortgages reported every quarter by the Central Bank. We would contend that about 26,000 of those are non-permanent solutions, the biggest portion of which is split mortgages. That is about 23,000. With a lot of those mortgages, there is a lump sum to be addressed. We are 18 years on from 2008 and the financial crash, and that issue needs to be addressed. One of the positive things from all the restructurings is the vast majority of people are up to date with their repayment arrangements.</p>
+        </speech>
+        <speech by="#WilliamAird" eId="spk_112">
+          <from>Deputy William Aird<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_200">Have numbers attending MABS for assistance with mortgage arrears through the abhaile scheme fallen in recent years or do they remain consistent?</p>
+        </speech>
+        <speech by="#" eId="spk_113">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_201">Those figures would be pretty consistent with previous years.</p>
+        </speech>
+        <speech by="#SarahOReilly" eId="spk_114">
+          <from>Senator Sarah O'Reilly<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_202">I thank the witnesses for attending. As Deputy Aird said, they provide fantastic services. It is great the public can avail of these services. Generally, MABS is very successful but there are difficult cases. I am working with a few very difficult cases. Ms O'Hara said 23.3% of MABS cases involve mortgage debts. What is the number of actual cases?</p>
+        </speech>
+        <speech by="#" eId="spk_115">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:10:00+00:00"/></from>
+          <p eId="para_203">For 2025, that figure is 4,100. In 2024, it was 4,500 cases. Those are new clients who presented with mortgage issues.</p>
+        </speech>
+        <speech by="#SarahOReilly" eId="spk_116">
+          <from>Senator Sarah O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_204">Is that on an upward trajectory or is it going down?</p>
+        </speech>
+        <speech by="#" eId="spk_117">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_205">The figures I have here in front of me are for 2024 and 2025. There is a slight reduction in 2025 compared with 2024. Approximately 25% of our new clients presenting in 2024 were in mortgage arrears. That was 4,500 in 2024 and in 2025 it was 4,100, or 23% of our new clients presenting. There was a slight reduction.</p>
+        </speech>
+        <speech by="#SarahOReilly" eId="spk_118">
+          <from>Senator Sarah O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_206">The area I am going to focus on is families who may have their house sold to a vulture fund. I think it is the most important area for families in particular. When MABS advisers encounter what might be breaches of the code of conduct on mortgage arrears, anti-money laundering, data protection or other key breaches in enforcement by lenders or vulture funds, what are the advisers expected to do? Are they empowered to formally challenge or escalate dubious or unlawful conduct by lenders or vulture funds? Are they to continue on regardless? Do the witnesses understand the question I am asking?</p>
+        </speech>
+        <speech by="#" eId="spk_119">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_207">Yes. There are a couple of approaches we would take. First, we do have links and engage frequently with Banking &amp; Payments Federation Ireland, BPFI, the representative body for banks and non-banks. We are directly linked with the director of mortgages there and have frequent meetings where we have the opportunity, if there is a particular trend, to address that with them. For example, two of us have a meeting with the non-banks next Tuesday to address any trend issues. If there are specific issues, then the adviser is empowered in terms of advice to the client and outlining whatever process of appeal or otherwise is available to them to try to challenge the issues. MABS advisers are not legal advisers, so we have to bear that in mind. We have boundaries in place. If there is something obvious and they come across it, they will provide the client with advice and support. That may be support up to an appeal to the Financial Services and Pensions Ombudsman, which we do as well. As I said, we highlight to the umbrella groups what trends or issues we are encountering.</p>
+        </speech>
+        <speech by="#SarahOReilly" eId="spk_120">
+          <from>Senator Sarah O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_208">Can MABS feed into policy?</p>
+        </speech>
+        <speech by="#" eId="spk_121">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_209">MABS Support is one of the support companies available to us and working alongside us. In MABS Support there is a social policy division. If we identify something trend-wise, we will work with MABS Support to gather the data and utilise the professionals within MABS Support to escalate to whomever we need to escalate to.</p>
+        </speech>
+        <speech by="#SarahOReilly" eId="spk_122">
+          <from>Senator Sarah O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_210">If an adviser felt that a vulture fund or a lender had done something unlawful, who would they escalate to?</p>
+        </speech>
+        <speech by="#" eId="spk_123">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_211">That would be the Central Bank, because they are all regulated.</p>
+        </speech>
+        <speech by="#SarahOReilly" eId="spk_124">
+          <from>Senator Sarah O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_212">MABS does feed into the Central Bank.</p>
+        </speech>
+        <speech by="#" eId="spk_125">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_213">Yes, we do. </p>
+        </speech>
+        <speech by="#SarahOReilly" eId="spk_126">
+          <from>Senator Sarah O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_214">I know this is only opinion, but in Ms O'Hara's opinion, has the advocacy role diminished since MABS came in under citizens information?</p>
+        </speech>
+        <speech by="#" eId="spk_127">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_215">I joined MABS in 2018 when the restructuring occurred. It has never been suggested to me in almost eight years that the MABS role has diminished at all. I would say it has been further strengthened in a lot of areas, for example with the personal insolvency legislation, as Mr. Doherty highlighted. We would like to see the review of the Personal Insolvency Act undertaken. That has been outstanding since, I think, 2019. We would like an opportunity to feed into that. I would not suggest at all that the advocacy role in MABS has been diminished, no.</p>
+        </speech>
+        <speech by="#SarahOReilly" eId="spk_128">
+          <from>Senator Sarah O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_216">Just to be clear, Ms O'Hara does not think it would ever be the case that an adviser could be at risk at enforcing something that is illegal.</p>
+        </speech>
+        <speech by="#" eId="spk_129">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_217">Our advisers are not legal advisers. </p>
+        </speech>
+        <speech by="#SarahOReilly" eId="spk_130">
+          <from>Senator Sarah O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_218">I know that.</p>
+        </speech>
+        <speech by="#" eId="spk_131">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_219">As I suggested, like all of us, in that role they have boundaries. We will certainly do whatever we can ourselves in our role, whether we are money advisers or dedicated mortgage arrears advisers. If something is beyond what we can advise on and beyond our boundaries, we will then provide a roadmap for that client to pursue whatever they need to pursue. We need to be careful about giving advice where we are not entitled to do so.</p>
+        </speech>
+        <speech by="#SarahOReilly" eId="spk_132">
+          <from>Senator Sarah O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_220">I am finding that borrowers are repeatedly assured that even where loans were sold, their rights, particularly the code of conduct of mortgage arrears, are fully protected. Is MABS finding any evidence to the contrary?</p>
+        </speech>
+        <speech by="#" eId="spk_133">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_221">I am not aware of anything to the contrary of that where the rights are not being protected. What we do find sometimes, which comes down to financial literacy, is that there is a lack of understanding of what arrangements individuals might have had with the original bank, let us say, before the loan is sold on. We do see that from time to time, where a mortgage-holder may be of the view that they have got something particular in place, let us say a five-year fixed interest rate mortgage that cannot be reviewed without a financial review in five years' time. Sometimes the devil is in the detail, and it may be that it is a variable rate rather than a fixed rate, that type of thing. Within my regions, I have certainly not seen anything that is not within the rights. It may not be what I want and we certainly do see cases where, from the point of view of the financial literacy piece, people do not fully understand what original alternative repayment arrangement, ARA, they had with the bank in the first instance. </p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_134">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_222">We are out of time now. Deputy O'Reilly is next.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_135">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_223">I apologise for not being here earlier. I had to speak in the Dáil but I had a chance to read the opening statement before I came in. I have a couple of questions. The document refers to 7,461 new clients in 2025. How is this year by comparison? Are the figures broadly similar, up or down? Will the witnesses offer an explanation for any changes?</p>
+        </speech>
+        <speech by="#" eId="spk_136">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_224">Across the country, new client numbers are up 16% this year, in January 2026 versus January 2025.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_137">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_225">That is what I suspected. The document MABS gave us says that 26.2% of those cases comprise people presenting with utility and rent arrears. I suspect I know the answer to this question but I will ask it anyway so the experts can agree with me and I might think I am right. Did the withdrawal of energy credits have an impact on that, whereby it pushed up the numbers of people attending? Would I be right in saying it did?</p>
+        </speech>
+        <speech by="#" eId="spk_138">
+          <from> Mr. Ger O'Brien<recordedTime time="2026-02-18T11:20:00+00:00"/></from>
+          <p eId="para_226">It is probably too early to tell, to be honest. The level of referral is very high anyway. We know what the figures are. On the role MABS is playing in helping people, the significant thing it is doing is managing our stakeholders, in other words the energy suppliers themselves, in terms of hardship funds. The hardship funds that are in place are with Electric Ireland, which has a central application system that comes initially from MABS services countrywide and then through us in MABS Support. The applications are ferried on to the energy providers and they make a decision as to what amount of credit or writedown on the arrears they will give. On hardship funds, to give the Deputy feedback from the front line, a MABS money adviser in Cavan said a credit to a family's energy account was life-changing. A money adviser in Leitrim said the hardship fund has been a fantastic support to many of their clients. A better one, if we could call it that, from a MABS client, describes getting fantastic news as they had agreed to write off the balance in this case. They continue to pay weekly, which is a crucial part of what MABS does. </p>
+          <p eId="para_227">My strap-line at the moment is that "B" stands for budgeting advance. We will look forensically at budgets. We go through every part of a budget, not just for energy but also for secured and unsecured debt and the proposal that will hit that creditor, or be delivered to the creditor. We do not hit creditors; that was a bad choice of phrase-----</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_139">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_228">I understand the point Mr. O'Brien is making. I will just drill down into that a little. On energy specifically, because it comes across my desk quite often now in a way it did not for a while, it is now one of the top issues that come through my door. I appreciate there are hardship funds and so on, but a lot of the energy companies try to move people onto meters, be they hardship meters or "voluntary" meters. I am doing the bunny quotes for the benefit of anyone listening and not watching. We already pay the highest electricity rates in Europe, but these people are paying the highest of the high rates. From a budgeting perspective, how can MABS help people to get the cheapest form of energy to heat their homes? A person came into my office a few weeks ago. She was a young woman with two children and no family support and she had run out of credit in the meter. What do people do? They go around the corner to the community welfare officer. She was told to fill out a form, but her house was going to be cold that night. I spoke to her subsequently. We sorted that out and when she came back into the office I had a conversation with her. I looked at what she was paying for her energy. Surely as a budgeting tip, the first thing people should be able to do is access the cheapest form of energy. It is all the same when it comes out of the plug. The only difference is how much people pay for it. Is that something MABS has encountered?</p>
+        </speech>
+        <speech by="#" eId="spk_140">
+          <from> Mr. Ger O'Brien<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_229">Yes, straight off the front line again. We have good relationships with the energy suppliers at senior executive level, and senior manager level in the case of Electric Ireland, which has more than 50% of the market. We met its representatives yesterday and brought up that very point. We will be taking that point forward with Electric Ireland.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_141">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_230">People who are on the vulnerable persons register technically do not get disconnected, but if they are on a meter, they do, because they have no-----</p>
+        </speech>
+        <speech by="#" eId="spk_142">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_231">They self-disconnect. That is the problem.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_143">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_232">I call them micro-disconnections, because they are never for longer than a day or two, but the house is still cold. People still cannot heat the home or power their wheelchair or all these things. That seriously needs to be looked at.</p>
+          <p eId="para_233"> In the experience of MABS, do people experience these micro-disconnections? We send people to the the Society of St. Vincent de Paul, the community welfare officer or MABS and so on, but in the moment they need the energy. I am glad MABS has raised it with the energy companies. I have also raised it with the Minister and I will continue to do so, because those micro-disconnections will never appear on a spreadsheet, but people are still cold. I have met many people in that situation and they need the capacity to turn the meter back on in the short term and, second, they need to get onto the most cost-effective tariffs. I do not believe, notwithstanding the good relationship MABS has with the energy providers, that the people who can least afford to pay for energy are paying the least. They are paying the most, in my experience.</p>
+        </speech>
+        <speech by="#" eId="spk_144">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_234">There are a number of things we can do in budgeting and pointing people to look at changing supplier to get reduced rates. The other thing they can do is average bill paying. Perhaps there should be more of an onus on the suppliers to provide information to people because I could not say what my average electricity bill is. For budgeting, having that knowledge would be huge and an opportunity. Equally, where there are reductions and contracts end, the onus should be on the supplier to tell people their contracts are at renewal point and that it has a better offer potentially available. That information would be useful.</p>
+          <p eId="para_235"> The other point the Deputy made is about accessing exceptional needs payments. Since that has gone digital, it is not as instantaneous, so there is a gap when money is not available.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_145">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_236">Yes, it is about that gap.</p>
+        </speech>
+        <speech by="#" eId="spk_146">
+          <from> Mr. Ger O'Brien<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_237">There is emergency credit on a pay-as-you-go meter.</p>
+        </speech>
+        <speech by="#LouiseOReilly" eId="spk_147">
+          <from>Deputy Louise O'Reilly<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_238">There is, but the problem is when it runs out.</p>
+        </speech>
+        <speech by="#PeterRoche" eId="spk_148">
+          <from>Deputy Peter Roche<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_239">I thank the witnesses for being here. Earlier we had an engaging discussion with the Citizens Information Board and MABS is complementing that. I am trying to put forward the person in a financial crisis. Their heads are in a spin because the ESB bills are coming and there is talk of disconnection. There are water charges, food to put on the table and all the stuff people have to do to run a house day to day and week to week. They have other responsibilities as well. They may have children in school and so on. Interestingly, I dealt with a situation a few weeks ago where this was the case and I found it difficult to know where to direct that person. When we had the discussion with the Citizens Information Board, I thought I should have sent him there. Then listening to MABS, I thought that was where I should have sent him. The person had been to the social welfare officer. He needed around €1,000 to fix himself, if you like, to get rid of all the bills and he would be emotionally attached again, but he could not for the life of him get his hands on that kind of money. When people like that present to MABS, what does it say to them? I read in the statement about education and informing people about the available supports, but with the best will in the world, when people are in a frenzy or financial predicament, the last thing they want to hear is financial advice. They want to get their hands on the money to get rid of these bills. Am I right to think that?</p>
+        </speech>
+        <speech by="#" eId="spk_149">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:30:00+00:00"/></from>
+          <p eId="para_240">We got some feedback from one of our advisers who mirrored exactly what the Deputy said. The cases coming in are complex. People are on low incomes and are very good at budgeting the income they have. Their mortgages and personal loans are up to date, but they are struggling to put food on the table and keep the electricity bill paid. On the other end, there are people in poverty, primarily those who are dependent on social welfare, and the bills are just getting away from them because they do not have enough to cover them. It is difficult. That is one of the things our advisers constantly say to us, that the cases have become much more complex, in the context that it is much more difficult to find solutions for those cases. We look at exceptional needs payments or the Society of St. Vincent de Paul and the payments have been removed somewhat with the CWO not being available to people easily. It is a difficult thing to deal with and all we can do is try to advise people to look at how they might reduce a utility bill or, as an alternative where there is personal debt, reduce how much is being paid on that. The counter-argument to that is that they would be damaging their credit rating, which might have an impact on them getting additional credit down the road.</p>
+          <p eId="para_241"> In some respects, we need everyone involved in finding the solution. To come back to the previous points about offering people lower energy rates, most people's contracts roll over and if there are lower electricity rates available, they are not made available to them. The issue with credit facilities is that poor people pretty much always pay more. We need a universally available credit facility to be available to people on low incomes at a reasonable rate so they are not paying 48% because that is eating a huge chunk of income that could be used more effectively elsewhere. I take the Deputy's point, however. Our advisers are finding it very difficult as well to manage these cases.</p>
+        </speech>
+        <speech by="#PeterRoche" eId="spk_150">
+          <from>Deputy Peter Roche<recordedTime time="2026-02-18T11:40:00+00:00"/></from>
+          <p eId="para_242">One of the things we all plead for is what could be described as a one-stop shop for people who are in that kind of predicament. My local town is blessed to have outlets run by Citizens Information Board and MABS. Social welfare offices, the Society of St. Vincent de Paul and all of that are in the town too, which is fantastic. For someone in it a bit of a crisis, however, it would be lovely to have a one-stop shop where they could speak to a representative who could advise or move them over to the MABS people, the Society of St. Vincent de Paul or the Department of Social Protection. There is nothing more debilitating or annoying for someone in that predicament than to have to go from one institution to the other, finding it extremely clumsy and awkward. They have to explain themselves a thousand times and they come away bereft because they have not reached the point they wanted to get to.</p>
+        </speech>
+        <speech by="#" eId="spk_151">
+          <from> Mr. Ger O'Brien<recordedTime time="2026-02-18T11:40:00+00:00"/></from>
+          <p eId="para_243">MABS is as close to a one-stop shop that you will get. It has strong ties with the community. The Citizens Information Board complements MABS. It is a good idea for such people to inform themselves by looking at the website, which has correctly received high praise by all here today, and then present to MABS. MABS has good relationships with all kinds of creditors and it deals with secured debt, banks, mortgages, credit unions, unsecured debt and utility companies, as well as local authorities in cases where people live in rented accommodation. A MABS adviser can look at the situation holistically. </p>
+          <p eId="para_244"> I hear what the Deputy said. It is natural for a person to feel like throwing the thing up in the air. A MABS adviser will bring them in, make them feel welcome and go through their situation meticulously and empathetically. For example, he or she will explain that the individual has more expenditure than income, which is a straightforward enough process. In that situation, the individual must either lower the expenditure, so they are breaking even, or increase their income. That is where income maximisation comes in. The Citizens Information Board has explained it very well on its website, and the Citizens Information phone service, CIPS, is very good in that regard too, as is MABS. We are all good at this. Better again is to both lower expenditure and increase income, which will bring the individual in the opposite direction. It is tough but that is what we do. It is tough work but it is carried out empathetically. </p>
+          <p eId="para_245"> Mr. Doherty’s point about the credit rating is a good one, but something has to give. We cannot have a perfect situation. In MABS, we prioritise debt. The first thing is keeping a roof over someone’s head. The next is keeping the heat and lights on so they can cook some food. They are the top two priority debts. Then it is secondary debt, which is basically unsecured bank debt. It could be credit union debt. Basically, we say to the creditors that Patricia, Pat or Pat Ann Patricia can only pay a certain amount of cent per euro.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_152">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-02-18T11:40:00+00:00"/></from>
+          <p eId="para_246">I thank the witnesses for coming in. I appreciate their being here, providing information and going through it with us. MABS plays a critical role in society. When I speak to constituents, and also more generally to people around the country, I am concerned that financial literacy in general is not very high. It can be hugely problematic in certain communities and low-income groups in particular. In MABS’ opening statement, I was glad to hear remarks about financial recovery and inclusion being major things it is trying to do, particularly for people on low incomes. I also note the number of people presenting with cost-of-living issues is approximately 7,000 people or about 41% of the new clients MABS receives. That is stark in the context of the cost-of-living crisis more generally. It is something on which I have been quite active. </p>
+          <p eId="para_247"> I am also glad two other points were mentioned, namely, financial influencers and high-cost credit, as MABS calls it. I call it predatory lending. There is a question in this regard. Domestic credit in Ireland is one of the lowest as a percentage of GNI* or as a percentage of GDP in the developed world. We are not as familiar with it in some ways. People will often get themselves into positions where they are going towards an unsecured bank loan with a high interest rate or predatory lending with loan sharks, informal loans and all that kind of stuff. That gets to the heart of this financial literacy question. When that is combined with a severe misinformation and disinformation issue with financial influencers on social media, people can get themselves into very difficult positions very quickly. I wish to hear about the role of MABS and what it does to communicate with people when they are in these precarious positions, how they might get themselves out of them and how it educates them on some of these issues when they are in them. What should we be doing as a country to educate people on some of these ideas? What should we be saying publicly to people about financial influencers, predatory lending and when people should and should not take out credit? I am conscious that there is a dearth of information outside of the MABS. There is a struggle to arm people with the information to understand that while it may sound great to get €1,000 or €10,000 at a high interest rate, it is absolutely going to destroy them. Will the witnesses comment on that concept?</p>
+        </speech>
+        <speech by="#" eId="spk_153">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:40:00+00:00"/></from>
+          <p eId="para_248">We are working with the CIB on a creditor strategy for the next number of years. We were brought into Grant Thornton. Some of the suggestions we had are that MABS should perhaps have its own finfluencers who can give reliable and accurate information to counter what is available on social media. We certainly encourage the regulation of that sector to ensure that the information is as accurate as can be and that if people are selling product or whatever, it is clearly highlighted. I have seen some cases recently where people were not taken up because that was not the case. </p>
+          <p eId="para_249"> Generally, there is a cohort of people who will not be on social media. We need to have some sort of programme on our national airwaves that reaches that particular group. We see things like “Ear to the Ground” for the farming sector, and maybe we can have something like that. There is definitely a huge knowledge deficit in literacy generally, particularly financial literacy. We had seen that in our work during the crisis when people came to us with complex mortgages and they had no idea what they entered into. It equally extends across the board, however. </p>
+          <p eId="para_250"> Generally, as a society, as I mentioned earlier, there is a need for a low-cost credit savings product to be available and easily accessible to give people alternatives, particularly for those who cannot access mainstream products.</p>
+        </speech>
+        <speech by="#" eId="spk_154">
+          <from> Mr. Ger O'Brien<recordedTime time="2026-02-18T11:40:00+00:00"/></from>
+          <p eId="para_251">In terms of adult literacy, the definition of "literacy" is all of the foundational skills, or what used to be called the three “Rs” at my age – reading, writing and arithmetic - as well as technology. It is also about people having confidence. This comes from our specialist, Ms Kate Fitzpatrick, who is in the Public Gallery. She has armed me with this information. People have to have the confidence to use it. Therefore, it is about how we get that confidence into people. The members of the committee are the policymakers. </p>
+          <p eId="para_252"> Adult literacy is certainly a hidden driver in financial exclusion. Low literacy will increase the risk of arrears, etc. We urge plain language communication across the whole State sector. In certain sections of society, there are two forms, which is an attempt to cater for someone who might not be as literate as other people. There should just be one form that everyone uses and caters for all sections, however. That is a recommendation from Ms Fitzpatrick. </p>
+          <p eId="para_253"> When it comes to assisted digital support, while digitalisation is great, it cannot be done in isolation or at the expense of face-to-face support.</p>
+          <p eId="para_254">Face-to-face services and paper options have to remain part of a solution for people as well.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_155">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_255">Could Mr. O'Brien give a sense of the kinds of cases that are coming to him in this predatory lending world? What is the most egregious? What is the spectrum and how many people are presenting with those kinds of situations?</p>
+        </speech>
+        <speech by="#" eId="spk_156">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_256">It is an interesting question the Deputy asks. On numbers, people will come to us and the two forms of credit they do not initially talk to us about are credit cards and buy now, pay later situations. Generally speaking, people do not see buy now, pay later offers as a form of credit. The reason for that when we dig into it is that on most online platforms, it is the default method of payment. People think I am just paying for it this way. They do not connect it with a credit product. That is the first issue.</p>
+          <p eId="para_257"> Therefore, if they are heavily reliant on buying goods or services through that type of platform and we talk to them about loans and that type of thing, they do not equate it in the same language. Credit cards are the same. Quite often, the credit card is the last thing I tell you about. It is not because I am hiding it from you because even though I owe €10,000 but I am paying my minimum payment every month, I do not see that as a problem for me. I am not understanding it. I understand it when my money adviser goes through the process and outlines it for me and identifies this is what it is actually costing me. However, because I am keeping that wolf from the door and paying the minimum, I do not see that as an issue.</p>
+          <p eId="para_258"> There is more and more of a reliance on buy now, pay later. A couple of years ago, MABS highlighted the increase in availability of BPNL. Now, it can be seen everywhere. You can go into a garage and get your car serviced on a buy now, pay later model. It is absolutely everywhere. There is a lack of understanding of what we can do. MABS needs a greater presence on social media because there is a sector of society we are not reaching through that. Much in the same way Mr. Doherty highlighted the ear to the ground type scenario, we need to increase our accessibility in the digital age we are in. Support in doing that would bring greater rewards.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_157">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_259">I will actually bring up with the Minister the need to run those kinds of information campaigns. Ms O'Hara is totally right on the buy now, pay later model. I see it all of the time when I am checking out something online. Klarna is one of the companies in particular. That is not to say this should not be available to people if they want to pursue it.</p>
+          <p eId="para_260"> At that point of them being offered, there is not any information about what is the downside and here is the thing that can get people into a load of trouble, particularly those who have that low level of financial literacy. As Ms O'Hara said, they are paying the minimum payment and getting on with it. They can get themselves into some very deep trouble. In some ways, this is interlinked with the cost-of-living crisis as previous Deputies have said, such as arrears relating to electricity. When you have so many of those competing interests in terms of creditors and you just have leaned into it, it can be a very deep hole to try to get yourself out of, even with the best will in the world. We need to work on that.</p>
+        </speech>
+        <speech by="#" eId="spk_158">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_261">I have a very quick point on what the committee can do. The three literacies, adult literacy, financial literacy and digital literacy, are interconnected and inseparable. The key message is education must be accessed by accessible systems. We have to make it possible for people to access and navigate the systems successfully. Moving one is not enough. The three literacies must move in tandem.</p>
+        </speech>
+        <speech by="#" eId="spk_159">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_262">One thing that could be done is to teach it in the schools so it is given there. From my knowledge, lending literacy is probably dealt with in home economics, which is a minority subject. It should be one of the core subjects and taught right through the system for the five or so years people are in school. There is a huge deficit out there that needs to be addressed. Let us start with the younger generation where we have a captive audience.</p>
+        </speech>
+        <speech by="#EoinHayes" eId="spk_160">
+          <from>Deputy Eoin Hayes<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_263">I could not agree more. I studied my first business subject when I was 25 in a master's programme and I had no idea what credit was before that. I went to college and everything. I consider myself a fairly educated person but-----</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_161">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_264">That was only a couple of years ago. On my own behalf and before we run out of time, I thank MABS so much. When I was elected as a TD in the previous November, one of the first envelopes that came in the door was from the local MABS co-ordinator who had provided me with plenty of material for my office. It is great to see there is collaboration with public representatives throughout the political spectrum. I appreciate the offer of sincerity and opportunity to meet with people in different constituencies. It is very good and it is great to see so much positive activity.</p>
+          <p eId="para_265"> Following on from Deputy O'Reilly's point about the energy companies, I know Mr. O'Brien said he met their representatives. What is the next step? That will be a huge step to put forward. Public representatives from all sides of the House are very anxious that we have that conversation about charging people the highest level of energy costs and their BER rating. Someone came into my office recently who was being charged 21 cent per unit. The next person who came in was being charged 46 cent per unit. There is a huge disparity in the price of electricity from energy company to energy company. I would be encouraged to see if that could be progressed further.</p>
+        </speech>
+        <speech by="#" eId="spk_162">
+          <from> Mr. Ger O'Brien<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_266">We will. To give a better understanding of what MABS is doing in the energy space at ground level, we meet the energy companies - Electric Ireland, Bord Gáis, SSE Airtricity, Energia and PrepayPower - regularly. Those are our monthly meetings - at a minimum. We are always pressing the case. We can make immediate impacts through hardship funds. That is where a lot of the energy goes. It is really about getting that credit onto the account and getting the arrears looked after that way. It is hopefully done in tandem with an application to a community welfare officer. That will get the debt down as well.</p>
+          <p eId="para_267"> In our pre-budget submission to the Department, we proposed that hardship funds receive matching funding. If the energy companies are putting in this, would the Department of Social Protection, through the community welfare officers and additional needs payments, match that funding? It would make a huge difference to people. It would be massive. To give a couple of our clients very quickly, very common in the stats on the hardship fund are people with health difficulties. It is somewhere around 40% of applicants and 45% are social welfare recipients. That goes to show the price of energy. Energy poverty is about three things: the price of energy, the income of the person and the quality of the stock.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_163">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_268">On prepay meters in particular, is there any advance on the charge per unit for that from the energy providers?</p>
+        </speech>
+        <speech by="#" eId="spk_164">
+          <from> Mr. Ger O'Brien<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_269">Electric Ireland would counter that by saying there is an enduring discount for switching to prepay because there is. You have to take each individual case as it comes. There is an enduring discount for switching over.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_165">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_270">That is fair enough.</p>
+        </speech>
+        <speech by="#" eId="spk_166">
+          <from> Mr. Ger O'Brien<recordedTime time="2026-02-18T11:50:00+00:00"/></from>
+          <p eId="para_271">There is also smart pay as you go now as well. If you have a smart meter, which most people in the country do, a flick of a switch will change that to pay as you go and customers get their enduring discount. The companies will come back to them on that one.</p>
+          <p eId="para_272"> Of those using the hardship fund, 45% are on social welfare and 41% have health issues. That goes to show who they are. We have a huge number of people in electricity arrears at 300,000. On Electric Ireland's hardship fund, 41% of recipients have health problems. Patricia's husband had a heart attack. Pat's wife had a stroke. There are children with autism. There are costs there and 18% are on a low, fixed income and 3% are in redundancy, which is perfectly understandable in a country of full employment.</p>
+          <p eId="para_273">It is a redundancy. I thank my colleague Gordon Rumley who is sitting in the Gallery. He is our social policy research executive and he has interrogated those figures.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_167">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T12:00:00+00:00"/></from>
+          <p eId="para_274">My final question on the “It Makes Sense” loan scheme with the credit unions. It is mentioned quite strongly in the opening statement. Given the fact that there is so much availability of cash and credit within credit unions, how available is that loan and how publicly known is it? I have not heard about it until today. It is an important one to raise.</p>
+        </speech>
+        <speech by="#" eId="spk_168">
+          <from> Ms Michelle O'Hara<recordedTime time="2026-02-18T12:00:00+00:00"/></from>
+          <p eId="para_275">It is not as available as it could be. There is a choice on behalf of credit unions whether to make it available. The information surrounding it is not as great as it should be either. It can be a solution but in our region we would not hear of a huge number of clients who have said-----</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_169">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T12:00:00+00:00"/></from>
+          <p eId="para_276">Has MABS spoken to the credit union movement about it?</p>
+        </speech>
+        <speech by="#" eId="spk_170">
+          <from> Mr. Michael Doherty<recordedTime time="2026-02-18T12:00:00+00:00"/></from>
+          <p eId="para_277">No. We have limited resources so trying to maintain relationships with all stakeholders is quite difficult. The relationship with the credit union is probably one that has fallen behind a little bit. It is one we need to revisit.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_171">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T12:00:00+00:00"/></from>
+          <p eId="para_278">It may be an opportunity for them today to have that discussion.</p>
+        </speech>
+        <speech by="#" eId="spk_172">
+          <from> Mr. Ger O'Brien<recordedTime time="2026-02-18T12:00:00+00:00"/></from>
+          <p eId="para_279">On financial inclusion, we were approached by both the Irish League of Credit Unions and the Credit Union Development Association, CUDA. There is a possibility of going in wearing one hat and opening a conversation on another thing.</p>
+        </speech>
+        <speech by="#" eId="spk_173">
+          <from> Mr. Graham Long<recordedTime time="2026-02-18T12:00:00+00:00"/></from>
+          <p eId="para_280">To add to that, my understanding is that there is interest in the credit union movement at the moment around low-cost loans and we have been approached to engage with the MABS companies gathering information on potential products.</p>
+        </speech>
+        <speech by="#JohnPaulOShea" eId="spk_174">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T12:00:00+00:00"/></from>
+          <p eId="para_281">I thank everybody for their contributions. I thank Ms Mitchell, Ms O'Connor, Mr. Long, Mr. O'Brien, Ms O'Hara and all the team from MABS, the Citizens Information Service and the Citizens Information Board, including those in the Gallery, for their attendance today. I thank them for their contributions to the meeting and for providing the briefing materials in advance. We appreciate it. It has been an interesting topic to discuss. I am glad we brought the witnesses before the committee. It gave us many insights into what our job is for the next 12 months and how we proceed in terms of policy.</p>
+        </speech>
+        <summary eId="sum_8"> The joint committee adjourned at 12.02 p.m. until 9.30 a.m. on Wednesday, 4 March 2026.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

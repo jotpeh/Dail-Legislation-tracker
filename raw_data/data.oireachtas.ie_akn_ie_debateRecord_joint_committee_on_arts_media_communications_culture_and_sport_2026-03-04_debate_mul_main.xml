@@ -1,0 +1,1635 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_arts_media_communications_culture_and_sport/2026-03-04/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_arts_media_communications_culture_and_sport/2026-03-04/debate"/>
+          <FRBRdate date="2026-03-04" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_arts_media_communications_culture_and_sport"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_arts_media_communications_culture_and_sport/2026-03-04/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_arts_media_communications_culture_and_sport/2026-03-04/debate/mul@"/>
+          <FRBRdate date="2026-03-04" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_arts_media_communications_culture_and_sport/2026-03-04/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_arts_media_communications_culture_and_sport/2026-03-04/debate/mul@.akn"/>
+          <FRBRdate date="2026-03-13" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="AlanKelly" href="/ie/oireachtas/member/id/Alan-Kelly.S.2007-07-23" showAs="Alan Kelly"/>
+        <TLCPerson eId="EvanneNiChuilinn" href="/ie/oireachtas/member/id/Evanne-Ní-Chuilinn.S.2025-01-29" showAs="Evanne Ní Chuilinn"/>
+        <TLCPerson eId="FionntanOSuilleabhain" href="/ie/oireachtas/member/id/Fionntán-Ó-Súilleabháin.D.2024-11-29" showAs="Fionntán Ó Súilleabháin"/>
+        <TLCPerson eId="GarretAhearn" href="/ie/oireachtas/member/id/Garret-Ahearn.S.2020-03-30" showAs="Garret Ahearn"/>
+        <TLCPerson eId="JoannaByrne" href="/ie/oireachtas/member/id/Joanna-Byrne.D.2024-11-29" showAs="Joanna Byrne"/>
+        <TLCPerson eId="MalcolmByrne" href="/ie/oireachtas/member/id/Malcolm-Byrne.D.2019-11-29" showAs="Malcolm Byrne"/>
+        <TLCPerson eId="MichealCarrigy" href="/ie/oireachtas/member/id/Micheál-Carrigy.S.2020-03-30" showAs="Micheál Carrigy"/>
+        <TLCPerson eId="PeterChapCleere" href="/ie/oireachtas/member/id/Peter-'Chap'-Cleere.D.2024-11-29" showAs="Peter 'Chap' Cleere"/>
+        <TLCPerson eId="SineadGibney" href="/ie/oireachtas/member/id/Sinéad-Gibney.D.2024-11-29" showAs="Sinéad Gibney"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM EALAÍONA, MEÁIN, CUMARSÁID, CULTÚR AGUS SPÓRT</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Arts, Media, Communications, Culture and Sport</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-03-04">Dé Céadaoin, 04 Márta 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-03-04">Wednesday, 04 March 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 12:30 p.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 12:30 p.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#JoannaByrne">Joanna Byrne</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#GarretAhearn">Garret Ahearn</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#MalcolmByrne">Malcolm Byrne</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#AlisonComyn">Alison Comyn</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#MichealCarrigy">Micheál Carrigy</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#EvanneNiChuilinn">Evanne Ní Chuilinn.</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#PeterChapCleere">Peter 'Chap' Cleere</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#SineadGibney">Sinéad Gibney.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">I láthair / In attendance: Deputy Fionntán Ó Súilleabháin.</summary>
+          <summary eId="sum_5">
+            <person as="#Chair" refersTo="#AlanKelly">Teachta / Deputy Alan Kelly sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Non-Governing Bodies and Supports for Minority Sports: Discussion<recordedTime time="2026-03-04T12:30:00+00:00"/></heading>
+        <speech by="#AlanKelly" eId="spk_1">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T12:30:00+00:00"/></from>
+          <p eId="para_11">Apologies have been received from Deputy Brian Brennan.</p>
+          <p eId="para_12"> Today's meeting has been split into two sessions and has been convened to continue the committee's scrutiny of matters relating to Sport Ireland's role in engagement by non-governing bodies, NGBs, and supports for minority sports. This is, for now, our final meeting on this topic.</p>
+          <p eId="para_13"> I welcome the following witnesses: from the Department of Culture, Communications and Sport, Mr. Cian Ó Lionáin, assistant secretary for sport, and Mr. Ciarán Shanley, principal officer, sports policy; and from Sport Ireland, Dr. Úna May, CEO, Mr. Paul McDermott, director for high-performance and national governing bodies, and Mr. Liam Harbison, director of the Sport Ireland Institute.</p>
+          <p eId="para_14"> The format of this meeting is usually such that I would invite witnesses to deliver an opening statement, but we will actually dispense with that because we only have an hour and will take the statements as read. Instead, we will have questions from committee members. Is that agreed? Agreed.</p>
+          <p eId="para_15"> Before we move to today's discussion, I would like to clarify some limitations in relation to parliamentary privilege and the practice of the Houses as regards references witnesses make to other persons in their evidence. The evidence of witnesses physically present or who give evidence from within the parliamentary precincts is protected pursuant to both the Constitution and statute by absolute privilege in respect of the presentations they make to this committee. This means that they have an absolute defence against any defamation action for anything they say at the meeting. However, they are expected not to abuse this privilege, and it is my duty as Chair to ensure that this privilege is not abused. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed by me to discontinue their remarks. It is imperative that they comply with any such direction.</p>
+          <p eId="para_16"> Members are reminded of the long-standing parliamentary practice to the effect that they should not comment on, criticise or make charges against a person outside the Houses or an official either by name or in such a way as to make him or her identifiable.</p>
+          <p eId="para_17"> We will commence questions.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_2">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:30:00+00:00"/></from>
+          <p eId="para_18">I welcome the guests and thank them for their statements.</p>
+          <p eId="para_19"> The Department has given the committee two updated statements, so three in total, with the last one arriving two hours ago, which is quite late. What is the difference in the updated statements? Why the change?</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_3">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T12:30:00+00:00"/></from>
+          <p eId="para_20">The Senator has four minutes.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_4">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:30:00+00:00"/></from>
+          <p eId="para_21">Yes, and I ask the officials to give brief answers, if they can. Have the Department officials seen the statements by Sports Ireland previous to this meeting?</p>
+        </speech>
+        <speech by="#" eId="spk_5">
+          <from> Mr. Cian Ó Lionáin<recordedTime time="2026-03-04T12:30:00+00:00"/></from>
+          <p eId="para_22">Very simply, the reason for the updated statements is we had two typos, which we spotted - just a wrong year and a wrong number. Yes, I saw a copy of Sport Ireland's statement this morning.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_6">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:30:00+00:00"/></from>
+          <p eId="para_23">Has any change been made to the Department's statement based on what Mr. Ó Lionáin saw in Sports Ireland's statement?</p>
+        </speech>
+        <speech by="#" eId="spk_7">
+          <from> Mr. Cian Ó Lionáin<recordedTime time="2026-03-04T12:30:00+00:00"/></from>
+          <p eId="para_24">No.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_8">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:30:00+00:00"/></from>
+          <p eId="para_25">My next questions are for Sport Ireland. I was on its website this morning and looked at its annual reports. It has not published its 2024 annual report. When is that due to be published?</p>
+        </speech>
+        <speech by="#" eId="spk_9">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_26">We generally publish it around the middle of the year. We have to go through the annual financial statements, which have to be approved before we can publish the annual report. It will probably be-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_10">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_27">That is the middle of the year in the following year.</p>
+        </speech>
+        <speech by="#" eId="spk_11">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_28">Yes, that is the norm.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_12">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_29">We are in 2026.</p>
+        </speech>
+        <speech by="#" eId="spk_13">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_30">It is a year and a half later. The Comptroller and Auditor General has to review all the financial statements before we can publish the annual report.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_14">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_31">When was the 2023 statement published? Does Dr. May know the date?</p>
+        </speech>
+        <speech by="#" eId="spk_15">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_32">It would have been around June. That is normally when we get it out.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_16">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_33">It has been a month since we had the meeting on Rowing Ireland. Can Dr. May give us a brief update on what Sport Ireland has done in the past four weeks regarding Rowing Ireland and the issues raised at that meeting?</p>
+        </speech>
+        <speech by="#" eId="spk_17">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_34">From Sport Ireland's point of view, we have been reviewing the issues very closely and have looked to see what the organisation could do and what actions it could take to strengthen our position and governance in this area. We had a board meeting yesterday, which approved a new, revised-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_18">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_35">Has Sport Ireland met with Rowing Ireland and the high performance director or any key people since our meeting?</p>
+        </speech>
+        <speech by="#" eId="spk_19">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_36">I will defer to Mr. McDermott, who will have met with Rowing Ireland several times since then, and Mr. Harbison.</p>
+        </speech>
+        <speech by="#" eId="spk_20">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_37">I have not had a formal sit-down. I have been talking on the telephone with the interim CEO and performance director about the current status of the welfare culture in the high performance programme based in Cork and updating them on our own updated athlete welfare policy. We had a session with various CEOs at the Sport Ireland Institute ten days ago, where we updated people on what our plans were in the medium term around athlete welfare.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_21">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_38">We are very short on time. Did anyone highlight to Sport Ireland the differing attitudes towards high performance sport and that Sport Ireland was not aligned with Rowing Ireland, which was very much focused on winning at all costs? Was that ever highlighted to Sport Ireland?</p>
+        </speech>
+        <speech by="#" eId="spk_22">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_39">I am not entirely sure what exactly the question being asked is. Sport Ireland was aware there were differences of opinion around the methodological approach to the high performance programme in rowing. We were aware of that.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_23">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_40">Why did Sport Ireland not intervene?</p>
+        </speech>
+        <speech by="#" eId="spk_24">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_41">We have a very long and detailed list-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_25">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_42">When was that highlighted?</p>
+        </speech>
+        <speech by="#" eId="spk_26">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_43">There have been different levels of this. We were aware in the early stages of the programme. Liam Harbison is here to represent the Sport Ireland Institute, which is the high performance support service. The service providers were aware of differences of opinion around how best to run the programme, and we would have dealt with it through the Institute service providers. In 2021, we received a formal escalation of the issue.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_27">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_44">Why did Sport Ireland not intervene like it would have done in other organisations, such as cycling or pentathlon which had interim CEOs? Why was that not done with Rowing Ireland?</p>
+        </speech>
+        <speech by="#" eId="spk_28">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_45">In which period?</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_29">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_46">In the period since Sport Ireland was made aware of the issues with Rowing Ireland and its mentality of winning at all costs as opposed to the welfare of the athletes.</p>
+        </speech>
+        <speech by="#" eId="spk_30">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_47">There has been constant communication between Sport Ireland and Rowing Ireland over a period at different levels.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_31">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_48">The athletes would not feel there was anything concrete done.</p>
+        </speech>
+        <speech by="#" eId="spk_32">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_49">It is difficult for me to say what an athlete has perceived, but we have had a lot of correspondence and communication.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_33">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_50">Yes, but it is fairly obvious that athletes feel they have been let down by Rowing Ireland and Sport Ireland.</p>
+        </speech>
+        <speech by="#" eId="spk_34">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_51">We cannot put words in their mouths, but we are aware-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_35">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_52">You can believe them.</p>
+        </speech>
+        <speech by="#" eId="spk_36">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_53">-----of what communication has arisen between Sport Ireland and Rowing Ireland. We had extensive communication between-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_37">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_54">Does Dr. May believe the athletes' concerns? Does she believe they feel they have been let down?</p>
+        </speech>
+        <speech by="#" eId="spk_38">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_55">I absolutely acknowledge that there are athletes who feel they were unhappy and uncomfortable with the system as it was. I am also comfortable in the knowledge that there were athletes who were disaffected through the programme they were involved with.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_39">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_56">Does Dr. May recognise that athletes feel that while Sport Ireland intervened in other sports, it did not intervene in Rowing Ireland?</p>
+        </speech>
+        <speech by="#" eId="spk_40">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_57">The challenge Sport Ireland has is that our <i>modus operandi</i> is generally to work closely with the governing bodies. We do not necessarily publicise to everybody involved exactly what actions have been taken, but we have been working and liaising closely.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_41">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_58">When you appoint an interim CEO in another organisation, that is obviously known and is public.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_42">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_59">That is the last question.</p>
+        </speech>
+        <speech by="#" eId="spk_43">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_60">I am sorry, but I am not aware of which sport the Senator is referring to.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_44">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_61">Cycling.</p>
+        </speech>
+        <speech by="#" eId="spk_45">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_62">If a CEO leaves a sport, we will provide support to ensure there is a CEO in place at the time.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_46">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_63">I thank all the witnesses for attending. They are all very welcome. </p>
+          <p eId="para_64"> I want to discuss initially, both with Sport Ireland and the Department, the statutory role of Sport Ireland and its engagement with the NGBs. There are 60-odd NGBs and 31 sports partnerships. What formal structure is in place for engagement with each of those organisations? Based on the Department's notes, it comes across as a little<i> ad hoc</i>. There are regular meetings. Is there a set structure for formal meetings, where they sit down once a month or every three months or six months? What way does that work? We will go to the Department first and then Sport Ireland.</p>
+        </speech>
+        <speech by="#" eId="spk_47">
+          <from> Mr. Cian Ó Lionáin<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_65">From the Department's perspective, Sport Ireland is the development agency, so that is where the real, structured engagement takes place. Our Ministers and the Department take meetings on request with NGBs. In any given year, Ministers and officials could meet with between ten and 30 NGBs.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_48">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_66">There is not a set number of meetings. They take place on request.</p>
+        </speech>
+        <speech by="#" eId="spk_49">
+          <from> Mr. Cian Ó Lionáin<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_67">No, there is not. However, there is set and regular engagement with Sport Ireland, where we then get the read-out.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_50">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_68">From Sport Ireland's perspective, does it have a regular set schedule with each NGB?</p>
+        </speech>
+        <speech by="#" eId="spk_51">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_69">No, we do not have a regular set schedule. We engage with the NGBs on a consistent and regular basis. Engagement tends to be focused on challenges and issues they are encountering.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_52">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_70">I know there is significant engagement, but would it not make sense to have a formal structure? Sport Ireland has a responsibility for these NGBs. Would a formal structure not be important?</p>
+        </speech>
+        <speech by="#" eId="spk_53">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_71">As I said, there are 60 national governing bodies and we provide a lot of supports to them, including governance and training supports.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_54">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_72">As the overarching organisation and provider of funding, Sport Ireland does not have a formal arrangement in place. If I am an employer with 60 employees, I will sit down with my staff every three months or six months to have a formal one-to-one meeting to see how things are going and what issues there are. Does Sport Ireland not have any formal arrangement in place with any of the NGBs?</p>
+        </speech>
+        <speech by="#" eId="spk_55">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_73">No, we tend to deal with issues as they arise. We have very close engagement. There are different needs and different-----</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_56">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_74">I understand that, but does Dr. May not think it would be good practice to have that structure in place?</p>
+        </speech>
+        <speech by="#" eId="spk_57">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_75">It is certainly something we could consider, but we deal with all the NGBs as needs arise. They are very different. There are three different types.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_58">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_76">That is the challenge. Sport Ireland is dealing with issues as they arise, as opposed to being proactive and pre-empting what might come up.</p>
+        </speech>
+        <speech by="#" eId="spk_59">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_77">We have an audit system whereby we carry out audits in the governing bodies, and that is on a routine, rotating basis.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_60">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_78">To ensure best practice going forward, Sport Ireland should consider having a formal set-up for engagement.</p>
+          <p eId="para_79"> Rowing Ireland was mentioned. I know Sport Ireland has had various engagements as regards safeguarding of minors, athlete welfare, governance, etc. Is Sport Ireland aware of any outstanding issues in any of the organisations? We know there are issues with Rowing Ireland, but are there any outstanding issues in any of the other 60 organisations?</p>
+        </speech>
+        <speech by="#" eId="spk_61">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_80">There are a number of issues being dealt with in the structures of sport. We carried out a survey at the request of the committee and we were advised of a number of issues. At all times, we deem there to be issues in all-----</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_62">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_81">Let us take athlete welfare as an example. We are familiar with Rowing Ireland. What other sporting organisations have issues regarding athlete welfare?</p>
+        </speech>
+        <speech by="#" eId="spk_63">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_82">There are issues that have been raised, and there are different definitions and descriptions of what they consider to be athlete welfare issues. At all times, we have multiple governing bodies providing us with information about general issues. Sometimes, those issues are more serious than others, and we engage on them.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_64">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_83">What organisations have serious issues outstanding?</p>
+        </speech>
+        <speech by="#" eId="spk_65">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_84">It came across in the survey responses, when we asked 21 high performance sports, that there are two issues going through two separate governing bodies, which are in their formal complaints disciplinary-----</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_66">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_85">Which governing bodies are they?</p>
+        </speech>
+        <speech by="#" eId="spk_67">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T12:40:00+00:00"/></from>
+          <p eId="para_86">I do not know if it is for me to share that.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_68">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_87">Mr. McDermott can share away.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_69">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_88">I just want to know about the two organisations.</p>
+        </speech>
+        <speech by="#" eId="spk_70">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_89">Are we happy to-----</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_71">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_90">I do not need individual names. If there are issues outstanding it is important for the committee to know.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_72">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_91">We do not need any person’s name.</p>
+        </speech>
+        <speech by="#" eId="spk_73">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_92">There is an issue in taekwondo and in rugby.</p>
+        </speech>
+        <speech by="#PeterChapCleere" eId="spk_74">
+          <from>Deputy Peter 'Chap' Cleere<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_93">It is with taekwondo and rugby. Okay. I thank Mr. McDermott. That is my time up.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_75">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_94">I thank the witnesses for coming back in a couple of weeks after they were already in. It is important to point out that from this committee's point of view, we are not trying to be negative about sport. We are all very involved in sport and appreciate the sporting landscape. I want to acknowledge Women in Sports week, an initiative by Sport Ireland, and the Her Moves campaign. They are really positive steps. That is one of the things to come out of Sport Ireland since the Sport Ireland Act 2015 was enacted. The whole landscape of sport has blossomed and is so much bigger now than what it was when the Act was written. I will talk a little bit about the constraints of the Act because we got into a little bit of that at the previous meeting in terms of not having investigative powers and being constrained by the legislation that is there.</p>
+          <p eId="para_95"> We touched on safeguarding and athlete welfare in a previous session and focused on high performance. To come away from that for a time - and I know Dr. May has a really strong background in participation - when we talk about safeguarding in participation-level sport, which is obviously totally different from high-performance sport, how does Dr. May feel the system is working when an underage camogie or LGFA player or an adult sprinter comes to their club or NGB with an issue of safeguarding, whether it is verbal, mental or sexual abuse or whatever? I refer to some of the roadblocks there. The NGB will send them to Sport Ireland and Sport Ireland will send them back to the NGB. The NGB may send them to the children's ombudsman or An Garda Síochána. I have many cases and emails coming to me from people who are caught in limbo and are not sure where they will end up. They are running around in circles and being sent from Billy to Jack. How does Dr. May feel about the landscape? Is it working at the moment?</p>
+        </speech>
+        <speech by="#" eId="spk_76">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_96">From Sport Ireland’s point of view, we are very proud of the fact that we are a development agency. Our intention and goal is to ensure we have a sector that is capable of managing sport. It is a growing and evolving area. Almost half the population is taking part in sport.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_77">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_97">Specifically around complaints and safeguarding complaints of minors or adults, if that goes full circle and people are told to go from their NGB to Sport Ireland and back again, can Dr. May see how that would be frustrating because they do not have a reporting mechanism at participation level?</p>
+        </speech>
+        <speech by="#" eId="spk_78">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_98">From our point of view, there are expectations on the governing bodies that they have complaint systems. However, unfortunately people are not satisfied with the complaint system. We have experience of people who are not satisfied with the outcomes and will come to Sport Ireland. We do not have the mechanisms to deal with individual issues and there are many issues across the board. As I said, half the population is taking part in sport at this point and 64% is engaged with sport.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_79">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_99">That is my point; it has become so big. I wonder are we keeping a sufficient eye on it. That is my concern with the whole thing.</p>
+          <p eId="para_100"> We have another session later and all of the opening statements for that session have come in. It is interesting to see some of the suggestions from our witnesses who will be here later. From the Federation of Irish Sport, there is mention of shared or centralised legal services and from Gymnastics Ireland something similar in terms of non-field of play areas around safe sport, integrity, discipline and complaints. From the CEO of Cricket Ireland, in relation to internationally safeguarding athlete welfare and other integrity matters, a suggestion that they might be looked at by independent integrity units. Is that something we could look at going forward? There would be an independent integrity unit that would deal with the likes of safeguarding, match fixing, anti-doping, corruption and that kind of thing. As Dr. May said, there are so many people involved in sport. How are we safeguarding all of them? It is really difficult to do. We have participation, high performance and all of these other areas of integrity. Would it be worth looking at that international model? It is in Canada, New Zealand, Australia and the UK. That is the way the landscape is going. I would be interested to hear the thoughts of Dr. May on that and the Department as well.</p>
+        </speech>
+        <speech by="#" eId="spk_80">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_101">From Sport Ireland’s point of view, we are very open to anything that will make participation opportunities and experience more positive. We are very willing to consider these things but we do believe Sport Ireland's role is to grow and develop the capacity of the sector in order that there is a sustainable sector that can provide opportunities for people to be involved in sport. We are open to the possibility. The Department will talk about the new national sports policy that should be considered in detail because it is a complex area, and although there are systems in other countries, in each and every country the approach is different. In some cases it is very restricted to only high-performance athletes who are in receipt of public funds. There are many elements. It is a complex area. We are very open to discussing it and happy to consider it as something that should be brought into the national sports policy consultation and discussion.</p>
+        </speech>
+        <speech by="#" eId="spk_81">
+          <from> Mr. Cian Ó Lionáin<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_102">The Senator put her finger on it when she said the sports ecosystem is really different today than it was ten years ago. There are 20 months left on current national sports policy, so Ministers have just kick-started a process to review it. We are bringing together key stakeholders across the ecosystem to figure out what should be in the policy. The issues the Senator has raised are very legitimate and should be considered in the context of that. At this stage, the Ministers will not rule anything out or in. The key ambition is to have that new sports policy in place by quarter 3 of 2027. I got the year wrong in my statement and I am correcting that. That is absolutely valid and this input is very important to that.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_82">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_103">I thank everyone for being here. I was keen to raise Ms O'Connor's suggestion around centralised legal services. It is helpful to hear that is something Sport Ireland might be open to. That opening statement mentioned - I know we are going to hear from the federation later - the issue around the Karshan ruling for the sports sector. Is that something Sport Ireland has done a legal analysis on yet? It is certainly something that could be looked at by such a central legal service. Is it something Sport Ireland has concerns about given that much of this sport is delivered through not-for-profit and volunteer-led organisations, as we are going to hear later on?</p>
+        </speech>
+        <speech by="#" eId="spk_83">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_104">Specifically in relation to the Karshan situation, Sport Ireland is very cognisant of the huge risks to the sector around this decision. It is something we have liaised very closely with the Department on. We have been in close liaison with the Minister. It is a decision of Revenue; not a Sport Ireland decision. We have sought to get advice from the Department that we could present to the sector-----</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_84">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_105">For the benefit of anybody watching because it is a specific ruling, how does it apply to Sport Ireland, if Dr. May could summarise it?</p>
+        </speech>
+        <speech by="#" eId="spk_85">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_106">It is not so much how it applies to Sport Ireland but the sector as a whole. There are many people who provide small amounts of their time in voluntary contributions to sporting organisations. The definition of the Karshan ruling would potentially define these people as employees, which has a significant impact on the national governing bodies which will now have to change their structures. As to individuals, we have examples of projects where we work with local sports partnerships in disadvantaged communities. This affects people who are recovering alcoholics or have difficult circumstances who, as part of the rebuilding of their confidence, we have provided with a small number of hours of work. They are not enthusiastic to engage with a process that now requires them to become employees. It is a very big risk. There are half a million volunteers working in sport in Ireland. This will have an impact across all sports and all levels of sport. We have seen it in the disability sector where the organisation responsible for a lot of the training and education in disability has now pulled back on many of the services it provides on foot of this decision. It is very significant.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_86">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_107">As to what Sport Ireland can do, has done or is planning on doing, can Dr. May give us a summary?</p>
+        </speech>
+        <speech by="#" eId="spk_87">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_108">Sport Ireland is very limited in what we can do, it is a decision of Revenue. Sport Ireland cannot change that decision. We have sought the advice of the Department and the Minister and I am sure the Department might like to give some input. We have sought its advice in providing training and advice to the sector because it is not an area of expertise for us.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_88">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_109">Would Mr. Ó Lionáin like to add anything? </p>
+        </speech>
+        <speech by="#" eId="spk_89">
+          <from> Mr. Cian Ó Lionáin<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_110">I will clarify one small thing. Revenue is implementing the decision but the decision is that of the Supreme Court. It is now established law and practice. The Department has raised this issue and its impacts for the sports ecosystem with the Department of Finance. That is a conversation I expect we will want to continue in the course of 2026. As to where it goes, I cannot say.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_90">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T12:50:00+00:00"/></from>
+          <p eId="para_111">I thank our witnesses. To broaden the discussion out within the time I have remaining, do our witnesses feel that Sport Ireland, the national governing bodies and the local sports partnerships are in a position to deliver on the participation and inclusion objectives within minority sports?</p>
+          <p eId="para_112">Does Sport Ireland feel that it is in a position to deliver on the participation and inclusion objectives in minority sports? At previous sessions, I asked Dr. May to reflect on the remit that Sport Ireland has. Are there constraints for it in terms of delivery? Are there ways in which we, as legislators, we can improve its statutory footing in order to help it deliver on these objectives? How does Dr. May feel the overall picture looks?</p>
+        </speech>
+        <speech by="#" eId="spk_91">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_113">I appreciate the opportunity to provide feedback in this area. As a development agency, we are very comfortable with the Sport Ireland Act, the legislation that underpins our functions. These functions are about providing guidance, developing the sector, growing and supporting. We provide toolkits, training and education in order to build a sector that has the capacity to provide opportunities for people to have more involvement in sport. We are comfortable that the rates of participation in Ireland have been growing consistently over the past number of years with the work Sport Ireland has done through the sports partnerships and the national governing bodies, so we have made a significant contribution. We continue to tackle some of the more difficult areas of participation, such as gender balance or the gradient between men and women and the disability and socio-economic gradients. We target programmes. We have very targeted initiatives. We have funding that is targeted at these different areas of disadvantage in order to ensure that we reach those most in need of our support.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_92">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_114">Sr. May does not feel that Sport Ireland has any constraints in delivering this.</p>
+        </speech>
+        <speech by="#" eId="spk_93">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_115">Not in relation to participation, no.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_94">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_116">I thank Dr. May.</p>
+        </speech>
+        <speech by="#JoannaByrne" eId="spk_95">
+          <from>Deputy Joanna Byrne<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_117">I apologise for being late. It is one of those days. I will start with Sport Ireland. The NGB model has been a huge success for the most part and has benefited many thousands of men, women and children involved in sport. However, there are some long-standing sporting bodies that received grants in the past, going back decades, which seem to have been frozen out in the context of the umbrella structure of the NGBs. Female Cue Sports Ireland is an example. It is trying to move towards a female NGB for cue sports separate to the overall NGB for whatever reason. The Angling Council of Ireland believes grant funds were promised to it but not fed down to it because it was not at the top of the structure of the NGB.</p>
+          <p eId="para_118"> I want to tease out whether there are other groups Sport Ireland is aware of that are in a similar position to the two I mentioned. I have been trying to tease this out through parliamentary questions. Is there a way forward for these groups to get the recognition they believe they deserve so their participation can continue and they do not lose their memberships? Is there a way this committee can feed into supporting that? There might be a need for legislative change or whatever. This is for those groups which feel that they are outside the structures and have been left a little out in the cold. That is not to be harsh, but it is the reality of how the two organisations to which I refer fell. How do we bring everyone together in order that they can get recognition and avail of the funding, supports and everything else that other participants in the same sports currently receive?</p>
+        </speech>
+        <speech by="#" eId="spk_96">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_119">I will defer to Mr. McDermott in a minute. From our point of view, we have a very tight-knit group. It is still large, 60 national governing bodies, and we have a philosophy around the supports we can provide to those governing bodies. We identify governing bodies now as the system. The sport sector is evolving and growing. There are compliance requirements and accountability needs. As funding increases, there are significant demands on these. We try to ensure that we support NGBs which have the ability to demonstrate that level of accountability. We also focus our best efforts on ensuring that we do not have multiple governing bodies representing similar sports, so we encourage sports where there are male and female versions to amalgamate. One of our big success stories was the amalgamation of the governing bodies for women’s golf and men’s golf into a single governing body. That is something we have as an ongoing philosophy for the development of sport.</p>
+        </speech>
+        <speech by="#" eId="spk_97">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_120">I thank the Deputy for the question. It is very important in what we do. The diversity of the offering of sports and governing bodies is very important to us. We try to work with every governing body as best we can. The governing bodies are unique in their offerings because they have to govern. They keep the rules, national structure and so on.</p>
+          <p eId="para_121"> Around cue sports and snooker, we have been trying to engage over the past number of years to increase female participation and the mechanism within that. We have invested time in talking to the various people involved in snooker. We would like to see snooker really thrive and for it to have female membership. We believe governing bodies should be gender equal and should work together on that. There has been a lot of attention on this. These things are not easily done. That is because they are small and each one has unique characteristics. They are club based, and there are people on the boards. There are a lot of really good people who are sincere involved. We never doubt anyone’s sincerity; they want to work with us. There are challenges in the area of cue sport but that is not to say we do not see the potential. It is about trying to get the right people in the room with us. The Deputy is probably aware of a protracted issue around women in sport funding within snooker, which turned into a bit of a saga. It is not to say we do not want it to happen, because we do. That is just a job of work my colleagues in the governing body units spend a lot of time on.</p>
+          <p eId="para_122"> On angling, historically, the variety of fishing and angling governing bodies is kind of complex. There are a number of them in the areas of coarse angling, fly fishing and trout fishing. It is both a huge participation activity and an important sport, but this is about governance. We would prefer it if there was one overarching body that would impose standards. We are very aware that when you give people recognition and bring them into the governance code, it is quite a high bar because we are investing quite a substantial amount of public money over time. As a result, we have to set a standard.</p>
+          <p eId="para_123"> Some of the individual sports need to work together and more collectively. That is just a piece of development work. We have seen it succeed in certain areas. There is a group of sports that comes under type A under the voluntary code. Those sports are volunteer led. It is challenging because the bar that is set is high. There should be an expectation that they should be able to deliver to a very high standard. We try not to leave them behind. We treat every governing body as a part of this - they are invited to engage in courses and development and they are part of everything we do in governing bodies. For example, when we had the annual grant announcement recently, a huge variety of governing bodies were represented. We value the fact they are in the room with the bigger governing bodies. It is certainly not our intention to leave anybody behind but it is challenging.</p>
+        </speech>
+        <speech by="#JoannaByrne" eId="spk_98">
+          <from>Deputy Joanna Byrne<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_124">No, I am not suggesting that it is. I acknowledge that there have been efforts and attempts made, but the reality is that we have a huge number of female players involved in cue sports who are not part of the structures and supports and are not under the umbrella that should be there to serve them. I am not sure what the solution is. I understand there are issues going back a while but there is an onus on us all. I am thankful to have the opportunity to raise this today directly with Sport Ireland. There is an onus on all of us to work towards that. If I can assist with that in any way, Sport Ireland should feel free to reach out to me. I would be more than willing to meet to discuss that.</p>
+        </speech>
+        <speech by="#" eId="spk_99">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_125">I appreciate that. I thank Deputy Byrne.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_100">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_126">I have a few questions to pose before we do a second round. The first is on the status of the CEO of Rowing Ireland. Best wishes to her and all of that.</p>
+        </speech>
+        <speech by="#" eId="spk_101">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_127">I was speaking to the interim CEO just this week. She is still on leave. There is an interim CEO acting in her stead.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_102">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_128">Sport Ireland has had no face-to-face meetings with him since everything happened.</p>
+        </speech>
+        <speech by="#" eId="spk_103">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_129">Only on the telephone. He was at an event that Mr. Harbison hosted at the institute as part of a group but we have not met one to one.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_104">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_130">In 2019, Mr. Harbison wrote a letter to the then CEO of Rowing Ireland in which he expressed concerns about the ethos of how it did its work. What prompted him to send that correspondence? Given what we know now, it was pretty predictive of the evidence we heard here many years later.</p>
+        </speech>
+        <speech by="#" eId="spk_105">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_131">On the background to that email, in our work with sports, we operate in partnership with high-performance programme leaderships. We have a team of support providers across disciplines who work as a multidisciplinary team. Our ability to integrate our team into the rowing programme was proving quite challenging in 2018 and 2019. On the back of a number of issues being raised around how our team-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_106">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_132">Why did Mr. Harbison think the ethos of Rowing Ireland was not similar to Sport Ireland's ethos?</p>
+        </speech>
+        <speech by="#" eId="spk_107">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:00:00+00:00"/></from>
+          <p eId="para_133">Because that was what was being articulated to our team by the high-performance programme leadership.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_108">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_134">So what were the issues between your team and the high-performance management in Rowing Ireland?</p>
+        </speech>
+        <speech by="#" eId="spk_109">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_135">There were concerns about the use of the support by our team, that its expertise was not being utilised. It felt that its advice was not being properly responded to. It felt that the communication was not necessarily two-way. There were a range of issues that were compromising our ability to have an impact on the programme, which is what our purpose is.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_110">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_136">What happened after you sent that letter?</p>
+        </speech>
+        <speech by="#" eId="spk_111">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_137">There was a follow-up request for me to meet with a member of the high-performance committee in Rowing Ireland and the CEO.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_112">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_138">Did that happen?</p>
+        </speech>
+        <speech by="#" eId="spk_113">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_139">That meeting never happened. There was further engagement towards the back end of 2019 around trying to ensure we could establish an effective means of work to support athletes in the programme in the build-up to the Tokyo Olympic Games, which were subsequently postponed. We had a number of challenges, as members will have seen from the meeting log presented. There was a lot of engagement to try to ensure we were able to maintain and provide services to athletes.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_114">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_140">So nothing happened.</p>
+        </speech>
+        <speech by="#" eId="spk_115">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_141">Nothing happened-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_116">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_142">So the 2019 letter is pretty concerning, is it not?</p>
+        </speech>
+        <speech by="#" eId="spk_117">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_143">Yes.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_118">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_144">You had serious concerns about ethos. That is a big word. You say the ethos of the organisation does not comply with Sport Ireland, there are issues with high performance, you write to them, you look for meetings, they do not happen - effectively nothing happens. You did your best. Was this not raising pretty serious concerns?</p>
+        </speech>
+        <speech by="#" eId="spk_119">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_145">At every juncture of the early part of this issue, we were trying to work locally with Rowing Ireland but in every case Rowing Ireland would present a robust defence of any of the concerns that were raised. We had a number of issues where there were areas of conflict between the institute and Rowing Ireland, which it again defended, to a point at which our relationship was pretty fraught. Our aim was to make sure we protected the support to the athletes in the build-up to the Olympic Games, as difficult as it was to work-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_120">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_146">Did you vocalise these concerns, and if so, with whom?</p>
+        </speech>
+        <speech by="#" eId="spk_121">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_147">We were working locally between the institute and Rowing Ireland in the first stage, after a breakdown towards the end of 2019. I certainly would have briefed colleagues but again, we were working through the issues, trying to-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_122">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_148">Who did you brief?</p>
+        </speech>
+        <speech by="#" eId="spk_123">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_149">I would have briefed the CEO at the time and Mr. McDermott. They were providing support to us to try to continue to work with Rowing Ireland to-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_124">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_150">When Mr. Harbison briefed you, Mr. McDermott, what did you do?</p>
+        </speech>
+        <speech by="#" eId="spk_125">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_151">We supported Mr. Harbison and the institute team. We just said it was for them. The issue was not escalated for us to act on it but Mr. Harbison said that there were at the time challenging issues for the institute personnel, which we were aware of, but at the time-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_126">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_152">Did that not raise any red flags, considering everything we have heard here?</p>
+        </speech>
+        <speech by="#" eId="spk_127">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_153">At the time, we had complete faith in Mr. Harbison and the institute service personnel. They were the top, most experienced service providers we had because it was after the success in Rio-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_128">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_154">I am not talking about Mr. Harbison. I have no issue there. I am talking about your own organisation. Did it not raise concerns to be looked into?</p>
+        </speech>
+        <speech by="#" eId="spk_129">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_155">It certainly did. We were concerned about it but at that time, as we were going through the winter of 2019-2020, the rowing programme was preparing for the then 2020 Tokyo Olympic Games.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_130">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_156">But that is irrelevant, being honest with you, Mr. McDermott. That has nothing to do with the question I asked. I know they were preparing. Everybody is always preparing for everything. Politicians are always preparing for elections. That does not mean we ignore stuff we have to do. What did you do based on the concerns that were raised through Mr. Harbison which were sent in to you? What actions did your organisation take at that time?</p>
+        </speech>
+        <speech by="#" eId="spk_131">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_157">There was no action. I did not take any action arising from what Mr. Harbison said except to support him, to say he would brief us-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_132">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_158">There was no correlation concerning Sport Ireland at the time in relation to any of this.</p>
+        </speech>
+        <speech by="#" eId="spk_133">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_159">I think-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_134">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_160">Sorry, may I ask Mr. McDermott to answer that one?</p>
+        </speech>
+        <speech by="#" eId="spk_135">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_161">No, there was not because Mr. Harbison and his team were the responsible people to find a way to work with the high-performance leadership and the leadership of Rowing Ireland at that time. We had discussions with Rowing Ireland to say, "You have to work collectively on behalf of the athletes." We did not have a tolerance for the idea that it would dispute this. We were very sympathetic to our colleagues because they found it challenging, for sure.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_136">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_162">I think this brings up a broader issue. Sorry, Mr. Harbison, you wanted to say something but first I will conclude. Deputy Cleere raised previously the issue as to how the Act for Sport Ireland is not functional any more and has to be changed on numerous levels. I am just telling the Department officials that.</p>
+          <p eId="para_163"> Second, the statutory role, the formal structures as to which work is done by Sport Ireland, does not work and will not work into the future, in modern times. It is not built for modern times. Its structure organisationally, how it does things, does not work for modern times. I accept that it cannot deal with all grievances. I accept that it cannot deal with individual issues at the scale at which the whole of Ireland is involved in sport. I understand that but the structures currently do not work.</p>
+          <p eId="para_164"> I call Mr. Harbison.</p>
+        </speech>
+        <speech by="#" eId="spk_137">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_165">I was just going to make the point that at that stage it was clear athletes did not have the confidence to bring the issues forward within their own governing bodies so it was coming through our practitioner team, and from that then the welfare policy was developed. There was not one in place at the time whereby the policy became such that I would bring issues raised to the CEO of an NGB. That is the policy we activated.</p>
+          <p eId="para_166"> Following that then, the development of the cultural development programme would have emerged in the 2020-2021-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_138">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_167">I call Senator Ahearn.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_139">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_168">I will just follow up on that, Chair.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_140">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_169">By the way, we have three minutes each.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_141">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_170">The athletes did not feel as though they could raise it but the witnesses were noticing it at championships and events and the people who were there would have brought this back, obviously, to Sport Ireland to highlight that there were issues. When would that have been?</p>
+        </speech>
+        <speech by="#" eId="spk_142">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_171">It is important to point out that some of our team were raising concerns because what they were witnessing within that programme was not what they were witnessing in other programmes that we were working on. Our team will work across-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_143">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_172">So there was an outlier.</p>
+        </speech>
+        <speech by="#" eId="spk_144">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_173">Yes. Our team will work across a number of programmes. At that stage there was nothing concrete. Because there was a cluster of issues that were operational in nature and that were impacting our ability to support the athletes and the programmes-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_145">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_174">And once that was noticed that was brought back to the top team within Sport Ireland, I suspect, that-----</p>
+        </speech>
+        <speech by="#" eId="spk_146">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_175">Sport Ireland Institute is part of Sport Ireland. It is the same organisation. We were dealing with it locally. I would have briefed colleagues probably later that year, when the relationship between ourselves and the high-performance leadership broke down.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_147">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_176">That was back in what year?</p>
+        </speech>
+        <speech by="#" eId="spk_148">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_177">That would have been the end of 2019, into early 2020.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_149">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_178">Then what did Sport Ireland do? Can the witnesses as an organisation stand over and say from what they knew themselves, even before elite sports athletes had the confidence to say they were being really let down on welfare issues, that they could see it already with members who went there? What did they do subsequently after realising that this was a total outlier from other sporting organisations? Can they say here today that they felt as the CEO and as an organisation that they did enough to prevent this going on for I do not know how many years, to get to where we are today?</p>
+        </speech>
+        <speech by="#" eId="spk_150">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_179">I will go back to something I said earlier. At the time, on every occasion when this was raised with Rowing Ireland, it would present a very robust defence to say it was not-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_151">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_180">But the witnesses could see on the ground that this was different.</p>
+        </speech>
+        <speech by="#" eId="spk_152">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_181">There was nothing concrete. These were just concerns that were being raised-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_153">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_182">Observations.</p>
+        </speech>
+        <speech by="#" eId="spk_154">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_183">-----but nothing specific. It was more about how the programme was being run, the training load, the monitoring, the training, the testing-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_155">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_184">Well, it was significant enough for the witnesses to set up a welfare programme.</p>
+        </speech>
+        <speech by="#" eId="spk_156">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_185">The culture development programme would have emerged but that was probably going to emerge anyway because of issues that were emerging within global sport at the time. Certainly, it was appropriate that that programme was developed within Sport Ireland.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_157">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_186">Mr. McDermott said earlier that there are two sporting organisations at the moment that have serious allegations or serious complaints made about them. Is that just two that have an ongoing investigation, and can he categorically say that it is literally just taekwondo and rugby?</p>
+        </speech>
+        <speech by="#" eId="spk_158">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_187">First, I do not want to characterise them as serious because we do not have detail. We are familiar-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_159">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_188">But the question was put to the witnesses, "What allegations?", and Dr. May said there are serious ones and non-serious ones.</p>
+        </speech>
+        <speech by="#" eId="spk_160">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_189">We asked the 21 high-performance sports bodies in good faith and they have responded to us with the information and two of them have reported to us that there is an issue-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_161">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_190">Without naming individuals, which obviously we do not want to do, Chair, what are those allegations?</p>
+        </speech>
+        <speech by="#" eId="spk_162">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_191">I think that would not really be fair. I am not-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_163">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:10:00+00:00"/></from>
+          <p eId="para_192">That is not for Mr. McDermott to decide; that is the Chair's role. I am not asking for names.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_164">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_193">I am not asking for allegations, but broad themes will be fine.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_165">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_194">What is the allegation in rugby?</p>
+        </speech>
+        <speech by="#" eId="spk_166">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_195">I have absolutely no knowledge of the rugby issue.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_167">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_196">How do you know there is an allegation but you do not know what the allegation is?</p>
+        </speech>
+        <speech by="#" eId="spk_168">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_197">Because we asked them under the survey. The committee asked Sport Ireland to issue a survey to the high-performance sports.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_169">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_198">And the survey came back that there was a serious allegation.</p>
+        </speech>
+        <speech by="#" eId="spk_170">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_199">No, it did not say "serious". There is something within the complaint. We will follow up and find out what it is.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_171">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_200">What is the complaint?</p>
+        </speech>
+        <speech by="#" eId="spk_172">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_201">I do not know what the complaint is.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_173">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_202">When did this happen?</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_174">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_203">Is the Senator going to conclude?</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_175">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_204">This is very important.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_176">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_205">Yes, I know, but very briefly.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_177">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_206">When did this happen in rugby? When does the complaint go back to?</p>
+        </speech>
+        <speech by="#" eId="spk_178">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_207">I do not have any information on it.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_179">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_208">When did Sport Ireland become aware of it?</p>
+        </speech>
+        <speech by="#" eId="spk_180">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_209">The information came back from the survey-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_181">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_210">When?</p>
+        </speech>
+        <speech by="#" eId="spk_182">
+          <from> Mr. Paul McDermott<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_211">-----which was about nine days ago. We were asked by the committee to prepare the survey. We are aware of the taekwondo issue because it is something we are more familiar with on a day-to-day basis and it is in the broad athlete welfare category.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_183">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_212">On the survey results, I am concerned about where certain things are ending up. I go back to the landscape and how things might be falling through cracks. Where a person aged under 16 is involved in a coaching environment that is negative, resulting in self-harm, I consider that serious. It is in the system. It has gone through an NGB, a club structure, county board level, Sport Ireland and the children's ombudsman. If that is not in the system, where is it? That is what I am getting at with the integrity piece. If those ones are not on Sport Ireland's radar after its survey, where do they end up? A few of them have come in to me. I am sure other members have had emails.</p>
+          <p eId="para_213"> On supports for national governing bodies around legal advice, does Sport Ireland have an in-house counsel, legal director or somebody with a risk, compliance or governance law background? Who is filtering the complaints going through Sport Ireland for really serious, potentially criminal cases? Who filters them from a legal point of view? Does Sport Ireland outsource all its legal stuff?</p>
+        </speech>
+        <speech by="#" eId="spk_184">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_214">We do not have in-house legal expertise but-----</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_185">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_215">How much does Sport Ireland then have to spend on legal costs?</p>
+        </speech>
+        <speech by="#" eId="spk_186">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_216">I do not have the figures here but can easily provide them after the meeting.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_187">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_217">Would it be beneficial to Sport Ireland to have in-house legal expertise or is Dr. May happy to go outside?</p>
+        </speech>
+        <speech by="#" eId="spk_188">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_218">We seek legal advice when we require it but these issues are often dealt with at local level. The Senator captured it there. If it involves a minor, it will end up in front of the Ombudsman for Children, Tusla, the Garda or----</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_189">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_219">In that instance, the Ombudsman for Children said to go back to Sport Ireland. That was the response they got. We are running around in circles. When that complaint goes back to Sport Ireland, who is the person looking at it from a legal point of view? Is Sport Ireland going out to get that advice or is somebody in-house looking at it?</p>
+        </speech>
+        <speech by="#" eId="spk_190">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_220">If there was a legal issue, we would go out of Sport Ireland's team to seek legal advice.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_191">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_221">There must have been loads of them over the years. Using a ballpark figure, how much does Sport Ireland spend on legal fees?</p>
+        </speech>
+        <speech by="#" eId="spk_192">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_222">Our legal fees cover many areas, everything from anti-doping to health and safety on the campus, NGB issues and trail issues. It would be very hard to put a figure on how much we spend on legal fees in this regard. We do not often have recourse to legal advice around safeguarding issues. They are generally addressed at national governing body level because we do not have that role-----</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_193">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_223">That is the problem. They are actually not dealt with at national governing body level a lot of the time. These complaints are falling through the cracks. That is a concern we all share. Perhaps the committee can get somewhere in the long term in filling that gap. The problem is they are not being dealt with.</p>
+        </speech>
+        <speech by="#" eId="spk_194">
+          <from> Dr. Úna May<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_224">It is important from Sport Ireland's point of view that we recognise the fact there are structures in place in the country, as we have made reference to - Tusla, the Garda, the Ombudsman for Children. If these legal entities that are established for enforcement of child welfare issues are not in a position to manage them, it is challenging for Sport Ireland to take them on because we are a development agency. We were not established to get to the bottom of legal issues such as those.</p>
+        </speech>
+        <speech by="#MalcolmByrne" eId="spk_195">
+          <from>Deputy Malcolm Byrne<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_225">Gabhaim buíochas leis an finnéithe. I will move in a slightly different direction. We are here on minority sports. I put it to the Department that one of the challenges around supporting such sports is access to facilities, which is critical. We will have the community sport facilities fund, which I keep calling the sports capital and equipment programme. What initiatives are planned within that for minority sports to access facilities? Minority sports will not grow unless they have access to land, halls or facilities. What measures will be introduced or changes made within the new funding round?</p>
+        </speech>
+        <speech by="#" eId="spk_196">
+          <from> Mr. Cian Ó Lionáin<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_226">Everything I say is in the context of a round that Ministers have said will hopefully open at the end of May or start of June. We are still finalising the review and all the learnings from the latest round and will make recommendations to the Ministers on what could happen in the new round.</p>
+          <p eId="para_227"> In every round, we do regional education seminars. There is a strong argument that there should be a focus in those on smaller sports that do not have the resources of our big three field sports. We are looking at simplification of the application processes. Our experience is there are several steps at the outside that can - I will not say bamboozle - take a lot of effort for smaller organisations so we are looking at how to simplify those. An area both of our Ministers have highlighted is developing and encouraging partnerships, in particular for smaller sports, with local authorities, to give both developmental capacity and access to land, which is critical. The intention is the regional seminars will happen in April and May and there will be an opportunity to engage with those sports.</p>
+          <p eId="para_228"> We have a second funding scheme, namely the large-scale sport infrastructure fund. Many smaller sports have benefited from that, particularly where they have pooled together and where local authorities have worked with them. That is a model we would like to promote.</p>
+        </speech>
+        <speech by="#MalcolmByrne" eId="spk_197">
+          <from>Deputy Malcolm Byrne<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_229">Mr. Ó Líonáin will be familiar with the one in north Wexford. The key is around messages to local authorities to partner with those sports clubs without sports halls and facilities and to support them in accessing those assets.</p>
+        </speech>
+        <speech by="#" eId="spk_198">
+          <from> Mr. Cian Ó Lionáin<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_230">Absolutely. I completely agree on that.</p>
+        </speech>
+        <speech by="#FionntanOSuilleabhain" eId="spk_199">
+          <from>Deputy Fionntán Ó Súilleabháin<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_231">I thank the witnesses for their contributions on minority sports. Similar to a point previously raised, in the Wexford-Wicklow area we have a project in the pipeline called the east coast sports hub, which will serve the Gorey and Arklow areas and beyond. I am looking at funding streams for that. Wexford County Council planned to contribute up to €5 million, with a matching €5 million from the large scale sport infrastructure fund. This would cover a full-scale cricket pitch, hockey pitch, running track and cycle facilities and a basketball arena later on. This summer is the start date. Can the council access further funding to progress the project?</p>
+        </speech>
+        <speech by="#" eId="spk_200">
+          <from> Mr. Cian Ó Lionáin<recordedTime time="2026-03-04T13:20:00+00:00"/></from>
+          <p eId="para_232">When applications were opened for the LSSIF two years ago, the east coast sports hub project scored very well because it had that multiplicity of sports. At a policy level, we want to encourage projects where a number of sports come together and collaborate with the local authority. Officials in the capital area of the Department, based in Killarney, are talking to Wexford County Council, in particular, on the timing of drawdown of the €5 million or so allocated under the LSSIF.</p>
+          <p eId="para_233">As part of those discussions, we have given feedback to Wexford County Council on how to best structure its drawdown application to facilitate that. We hope drawdown happens as soon as possible because as a Department we want to see as much drawdown as possible under this round of LSSIF to create the space for a third round of it in the coming years. We will take any meetings necessary with any of the partners in any of these applications to ensure they get off the ground. I commend the model of multiple sports working with local authorities. As a Department, we would like to see that happening elsewhere in the country.</p>
+        </speech>
+        <speech by="#FionntanOSuilleabhain" eId="spk_201">
+          <from>Deputy Fionntán Ó Súilleabháin<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_234">That is great. I thank the officials.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_202">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_235">Briefly, I was very taken by what Mr. Harbison said earlier. I have two questions for him and then something we might suggest for Sport Ireland as a committee. There was a letter in 2019. Subsequent to that, was he happy with how Sport Ireland dealt with the issue?</p>
+        </speech>
+        <speech by="#" eId="spk_203">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_236">In 2019, I was dealing with-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_204">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_237">Let me rephrase because that was a bit loaded, to be fair to Mr. Harbison. Was he happy with how the issue was dealt with in 2019 and subsequently?</p>
+        </speech>
+        <speech by="#" eId="spk_205">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_238">I was dealing with it locally with the institute as the representative for Sport Ireland, but it was a local issue until the formal complaint was raised in March 2021. Then, it was escalated formally, and immediately-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_206">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_239">Was Mr. Harbison happy with how it was dealt with?</p>
+        </speech>
+        <speech by="#" eId="spk_207">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_240">Yes. It was a very challenging time. A range of supports were put in place and there was every effort. There was a lot of engagement between Sport Ireland and Rowing Ireland-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_208">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_241">Mr. Harbison was happy with how it was dealt with.</p>
+        </speech>
+        <speech by="#" eId="spk_209">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_242">I was happy that every effort was being made to try to resolve the issues.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_210">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_243">I am not trying to put him on the spot, but I am just not sure what his answer is really saying.</p>
+        </speech>
+        <speech by="#" eId="spk_211">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_244">I would certainly say that from a Sport Ireland perspective, we were dealing with the issues. We worked in partnership with the sports. A robust defence was put up by Rowing Ireland at every juncture. That made it very difficult, but as colleagues went through the levers to try to get some changes, that ultimately led to the-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_212">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_245">So, Mr. Harbison was happy with how it was deal with.</p>
+        </speech>
+        <speech by="#" eId="spk_213">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_246">Ultimately, yes.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_214">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_247">Okay. Has there ever been another case where Mr. Harbison had to write such an email or letter to any other national governing body?</p>
+        </speech>
+        <speech by="#" eId="spk_215">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_248">No.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_216">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_249">This is the only case.</p>
+        </speech>
+        <speech by="#" eId="spk_217">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_250">It is the only case where I have written a letter. In a couple of cases, I would have raised concerns and they would have been dealt with quite quickly.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_218">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_251">This is the only national governing body that-----</p>
+        </speech>
+        <speech by="#" eId="spk_219">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_252">Sorry. There was one other I did write to but it was dealt with appropriately.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_220">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_253">Where was that?</p>
+        </speech>
+        <speech by="#" eId="spk_221">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_254">Where was the-----</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_222">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_255">Mr. Harbison said there was another organisation.</p>
+        </speech>
+        <speech by="#" eId="spk_223">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_256">There was another I wrote to to express an issue. It was a completely separate issue. Basically, the athlete welfare policy was that issues were to be brought to my attention by the institute practitioner team. If I felt there were issues that needed to be raised to the highest level of the organisation, I would brief the CEO.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_224">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_257">So, this is the only case where Mr. Harbison had to write to a national governing body expressing issues in relation to its ethos and how it was dealing with high performance.</p>
+        </speech>
+        <speech by="#" eId="spk_225">
+          <from> Mr. Liam Harbison<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_258">Yes.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_226">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:30:00+00:00"/></from>
+          <p eId="para_259">That is a big statement, is it not?</p>
+          <p eId="para_260"> Dr. May, other committee members and I have got lots of correspondence about raising concerns with the FAI. As a committee, we were going to write to Dr. May to have Sport Ireland look into this whole issue because a lot of us have had correspondence on it. It is not really our role as a committee to go into that area but it is an issue we would like Sport Ireland to look at, so we will be writing to her about it. It is for Sport Ireland to see if the policy, programme, strategy or whatever you want to call it that has been put in place to deal with issues like this is working at one of the largest sporting organisations in the country. I just wanted to flag that with her.</p>
+          <p eId="para_261"> That concludes our first session. We will suspend while the witnesses leave.</p>
+        </speech>
+        <summary eId="sum_6">
+          <i> Sitting suspended at 1.35 p.m. and resumed at 1.40 p.m.</i>
+        </summary>
+        <speech by="#AlanKelly" eId="spk_227">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T13:40:00+00:00"/></from>
+          <p eId="para_262">I welcome, from the Federation of Irish Sport, Ms Mary O'Connor, CEO; from Cricket Ireland, the incoming CEO, Ms Sarah Keane; and Mr. Ciaran Gallagher, who is CEO of Gymnastics Ireland. The format of the meeting is normally such that I would invite the witnesses to deliver an opening statement but we are going to leave that, if that is okay, because we have read them. This would normally be followed by questions from members of the committee. As the witnesses are probably aware, the committee will publish the opening statements on its web page.</p>
+          <p eId="para_263"> Before we move to today's discussion, I would like to clarify some limitations in relation to parliamentary privilege and the practice of the Houses as regards references witnesses may make to other persons in their evidence. The evidence of witnesses physically present or who give evidence from within the parliamentary precincts is protected pursuant to both the Constitution and statute by absolute privilege in respect of the presentations they make to the committee. This means that they have an absolute defence against any defamation action for anything they say at the meeting. However, they are expected not to abuse this privilege, and it is my duty as Chair to ensure that this privilege is not abused. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative that they comply with any such direction.</p>
+          <p eId="para_264"> Members are reminded of the long-standing parliamentary practice to the effect that they should not comment on, criticise or make charges against a person outside the Houses or an official either by name or in such a way as to make him or her identifiable. Is that agreed? Agreed.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_228">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T13:40:00+00:00"/></from>
+          <p eId="para_265">I thank the witnesses for coming in. I will pick up on what I was talking about beforehand, that is, supports for NGBs outside of the field of play. It is interesting that, in Mr. Gallagher's statement, he made reference to supports of that kind that would be useful. Ms O'Connor mentioned centralised legal services and Ms Keane mentioned the independent integrity unit. Will the witnesses expand on what they think off-the-field supports for NGBs might look like? Would Mr. Gallagher like to go first? </p>
+        </speech>
+        <speech by="#" eId="spk_229">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T13:40:00+00:00"/></from>
+          <p eId="para_266">I can refer to the developments that Gymnastics Ireland has had to implement over the last number of years, particularly as we emerged from the Covid pandemic. We have gone from having a relatively small team and small investment in this area to having to put in a significant six-figure sum. This includes a safeguarding manager and a director of community support and operation. Through our discipline and complaints body, we also independently contract an investigations officer, who is a barrister, and another barrister, who is our complaints and disciplinary officer, to deliver our quite comprehensive complaints and disciplinary policy nationally. The point I was making relates to the core funding. Core funding really needs to be targeted at this area. In the last number of cycles, we have focused a lot on increasing high-performance funding to the level of the comparator nations against which we want to benchmark ourselves. Good work has been done there. We need to keep our eye on the ball in that area but there should also be a focus on core funding to support these areas because, in having to invest money in them, we are ultimately taking money off the field of play and development. You are constantly trying to balance these two things.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_230">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T13:40:00+00:00"/></from>
+          <p eId="para_267">If that could be outsourced to an independent unit, like the barristers and legal services Mr. Gallagher spoke about bringing in, outside of the NGB, none of Gymnastics Ireland's core funding would have to go on off-the-field stuff. It could all be put into the athletes.</p>
+        </speech>
+        <speech by="#" eId="spk_231">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T13:40:00+00:00"/></from>
+          <p eId="para_268">You will always need some form of internal resource within your organisation. It depends on how these things are set up, and there are many models internationally, but you are always going to need your hand on the ball within your own organisation, to coin a pun.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_232">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T13:40:00+00:00"/></from>
+          <p eId="para_269">How does Ms O'Connor see external supports working?</p>
+        </speech>
+        <speech by="#" eId="spk_233">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T13:40:00+00:00"/></from>
+          <p eId="para_270">I am conscious of time but I will speak about two things. In 2014, correspondence was sent out to all funded organisations informing them that they had to have an alternative dispute resolution mechanism available to them, with the exception of the big three, rugby, the FAI and the GAA, which would have the opportunity to have an in-house mechanism. We provide a service called Sport Dispute Solutions Ireland. If all internal avenues within an NGB have been exhausted with regard to a specific case, it can be referred to SDSI for either arbitration or mediation. I would like to see minority sports' NGBs in particular having the opportunity to be educated on how to ensure that processes and procedures are fit for purpose, should a complaint come to them. If all internal avenues are exhausted, the case can be brought to SDSI. That is one aspect. For an organisation that has limited resources, ensuring that processes and procedures are legal, compliant and so on can take an awful lot of financial resources that they just do not have, unfortunately for them. They will also need training for the people sitting on the panels that consider cases. That needs to be looked at.</p>
+          <p eId="para_271"> When I spoke about this in my opening statement, I also spoke about the opportunity for minority sports to get support with regard to contracts, sponsorship agreements, intellectual property rights and things like that. No minority sport is going to have in-house expertise in all of these areas. Sport Ireland has appointed an external HR provider for some small sports that are transitioning into employing people. That has been really quite successful.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_234">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T13:40:00+00:00"/></from>
+          <p eId="para_272">Ms O'Connor sees it as involving ancillary services outside of legal services alone. Okay. I just want to give Ms Keane some time. We do not have many members here. On the model she described, she made reference to the UK and Australia. There are also such units in Canada and New Zealand. They are not all the same. As Dr. Úna May referenced, they do have their constraints. The units in each of the countries that have adopted them are not all the same. Ms Keane has expressed an interest in looking at something like this for this sports landscape. What does she think it would look like for Irish sport?</p>
+        </speech>
+        <speech by="#" eId="spk_235">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T13:40:00+00:00"/></from>
+          <p eId="para_273">Sport in Ireland has evolved massively over the last 20 years. A lot of that has to do with the work of the people who are committed to it, Sport Ireland and Government investment. Having said that, we are very privileged to be involved in sport. We deal with young people's dreams, health, welfare and safety so we have to be accountable. In my opinion, there is a real question as to how accountable the sector is. That is through no one's fault as regards the efforts that are made but it is why it is worth looking at best practice abroad. Some of these things are being trialled abroad. They are not all necessarily working. There are challenges around them but these issues are really complex. </p>
+          <p eId="para_274"> To take the area of safeguarding for example, there is training and vetting. A lot of people do not understand vetting. There are actually a lot of different standards as to what different governing bodies accept in vetting disclosures. Nobody is really challenging that. </p>
+          <p eId="para_275"> In terms of concerns versus complaints, different governing bodies are dealing with this issue differently. Again, it goes back to their level of experience or expertise. Swim Ireland and Irish swimming have a very significant history, which we can never forget. We can never be complacent with regard to what happened to young people. As a result, when I was involved in Swim Ireland, we prided ourselves on the level of attention we paid to concerns. A lot of people will not raise a complaint so concerns must be dealt with. They must be dealt with by people with expertise and in a way that allows people to trust that they can come forward. The challenge is that people will often come forward with serious matters but they will not go to the police or statutory authorities about them because of the trauma they have endured or suffered. If you are under 18, mandatory reporting applies but that is not the case for matters affecting over-18s. That can leave a governing body in a very difficult situation. There can also be situations where somebody is tried and found not guilty. It then comes back to the governing body to decide how to deal with that. Again, there is no clear standard as to how to deal with that. Different governing bodies will deal with those things differently depending on their own internal standards.</p>
+          <p eId="para_276"> By the way, we work internationally. Governing bodies must be independent. That is part of being part of an international federation and being part of world sport. The question is how you manage a governing body's independence while also knowing it has the right supports, procedures and disciplinary mechanisms in place.</p>
+        </speech>
+        <speech by="#MalcolmByrne" eId="spk_236">
+          <from>Deputy Malcolm Byrne<recordedTime time="2026-03-04T13:40:00+00:00"/></from>
+          <p eId="para_277">I thank our witnesses not just for being here, but for the work they do. It is critical. There is a point to be made regarding the capacity of smaller NGBs. We should raise some of the recommendations that have been made with the Minister. It is a challenge for every organisation, especially given the limited number of people at a senior level employed by the organisations. We need to factor more of that in. I am very keen to look at how we can support grassroots minority organisations.</p>
+          <p eId="para_278">I have raised this previously. One of the issues relates to the funding models that are available for minority sports, particularly when they do not own an asset, whether that be a field or a hall. I am thinking about this in the context of the next round of sports capital grants and the large-scale sport infrastructure funding. The witnesses will have heard Mr. Ó Lionáin's contribution earlier. Are there any specific recommendations they would like us to bring forward in the context of those funding models to support grassroots minority sports? </p>
+        </speech>
+        <speech by="#" eId="spk_237">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_279">We need to look at the definition of minority sports for starters. Traditionally, we have had the big three sports in this country. In the recent budget, those sports still received most of the funding. They continue to grow while the rest of us are trying to grow as well. Thanks to the national sports policy and investment over the past number of years, a lot of sports are growing. If we want to give everybody an opportunity to participate in sport - young, old, able-bodied, disabled, etc. - we have to provide a breadth of sports.</p>
+          <p eId="para_280"> Cricket, for example, is a growing sport in Ireland and one that is welcomed by many people who are new to the country. It is the second biggest sport in the world. It is not a minority sport internationally and there is no reason that it should continue to be a minority sport here. Swimming may be called a minority sport, yet it is the second most popular sport for adults after personal exercise. Sport Ireland and the national sports policy are looking at whether swimming, running, cycling and these other sports should be the main sports, not the minority sports. We have an ageing population. We want sports to be available that allow people to be involved in physical exercise and activity throughout their lives.</p>
+          <p eId="para_281"> The traditional big sports have the infrastructure. We all need more infrastructure, including those big sports, but they traditionally have had more infrastructure, more support, more development officers and so on. There is a need for the other sports to catch up. Infrastructure is certainly a challenge for many sports. We have waiting lists in swimming and gymnastics. There are lots of people who want to play cricket, but we do not have the infrastructure. We need to look at a wider facilities structure. We might need to do a facilities audit of each sport and then pull all that information together into the wider Government sports policy for next year. As someone who has been involved in sports policy implementation, I am strongly of the view that infrastructure should be front and foremost as one of the big pillars of the next national sports policy.</p>
+        </speech>
+        <speech by="#" eId="spk_238">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_282">I referred to two key points in the statement I submitted. One is the point Ms Keane just made, which is that NGBs must be baked into the whole capital investment process in a more strategic manner. That would require a level of work on the part of each of the national governing bodies on cases to develop a framework. We know our sports, who can run things well, where they can do it and where the investment will be well spent.</p>
+          <p eId="para_283"> The second point goes back to the core funding launch at the start of the year. The Minister, Deputy O'Donovan, made a statement that I feel very strongly about in relation to the need for more targeted investment in the large-scale sport infrastructure fund. We need municipal facilities around the country and significant targeted investment. We are not going to be everything to everybody but we can win big by recognising that we can all pull together. That would be a really good step forward.</p>
+        </speech>
+        <speech by="#" eId="spk_239">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_284">We need to look beyond guidelines at access to community facilities in after-school hours. There has been significant State investment in education and there should be access to facilities after school for community groups. We need to move beyond guidelines. They were good up to a point but some people can use them as an excuse not to facilitate access.</p>
+          <p eId="para_285"> I smiled when the Deputy asked his question because his colleague Deputy Carrigy wrote to me a couple of weeks ago looking for details of stadiums and facilities that have sensory rooms. It was one of the easiest pieces of work I have done to reply to him because, outside of the big three, very few of the minority sports have stadiums or facilities they own. Some have to rent them out. In January 2025, the Federation of Irish Sport set up an indoor sports working group to try to establish what the challenges are for that sector. It found that infrastructure is one of those challenges. We made a submission to the Department of sport in November outlining what we would like to see happen, including basic things such as that under the new large-scale sports capital funding, there be a requirement for a certain height of ceiling and different types of changing rooms. All of that is in the report and it came directly from people in the sector. It is important that their voice be heard.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_240">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_286">I thank the witnesses for being here. All their submissions and contributions have been very helpful. On the specific point regarding a centrality of services for smaller bodies, I am sure it is on their radar that the Carmichael Centre does something really similar in respect of civil society and the NGO sector. There could be a good conversation to be had between that organisation and the witnesses. It is a very similar model to what we are discussing for sport. The Wheel is the central advocacy body for NGOs but the Carmichael Centre sounds a little more like what the witnesses have suggested.</p>
+          <p eId="para_287"> I have some questions for Ms Keane. We spoke previously when she was in her role in Swim Ireland. She speaks very strongly on the legacy of the sport and what she has done in her role, and what had been done by the organisation, to deal specifically with safeguarding, which has been a topic of conversation at this committee. She said in her submission: </p>
+          <p class="indent_1" eId="para_288">[While] Sport Ireland can report and withhold funding, its capacity to investigate or enact disciplinary action is indirect, relying on co-operation from NGBs, law enforcement or independent panels.</p>
+          <p eId="para_289"> Does she see value in legislative reform to strengthen Sport Ireland's remit and powers to deal with this issue?</p>
+        </speech>
+        <speech by="#" eId="spk_241">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_290">My overall assessment is that there are gaps in the system. What the right answer to that is would require further thought. Some governing bodies fiercely protect their independence. Some governing bodies have excellent systems in place and others are aiming to have them in place. It is a process of evolution. Without a doubt, there are gaps in the system. A lot of the audits undertaken by Sport Ireland or otherwise look at certain governance models and certain issues, and they can be very comprehensive, but I understand they do not look into the detail of the complaints and disciplinary processes.</p>
+          <p eId="para_291"> One of the big challenges with outsourcing to something like the Carmichael Centre or LEADER is that there is a need for involvement by people who understand high-performance sport and have that level of expertise and understanding. An example would be that swimming is an early-specialisation sports, while rowing is a late-specialisation sport and athletics is a mid-to-late specialisation. There needs to be an understanding of that because these factors are very relevant in terms of how things are done. A young female athlete in swimming would do more work than a young male athlete. There could be a question as to how much training girls are doing, whether it is too much, what level they are at and whether it is impacting their puberty. That is a big issue for female athletes. It would need somebody who understands the sport and all of that in order to make the right assessment. That is why we need to be very careful about outsourcing. Sometimes, we go back to things like the integrity unit, where there are people with that level of expertise. It would not just be legal but also medical and having somebody from the sport. When I sat on Sport Ireland's anti-doping panels, there would have been a legal person, a sports administrator and a medical person. A level of expertise is needed to support these processes. It goes back as well to the whole trust aspect.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_242">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_292">I thank Ms Keane. Regarding her new role in Cricket Ireland, the discussion about what is a minority sport is fascinating. It is really exciting that some of the T20 World Cup 2030 games will be played here. As she said, it is a really good opportunity for inclusion, particularly given that so many of the people who are active in the sport in this country are from new communities. What more can be done between now and 2030 to capitalise on the impact of that tournament?</p>
+        </speech>
+        <speech by="#" eId="spk_243">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_293">We very much welcome the investment in having a stage for the sport. We are looking to upgrade facilities across the country generally, which is why having a facilities strategy and investment around that will be key. Only 22% of our playing population are female, which is a challenge for us. Part of that is lack of infrastructure and a way into learning the sport, and that comes down to investment in pathways. We have heard the Government say it will put a certain amount of money into women's rugby, for example, or into hurling. There is a question around the need to look more widely at the growing sports around the country and ones that can have an impact on diverse communities.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_244">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_294">Is it effectively question of needing more money?</p>
+        </speech>
+        <speech by="#" eId="spk_245">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_295">More money is needed but it is wider than money. We do not have to look every time at building the biggest stadium ever. We can build a pitch or bring certain equipment onto a pitch. If we could get a clearer template for that with the local authorities, as part of the local sports plans, that would be important. Again, however, we are seeing certain sports being prioritised by local authorities as well as generally across the country. It is about finding a way of ensuring we look at a wider breadth of sports. The situation is changing but not quickly enough.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_246">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_296">I thank Ms Keane. I will have questions for the other witnesses in the next round.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_247">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T13:50:00+00:00"/></from>
+          <p eId="para_297">I welcome the witnesses and thank them for the work they are doing in minority sports. I see the benefit of that work in Clonmel, where a new cricket club was set up a number of years ago. It has been really successful.</p>
+          <p eId="para_298"> We spoke earlier about sport welfare, as we have done at previous meetings of the committee.</p>
+          <p eId="para_299">I welcome Mr. Gallagher. I am happy he is here because he has been a hard man to find for the past couple of years. There was a controversy in relation to gymnastics four years ago. I do not recall him speaking about it as the CEO. I could be wrong but I did not see an interview with him at the time. It was a very sensitive subject. He can correct me if I am wrong and he has spoken on it. I know a statement was put out by Gymnastics Ireland 18 months after the event. Has Mr. Gallagher made a personal statement as CEO on it? </p>
+        </speech>
+        <speech by="#" eId="spk_248">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_300">A personal statement, no.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_249">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_301">Why?</p>
+        </speech>
+        <speech by="#" eId="spk_250">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_302">I was up with the organisation and I think that is-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_251">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_303">But Mr. Gallagher is CEO. With any controversy that happens with any organisation, leadership comes to the fore and people stand up and either explain what happened or apologise for what happened. Has Mr. Gallagher ever actually apologised on behalf of the organisation?</p>
+        </speech>
+        <speech by="#" eId="spk_252">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_304">Yes, Gymnastics Ireland issued a full apology on its website. We also issued apologies separately in written form. </p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_253">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_305">Why did the apology take 18 months? </p>
+        </speech>
+        <speech by="#" eId="spk_254">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_306">With the position we put forward-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_255">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_307">It was September 2023 when the apology was made. It happened in March 2022.</p>
+        </speech>
+        <speech by="#" eId="spk_256">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_308">The position that we would put forward, in terms of whenever the initial incident occurred that the Senator is referencing, is that apologies were issued through email. We tried to facilitate a process whereby the parties involved could come together and go through an informal process. That was rejected, and we ended up then moving it to the next stage of the process for dealing with it, which was a mediation through Sport Dispute Solutions Ireland. That process took a number of months to get people working within that system, and then the mediation agreement was signed. Subsequently, following that mediation-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_257">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_309">In that statement in September 2023, Gymnastics Ireland acknowledged that what happened had an impact on the individual. I do not want to get into the personal situation but it had an impact on the individual. Gymnastics Ireland also acknowledged its reaction to it had an impact on the welfare of the athlete, so why did it take 18 months? </p>
+          <p eId="para_310"> At the time, the CEO of Sport Ireland, Dr. Úna May, who I think is still in the Gallery, said that it was not racism and the medals were simply mixed up. Four years later, is it still Mr. Gallagher's view that it was not racism? </p>
+        </speech>
+        <speech by="#" eId="spk_258">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_311">That was not a view I ever articulated. </p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_259">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_312">No, I am not saying Mr. Gallagher did. Did he agree at the time and does he agree now, four years later, that it was not racism------</p>
+        </speech>
+        <speech by="#" eId="spk_260">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_313">I would not-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_261">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_314">-----and that it was simply a mix up of medals?</p>
+        </speech>
+        <speech by="#" eId="spk_262">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_315">I would have to refer back to the statements released on the Gymnastics Ireland website in relation to the matter. The critical thing for us is the length of time we are dealing with it. </p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_263">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_316">In its statement Gymnastics Ireland said: </p>
+          <p class="indent_1" eId="para_317">We appointed an independent expert to review our policies and procedures earlier this year [2023] and a series of recommendations have resulted which we are fully committed to implementing so that this does not ever happen again.</p>
+          <p eId="para_318"> It goes on to say Gymnastics Ireland would work with Sport Against Racism Ireland. Gymnastics Ireland would not need to talk to Sport Against Racism Ireland if medals were mixed up, so I presume Mr. Gallagher is now of the view that this was more than just medals being mixed up.</p>
+        </speech>
+        <speech by="#" eId="spk_264">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_319">Without talking about the specific incident, we wanted to make sure we could put in place new systems, policies and procedures that would ensure going forward that for our membership community, our behaviours and what is expected of our community and how our community engages with us were clear. We went through a detailed process of development and also an engagement with the Irish Human Rights and Equality Commission, IHREC-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_265">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_320">Have all of those recommendations been implemented?</p>
+        </speech>
+        <speech by="#" eId="spk_266">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_321">They are in the process of implementation. There is-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_267">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_322">When did the process start to implement them?</p>
+        </speech>
+        <speech by="#" eId="spk_268">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_323">From the development of that, a new diversity, equity, inclusion and belonging strategy was developed and launched. This is a multi-annual strategy that takes us up to 2028 and there are annual work plans for each. For example, one of the immediate measures we introduced was anti-racism training and unconscious bias training to every element of our organisation from board, staff, contractors, right the way down to clubs and we bake that in every year to our annual club conference.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_269">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_324">Gymnastics Ireland has said that it would like to engage with Sport Against Racism in Ireland. How many times has this happened? </p>
+        </speech>
+        <speech by="#" eId="spk_270">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_325">We met following the-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_271">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_326">How many times? </p>
+        </speech>
+        <speech by="#" eId="spk_272">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_327">Once. We met following the incident and then we engaged another body, the Irish Centre for Diversity, in terms of the actual development work within our strategy and the education training within our sport. We were working with that organisation which is a key player in the sector. </p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_273">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_328">It seems strange to have only met once on something so serious. Will Mr. Gallagher produce the report on those recommendations that were made to Gymnastics Ireland and that he said would be implemented? Following this meeting, will he outline all of those recommendations that are in the process of being implemented and where Gymnastics Ireland is at with them? I think that is critically important. </p>
+        </speech>
+        <speech by="#" eId="spk_274">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_329">To be clear, there are probably three elements to that. One was the review of our complaints and disciplinary policies and procedures, and yes, 100%, we can provide the committee with that. The next element was the development of the new diversity, equity, inclusion and belonging strategy. There is no problem with us providing the committee with an update on where we are with that through our diversity, equity and inclusion subcommittee. The third piece was our role as the first Irish sport to engage with the Irish Human Rights and Equality Commission. We went through a year-long equality review with the commission. As I referenced in my statement, on the conclusion of the review the commission noted that in terms of the provision of equality in sport Gymnastics Ireland would be viewed as a benchmark for other Irish sporting and cultural institutions.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_275">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_330">Because he has not done it in the four years, does Mr. Gallagher now want to take the opportunity as the CEO of Gymnastics Ireland to apologise for the incident and categorically say that this was not what was portrayed by the CEO of Sport Ireland as a mix-up of medals, and that Gymnastics Ireland took it much more seriously than that? </p>
+        </speech>
+        <speech by="#" eId="spk_276">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_331">We apologise 100% for the experience of the young girl and we said that at the time. </p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_277">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_332">Mr. Gallagher did not say it. As the CEO of Gymnastics Ireland, he was missing in action for four years. </p>
+        </speech>
+        <speech by="#" eId="spk_278">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_333">I would not say that. </p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_279">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_334">I welcome and appreciate that he is here but I do think it is a very good opportunity to address this issue as the CEO. </p>
+        </speech>
+        <speech by="#" eId="spk_280">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_335">I would not say that is a fair characterisation due to my involvement throughout the whole process. </p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_281">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_336">I asked Mr. Gallagher at the time. If I am wrong, correct me. </p>
+        </speech>
+        <speech by="#MichealCarrigy" eId="spk_282">
+          <from>Deputy Micheál Carrigy<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_337">I welcome all the witnesses. I commend the great work that the federation and the local sports partnerships do in every county. We were talking about facilities and the role of the sports partnerships is to bring sport to everybody. The fact that they are based in local authorities maybe there should be a stronger connection there with regard to providing facilities or putting them into the corporate plans for each local authority. Maybe the federation could formulate a submission for every local authority when it develops its corporate plan that further facilities outside the main sporting organisations are facilitated within the county.</p>
+          <p eId="para_338"> Regarding cricket, I actually watch it. My young lad converted me a number of years ago. He started watching it when he was five years of age. I have attended a number of games in Malahide and some of the international matches. I am looking forward to the T20. It is a game people do not know but I think there is an opportunity to expand it. The T20 or one-day event is a great game and very entertaining. I come from Longford and we are not a strong hurling county but we bat above our level.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_283">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_339">Strong anything county? </p>
+        </speech>
+        <speech by="#MichealCarrigy" eId="spk_284">
+          <from>Deputy Micheál Carrigy<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_340">No, silver, please God, in the division 4 hurling this year and promoted in the football.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_285">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_341">Best of luck. I hope you do. </p>
+        </speech>
+        <speech by="#MichealCarrigy" eId="spk_286">
+          <from>Deputy Micheál Carrigy<recordedTime time="2026-03-04T14:00:00+00:00"/></from>
+          <p eId="para_342">I think there is an opportunity there. I remember being at a cricket match in Longford with my son when he was nine. He got on the crease during the break and he was hitting the ball further than some of the adult players because of the hurling grip, so the skills cross over. There is a great opportunity for Ireland from a tourism and enterprise perspective to bringing people into the country for that. I welcome Ms Keane's appointment, which is fantastic for the sport and I can only see it growing during her tenure. </p>
+          <p eId="para_343"> Regarding gymnastics, we have a fantastic club in Longford. I was involved with Barbara Smyth in helping her get the grants. Parents got involved with the local authority regarding the LEADER fund and rented a facility. I think 1,000 kids are now taking part in gymnastics and there is a waiting list, so it is a fantastic success. It probably should not have taken a number of parents to put that amount of time and effort into trying to build it and renting a facility. They took a lot on their own shoulders but they did it because they wanted it for their kids. As I said, it has turned out to be a fantastic success. That is where we need to look at the infrastructure across the country.</p>
+          <p eId="para_344">I know the Department previously did an audit of facilities and it is going to show on an app where the facilities are. That is where we need to look with regard to funding to make sure facilities are put in areas where they are not to allow people to play those so-called minority sports.</p>
+          <p eId="para_345"> We need facilities and investment. Please God, if we got the integration of the GAA, that would be hundreds of millions of investment. What are the witnesses' views on an international investment fund scheme whereby we could bring money into our country to invest in facilities across all sports?</p>
+        </speech>
+        <speech by="#" eId="spk_287">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_346">The sector has recognised this. In particular there is a lot of discussion around philanthropy and foundations. Ms Keane and I were involved through the Olympic federation board in the ultimate setup of the OFI foundation. All of these things are in the very early stages but as a sector we believe there is potential investment we can leverage from the Irish diaspora. I would 100% support that and we have been in support of that approach.</p>
+        </speech>
+        <speech by="#" eId="spk_288">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_347">From a federation point of view, we have made representation to the Department of Finance on NGB foundations being recognised as entities. That is important because if a lot of NGBs have indicated to us that they would like to set up a foundation to try to generate income.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_289">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_348">Has there been a response on that?</p>
+        </speech>
+        <speech by="#" eId="spk_290">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_349">The Department has asked for more detail ahead of budget 2027. Separately, as part of my work, I sit on a number of subcommittees for the national philanthropic group. There is a lot of work ongoing there, trying to create awareness among the sports sector of the opportunities for philanthropy in sport and high-net worth individuals, place-based giving and trust-based giving. There is a lot of work going on but I would absolutely welcome it.</p>
+        </speech>
+        <speech by="#" eId="spk_291">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_350">The only thing I would add is that, course, now everybody is going to create a foundation at the same time and we are all going to be going after the same people, and we are a small enough nation. It is about whether we can combine something whereby it is not just certain sports that go to the US, for example, and have their dinners and fundraising events there, but whether we can do something more central around that. The other thing, which is slightly controversial so I am just going to reference it, is that there was a passport scheme that meant people invested in the country. There are other things we can look at in that context which would not be that, for example.</p>
+        </speech>
+        <speech by="#MichealCarrigy" eId="spk_292">
+          <from>Deputy Micheál Carrigy<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_351">I would not-----</p>
+        </speech>
+        <speech by="#" eId="spk_293">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_352">We have to be creative around looking at something as we go forward.</p>
+        </speech>
+        <speech by="#MichealCarrigy" eId="spk_294">
+          <from>Deputy Micheál Carrigy<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_353">Money is given to the Ireland fund and then distributed by the fund. Perhaps that could be a way and it could be evened out across all sports so that it would not just be the larger sports that were in a stronger position to go looking for funding. That philanthropic or investment fund, or whatever you want to call it, could be filtered into a national fund, which would then be distributed throughout the various sports to improve facilities.</p>
+        </speech>
+        <speech by="#" eId="spk_295">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_354">We looked at that as well in our discussions and in preparing to make the representation to the Department of Finance. It would take significant legislative change for that to happen in terms of taxation and so on, but we have looked at it and we are still working on it.</p>
+        </speech>
+        <speech by="#" eId="spk_296">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_355">The new sports diplomacy strategy has just been launched, which is an important piece in respect of Ireland's footprint in sport. Cricket is a huge part of that, particularly in our links with Asia and the Middle East, etc. That will also be an opportunity to create more links, which I hope will be investment not just in sport but in the country.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_297">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_356">The question in relation to NGB foundations is a good one. As a committee, we might also write to the Minister for Finance. It probably needs to be teased out a bit but it is a good idea. The issue in relation to the facilities audit is interesting as well. I plead ignorance, but surely that has been done. Has it not been done? Does anyone know?</p>
+        </speech>
+        <speech by="#" eId="spk_298">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_357">It was an action under the national sports policy.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_299">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_358">Has it never been done?</p>
+        </speech>
+        <speech by="#" eId="spk_300">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_359">I do not know what the outcome was.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_301">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_360">That is another action for us as a committee, to find out. It seems like common sense to do a national facilities audit.</p>
+        </speech>
+        <speech by="#MichealCarrigy" eId="spk_302">
+          <from>Deputy Micheál Carrigy<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_361">There was to be one done and an app created.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_303">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_362">I do not think it - I have never seen it happen. I asked about this years ago.</p>
+        </speech>
+        <speech by="#" eId="spk_304">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_363">Swim Ireland got funding from Sport Ireland and invested in a swimming pool provision gaps study so effectively did the audit itself. It was looked at across the expertise we have as a governing body in terms of how far you need to be away from a pool and different things that are relevant in terms of age, families, etc. It may be that it needs to be done. I would see cricket done one. There is a funding element but there needs to be a level of expertise from the governing body as well which I think was Mr. Gallagher's point earlier</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_305">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_364">I understand that. It is similar to what Ms Keane said earlier. I hate using the word minority but for minority sports, centralisation is a double-edged sword as regards thinking you can have shared services among lots of organisations in relation to how they deal with legal and disciplinary issues, etc. All sports are customisable. Everything is slightly different. Ms Keane put it very well in relation to swimming at different stages of life, swimmers' development and all that. Another point that was made brings us back to Sport Ireland - we have been down this road quite a bit in this committee - on the difference between people having a complaint or concern and making an official complaint. There is no absolute in relation to that. It is nobody's fault by and certainty not that of the witnesses. Are they all happy the manner in which Sport Ireland currently operates and is mandated and covered by the Act? I respect it cannot deal with every individual; that would be impossible. Are the witnesses happy that the process by which complaints are channelled or managed and throughput is as effective and considered as it should be? I will start with Ms O'Connor. Should it be changed?</p>
+        </speech>
+        <speech by="#" eId="spk_306">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_365">There have been instances where an individual has gone to Sport Ireland, it has pointed back to Sport Dispute Solutions Ireland, SDSI, and we then took that on to see if it came under our jurisdiction for mediation or arbitration. The service the federation provides, to be clear, has an independent board, independent arbitrator and independent judicial chair. I have seen individuals or organisations come to SDSI because the legal piece has not been done correctly with in their own organisation. It could be its own process was not followed to the letter of the law and then on appeal they come to SDSI. NGBs are funded by Sport Ireland. Every organisation has the opportunity to have ADR referenced in their constitution which is for the most part SDSI. We could safeguard a lot of escalation. There could be something localised, something very small happening in a club down in my club. Killeagh, for example. It could escalate straight to the NGB because it does not have the processes and procedures in place. That is the challenge. As Ms Keane referenced earlier, the sports sector is dynamic and evolving all the time. More is being expected of the sports sector. We have found if organisations have the processes and procedures in place, it does not escalate to SDSI because it is dealt with internally.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_307">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_366">That is fair. I am very taken by what was said earlier in relation to the complaints and disciplinary processes.</p>
+        </speech>
+        <speech by="#" eId="spk_308">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_367">I do not think it is adequate is the truth. I do not put that at anybody's doorstep. It really comes down to the governing bodies as opposed to Sport Ireland and how they deal with issues. Different governing bodies do it well, medium, badly, poorly and in some instances they get it wrong and in others they get right. It is a combined effect. It is very complex. If a matter is abuse, it is a bit clearer where it needs to go and who deals with it in terms of the experts. Otherwise, a matter of poor practice can be very difficult and very damaging for an individual. How that is dealt with in my opinion definitely differs in the system and sector.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_309">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_368">How wide is the differential?</p>
+        </speech>
+        <speech by="#" eId="spk_310">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T14:10:00+00:00"/></from>
+          <p eId="para_369">Some people do not deal with poor practice at all or do not recognise that a behavioural a one-off matter in relation to one child, for example, may happen again in relation to another. It does not put them together or it does not know how to deal with it - for example, people may not be stepped down. It is sort of a case of, if it is abuse, it goes here.</p>
+          <p eId="para_370">If it is not, people are allowed stay in the sector and keep doing certain things they are doing. Just because it does not fall under the definition of "abuse" does not mean it is not damaging to young people. There is a gap in that regard because it is very complex and we are talking about people with a high level of expertise in the area.</p>
+          <p eId="para_371"> Sport Ireland does a massive amount of training. Vetting is also another challenging area. We have been constantly asked why people are being vetted by five different organisations. Why are they vetted by Swim Ireland and then somebody else? They are vetted by different organisations because Swim Ireland will treat disclosures differently from other organisation. There may be a higher level of what we require in our organisation. There is not a standard across that. It is a complex area and to answer the question, there are gaps in the system.</p>
+        </speech>
+        <speech by="#" eId="spk_311">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_372">I agree. One of the big concerns is about club capacity at local level. Within our complaints and disciplinary procedure, every club is required to appoint a complaints and disciplinary officer. We provide training from the top line level as much as we can to handle complaints at a local level. The club environment is similar to the national governing body landscape as Ms Keane just described. Some clubs have very efficient, effective structures and resources. They will be able to manage these matters locally without escalating them to a national level. Others will not be able to do that.</p>
+          <p eId="para_373"> There is a gap in providing support there. There simply is not the resources to go out and do what we would really love to do.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_312">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_374">The gap is interesting. That is what I have been trying to highlight during these sessions, both today and when the FAI was in. I do not want to go back to it because it was about the difference in language between concern and complaint and the position there was an official complaint was the only way to deal with something. A good point was raised about young people and dealing with their dreams so people are afraid to report something, particularly if it is about the person who has control over their career. That is a fair comment from Ms Keane.</p>
+          <p eId="para_375"> I want to read something from a briefing note that was sent in with the statement. It says one core reason for establishing independent integrity systems is the potential for conflicts of interest when NGBs are both promoting their sport and policing misconduct or welfare concerns within it. That is the crux of the issue. If the same people are promoting a sport and also being criticised for something that has gone wrong, it is really difficult to take a step back and police it in that way. That is why I wanted to discuss this idea of an independent integrity unit.</p>
+          <p eId="para_376"> On the next sport policy, Ms Keane has articulated it better than I ever could. Would she be okay if this was to be presented to the Ministers as a discussion paper for something they will consider in the policy?</p>
+        </speech>
+        <speech by="#" eId="spk_313">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_377">Yes. From my perspective, absolutely. It requires further discussion and consideration as to what would be right for the sector. There was a survey done of CEOs of organisations in the US a number of years ago. The paper indicated the CEOs who stood up and said there had been mistakes and they were part of the mistakes were all fired and the CEOs who hid it maintained their positions and continued in their role. There is also a consideration of how we treat our leaders in sport and generally across the country because you want leaders who will own up where things go wrong. You want people to stand over problems and say we got it wrong, we have to make it better. Help us make it better. Encourage us to come forward with the problems.</p>
+          <p eId="para_378"> Sport Ireland is very fair with that. I find I can go to Sport Ireland and I can say I have a problem or a challenge where I am not sure how to do this or deal with this. It means you have an open engagement. It is agile as a sporting organisation, compared to some abroad. The sport sector here, while it has its challenges, is actually in very good shape in a lot of ways compared to many other countries. Internationally, some of what we see is honestly shocking and frightening. We are evolving and learning and that is one of our biggest issues.</p>
+          <p eId="para_379"> The fact that the sport policy also had three-year plans means maybe this committee can offer a form of monitoring the plan in-line with the ministerial group because those plans, in line with a nine-year strategy, work because things evolve so quickly and it is important to keep on top of those. Athlete welfare has evolved in the past number of years. We are now a successful sporting organisation. We have never really had a chance to come in and say how successful we are and what a good job was done in Paris and other places but that then brings other things.</p>
+          <p eId="para_380"> Athletes now expect they can do this as a full-time career. What supports are in place for them? From a State perspective, it is not recognised. They do not get any social credits for the fact they be not in the workforce for ten years while they are doing their career. There a lot of other things around that but the sport sector and high performance is materially different now because we are successful and we are now feeling the pressure of continuing to be successful. It is about bringing in those additional things that were not there before. That includes issues around coaches who were half doing it or doing it part time and therefore, not able to fully dedicate themselves. We do not have enough research on female sport and the injuries that come and the fact that women and men do things differently. I could keep going but I will stop, apologies.</p>
+        </speech>
+        <speech by="#EvanneNiChuilinn" eId="spk_314">
+          <from>Senator Evanne Ní Chuilinn<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_381">That is all right.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_315">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_382">As Ms Keane says that, it is another example where the extension of the basic income for artists pilot scheme could apply. We have looked at it similarly in the area of journalism but there is no reason this cohort would not be an ideal one. It is about the contribution to society that is not in economic terms so how can we support people to do that.</p>
+          <p eId="para_383"> We are in women in sport week and I will celebrate that by posting a little video to share I have bought my tickets for the Women's Six Nations fixture that is happening in the Aviva stadium. What are the top priorities for the witnesses in this area? Is it facilities or broadcasting? How can we do better as a State?</p>
+        </speech>
+        <speech by="#" eId="spk_316">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_384">Gymnastics Ireland oversees a lot of female participation in sport. In Ireland, 86% of our athletes are female. We are slightly out of kilter with the international gender balance in our sport. It is between 70:30 and 60:40 elsewhere, depending on where you look. We are about to launch a new women in sport strategy we are very excited about. Our numbers are good generally across the board but our issue is that we have to expand to provide more opportunity. To provide more opportunity, we need more clubs.</p>
+          <p eId="para_385"> In parallel to the new women in sport policy and strategy we are launching, there is a new club development strategy we are working on. For us, there are three key areas we need to focus on with our clubs. We need to help our current clubs that are successful to expand and grow. We need to establish new clubs where we can see, through a facility audit, where there is need and potential gaps. The third the thing we think would like to do - we do not have any resources and have not gone into the detail on this - is trying to tap into the public private partnership space. Gymnastics is a sport that is probably rare in some regards in that there is a commercial model to the sport.</p>
+          <p eId="para_386"> I think 26% of our clubs operate as sports community businesses. If we can focus in on creating links where we have not really been active before, clubs in local chambers of commerce and things like that, for example, we think we might be able to help expand out the whole facility piece. This is new territory for us and will be new territory for our clubs because many of the people who got involved in the club network probably came in through an interest in coaching or left teaching. It is about trying to create a new skill set there for facility development.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_317">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_387">I thank Mr. Gallagher.</p>
+        </speech>
+        <speech by="#" eId="spk_318">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_388">Looking at the national sports policy and the Irish sports monitor results, one of the key issues or challenges we have and one grading that has not moved is that people with disabilities and women with disabilities are less likely to participate in sport. We need to look at that, focus on that and speak about that more openly and more often. Visibility in general still needs to improve. It is still way behind what it should be. The federation was involved in the 20x20 campaign nearly five years ago and it was really successful at the time. It captured people's imagination but we rested on our laurels and as the saying goes, there is nothing harder on your laurels than resting on them.</p>
+          <p eId="para_389"> In the latest strategy, we focused an awful lot on 40% representation of women on boards, which is great. The federation has provided board readiness training and there is a lot of work going on there. We still need to improve that and we need to look at ethnicity as well.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_319">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_390">I thank Ms O'Connor.</p>
+        </speech>
+        <speech by="#" eId="spk_320">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_391">I have a personal bugbear about school uniforms. In many cases, young girls are still wearing skirts, which does not encourage them to run or cycle to school. I know that is a complicated area. We have raised it before but it is still one worth pursuing.</p>
+          <p eId="para_392"> The second issue I would reference is female coaching. We do not have enough females in coaching. The women in sports policy from Sport Ireland supports that and supports more women in coaching. If you were to look across the areas we have made improvements in, that is one of the ones we are most challenged by and one we really need to look at because it is important females have role models in coaches. It is also important that both male and female athletes have an opportunity to be coached by a female leader.</p>
+          <p eId="para_393"> I reiterate the point about visibility. We still see the same sports on TV. We still see more coverage of certain male sports than female sports. That is definitely an area of concern. It is also in terms of the written word, be that social media or in the newspapers. It is still appallingly bad in terms of female sport. I would like to think that on the basis media comes under the remit of the committee and the Minister, that is something we could look at.</p>
+        </speech>
+        <speech by="#SineadGibney" eId="spk_321">
+          <from>Deputy Sinéad Gibney<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_394">I thank Ms Keane.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_322">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:20:00+00:00"/></from>
+          <p eId="para_395">That is duly noted.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_323">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_396">On the investment for clubs like cricket and gymnastics and small clubs, we as members often work with clubs in our constituencies. The sports capital funding process is an obvious occasion. There is a limit to how much a club can apply for and it is €150,000. You will find that every GAA club in the country will apply for €150,000 and be upset that it only got €100,000 whereas small clubs - there is a really good boxing club in Clonmel and there is a new cricket club in Clonmel - might only apply for €5,000 for some equipment or something and they are over the moon when they get it and really appreciate it.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_324">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_397">Hear, hear. It is a very good point. It is my experience as well.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_325">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_398">They are so grateful when they get it, I genuinely think to myself that they should be applying for more. Can these CEOs of good organisations and clubs that are increasing in numbers say what the reason for this is? Is it that the structure is not there at the local level for small clubs that you would have in, for example, the GAA, soccer or rugby, or is there more support that can be given by the witnesses' organisations? I often feel as though it is us who assist them as much as we can and they almost feel guilty, saying that they could not ask for €50,000, that they have no chance of getting that and they will ask for €5,000. It is a very different mindset. We need to change the mindset because the country is changing dramatically. We see the increases in the CSO figures for the amount of people coming into this country who have interests in different types of sports and we need to be able to facilitate that through infrastructure. What can we do to encourage those small clubs, whether in Tipperary, Cork or wherever, to be more ambitious?</p>
+        </speech>
+        <speech by="#" eId="spk_326">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_399">I would argue that the return on that investment of €5,000-----</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_327">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_400">Massive.</p>
+        </speech>
+        <speech by="#" eId="spk_328">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_401">-----is massive.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_329">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_402">They might not be in a sport only for cricket, gymnastics, boxing or whatever.</p>
+        </speech>
+        <speech by="#" eId="spk_330">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_403">A simple answer to the Senator's question is sometimes it is the practicality of not being able to house the equipment because they do not own the facility. If they do not have the facility to house the equipment, those are the practicalities of it.</p>
+          <p eId="para_404"> We have two partners that work with awareness raising and education of clubs. We go to our national governing bodies, NGBs, and try to get them to come on these webinars and these lunchinars to get an understanding of how to apply and why they should apply for more. From a sports capital and local fund point of view, they would welcome that they would receive a greater breadth of funding. If you look at the allocations for the last ten years from different funds from the Government, there will be a top five and then they will be very scattered.</p>
+          <p eId="para_405"> It goes back to the minority sport point of view. NGB CEOs of these sports are being pulled and dragged in all directions. They would love to work with their clubs and educate them on how to apply for this funding and what they can do with this funding and then they would have a real understanding of where the gaps are across the country in terms of their clubs. There is an opportunity there. It is point well made. I myself have made this point as well. We would find that at any of the webinars we run with our partners, the majority of the organisations are clubs from minority sports.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_331">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_406">The one organisation that has changed probably in the last ten years is hockey. When sports capital grants were reintroduced less than ten years ago, hockey clubs would have applied for equipment funding and such like. Now they are working with schools to build hockey pitches and looking for much more money.</p>
+        </speech>
+        <speech by="#" eId="spk_332">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_407">It works quite well. We would have seen that happen, say, in Clonmel. There was in instance of that.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_333">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_408">That is the one. I am from Clonmel. It is in the Presentation Secondary School. That is why I mentioned hockey.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_334">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_409">The Senator's half of the county. I am north; the Senator is south.</p>
+        </speech>
+        <speech by="#" eId="spk_335">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_410">All right, okay.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_336">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_411">The better side.</p>
+        </speech>
+        <speech by="#" eId="spk_337">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_412">That works quite well. It goes back to my point about the community setting and schools giving clubs outside the school the opportunity to use the facility outside of school hours.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_338">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_413">I have one more question, if the Chair will allow me the time.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_339">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_414">Very quickly.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_340">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_415">I would listen to Ms Keane for hours.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_341">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_416">The Senator has never said that to anyone.</p>
+        </speech>
+        <speech by="#GarretAhearn" eId="spk_342">
+          <from>Senator Garret Ahearn<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_417">We could have a meeting here for two hours with Ms Keane alone talking about her observations and things that need to change. Ms Keane was talking about different reactions to different organisations and people remaining in positions. Why is that so? Is there a protection for certain people in sport at high positions who are not accountable? What is it? Ms Keane talks about how it is different in every different scenario and accountability seems to be one element of it. Is there an inner circle of sorts where people are protected in some way from having to step aside from positions when they are not reacting to a concern or a complaint but yet they remain in position?</p>
+        </speech>
+        <speech by="#" eId="spk_343">
+          <from> Ms Sarah Keane<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_418">I got the easy question here. Sport in Ireland is evolving. Our volunteers are by far our greatest strength. In some cases, they are also our greatest weakness because we have volunteers running massive organisations and sometimes they are not as well equipped. That has changed over a number of years as governance has evolved but we ask an awful lot of our volunteers. We then have brought in independent directors which I am fully behind but it takes them a long time to understand sport. Sport is very complex and it has changed utterly in the 20 years I have been involved. It was not even a career 20 years ago and now an awful lot of sport is professionalised and people outside of it do not really understand the intricacies of it, which is how and why people are in positions that they should not be because it is hard to challenge them and people do not know enough about how things are run or organised. Having said that, we have evolved massively but we need to invest in good leadership and good opportunities. Sport Ireland has really prioritised that over the last period in particular. That is why we do a lot of meetings together.</p>
+          <p eId="para_419"> It was the same with the Olympic Council when we had challenges there before it became the Olympic Federation of Ireland. Sporting governing bodies are independent entities. If you look at the international organisations abroad, who are they accountable to? Who are the biggest sporting bodies in the world accountable to? They are bigger than many multimillion dollar organisations. That is a challenge. For us to protect the integrity of our sport system, accountability is an important piece.</p>
+        </speech>
+        <speech by="#MichealCarrigy" eId="spk_344">
+          <from>Deputy Micheál Carrigy<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_420">I concur with Senator Ahearn. I remember listening to Ms Keane speak, I think, at a federation awards night. Personally, I would love to see Ms Keane as the head of Sport Ireland but I do not expect her to make a comment on that. Irish sport, between Ms Keane and Ms O'Connor, would be in very good hands. That is a personal view.</p>
+          <p eId="para_421"> In their opening statements they touched on something and I had it marked. The federation stated that NGBs are "independent" and "responsible for their own internal rules ... [and] processes". Cricket Ireland stated, "questions remain about whether ... [they] are sufficiently empowered to address ... issues". In regard to the statutory nature of Sport Ireland, Gymnastics Ireland believes that there is a conversation that needs to be had sector wide. There is a common theme that it is not co-ordinated and Senator Ní Chuilinn touched on that. Depending on who is at the head of whatever the organisation is how things are dealt with, rather a proper co-ordinated system across all sports, which is something that needs to happen. They might comment on that.</p>
+          <p eId="para_422"> Ms O'Connor mentioned the 20x20 campaign and it is something I brought up on the last committee. It was a successful campaign and we never brought another version of it to keep increasing the numbers of female participation in sport.</p>
+          <p eId="para_423"> Also, I mentioned previously that submissions on the provision of sporting facilities should be ingrained in local authority corporate plans.</p>
+        </speech>
+        <speech by="#" eId="spk_345">
+          <from> Mr. Ciaran Gallagher<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_424">I can jump in and say that I agree in terms of the sector-wide discussion. With the national sports policy coming in 2028, we will have a new policy and a new opportunity to sit and discuss what the sector looks like. As Ms Keane referenced, there has been a lot of evolution in the sector over the past number of years and perhaps this is the moment to pause and take a look at how we want sport to function going forward.</p>
+          <p eId="para_425"> In terms of advocacy campaigns, it is difficult because there are so many needs and there are so many asks across what we want to try to promote in terms of the various levels of our organisation, local through to national and across various different cohorts. Perhaps another discussion we could have in line with the national sports policy is around a co-ordinated map-out of visibility campaigns - what we are going to do and what are our targets.</p>
+          <p eId="para_426"> One big area that I am keen for us to get involved with is national co-ordinated campaigns around communicating with parents because that is something that Gymnastics Ireland does not really have the resources to do outside of our club network. If we were going to do some kind of national campaign, it would need to be facilitated at a wider view.</p>
+          <p eId="para_427"> I would be 100% in favour of those discussions.</p>
+        </speech>
+        <speech by="#" eId="spk_346">
+          <from> Ms Mary O'Connor<recordedTime time="2026-03-04T14:30:00+00:00"/></from>
+          <p eId="para_428">On the Deputy's first question, there is an old saying that if you want to bring somebody with you, you need to consult and talk to them.</p>
+          <p eId="para_429">There is an opportunity to have that discussion under the new national sports policy consultation phase that will take place. We are all adults and professionals. We are all grown up. Sport is evolving. It is dynamic. There is an opportunity in that regard.</p>
+          <p eId="para_430"> I thank the Deputy for his compliments on the 20x20. Sport Ireland has its own campaign, HER Moves. The 20x20 campaign was unique in that it consisted of five private companies coming together and it took off organically. It was fantastic. It began the conversation around women in sport and their visibility in that regard.</p>
+          <p eId="para_431"> Our local authorities are also important in the context of local sports hubs and local sports plans. We have 29 local sports partnerships, ten of which are limited by guarantee and operate separately.</p>
+          <p eId="para_432"> To go back to my opening statement, while I do not wish to deviate from the question, we have a huge challenge with the updated Revenue guidelines as a result of the Karshan case. They will have major implications for the sport sector and the delivery of sport. I would love the opportunity at another stage to discuss that with the committee.</p>
+        </speech>
+        <speech by="#AlanKelly" eId="spk_347">
+          <from> An Cathaoirleach<recordedTime time="2026-03-04T14:40:00+00:00"/></from>
+          <p eId="para_433">We learnt a lot today across many different areas, particularly when it comes to governance and scale. Scale is a big issue that we, as a committee, need to reflect on. I note the comments made about the "big three" sporting organisations. In a way, I do not like that comment, nor the term "minority sports". The witness is correct, however; it is probably an accurate reflection of where we are at.</p>
+          <p eId="para_434"> People can have sympathy for the capacity of smaller participation organisations to do everything and be 100% sure from an accountability point of view that they are doing everything correctly. It is difficult. Sport has evolved and there are additional demands, requirements and regulatory capacity needed. If we centralise stuff, however, there will also be challenges because all sports are customisable and if something is outsourced to a body that does have the knowledge of the sport when making decisions, I can see that going horribly wrong at times. There would be a lack of knowledge of the sport in question.</p>
+          <p eId="para_435"> Obviously, it is Women in Sport Week. My daughter, Eva Kelly, dictates my life when it comes to sport. She dictates my life full stop. I will have to play this video of my acknowledging her. She would do every sport if she were allowed. Progress is being made in this regard. We spoke about the big three sporting organisations but I often find the progress of many of the smaller organisations on women’s participation has been incredible. For example, the progress of various boxing clubs, such as St. Paul’s Boxing Club in my town, is incredible, and it is similar everywhere. There are other such organisations as well.</p>
+          <p eId="para_436"> On the flip side, we have a new president elect of the GAA, which is the largest sporting organisation in the country, full stop, of which I am a member and huge supporter. I am over development in my club. There is a commitment - witnesses from the GAA sat where the witnesses are sitting now - that integration will be done by 2027 for congress in 2028. The president-elect said he now believes it should go to 2034. Integration is all about participation, equality, fairness, access to facilities and playing time and the equal treatment of females and males. It is a deep concern when the president elect of the largest sporting organisation in Ireland is moving the goalposts seven years.</p>
+          <p eId="para_437"> Frankly, given the evidence given here, it is not acceptable. In fairness to all the committee members, there were a lot of challenges to what was happening. The smaller organisations are working at a totally different pace. We, as a committee, need to reflect on that and communicate with the Department in this regard because we cannot let that go. I will conclude on that point. I thank the witnesses. We will now adjourn for a few minutes before we go into private session.</p>
+        </speech>
+        <summary eId="sum_7">
+          <i> Sitting suspended at 2.44 p.m. and resumed in private session at 2.46 p.m.</i>
+        </summary>
+        <summary eId="sum_8"> The joint committee adjourned at 2.49 p.m. until 12.30 p.m. on Wednesday, 18 March 2026.</summary>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

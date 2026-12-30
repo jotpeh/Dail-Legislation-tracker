@@ -1,0 +1,503 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13 ./akomantoso30.xsd">
+  <debate name="Official Report">
+    <meta>
+      <identification source="#debates">
+        <FRBRWork>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_further_and_higher_education_research_innovation_and_science/2026-02-18/debate/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_further_and_higher_education_research_innovation_and_science/2026-02-18/debate"/>
+          <FRBRdate date="2026-02-18" name="#generation"/>
+          <FRBRauthor as="#author" href="/ie/oireachtas/committee/dail/34/joint_committee_on_further_and_higher_education_research_innovation_and_science"/>
+          <FRBRcountry value="ie"/>
+          <FRBRname value="debate"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_further_and_higher_education_research_innovation_and_science/2026-02-18/debate/mul@/main"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_further_and_higher_education_research_innovation_and_science/2026-02-18/debate/mul@"/>
+          <FRBRdate date="2026-02-18" name="#reported"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/ie/debateRecord/joint_committee_on_further_and_higher_education_research_innovation_and_science/2026-02-18/debate/mul@/main.xml"/>
+          <FRBRuri value="/akn/ie/debateRecord/joint_committee_on_further_and_higher_education_research_innovation_and_science/2026-02-18/debate/mul@.akn"/>
+          <FRBRdate date="2026-02-25" name="#publication"/>
+          <FRBRauthor as="#editor" href="#debates"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#debates">
+        <TLCPerson eId="BrendanSmith" href="/ie/oireachtas/member/id/Brendan-Smith.D.1992-12-14" showAs="Brendan Smith"/>
+        <TLCPerson eId="DeeRyan" href="/ie/oireachtas/member/id/Dee-Ryan.S.2025-01-29" showAs="Dee Ryan"/>
+        <TLCPerson eId="DonnaMcGettigan" href="/ie/oireachtas/member/id/Donna-McGettigan.D.2024-11-29" showAs="Donna McGettigan"/>
+        <TLCPerson eId="ErinMcGreehan" href="/ie/oireachtas/member/id/Erin-McGreehan.S.2020-06-29" showAs="Erin McGreehan"/>
+        <TLCPerson eId="FionntanOSuilleabhain" href="/ie/oireachtas/member/id/Fionntán-Ó-Súilleabháin.D.2024-11-29" showAs="Fionntán Ó Súilleabháin"/>
+        <TLCPerson eId="LauraHarmon" href="/ie/oireachtas/member/id/Laura-Harmon.S.2025-01-29" showAs="Laura Harmon"/>
+        <TLCPerson eId="MaeveOConnell" href="/ie/oireachtas/member/id/Maeve-O'Connell.D.2024-11-29" showAs="Maeve O'Connell"/>
+        <TLCPerson eId="MikeKennelly" href="/ie/oireachtas/member/id/Mike-Kennelly.S.2025-01-29" showAs="Mike Kennelly"/>
+        <TLCPerson eId="PaulDaly" href="/ie/oireachtas/member/id/Paul-Daly.S.2016-04-25" showAs="Paul Daly"/>
+        <TLCPerson eId="PaulineTully" href="/ie/oireachtas/member/id/Pauline-Tully.D.2020-02-08" showAs="Pauline Tully"/>
+        <TLCPerson eId="RichardBoydBarrett" href="/ie/oireachtas/member/id/Richard-Boyd-Barrett.D.2011-03-09" showAs="Richard Boyd Barrett"/>
+        <TLCRole href="role/chair" showAs="Chair" eId="Chair"/>
+        <TLCRole href="role/vice_chairman" showAs="Vice Chairman" eId="Vice_Chairman"/>
+        <TLCRole href="role/author" showAs="author" eId="author"/>
+        <TLCRole href="role/editor" showAs="editor" eId="editor"/>
+      </references>
+    </meta>
+    <preface>
+      <block name="title_ga">
+        <docTitle>DÍOSPÓIREACHTAÍ PARLAIMINTE</docTitle>
+      </block>
+      <block name="title_en">
+        <docTitle>PARLIAMENTARY DEBATES</docTitle>
+      </block>
+      <block name="proponent_ga">
+        <docProponent>TITHE an OIREACHTAS</docProponent>
+      </block>
+      <block name="proponent_en">
+        <docProponent>HOUSES OF THE OIREACHTAS</docProponent>
+      </block>
+      <block name="committee_ga">
+        <docCommittee>AN COMHCHOISTE UM BREISOIDEACHAS AGUS ARDOIDEACHAS, TAIGHDE, NUÁLAÍOCHT AGUS EOLAÍOCHT</docCommittee>
+      </block>
+      <block name="committee_en">
+        <docCommittee>Joint Committee on Further and Higher Education, Research, Innovation and Science</docCommittee>
+      </block>
+      <block name="status_ga">
+        <docStatus>TUAIRISC OIFIGIÚIL</docStatus>
+      </block>
+      <block name="status_en">
+        <docStatus>(OFFICIAL REPORT)</docStatus>
+      </block>
+      <block name="date_ga">
+        <docDate date="2026-02-18">Dé Céadaoin, 18 Feabhra 2026</docDate>
+      </block>
+      <block name="date_en">
+        <docDate date="2026-02-18">Wednesday, 18 February 2026</docDate>
+      </block>
+      <block refersTo="#unrevised" name="version_en">
+        <docStatus/>
+      </block>
+      <block refersTo="#unrevised" name="version_ga">
+        <docStatus/>
+      </block>
+    </preface>
+    <debateBody>
+      <debateSection name="prelude" eId="dbsect_1">
+        <summary class="Center" eId="sum_1">Tháinig an Comhchoiste le chéile ag 12:30 p.m.</summary>
+        <summary class="Center" eId="sum_2">The Joint Committee met at 12:30 p.m.</summary>
+        <rollCall>
+          <summary class="Center" eId="sum_3">Comhaltaí a bhí i láthair / Members present:</summary>
+          <table>
+            <tr>
+              <th>
+                <p eId="para_1">Teachtaí Dála / Deputies</p>
+              </th>
+              <th>
+                <p eId="para_2">Seanadóirí / Senators</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_3">
+                  <person refersTo="#RichardBoydBarrett">Richard Boyd Barrett</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_4">
+                  <person refersTo="#PaulDaly">Paul Daly</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_5">
+                  <person refersTo="#JohnConnolly">John Connolly</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_6">
+                  <person refersTo="#LauraHarmon">Laura Harmon</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_7">
+                  <person refersTo="#DonnaMcGettigan">Donna McGettigan</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_8">
+                  <person refersTo="#MikeKennelly">Mike Kennelly</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_9">
+                  <person refersTo="#MaeveOConnell">Maeve O'Connell</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_10">
+                  <person refersTo="#DeeRyan">Dee Ryan</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_11">
+                  <person refersTo="#FionntanOSuilleabhain">Fionntán Ó Súilleabháin</person>
+                </p>
+              </td>
+              <td>
+                <p eId="para_12">
+                  <person refersTo="#PaulineTully">Pauline Tully.</person>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p eId="para_13">
+                  <person refersTo="#BrendanSmith">Brendan Smith.</person>
+                </p>
+              </td>
+              <td/>
+            </tr>
+          </table>
+          <summary eId="sum_4">
+            <person as="#Chair" refersTo="#ErinMcGreehan">Teachta / Deputy Erin McGreehan sa Chathaoir / in the Chair.</person>
+          </summary>
+        </rollCall>
+        <summary eId="sum_5">
+          <i>Deputy Maeve O'Connell took the Chair.</i>
+        </summary>
+      </debateSection>
+      <debateSection name="debate" eId="dbsect_2">
+        <heading>Adult Education Tutors Employed by Education and Training Boards: Adult Education Teachers Organisation<recordedTime time="2026-02-18T12:30:00+00:00"/></heading>
+        <speech by="#MaeveOConnell" eId="spk_1">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-02-18T12:30:00+00:00"/></from>
+          <p eId="para_14">Everybody is very welcome. I ask anyone attending remotely to mute their microphones when not contributing so we do not pick up any background noise or feedback. As usual, I remind all those in attendance to ensure their mobile phones are on silent mode or switched off.</p>
+          <p eId="para_15"> Members attending remotely are reminded of the constitutional requirement that in order to participate in public meetings, they must be physically present within the confines of the Leinster House complex. Witnesses within the precincts of Leinster House are protected by absolute privilege in respect of the presentations they make to the committee. This means they have an absolute defence against any defamation action for anything they say at the meeting. However, they are expected not to abuse this privilege and it is my duty as Cathaoirleach to ensure this privilege is not abused. Therefore, if their statements are potentially defamatory in relation to an identifiable person or entity, they will be directed to discontinue their remarks. It is imperative that they comply with any such direction.</p>
+          <p eId="para_16"> Members are also reminded of the long-standing parliamentary practice that they should not comment on, criticise or make charges against a person or entity outside the Houses or an official of the Houses either by name or in such a way as to make him or her identifiable.</p>
+          <p eId="para_17"> On the agenda for today's meeting is adult education tutors employed by education and training boards, ETBs. We are to hear from Ms Anne Foster and Ms Sheena Groome from the Adult Education Teachers Organisation, AETO. They are very welcome. I invite Ms Foster to begin her opening statement.</p>
+        </speech>
+        <speech by="#" eId="spk_2">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T12:30:00+00:00"/></from>
+          <p eId="para_18">I thank the committee for the invitation to address it today. I am an adult education tutor and vice chair of AETO. I am here with my colleague Ms Sheena Groome on behalf of 3,000 adult education tutors who work across Ireland. We welcome the opportunity to assist the committee. Our purpose today is constructive: to outline the role we play in the further education and training, FET, system and to explain the serious unintended consequences arising from the implementation of the adult educator contract across the ETBs. </p>
+          <p eId="para_19"><b>
+						</b>Adult education tutors constitute a professional teaching workforce embedded in communities in every county in Ireland. We deliver programmes accredited by Quality and Qualifications Ireland, QQI, up to level 5. This means the same curriculum modules delivered in FET colleges but with different working terms and conditions. These include literacy, numeracy, English for speakers of other languages, digital skills, childcare, healthcare and vocational and community education, but not exclusively. Ours is not a peripheral service; it is a front-line education service operating at the point where education, social inclusion and employability meet.</p>
+          <p eId="para_20"> Our learners are very often people for whom mainstream education did not work. They include adults who left school early or who had their education interrupted; people with literacy, numeracy and digital skill needs; neurodiverse adults who were unsupported in earlier schooling; refugees and new arrivals learning English to work and integrate in Ireland; people recovering from addiction or health-affecting issues; adults with intellectual disabilities; parents returning to education, seeking to re-enter the workforce and support their children in their education; lifelong learners; and people attempting to re-enter employment and society who face other barriers. </p>
+          <p eId="para_21"> Many come to us through the probation, social, unemployment and refugee support services, HSE supports and local community outreach. We are addressing literacy difficulties, which affect approximately one fifth of working-age adults, numeracy difficulties, which affect about one quarter, and a major digital skills gap, which affects almost half the population. Our model works because it is flexible, local and relationship based. Learners progress to employment, further and higher education and community leadership. They become empowered to engage and take a more confident stance in their lives. However, the model depends on experienced, stable teaching staff.</p>
+          <p eId="para_22"> Since before 2013, tutors have sought very basic improvements: recognition as teaching staff, a public service contract, parity with other teaching staff, annual increments, pension access and an end to signing onto social welfare during school closures. In 2023, we were offered the adult educator contract. It promised parity and stability but in practice has delivered neither. </p>
+          <p eId="para_23"><b>
+						</b>To qualify as a full-time adult educator, one must complete 1,044 annual hours, inclusive of holidays. That is 900 contact teaching hours over 45 weeks. By comparison, a post-primary or further and higher education teacher's maximum is 723 contact hours. We are therefore required to teach 177 additional hours annually, yet adult education programmes typically operate for only 30 to 34 weeks. As a result, most tutors can never achieve full-time status or access increments, and many still require welfare support.</p>
+          <p eId="para_24"> Only teaching contact hours are pensionable. School closure periods are not pensionable and many long-serving tutors would be financially worse off if they transferred to the contract. They are already pension compromised through repeated forced unemployment five times yearly. This has created two affected groups: newer staff who sign the contract but who cannot realistically achieve its thresholds and long-serving tutors, including holders of contracts of indefinite duration, CIDs, who cannot sign it because doing so removes protections they have.</p>
+          <p eId="para_25"><b>
+						</b>The contract is also being applied inconsistently across ETBs. We are documenting cases of hours being reduced or fragmented, increments delayed, tutors penalised for not signing, and different conditions being applied in different regions. Instead of regularising the sector, the contract has created a tiered workforce and increased precarity in a public service. </p>
+          <p eId="para_26"> The staggered, delayed and inconsistent roll-out took place amid mass confusion, misinterpretations and misunderstandings that left staff bewildered by mixed messages and by their being requested to make a life-changing decision based on an expression of interest.</p>
+          <p eId="para_27">Those without CID status had no considered option as they had to mandatorily accept the contract or find themselves unemployed, and many did. We are not asking for special treatment. We are asking for fairness and recognition of what we perform, that is, the same core teaching work as other education grades - curriculum delivery, lesson planning, assessments, learner support and progression. We are seeking that full-time teaching hours in adult education should not exceed those required elsewhere in the education system for very valid reasons.</p>
+          <p eId="para_28"> We respectfully ask the committee to support a formal review of the adult educator contract, parity with other teaching grades, nationally consistent implementation across ETBs and income and pension security for this workforce. We are asking for a contract that benefits all staff, those commencing in the service and those who have championed it, and adult education for decades. The contract in its current form does not work. Adult education is a key national strategy for skills, inclusion and lifelong learning. For that strategy to succeed, the staff delivering it must have stability and professional recognition. I thank members very much for their time, and we will assist them with any questions. </p>
+        </speech>
+        <speech by="#MaeveOConnell" eId="spk_3">
+          <from> An Leas-Chathaoirleach<recordedTime time="2026-02-18T12:40:00+00:00"/></from>
+          <p eId="para_29">I thank Ms Foster. I will start with Deputy McGettigan.</p>
+        </speech>
+        <speech by="#DonnaMcGettigan" eId="spk_4">
+          <from>Deputy Donna McGettigan<recordedTime time="2026-02-18T12:40:00+00:00"/></from>
+          <p eId="para_30">Having read the opening statement and actually meeting with ETB teachers, it seems the system is set such that teachers are not to be able to gain equality, stability and pension security. They are never going to make those hours up, even in the part-time cases. What Ms Foster is asking for is very simple. Last year, in County Tipperary, we questioned the fact the four local training initiatives, LTIs, were being replaced because they said there was not enough demand for them. However, that meant that tutors then were losing their jobs. We were told they were not going to be and that the ETB at the time was trying to find places for them. I do not know what the update on that is. Have they lost their jobs? Will the AETO do a survey and carry out research on what effects these adult education contracts will have on FET teaching and learning? Many tutors have had their hours cut to the new policy of 20 hours maximum per week. This has resulted in entire classes being cancelled because sometimes only one tutor is able to do a certain class, so must this policy be universal?</p>
+        </speech>
+        <speech by="#" eId="spk_5">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T12:40:00+00:00"/></from>
+          <p eId="para_31">I will take some of that and pass on to Ms Groome because some of the information we have received just this morning is very poignant.</p>
+          <p eId="para_32"> We did a snap poll over the last 24 hours, which is not a long time but in that time, we had over 62 respondents. Some 55% have had their hours cut. That is a loss of salary. Approximately 50% are working 34 weeks or less, so this idea of adult educators having to work for 45 weeks of the year to earn a living is just fictitious. We do not have that in a standard academic year. Another 20% of those had something else as the response. Some 61% have CIDs, yet 41% are not receiving them. That is a legal entitlement. Nobody should have to go and beg for a legal entitlement. That is covered under Circular 65/17. So too are the working pattern of a normal adult education tutor and the issue of seniority. Throughout this phase of the roll-out of the adult educator contract, continuous recruitment was held by ETBs across Ireland for a new adult educator, yet the contract was not ratified or agreed by the Government or by the unions at the same time. If a contract and decision does not actually exist, how can people be recruited under it? That led to a mass of recruitment for people in years 1 to 3, who then were treated like yellow pack workers, and to answer the Deputy's question, a lot of them did lose their jobs. The reduction in service is actually penalising people for doing a job well.</p>
+          <p eId="para_33"> I could go back several years and several decades because between both of us here today, we have up to 50 years' experience in adult education. We had a 40% deficit in maths and numeracy across this country. Gladly, it is down to just a quarter and that is due to the adult education service. It seems that if people are a victim of their own success, they have no survivability in the public service of Ireland in this sector. We also had 60% who had their hours reduced. One person said:</p>
+          <p class="indent_1" eId="para_34">My colleagues will lose their hours this February. This is very abrupt, and it was not expected, and it has led to a loss of earnings and hours. It is a reduction in wages. Their students have been given a phone call over the mid-term telling them not to come back, there will be no class.</p>
+          <p eId="para_35"> That happened this mid-term, and it is happening to people across Ireland at the moment. We asked the Minister directly to his face why the shrinking of our service was happening, because we had been told it was due to budget cuts. He said that year on year, SOLAS has been given an increase in budget, yet the most marginalised learners in Ireland, the adults in adult education services, are the ones who are taking the hit. Whatever is happening with that money, it is not filtering through to our sector. Our sector is being reduced. My own hours have been reduced. I am fighting for my own legal entitlements. That is a personal battle I am not going to go into much detail about here, but it is not a unique battle. It is happening, and 44% of the respondents in the last 24 hours are saying the same thing.</p>
+          <p eId="para_36"> This is not fair employment. It is not even what we would consider totally legal employment if people have a legal entitlement and it is not being upheld. We are public servants. I would put this to the committee and anybody else working in an Dáil and the Oireachtas. If they have a mid-term break, are they made unemployed for those three or four days if there is a public holiday in the middle of it? Are they not paid for that time? We are not. Five times a year we are made unemployed so that people can play with figures that go from one Department to another, and it saves on pensions contributions. Yet, they will put out public announcement notices to tell private sector companies to get their people into a pension. To save money in our pension, we are put on the dole, and we are asked when we go into the dole office, "Do you know how to spell your name?" after putting down our occupation as a teacher. It is humiliating, it is undignified and it is not equal to any other sector of education in this country.</p>
+          <p eId="para_37"> Therefore, we do not know where those budget cuts are coming from because when we asked the Minister, Deputy Lawless,in this House, he said the Government is increasing the budget year on year. However, it is not coming into those who most need it in education, namely, those who have been failed by the system multiple times. I refer to people with neurodiversity who were told that they were stupid and that they could not amount to anything in this country. Silicon Valley and our technology sector are full of neurodiverse individuals who are geniuses, but they did not dot the i's and cross the t's the same way as somebody else. We know that; we can work with them. We have to design our own materials; they are provided with no materials. Every other sector in this country has textbooks or something that resembles materials. We are given a module descriptor and are told to go to it, and that we will invent it because we know who we are working with. We assess and work with those learners. We are told now to do administration in the time that we are meant to be supporting those learners. The adult education contract does not work for us in any sense. Ms Groome might read comments from learners that she got this morning.</p>
+        </speech>
+        <speech by="#DonnaMcGettigan" eId="spk_6">
+          <from>Deputy Donna McGettigan<recordedTime time="2026-02-18T12:40:00+00:00"/></from>
+          <p eId="para_38">That was a very comprehensive answer. I thank Ms Foster.</p>
+        </speech>
+        <speech by="#MikeKennelly" eId="spk_7">
+          <from>Senator Mike Kennelly<recordedTime time="2026-02-18T12:40:00+00:00"/></from>
+          <p eId="para_39">I welcome the witnesses this morning. First of all, I support their request that we propose a formal review of the adult educator contract for the over 3,000 tutors we have. I can see from Ms Foster's contribution that it is not a pretty spot to be in. We have to recognise that. The tutor's role is complex. Ms Foster mentioned the many sectors that reach out to these people and the different adults who leave school early, people with issues with literacy or numeracy and refugees and new arrivals. It is a complex area in which they are working. We have heard about this contract they have been in since 2023. When things go wrong in County Kerry, we ask whether the contract was written on the back of a cigarette box The contract has no standing, from reading the witnesses' statement and hearing Ms Foster's contributions. She stated that the adult educator contract - this is where it gets crazy - requires 1,044 annual hours, including 900 contract hours, despite most adult education programmes running for only 30 to 34 weeks.</p>
+          <p eId="para_40">Will the AETO outline whether any ETB has demonstrated that these hours are realistically achievable? If not, why was the threshold set at a level that appears to be structurally unattainable for the majority of tutors? Did they have anything to do with the contract? Were they even in the room when it was signed? If something is unattainable, someone was missing at the wheel.</p>
+        </speech>
+        <speech by="#" eId="spk_8">
+          <from> Ms Sheena Groome<recordedTime time="2026-02-18T12:50:00+00:00"/></from>
+          <p eId="para_41">May I answer that question? The Senator has made a good point. I thank him for bringing it to our attention. The short answer is "No". Sadly, no one in our sector was consulted.</p>
+          <p eId="para_42"> There is a lot of extra meat to put on the bone, if the Senator does not mind me elaborating a little on the point he made. Ms Foster mentioned associated hours and I would like to explain what that means. It means preparation time, assessment, QQI module delivery and certification, marking and learner support. These hours have historically been non-pensionable and under this contract they remain so. In fact, the contract disadvantages staff further because the associated hours now include duties which were previously paid. For example, in the past we were paid for staff meetings and professional development because we were only being paid an hourly rate. However, were I to accept this contract, I would no longer be paid for my time doing that. Teaching staff are also increasingly required to complete administrative duties such as programme and learner support system, PLSS, enrolment. This basically means we have to procure learners' personal details, such as their PPS numbers, and put them into a database. This is administrative work and therefore job appropriation from administrative staff. None of this work is pensionable. To elaborate, if people are lucky enough to have a full contract, for a full working week they may yield as few as 20 pensionable hours from the 35 worked.</p>
+          <p eId="para_43"> I sourced, under the Freedom of Information Act, my personal employment records. I have been working in my ETB for 25 years and I found that for my 25 years of service, I have just seven years of pension contributions.</p>
+        </speech>
+        <speech by="#MikeKennelly" eId="spk_9">
+          <from>Senator Mike Kennelly<recordedTime time="2026-02-18T12:50:00+00:00"/></from>
+          <p eId="para_44">That is for 25 years.</p>
+        </speech>
+        <speech by="#" eId="spk_10">
+          <from> Ms Sheena Groome<recordedTime time="2026-02-18T12:50:00+00:00"/></from>
+          <p eId="para_45">Yes. For 25 years of service, I have seven years of pension contributions. Let me explain how that works out. I got all my records - about 60 pages - under freedom of information. Many of the hours I worked were not pensionable because they were not Oireachtas-funded. Only my Oireachtas-funded hours are pensionable. It was not declared to me by my employer when I accepted these hours that I would received inferior rights as an employee and that the other hours would not be pensionable. None of the hours I did, for example as part of skills-for-work modules or outreach modules for which I travelled to other locations in my community, were pensionable over the years. Furthermore, I was enrolled seven years too late in my pension scheme. The pension manager of my ETB has informed me that because I was enrolled late, I am seven years behind in my pension contributions so I will owe a lump sum on retirement, which will basically negate any moneys I will receive.</p>
+          <p eId="para_46"> There is a huge issue of equality here. I call on the committee to look at it. Most of the workforce are female. Many of us needed to pursue only part-time employment during our child-raising years. We had maternity leave and unpaid leave we had to take for family reasons and we have been discriminated against. When we look at our pension entitlements going forward, we will be impoverished upon retirement. There has been no meaningful effort to address these failures by our employer. Equality is a right in 2026, not just for us as teaching staff being paid by the Oireachtas and as public servants, but also for us as females. We deserve equality in the workforce.</p>
+        </speech>
+        <speech by="#LauraHarmon" eId="spk_11">
+          <from>Senator Laura Harmon<recordedTime time="2026-02-18T12:50:00+00:00"/></from>
+          <p eId="para_47">I thank the witnesses for their valuable statements. It is quite shocking how many of these workers are being treated. There is a clear lack of information about pension entitlements with people who work in this area having unnecessary surprises. In Cork, for example, I met a number of adult education tutors who told me about the precarity of their work and not knowing how they will be able to live on a yearly basis. That is unacceptable. As was said, this area falls between the cracks and we need to look at more parity.</p>
+          <p eId="para_48"> I also thank the witnesses for the work they do. Adult education not only fills gaps; it is a vital part of our education system for literacy, because we have very low rates of adult literacy in Ireland; for integration of people coming into the country; and for plugging valuable skills gaps in our economy. How could a new public service contract work in practice to best support tutors working in adult education? What might it look like ideally?</p>
+        </speech>
+        <speech by="#" eId="spk_12">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T12:50:00+00:00"/></from>
+          <p eId="para_49">I believe that the negotiation was done in good faith. It was a negotiation around a table where it was expected that everyone would uphold their end and that no one would deviate from it, but that is not what happened. We lobbied for many years for an adult education contract that would recognise that, as public servants, we are entitled to an incremental salary scale. For parity with any other teaching grade, we should also be recognised for the job we do, which is teaching students in classrooms, registering students on behalf of the Government of Ireland, teaching them the content according to our national framework of qualifications and delivering quality-assured qualifications that are stamped by the Irish Government under QQI. We should be recognised for that. At the moment, we are treated as non-teaching staff and that does not change under this contract. However, as non-teachers going into groups of people who have come through a formative education system that has caused them trauma, we are told to be trauma-informed teachers when we teach our students and then we are told we are not teachers - that we are non-teaching staff. What does that say to the people in our classrooms, never mind us? What does it say to them as human beings and citizens of Ireland?</p>
+          <p eId="para_50"> We talked about literacy, but we are also talking about what we teach in our classrooms. We teach democratic competence, citizenship, anti-racism and environmental sustainability. These are all Government strategies, so if we are teaching on behalf of the Government, under the contract we need to be recognised. I do not care whether I am called a lecturer, a teacher or a tutor. The reason we are called tutors is the style we take to approach the most marginalised and traumatised learners. The style we have may not be the same as standing in front of a post-primary class, but it is a quandary to me how my colleague, Ms Groome, can be called non-teaching staff in the morning and walk across the road in the afternoon to a secondary school and be a fully qualified teacher. It is also a quandary to me how I can have a master's degree in sustainability and be told I am a non-teacher when I teach it at levels 3, 4 or 5. It is beyond belief.</p>
+          <p eId="para_51"> A new contract has to be good for everyone. It has to have a recognised standard of qualification so we can be on parity and it should recognise those who came in with lesser qualifications for the duration of employment they have been paid with Oireachtas funds. It should recognise length of service. For a long service increment, I would have to work beyond the age of 70. I am 66. Let us be fair. I have given more than two decades after a lifetime and career in two other fields. A long-service increment should be given on an individual basis to recognise people where they are. They have already served the Government for long enough. It should mean there is an affordable way to be full time and to be paid during school closures. We should be recognised for the work we do that is associated with the teaching job we do and does not substitute for the loss of administration throughout the ETBs, which is effectively what is happening. It should recognise that we are entitled to all the schemes of leave with no peripheral exploitation by saying we are part time.</p>
+          <p eId="para_52">There should be a credit for the part-time work we have done over the years that equates to full-time teaching, if we have come anywhere near that 723-hour bracket across all the sectors. It is even less in some. There is no reason we would expect anyone to work an additional 177 hours per year in any other sector. There is no reason for that to be in there. There is no logistically qualified reason we should be classed as non-teaching. Otherwise, we are saying to the people entering our classes that they do not rate having somebody qualified as a teacher to teach them. It is just not fit for purpose. A redrafting of the entire contract is needed.</p>
+        </speech>
+        <speech by="#FionntanOSuilleabhain" eId="spk_13">
+          <from>Deputy Fionntán Ó Súilleabháin<recordedTime time="2026-02-18T13:00:00+00:00"/></from>
+          <p eId="para_53">I thank Ms Groome and Ms Foster. Those were very passionate accounts. It was certainly an eye-opener for many of us. I worked on the Waterford and Wexford Education and Training Board, WWETB, for ten years. I have to say I was not aware of a lot of this, although I have been in close contact with many adult education teachers. A lot of people within the ETBs are not even aware of this situation, especially concerning income, pension, security, holidays and the fact they are not classed as teachers. I think it is rather appalling.</p>
+          <p eId="para_54"> Has any solidarity been shown by the Association of Secondary Teachers Ireland, ASTI? I know it is a separate union completely. I am sure Ms Groome, Ms Foster and their colleagues have to work alongside ASTI and Teachers Union of Ireland, TUI, staff. Have they shown any solidarity? Has the AETO ever considered industrial action, similar to the ASTI? It is certainly something that would merit it. Is there any information on Kildare and Wicklow Education and Training Board, KWETB, and WWETB?</p>
+          <p eId="para_55"> As I said, I would not have been as familiar as I probably should have been in terms of what has been outlined. I am not sure many people are because it is quite appalling. This is not just the case in terms of the conditions of the adult education teachers and tutors, but also in the context of the young people they have to teach. Perhaps the witnesses could fill me in a little on those aspects.</p>
+          <p eId="para_56"> One thing that stood out for me, and my background is as a primary teacher, is that teachers in primary and second level schools have a curriculum laid out and there are set textbooks. They do not have to design their own curriculum. In England, I know it is very much like Ms Groome and Ms Foster have described in that people are told this is what they need to put together a programme for, which is a massive extra burden for teachers. I did not realise the adult education teachers had to do that, but that is a huge extra load at the beginning of the year. I am sure it would take a month to put it together, when they should be classed as probably being on holidays, but then again, as has been pointed out, they do not really have holidays as such. I ask the witnesses if they might have a few points to make on those aspects.</p>
+        </speech>
+        <speech by="#" eId="spk_14">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:00:00+00:00"/></from>
+          <p eId="para_57">In answer to the Deputy's question about solidarity, we have great support from the unions. Many of us are members of unions. I am an active member of the TUI. As such, we got great solidarity from our post-primary colleagues last year when a motion was won at congress up to the point of balloting for strike action. We would consider taking industrial action. We are very dedicated to our work, but there comes a point of no return where you put a line in the sand. We have won that motion.</p>
+          <p eId="para_58"> What we would prefer and what all industrial relations would prefer, going back to the time when I studied it years and years ago, would be a round-the-table solution to what seems to be a very simple problem if you take away all the jargon and barriers to it. We have worked through this for ten years. At this stage, we are a little out of patience, and the committee will have to bear with us over that. A decade of roundtable talks leading to a substandard contract is actually not very productive. If I was still back in industry, I would say that is a team that needs a good check-in on.</p>
+          <p eId="para_59"> From the point of view of ASTI and any other sector of education, we also supported our colleagues who are caretakers and secretaries, whom we believe should have had the same equality a long time ago. We are aware of what happens in the other sectors. We train the childcare preschool people who go in and prepare children. We train and teach people who are actually delivering homework clubs across the country. This means we are very clued in with what is happening.</p>
+          <p eId="para_60"> Regarding the situation we work in, the Deputy is right in saying that many people do not understand. When I am put into a college of further education and training to help with academic support, they do not understand that I am working under different terms and conditions. They have teacher status. I have more experience. I am sent down to help to get their students past the post, but they think I am a special needs assistant, SNA, coming in, which would actually put their students and me at risk because I am not a trained SNA. They just think I am the person who comes in to get the students past the post. I suppose that is endemic across the sector.</p>
+          <p eId="para_61"> If you want to keep any sector subdued, not informing the rest of the populace is actually the way to do it. We have had a divide-and-conquer approach to this for too long and it has gone on for way too long. In simple terms, we are the same as people working in any other sector. We may have a different cohort of students and our styles may be different, but as the members know, we have to put in an enormous amount of work to actually provide for those students.</p>
+          <p eId="para_62"> In terms of campaigning, we believe the pressure from the AETO was sufficient to bring this agreement to the table after the process had gone on for a decade. We will continue that campaign inside and outside the union. We will continue that campaign until we get rights for other people. I may not be here to see everybody benefit from that, because as I said, I have been fighting for a long time. I do not feel I should be retiring, as I will do so on seven years of a salary. For every year I work more than a secondary school teacher or a primary school teacher, I get 0.28 of a pension year.</p>
+        </speech>
+        <speech by="#FionntanOSuilleabhain" eId="spk_15">
+          <from>Deputy Fionntán Ó Súilleabháin<recordedTime time="2026-02-18T13:00:00+00:00"/></from>
+          <p eId="para_63">Regardless of whether Ms Foster is finished, I ask her to keep up the campaign and stay on the backs of this committee to make sure we progress this. Sometimes you can go away after coming in here on one of these days, and it can kind of evaporate into the air or whatever. A report might result, but it could end up on a shelf gathering dust or something. I thank Ms Foster and ask her to make sure to keep on to the committee here to make sure this matter is progressed.</p>
+        </speech>
+        <speech by="#" eId="spk_16">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:00:00+00:00"/></from>
+          <p eId="para_64">I thank the Deputy.</p>
+        </speech>
+        <speech by="#DeeRyan" eId="spk_17">
+          <from>Senator Dee Ryan<recordedTime time="2026-02-18T13:00:00+00:00"/></from>
+          <p eId="para_65">First, my apologies that I was not here to hear the opening statements in person, but I have read them in advance and I was tuning into the meeting earlier on. I would just like to offer my complete sympathy and support for the plight the witnesses are bringing to us. I am from Limerick. We recognise and appreciate the importance of the skills the witnesses and their colleagues are developing in the various different cohorts of learners they are engaging with, including adult learners. We recognise how valuable that skills development is, not just to the individuals but also to the wider efforts we are making in Limerick to break intergenerational poverty, support families to move out of cycles of addiction and give the children of these learners the opportunity for the very best in terms of their own education. I really appreciate the work the witnesses are doing.</p>
+          <p eId="para_66"> I have to add that in addition to all the very strong and important comments and points made in the presentation today, my own observation is that there is great value for money for the State in the services provided by adult education teachers and tutors. This is especially the case with the flexibility in terms of the hours of work. It is not necessarily within a 9 a.m. to 3 p.m. working day. These are courses delivered and tailored around the learner and can often extend into the evenings. I recognise there is great value for the State in the services being provided, and I largely agree with the points made regarding a lesser deal being offered.</p>
+          <p eId="para_67">It should be reviewed and looked at in recognition of the very important contributions being made. I have not asked a question but if there is anything the witnesses would like to add in the time remaining I would welcome any further comments they want to make.</p>
+        </speech>
+        <speech by="#" eId="spk_18">
+          <from> Ms Sheena Groome<recordedTime time="2026-02-18T13:10:00+00:00"/></from>
+          <p eId="para_68">I thank the Senator. I will pick up on one word she used, which is "flexibility". In this profession we pride ourselves on having "flexibility" as our middle name. I began this career in 2001 teaching night classes. Between 2001 and 2011, because I was raising a very young family, I taught German and French at night on behalf of the ETB. Subsequently, for a reason unknown to me, those languages were discontinued. When my children were old enough, I moved into daytime service in the school system and I could work mornings. To my horror I discovered recently through freedom of information that the ten years of service with the ETB are non-pensionable because none of those nights counted. They were not Oireachtas-funded but self-financing courses. I am at a loss of pension for my first ten years of part-time service. Flexibility is the key word but it should not cost us when it comes to pension contributions or progression in our careers.</p>
+          <p eId="para_69"> I will elaborate on progression and long service. I may have mentioned that I am 25 years in the service but irrespective of the number of years, there is a one-size-fits-all approach for experienced staff such as me, whereby we are entered on point 11 of the scale. There is no individual contract looking at years of service and awarding people for them. I am sure the committee will acknowledge that after 25 years I should be at the top of the scale, were I to accept the contract. It is disadvantageous to me because I would have a salary spread over 12 months and I would lose my social welfare benefits. Ironically, I need to remain as a tutor paid an hourly rate so that I can obtain my five-times yearly social welfare payments, which bring me up to the annual minimum wage for my years of service. This lack of recognition in the sector is indefensible.</p>
+        </speech>
+        <speech by="#" eId="spk_19">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:10:00+00:00"/></from>
+          <p eId="para_70">In the 24-hour poll we had, we asked whether people still had to sign on for school closures, and 60% of those on the new adult educator contract are still signing on for welfare because it has not regularised or offered full employment. Of those with a legal right to remain, such as ourselves, 12% are still signing on. We are sitting here unemployed by the Government today and fighting for a job because we have been put on the dole for four or five days. It is ludicrous. There are people who may have some hours because of the programmes they work but who still have to work a second job. I will be fully employed again next Monday because we have jiggled the figures from one Department to another. On the hours for pension, in 2008, adult education teachers were allowed to go into a pension backdated to 2001. This was not implemented until 2011 or 2012 in some ETBs, and they got a final warning in 2014 to get them into a pension. This is negligence; there is no other word for it but negligence.</p>
+        </speech>
+        <speech by="#BrendanSmith" eId="spk_20">
+          <from>Deputy Brendan Smith<recordedTime time="2026-02-18T13:10:00+00:00"/></from>
+          <p eId="para_71">I welcome the contributions of Ms Foster and Ms Groome. They bring great clarity to what is a very difficult position for all the people in employment in the adult education sector. Of course, it has been a very important part of our education system over many years. I recall that every year in the old vocational education committee structures, those of us who were members of committees at that time would be fighting to get additional courses in our own areas. This showed the importance and the awareness among the public of the value of those courses. Even at that time, when there was a lot less investment in education, there appeared to be quite a satisfactory range of courses available and adequate provision.</p>
+          <p eId="para_72"> I know that my local ETB, Cavan and Monaghan ETB, has additional demand and we do not have adequate provision, unfortunately. Among the recurring phrases in the contributions of our witnesses and members are with regard to the lack of stability and the lack of security in the terms and conditions of employment. These should be basic for any employee, whether State or private employees, to the greatest extent possible. One of the recommendations made is that the AETO seeks a review of the contract parity of teaching recognition, with standardised implementation across ETBs and protection of pension and income security for staff delivering essential education services. This is a very fair and reasonable ask and it needs to be addressed.</p>
+          <p eId="para_73"> The witnesses mentioned inconsistencies in the administration of the 2023 contract. They also stated that they have been seeking and campaigning for better pay and conditions and better stability in employment since 2013. They also stated that tutors have seen very basic improvements, such as recognition as teaching staff, public service contract parity with other teaching staff, annual increments and pension access. Has the 2023 contract exacerbated the inconsistencies across the ETBs in administering this scheme and in dealing with staff?</p>
+          <p eId="para_74"> Ms Foster mentioned in her most recent remarks the lack of accountability and the lack of response by some ETBs. If a scheme is implemented by a Department then a statutory agency working under the remit of that Department should be administering it in the same manner, regardless of whether someone is in the west, south, east or northern half of the country. Has Ms Foster raised this with the Education and Training Boards Ireland, ETBI, which is an umbrella body for ETBs? Has she brought her grievances to it regarding inconsistencies in the administration of this particular scheme and in pay and conditions among different ETBs? I am sure the Department is not instructing one ETB to do things one way and another ETB to do it in other ways. Has Ms Foster had any useful engagement with the ETBI?</p>
+        </speech>
+        <speech by="#" eId="spk_21">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:10:00+00:00"/></from>
+          <p eId="para_75">Yes, and I am quite aware of the history of the VECs. We were in the VECs before they were converted and I know of the demand for educational courses. I am very familiar with the Cavan and Monaghan ETB, having sat on the board up there for some time in the partnerships. We do not get to sit around the table at negotiations at ETBI level or anything else and this is one of the flaws. We have members who are on the further education advisory council and we work through the systems that we have. We are not looking to be rebels or rogues; we are looking to work through the systems that we have.</p>
+          <p eId="para_76"> This contract was meant to regularise the adult educator contract across Ireland but what happened was that implementation was so staggered the ETBs were told to get it done by September and then by December. It almost reflects Brexit with regard to getting it done because it was staggered out for so long. We have had so many people misinformed, misunderstanding and misinterpreting what was written in black and white in this contract that it beggars belief. We have had ETBs put everybody at a pre-2011 rate or a post- 2011 rate, not taking into consideration that there were different schemes, and everybody going in at point 8. We had this in some of the areas spoken about here today.</p>
+        </speech>
+        <summary eId="sum_6">
+          <i> Deputy Erin McGreehan resumed the Chair</i>
+        </summary>
+        <speech by="#" eId="spk_22">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:10:00+00:00"/></from>
+          <p eId="para_77">We have people who had their hours cut mid-year and who were told that as they had their CID hours no classes could be appointed or allocated to them midstream. People who are CID holders are not allowed to work up. We have had people who submitted questions, and I did so myself, to their line management because we were asked to give an expression of interest. Without being flippant, I can express an interest about what I want to do next Friday night but that does not make it a commitment. We were asked to commit our whole careers to an expression of interest. We got no definite details on this. When I was referred to HR I went to HR, who sent me back the same list of questions, answering in red to go back to my line management. Nobody understood what was going on when this was rolled out, and it was a one-time only, take it or leave it shot. I have no recollection of going into this contract, unless something changed, because I was told with regard to an expression of interest to take it or leave it.</p>
+          <p eId="para_78">The ETBI knows about this and any contract that has had to have an industrial relations process start after the agreement has something wrong with it and that is what has happened.</p>
+        </speech>
+        <speech by="#BrendanSmith" eId="spk_23">
+          <from>Deputy Brendan Smith<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_79">As a concluding remark, the contract did not land on the ETBs or ETBI from the Department or any statutory agency at national level without prior negotiations. I am quite sure of that because that is the way. Contracts are rolled out but there are always discussions. The discussions go on for far too long. There is absolutely no excuse at local level for the lack of consistency in implementing the contract. I thank Ms Foster and Ms Groome.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_24">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_80">I thank the Deputy. We made a quick change there. I thank the Leas-Chathaoirleach, Deputy O'Connell, for covering for me. I had to be in Louth. Ms Foster and Ms Groome are very welcome to today's meeting. I am sorry I missed the start but I was listening on the way up the road from Louth.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_25">
+          <from>Senator Pauline Tully<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_81">I thank Ms Foster and Ms Groome for their very comprehensive statements and answers to all the questions that have been asked so far. We have a very clear understanding of what is happening here. In September 2024, I was contacted by a tutor in Cavan who was told with about two days' notice her classes were not going ahead for the remainder of that year. She was told this was based on funding. The funding was not available. I asked her whether this was happening across the board with other tutors and she did not know because as tutors they were all so isolated. They take their classes and do not necessarily know other tutors. It turned out it was across the board. When I brought this up with the Minister and asked him why this was happening, he said it was a matter for the Cavan and Monaghan Education and Training Board. I worked for CMETB as a secondary school teacher and my salary and terms and conditions were the same as those of a teacher working for the Louth and Meath Education and Training Board or any other ETB. The same should apply here.</p>
+          <p eId="para_82"> That the ETB was allowed cut all the classes regardless of the needs of the students and the teachers' income without a word to anyone is outrageous. I support the AETO's call that this be regularised across the board, that all ETBs must treat this properly and that the status of adult education be reviewed. I am proposing that we as a committee write immediately to the Minister and the Department asking them to review this contract and to sit down with the AETO and the unions involved to regularise it. It is pointless to have a contract that cannot be fulfilled. As Ms Foster said, what was negotiated was different to what was actually delivered on the ground. I raised the problem with the contract with the Minister and how tutors were finding it very difficult and that they were being forced into signing this. His answer to me was that the unions agreed to it and that was it. I thought it was very flippant. I propose we as a committee go back to the Minister on that.</p>
+          <p eId="para_83"> Am I correct adult education teachers have to be registered with the Teaching Council or that most of them are registered?</p>
+        </speech>
+        <speech by="#" eId="spk_26">
+          <from> Ms Sheena Groome<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_84">I thank the Senator. The short answer to her question is, as they would say in German, "Jein" meaning, yes and no. They have moved the goalposts. I entered this profession in 2001. I will not name my ETB because I probably am not allowed to do so but when I attended at head office for interview, I was asked to produce my original parchments from my degree and my master's from Trinity. I understood I was coming into what I considered to be a teaching position. I grant I was in my twenties at the time so I was a little greener around the ears than I am now. In the noughties, I was asked to register with the Teaching Council, which I did. Subsequently the goalposts changed and I did not realise that for many of the programmes I would be delivering I would not be classified as a teacher. It would very much depend on the funding stream of the particular course I was teaching. That continues to this day. The staffroom of the place I teach in has a mixture of staff who deliver adult basic education, ABE, including English for speakers of other languages, back to education initiative and the vocational training opportunities scheme and we are all delivering the same QQI-accredited and of course non-accredited programmes. Students have the flexibility to move between classes, move between programmes, use the same facilities and the same staff but the situation for staff is different. We are divided. Some of us in the staffroom are classified as teachers because the BTEI conversion brought them teacher status at that time. Unfortunately, unbeknownst to me all my BTEI courses were taken from me prior to that conversion and I had no idea that was the calculated reason. There are others like me who are tutors and then there are those who are new on the adult educator contract. We are all performing the same teaching roles but we are a divided staff. It has led to huge strife and discord in our workplace, to say the least.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_27">
+          <from>Senator Pauline Tully<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_85">The purpose of the contract was to regularise the whole sector so we would not have people on all sorts of arrangements but it has done the opposite.</p>
+        </speech>
+        <speech by="#" eId="spk_28">
+          <from> Ms Sheena Groome<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_86">Exactly. Some of us have part-teacher and part-tutor contracts. That would be unthinkable in any other education setting.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_29">
+          <from>Senator Pauline Tully<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_87">The whole thing sounds like it is not regularised. It is precarious. Ms Groome and others do not have a proper pension, conditions of pay or anything like that. It is almost like the system is set up to fail.</p>
+        </speech>
+        <speech by="#" eId="spk_30">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_88">If I could elaborate on that, the Green Paper of 1998 was very much on par with what is happening in adult education. By the time the White Paper came in 2000, it had changed dramatically to an economically-driven model of adult education. That is not the purpose of adult education. It is certainly one of the benefits but it is not the sole purpose. In adult education you will see job offers that ask for Teaching Council registration and previous experience of teaching but you will not be classed as a teacher. In a survey of 283 of our members, the minimum level of qualification they had was level 7. Some 94% of the members who responded to that survey have qualifications ranging from level 7 to level 9 and some hold doctorates. Despite this, we are classed as non-teaching.</p>
+        </speech>
+        <speech by="#PaulineTully" eId="spk_31">
+          <from>Senator Pauline Tully<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_89">It is outrageous.</p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_32">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_90">Ms Foster and Ms Groome have given us a very passionate and articulate account of how adult education tutors are the second-class, or maybe third-class, citizens of further education. It is certainly an eye-opener and shameful. I cannot say it surprises me that much as we have got similar accounts from the postgraduate researchers of how much of the third level system is run on the basis of people in precarious employment situations with very poor conditions. We obviously have to rectify it for tutors. I would like to fully understand the problem with the contract that was negotiated. The witnesses made it clear there was a negotiation that was supposed to rectify their poor treatment. Is it because the tutors do not reach a certain threshold, which they cannot reach, that they never get the rights and protections they should? Is that basically it? If the threshold of hours they are required to reach is reduced to the 723 mentioned in the opening statement, that effectively rectifies the problem and gives them the rights, entitlements and protections they need. Everybody here is supportive and happy to support, or they should be so the question is: what exactly needs to be done in this contract to rectify the unacceptable situation tutors face?</p>
+        </speech>
+        <speech by="#" eId="spk_33">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:20:00+00:00"/></from>
+          <p eId="para_91">We appreciate all the support and certainly appreciate being here. We are looking to rectify the contract to make it equal and fair to all. Sections of our tutors just cannot take it or they would financially penalised. Certain things would make a difference. For instance, in every other sector of education in Ireland the academic year is regularised and set over three- to four-year periods, but not in our case.</p>
+          <p eId="para_92">Our case is that we came back this year to be told our academic year was slashed beyond any chance of ever having the thresholds met. The threshold of having 1,044 teaching contact hours minus all your exclusions and ending up with 900 classroom hours is not a viable threshold in our education system.</p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_34">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_93">Does anybody meet the threshold? This is just to understand it. Nobody could meet that threshold. Is that right?</p>
+        </speech>
+        <speech by="#" eId="spk_35">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_94">I think we are talking about a minimum of less than 10% who will be able to work that because they have chosen to do it rather than be on the dole. However, the students are not there to be doing it because their parents have their own commitments, and education normally does not run through that. There are reasons for that. It is not just because of the school calendar for exams. It is also because of burnout; the need to replenish yourself, upskill yourself and have continuous professional development; and the need to go back into another academic year, taking on board the multiple changes we are facing in further education and training. We are having every module changed and redrafted over the coming two or three years.</p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_36">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_95">I am sorry to interrupt, but I get it. How did they come up with this threshold figure, which is roughly 300 hours more for the further education teachers, if I understand, that they are looking for parity with?</p>
+        </speech>
+        <speech by="#" eId="spk_37">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_96">They based it on a Youthreach resource worker, but it is not actually true. The Youthreach resource worker is now getting more hearing towards regularising school closure periods. It is not equal to that. They base it on a non-teaching contract, and the non-teaching contract is based on 20 hours of class contact time and 15 hours of associated time. In order to maintain a non-teaching contract of approximately 1,840 hours per year, they brought out the balance for that. It is based on 45 weeks of the year, which is unachievable. They cannot provide learners for that amount of time. It is also based on the rest of the hours not being associated with learning time but with administrative duties, which were not GDPR----</p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_38">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_97">I am sorry to press on the technical details, but I am kind of flabbergasted at this. Some hours are considered to be counted in some way that others are not counted. If the ones not counted were counted, would that partially resolve the problem? It seems they are asking for too many hours for the adult education teachers to reach this threshold. Will Ms Foster explain that?</p>
+        </speech>
+        <speech by="#" eId="spk_39">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_98">If the hours were comparable to other education grades, it would certainly go some way to it. However, they would have to address the pension eligibility of all hours worked. At the moment, as an adult education tutor who has not signed a contract, four sevenths of my working life are recorded for pension. The other three quarters the Government has taken free <i>gratis</i>. We get no recognition for it. We get no pensionable service at it. It does not even show on my record of employment. They just ignore that three quarters of an hour. Yet, we mandatorily have to do it.</p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_40">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_99">Are they demanding a retrospective acknowledgement of all those hours and all that work they have done? They certainly should be, and they deserve to be.</p>
+        </speech>
+        <speech by="#" eId="spk_41">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_100">Absolutely, and for a retrospective agreement that would address the negligence that left us in pension deficits and that we are ill equipped or ill paid to actually pay back.</p>
+        </speech>
+        <speech by="#PaulDaly" eId="spk_42">
+          <from>Senator Paul Daly<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_101">I welcome Ms Foster and Ms Groome this morning. The first job I ever had in the mid to late eighties was as an instructor in a community training workshop for early school leavers. At the time it was a bit of a conundrum or a bit of a mess. I was employed by the management committee of the workshop, which was paid by FÁS, and we had this whole debacle about no pension contributions. We did have holidays. We had the employment law holidays, whichever days they were, and it did not close with the school term. It was open 52 weeks of the year, so we did not have that kind of problem. We fought and got a pension contribution. Life took me down a different alleyway soon after that. Being honest, I thought the secretaries and caretakers were the last link of this. I thought it was all sorted. Maybe I should have had my finger on the pulse more. Like everyone has said, the witnesses are pushing an open door here.</p>
+          <p eId="para_102"> I want to get my head around a few things for my own information. They mentioned the CID a few times. How do you get a CID if you are an adult education tutor, or who do you get the CID with? In the mainstream, I think if you have unbroken service for two years you get a CID, which means you are employed for life or until retirement. If the institute you are in does not have a vacancy for you, you have to be facilitated or redeployed somewhere else. Under the circumstances they are working, how do they get a CID? That is the first question. Second, who is the CID with? If you are a mainstream teacher, the CID is with the Department, so you can be redeployed. You are guaranteed the pension, the holiday pay, etc. However, if you are working for a specific ETB on a specific course, that may not be a course that is going to last for eternity. If that course comes to an end, how are they fixed. Warts and all, who is the contract with?</p>
+        </speech>
+        <speech by="#" eId="spk_43">
+          <from> Ms Sheena Groome<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_103">There are a few layers to the Senator's question, but first and foremost is how to get a CID. As I might have mentioned already, I commenced my employment in 2001. In 2013, I started kicking and screaming looking for a CID because my hours had changed non-stop from year to year as regards the number of hours I could expect. That was not just from year to year, but from one academic semester to the next. I fought that, and thanks to one of our beloved TDs in the House, who I will not mention but who fought that for me, I got my CID in 2017.</p>
+        </speech>
+        <speech by="#PaulDaly" eId="spk_44">
+          <from>Senator Paul Daly<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_104">Who was the CID with?</p>
+        </speech>
+        <speech by="#" eId="spk_45">
+          <from> Ms Sheena Groome<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_105">It was with the ETB. Our employer is the ETB, and each ETB is a distinct entity. It is important we mention that in this House. If I were to decide to transfer to a different ETB nationwide, my hours would be back to zero. It is not like-----</p>
+        </speech>
+        <speech by="#PaulDaly" eId="spk_46">
+          <from>Senator Paul Daly<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_106">I apologise for stopping Ms Groome. Her ETB is not one that entitles her to a full pension contribution or full holiday pay. What kind of a contract is it?</p>
+        </speech>
+        <speech by="#" eId="spk_47">
+          <from> Ms Sheena Groome<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_107">My contract is still as it stands because I have not been offered, and nor will I sign, the adult educator contract. It is still a part-time tutor contract. I am employed only for a portion of what would be considered to be an academic year; approximately 60% of an academic year. I am given a bank of annual hours, which basically means I could be in quite a precarious situation, which I often am in September when my hours are running low, because I cannot renew my bank of hours until January of the following year.</p>
+        </speech>
+        <speech by="#" eId="spk_48">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_108">I will interject there. We get CIDs after four years. The Senator is right that it is two years in every other sector and is going down to one year. We have to wait until four years. In our recent survey on CIDs recently, 61% of respondents were not receiving their CID. They have to fight for it. The CID does not give us the certainties we should have. Under the 2003 part-time workers protection Act, we received Circular 65/17 that said we should be treated on a par with whole-time equivalents and that our CID was to give us those protections, as the Senator said. They do not give us the protections because they are not transferable, as they would be in other sectors. I will start at zero and any other change we cannot transfer from any ETB. It is held with that particular ETB.</p>
+        </speech>
+        <speech by="#PaulDaly" eId="spk_49">
+          <from>Senator Paul Daly<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_109">It is not a CID then. A CID is of indefinite duration. Can you call it a CID?</p>
+        </speech>
+        <speech by="#" eId="spk_50">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:30:00+00:00"/></from>
+          <p eId="para_110">It depends on who you are talking to, but I certainly would not because I have been fighting for mine for years. The thing is that the CID as it stands now does not recognise seniority, as Circular 65/17 states, and it does not recognise your standard pattern of work, which may be based on your caring needs or on disability, as in my case. The CID is not as good as the paper it is written on at the moment if it is not enforceable. It does not guarantee you full time, or to be allowed on a four yearly review to build up to full time. In fact, as Senator Tully said, in some ETBs they say that is your bank of hours, and they are withdrawing every other opportunity to work beyond it.</p>
+        </speech>
+        <speech by="#MaeveOConnell" eId="spk_51">
+          <from>Deputy Maeve O'Connell<recordedTime time="2026-02-18T13:40:00+00:00"/></from>
+          <p eId="para_111">I thank Ms Groome and Ms Foster for their detailed responses. I also thank them for bringing up CID. That was one of my questions. </p>
+          <p eId="para_112"> I have a background in higher education and it was very interesting hearing the response on that. I felt there could be many people here who did not understand what a CID is. It is a contract of indefinite duration but it is as vague, in my opinion, as that sounds and it has numerous weaknesses to it. My understanding is that if it is for ten hours, you get it for ten hours but that is not something you can live on. There is no obligation on the employer to give any more hours than that. That is one of the key weaknesses. As the witnesses pointed out, that does not give one a pathway to anything further. I have encountered people who have chosen not to pursue a CID even though they would have clocked the eligibility for it because they fear the issues I have just highlighted, namely they would lose opportunities and pathways. It is one of those things that were brought in and made a lot of sense but its weaknesses have been clearly identified and is something that the committee should look at further and in more detail. It was very helpful in terms of understanding why some people might have CIDs and want to hang on to them and not sign the new contract or who might choose to sign the new contract and give up their CID. It is a very difficult dilemma to put people in.</p>
+          <p eId="para_113"> The other thing coming through very clearly is that it is another example of the precarious nature of a lot of our employment in higher education. Again, maybe the intentions were good to allow that level of flexibility and enable bringing in the expertise that is required. However, there is an issue I find with precarity within our higher education. We had the researchers last week – at least there is a pathway for them and they can see there is a route towards them getting a research-focused contract in some higher education institution down the road. The difficulty I see with the tutors is that I do not necessarily see a career pathway for them. In other higher education institutions you can eventually get a teaching contract, a research contract or a mix. You could get a management-level contract. There are various different mixes there but I do not see anything around the contract presented as offering a career pathway. I am also concerned that it would create a career cap and that tutors would not have the opportunities to move into other areas within an ETB and shift to other contracts. I am interested in hearing their views on that. </p>
+        </speech>
+        <speech by="#" eId="spk_52">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:40:00+00:00"/></from>
+          <p eId="para_114">It is a poignant question. We cannot transfer to a different ETB and carry our service with us without going through a lengthy, and usually very gutting, procedure to try to get a statement of service and even with that it may not be possible to transfer to another ETB. They are very good at ETB Ireland and we are all one but it is like a bunch of bananas – we are all the same but individually separate. This reality for us means that those entering the service, and those who have mandatorily had to sign the contract, have no future ahead of them although at the moment they are progressing up an incremental scale I fought for and has no benefit for me. There is a disparity between those entering the service and those who the contract may favour when it is rectified and those who have given dedicated service – they are people who have pioneered adult education and have been there that long.</p>
+          <p eId="para_115"> A CID should have been the protection we had that allowed us to say that we had that contract of indefinite duration. However, when someone has a contract of indefinite duration for that length of time and it is not turned into employment and employment status, it is only as good as the paper it is written on. That needs to be looked at. People are being withdrawn from classes mid-term and just told that is it – they have hit their bank. I think it was Deputy Smith who asked if we had ever raised this with our ETBs. We have brought that up. The standard answer we get is it is to suit the needs of the service and to suit the needs of the learners. I would like to address that. It does not suit the needs of the learners to be told their classes have just stopped and their teacher is non-teaching staff, by the way; they do not warrant a proper teacher. It does not serve the needs of a learner to tell them that they should be doing classes while their children are off and they do not have caring needs looked after during the summer. It does not offer the flexibility and caring approach, the actual praxis that would be in any adult education theory. It does not warrant us working 45 hours a week to burnout and then dragging people through a summer when they are not able to do it.</p>
+          <p eId="para_116"> On security of tenure in a job, there is an issue if you cannot have seniority as they have in every other grade of teaching or to apply for it. I will give a rude example. I applied for a position - and I am overqualified for it – in a different ETB. After a year of interviewing and Garda checks I was asked to come in to do a one-day workshop for a group to apply for a financial grant. Apart from that, I was told I did not qualify for the three years' experience out of the last five years because I was classed as part time. I have been over two decades in the service. That CID is not the protection we wanted and the contract does not honour it.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_53">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T13:40:00+00:00"/></from>
+          <p eId="para_117">Does anyone else have any follow up questions?</p>
+        </speech>
+        <speech by="#DonnaMcGettigan" eId="spk_54">
+          <from>Deputy Donna McGettigan<recordedTime time="2026-02-18T13:40:00+00:00"/></from>
+          <p eId="para_118">Is there a continuous recruitment of staff while making staff unemployed?</p>
+        </speech>
+        <speech by="#" eId="spk_55">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:40:00+00:00"/></from>
+          <p eId="para_119">Absolutely. We have raised that recruitment several times during the campaign. While this was being negotiated and while the Government had put it off several times during the negotiation period before it was ratified, there were 18 changes made to this contract. Those 18 changes have not even been ratified by unions or all parties concerned. There were adult educator jobs being offered right around the country under every ETB under conditions that had not been ratified. </p>
+          <p eId="para_120"> The adult educator contract is not a new grade as different Ministers have said many times. The Tánaiste, when he was Minister, said a new grade was being generated. This is not a new grade. This took what was negotiated in 2013 in the BTEI co-ordination and rehashed it, sticking on bits and removing other bits off it. It is not a new grade. It is not fit for our service. In the 2013 conversion, they did not even convert everyone who did BTEI. I was a co-ordinator for BTEI. I was never even offered it. It is a rehashing of something that was there. No further consultation was done with the adult education sector beyond that time. That was a decade of no consultation. We have had an influx of people who are new citizens and people seeking protection in the country. We have more migrants. The whole climate of what was happening in adult education, the greenskilling, the environmental element, the climate justice course, the social justice courses, the citizenship courses all came online in those times and there was no adjustment to the contract. You cannot have a contract that was drafted a decade earlier and expect it to be fit for purpose ten or 15 years later. That is where this contract came from. It was not a new grade. If it was a new grade, and the Minister stood up to represent the Government and said that it was generating a new grade of adult educator, then why can any ETB recruit - and consistently recruit - a grade that was only being generated? That is what they did. Unfortunately, some of those people have been seen as disposable in the flexibility model of this. The Minister alluded to that too. This happens in every industry but they lost their jobs. They lost their jobs when they were signing a contract that they thought gave them teaching status and would allow them to continue on as adult educators and build a career. They have lost those jobs. They have also recruited to meet emergency needs without looking within their own service. If they had had an internal trawl to see who was there, some of us would have full-time work. Instead, we ended up with a lot of part-time workers on a lower wage scale, which suited the needs of the ETB at the time. They are yellow-pack workers because they have been brought in and not given CID status after four years and they are being let go. Meanwhile, the rest of us are being held back from being able to achieve anything of a parity within the education sector.</p>
+        </speech>
+        <speech by="#DonnaMcGettigan" eId="spk_56">
+          <from>Deputy Donna McGettigan<recordedTime time="2026-02-18T13:40:00+00:00"/></from>
+          <p eId="para_121">I want to second what Senator Tully said.</p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_57">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T13:40:00+00:00"/></from>
+          <p eId="para_122">I call Deputy Boyd Barrett.</p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_58">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-02-18T13:40:00+00:00"/></from>
+          <p eId="para_123">As the witnesses' treatment has been absolutely unacceptable, I think we want to help them. Have they made the case they have made to us to the Department? Have they had any response?</p>
+        </speech>
+        <speech by="#" eId="spk_59">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:50:00+00:00"/></from>
+          <p eId="para_124">We went with a deposition to meet the Minister, Deputy Lawless, this year and made all the same presentations. We have also worked through our unions to make these presentations. </p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_60">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-02-18T13:50:00+00:00"/></from>
+          <p eId="para_125">Did the organisation get any response from the Minister?</p>
+        </speech>
+        <speech by="#" eId="spk_61">
+          <from> Ms Anne Foster<recordedTime time="2026-02-18T13:50:00+00:00"/></from>
+          <p eId="para_126">We sat in front of him, and his response was, as I said, that this happens in every industry. That people lose their jobs and that the adult educator contract was signed, sealed and delivered and would be rolled out. There were no intricacies about what was working in the contract and what was not. We did not even have that discussion. </p>
+        </speech>
+        <speech by="#RichardBoydBarrett" eId="spk_62">
+          <from>Deputy Richard Boyd Barrett<recordedTime time="2026-02-18T13:50:00+00:00"/></from>
+          <p eId="para_127">Did he not have anything to say about the fact the witnesses were laid off five times a year or that after 25 years they did not have a proper pension or the necessary pension contributions?</p>
+        </speech>
+        <speech by="#" eId="spk_63">
+          <from> Ms Sheena Groome<recordedTime time="2026-02-18T13:50:00+00:00"/></from>
+          <p eId="para_128">I thank the Deputy for the question, which I will address. The Minister was keen to impress upon us that additional funding has been put into our sector. We acknowledge there is no doubt he is telling us the facts. His statement to us was that basically, once funds are transferred to SOLAS and are in turn distributed to the ETBs, the workings of the ETB and how it spends its funding is up to that individual ETB. That is what is happening. We wish to demand or respectfully request that this committee write a report that recommends action on the Minister's part and furthermore, that some legislation could be drafted to assist our situation. Accountability for the spending of public funds in the adult education sector needs to be at the fore.</p>
+          <p eId="para_129"> This money is going into the adult education sector but how it is being spent is not clear to us. We, as staff, are still forcibly made redundant five times a year. Part-time people, such as myself, have never managed to build a full timetable of hours, yet there is continuous ongoing new recruitment of staff. They are being brought in and they are taking part-time hours which I have not been offered, without acknowledgment of my seniority, which would have happened were I in any other educational setting. </p>
+          <p eId="para_130"> I appeal to the committee to write a report on its findings from today's meeting and to put forward a recommendation. It is time for us now. We are speaking to the lawmakers, after five years of standing outside Leinster House. We have been outside protesting this day every year for the past five years, in the rain, and now we are finally here in front of them, and we are extremely grateful. </p>
+          <p eId="para_131"> We are appealing for the committee to put forward a report and recommend legislation that would give us parity and security. </p>
+        </speech>
+        <speech by="#ErinMcGreehan" eId="spk_64">
+          <from> An Cathaoirleach<recordedTime time="2026-02-18T13:50:00+00:00"/></from>
+          <p eId="para_132">From the beginning of this committee last May, we had adult education tutors as a priority. We wanted it to happen with different situations, topics and dates, and I am very glad it has happened. </p>
+          <p eId="para_133"> In a previous life, I was an adult education tutor for a while and I also benefited from adult education tutors, as I tried to get myself back into work after having children. We know and value the importance of the witnesses' work, and I thank them for their clear and constructive testimonies today. They really advocated for their colleagues right across the country and I thank them for that.</p>
+          <p eId="para_134"> As we have heard here, it is not just an employment matter. It is a structural issue within the ETBs and how we look at adult education and value it. This has been let go on for far too long. The witnesses deliver accredited programmes and support some of the most educationally disadvantaged in the country. As they noted, they upskill and reskill people to get back into the workforce, as I was. It gave me confidence to go for work after I was out while having my children.</p>
+          <p eId="para_135"> I understand and appreciate the importance of the witnesses' work. We have all acknowledged today that the contract framework does not deliver stability and parity or security, which any contract should aim to create. The witnesses also spoke of thresholds that are unattainable and inconsistent across the ETB. There are genuine concerns about income, pensions and all of that. We will all reflect on the evidence and the witnesses' testimonies today. </p>
+          <p eId="para_136"> We will most definitely take up Senator Tully's suggestion, seconded by Deputy McGettigan, in raising this with the Minister to seek that clarity from the Department and the ETBI. We will also seek clarity on how we support the witnesses and adult education, how we can make sure a better and fairer contract is implemented, and what steps we can support for that to be taken.</p>
+          <p eId="para_137"> I thank all members for appearing today, because it was very important and was one of our priorities. We are glad to have it aired out in this committee. As Deputy Boyd Barrett said, there is a thread across all higher and further education in respect of precarious contracts that we have all mentioned at various occasions at this committee. I thank the witnesses for that.</p>
+          <p eId="para_138"> We will now suspend briefly to allow our witnesses to depart, before moving into private session to deal with some of our housekeeping matters. Is that agreed? Agreed. </p>
+        </speech>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>
