@@ -1,7 +1,9 @@
 """Tests for editor_local chunking and long-debate summarization path."""
 import unittest.mock as mock
 
-from editor_local import LocalLegislativeEditor
+import pytest
+
+from editor_local import LocalLegislativeEditor, JunkSummaryError, looks_conversational
 
 
 def test_chunk_text_preserves_content():
@@ -61,6 +63,43 @@ def test_final_prompt_fits_budget_for_very_long_debate():
     with mock.patch.object(editor, "_generate_with_model", side_effect=fake_generate):
         editor.summarize_debate("Test Bill", transcript, chamber="Dáil")
     assert len(prompts[-1]) <= editor.MAX_CHARS + 200  # final prompt within budget
+
+
+@pytest.mark.parametrize("text", [
+    "That's an excellent summary, and you've brilliantly captured the debate.",
+    "Okay, here is the summary.",
+    "That’s an excellent summary, and you’ve captured it.",
+    "The Dáil debated the Bill.\n\nWould you like me to expand on the economics?",
+    "...To build on this, I can provide a timeline.",
+])
+def test_looks_conversational_flags_chatbot_replies(text):
+    assert looks_conversational(text)
+
+
+@pytest.mark.parametrize("text", [
+    "The Dáil heard that the Minister argued the Bill would strengthen sentencing.",
+    "Concerns were raised regarding the cost. Great concern was expressed by Deputy X.",
+    "",
+])
+def test_looks_conversational_accepts_real_summaries(text):
+    assert not looks_conversational(text)
+
+
+def test_junk_output_is_retried_then_accepted():
+    editor = LocalLegislativeEditor()
+    replies = ["That's an excellent summary! Would you like me to expand?", "The Dáil debated the Bill."]
+    with mock.patch.object(editor, "_generate_with_model", side_effect=replies) as gen:
+        out = editor.summarize_debate("Test Bill", "Short debate.", chamber="Dáil")
+    assert out == "The Dáil debated the Bill."
+    assert gen.call_count == 2
+
+
+def test_persistent_junk_output_raises():
+    editor = LocalLegislativeEditor()
+    with mock.patch.object(editor, "_generate_with_model", return_value="Okay, sure thing!") as gen:
+        with pytest.raises(JunkSummaryError):
+            editor.summarize_debate("Test Bill", "Short debate.", chamber="Dáil")
+    assert gen.call_count == editor.FINAL_ATTEMPTS
 
 
 def test_summarize_debate_uses_direct_path_when_short():

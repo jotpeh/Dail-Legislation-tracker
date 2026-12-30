@@ -1,4 +1,5 @@
 import os
+import re
 import logging
 import json
 import ollama
@@ -7,7 +8,31 @@ from chamber import infer_chamber
 
 logger = logging.getLogger(__name__)
 
+# Chatbot-style replies (praise, follow-up offers) that are not a news summary.
+_CONVERSATIONAL_OPENER = re.compile(
+    r"^\W*(okay|ok|sure|certainly|absolutely|great|thank|here(?:['’]s| is)|"
+    r"that(?:['’]s| is) an? (?:excellent|great|good|fantastic)|you(?:['’]ve| have))\b",
+    re.IGNORECASE,
+)
+_CONVERSATIONAL_OFFER = re.compile(
+    r"would you like me to|do you want me to|let me know if|"
+    r"to build on this|i can (?:also )?(?:expand|provide|help|analy[sz]e)",
+    re.IGNORECASE,
+)
+
+
+def looks_conversational(text):
+    """True if the model replied to the reader instead of writing a summary."""
+    text = text or ""
+    return bool(_CONVERSATIONAL_OPENER.match(text) or _CONVERSATIONAL_OFFER.search(text))
+
+
+class JunkSummaryError(Exception):
+    """The model repeatedly returned conversational text instead of a summary."""
+
+
 class LocalLegislativeEditor:
+    FINAL_ATTEMPTS = 3
     # Max prompt text per model call (~5k tokens, leaving room in the 8k context)
     MAX_CHARS = 20000
 
@@ -53,6 +78,8 @@ class LocalLegislativeEditor:
             f"The debate you are summarising took place in the {chamber}. You must not describe it as taking place "
             "in any other chamber (for example, do not say it was in the Seanad if it is a Dáil debate, or vice versa). "
             "If the transcript mentions another chamber in passing, treat that as background context only.\n"
+            "Output only the finished summary. Do not address the reader, praise the input, "
+            "or offer further help.\n"
             f"{roles_text}"
         )
 
@@ -62,7 +89,7 @@ class LocalLegislativeEditor:
             return self._summarize_long_debate(bill_title, transcript_text, chamber, stage, reference_roles, system_instructions)
 
         prompt = f"Debate Transcript:\n\n{transcript_text}"
-        return self._generate_with_model(self.model, system_instructions, prompt)
+        return self._generate_final(system_instructions, prompt)
 
     def _summarize_long_debate(self, bill_title, transcript_text, chamber, stage, reference_roles, final_system_instructions):
         combined_summary = self._summarize_chunks(bill_title, transcript_text)
@@ -81,8 +108,22 @@ class LocalLegislativeEditor:
 
         # Final pass
         logger.info("Generating final summary from chunks...")
-        final_prompt = f"Consolidated Debate Summaries:\n\n{combined_summary}"
-        return self._generate_with_model(self.model, final_system_instructions, final_prompt)
+        final_prompt = (
+            "Consolidated notes on the debate (source material, not a draft). "
+            f"Write the summary from them:\n\n{combined_summary}"
+        )
+        return self._generate_final(final_system_instructions, final_prompt)
+
+    def _generate_final(self, system, prompt):
+        """Generate the report summary, retrying when the output is conversational."""
+        for attempt in range(1, self.FINAL_ATTEMPTS + 1):
+            text = self._generate_with_model(self.model, system, prompt)
+            if not looks_conversational(text):
+                return text
+            logger.warning(
+                f"Conversational output instead of a summary (attempt {attempt}/{self.FINAL_ATTEMPTS})."
+            )
+        raise JunkSummaryError("Model returned conversational text instead of a summary.")
 
     def _summarize_chunks(self, bill_title, text):
         chunks = self._chunk_text(text)

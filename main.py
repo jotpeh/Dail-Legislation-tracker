@@ -7,7 +7,7 @@ from contextlib import contextmanager
 from harvester import OireachtasHarvester
 from persistence import LegislativeDB
 from brain import LegislativeBrain
-from editor_local import LocalLegislativeEditor
+from editor_local import LocalLegislativeEditor, JunkSummaryError
 from messenger import LegislativeMessenger
 from reference_members import load_or_refresh
 from verification import (
@@ -155,16 +155,23 @@ def main():
                                 entry.get("chamber"),
                                 entry.get("stage"),
                             )
-                        summary = editor.summarize_debate(
-                            entry["title"],
-                            entry["transcript"],
-                            chamber=entry.get("chamber"),
-                            stage=entry.get("stage"),
-                            reference_roles=build_reference_roles_for_transcript(
-                                entry.get("transcript") or "",
-                                ref_members,
-                            ),
-                        )
+                        try:
+                            summary = editor.summarize_debate(
+                                entry["title"],
+                                entry["transcript"],
+                                chamber=entry.get("chamber"),
+                                stage=entry.get("stage"),
+                                reference_roles=build_reference_roles_for_transcript(
+                                    entry.get("transcript") or "",
+                                    ref_members,
+                                ),
+                            )
+                        except JunkSummaryError:
+                            logger.warning(
+                                "Skipping '%s': no valid summary produced; it will be retried next run.",
+                                entry.get("title"),
+                            )
+                            continue
                         qc_extra = {}
                         qc_extra.update(run_name_check(summary, entry.get("transcript") or ""))
                         qc_extra.update(run_role_check(summary, ref_members))
