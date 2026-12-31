@@ -15,6 +15,11 @@ class JunkSummaryError(Exception):
 
 class LocalLegislativeEditor:
     FINAL_ATTEMPTS = 3
+    # Chunk notes are intermediate: keep them short (decode dominates run time) and retry
+    # once if the model chats instead of writing notes.
+    CHUNK_ATTEMPTS = 2
+    CHUNK_WORDS = 120
+    CHUNK_MAX_TOKENS = 400
     # Max prompt text per model call (~5k tokens, leaving room in the 8k context)
     MAX_CHARS = 20000
 
@@ -113,15 +118,41 @@ class LocalLegislativeEditor:
     def _summarize_chunks(self, bill_title, text):
         chunks = self._chunk_text(text)
         chunk_summaries = []
+        chunk_system = (
+            "You are a parliamentary note-taker. Write plain-prose notes on the section of a debate "
+            "you are given. Third person, neutral tone. Mention only people named in the text. "
+            "No preamble, no headings, no bullet points, no bold text, and never address the reader "
+            "or offer further help. Output only the notes."
+        )
         for i, chunk in enumerate(chunks):
             logger.info(f"Summarizing chunk {i+1}/{len(chunks)}...")
-            chunk_prompt = f"Summarize this section of the debate on '{bill_title}'. Focus on key arguments and speakers.\n\nTranscript:\n{chunk}"
-            # Use a simpler system prompt for chunks
-            chunk_system = "You are a helpful assistant summarizing a section of a parliamentary debate."
-            chunk_summaries.append(
-                self._generate_with_model(self.model, chunk_system, chunk_prompt)
+            chunk_prompt = (
+                f"Section of the debate on '{bill_title}'. Write notes on the key arguments and who "
+                f"made them, in at most {self.CHUNK_WORDS} words.\n\n"
+                f"Text:\n{chunk}\n\n"
+                f"Notes (at most {self.CHUNK_WORDS} words, starting directly with the content):"
             )
+            notes = self._generate_chunk_notes(chunk_system, chunk_prompt)
+            if notes is None:
+                logger.warning(f"Dropping chunk {i+1}/{len(chunks)}: no usable notes produced.")
+                continue
+            chunk_summaries.append(notes)
+        if not chunk_summaries:
+            raise JunkSummaryError("No usable notes were produced for any section of the debate.")
         return "\n\n".join(chunk_summaries)
+
+    def _generate_chunk_notes(self, system, prompt):
+        """Notes for one chunk, or None if every attempt was conversational or empty."""
+        for attempt in range(1, self.CHUNK_ATTEMPTS + 1):
+            text = self._generate_with_model(
+                self.model, system, prompt, max_tokens=self.CHUNK_MAX_TOKENS
+            )
+            if (text or "").strip() and not looks_conversational(text):
+                return text.strip()
+            logger.warning(
+                f"Conversational chunk output (attempt {attempt}/{self.CHUNK_ATTEMPTS})."
+            )
+        return None
 
     def _chunk_text(self, text, chunk_size=12000):
         chunks = []
@@ -141,17 +172,12 @@ class LocalLegislativeEditor:
             start = end
         return chunks
 
-    def _generate_with_model(self, model, system, prompt):
+    def _generate_with_model(self, model, system, prompt, max_tokens=None):
+        options = {"num_ctx": 8192, "temperature": 0.3}
+        if max_tokens:
+            options["num_predict"] = max_tokens
         try:
-            response = ollama.generate(
-                model=model,
-                system=system,
-                prompt=prompt,
-                options={
-                    "num_ctx": 8192,
-                    "temperature": 0.3
-                }
-            )
+            response = ollama.generate(model=model, system=system, prompt=prompt, options=options)
             return response["response"]
         except ollama._types.ResponseError as e:
             msg = str(e).lower()
@@ -159,15 +185,7 @@ class LocalLegislativeEditor:
                 logger.warning(f"Model '{model}' not found locally. Pulling it now...")
                 self._pull_model(model)
                 # Retry once
-                response = ollama.generate(
-                    model=model,
-                    system=system,
-                    prompt=prompt,
-                    options={
-                        "num_ctx": 8192,
-                        "temperature": 0.3
-                    }
-                )
+                response = ollama.generate(model=model, system=system, prompt=prompt, options=options)
                 return response["response"]
             # Other errors bubble up
             raise

@@ -57,7 +57,7 @@ def test_final_prompt_fits_budget_for_very_long_debate():
     transcript = "Speaker X: Some argument.\n" * 6000  # ~156k chars, 13+ chunks
     prompts = []
 
-    def fake_generate(model, system, prompt):
+    def fake_generate(model, system, prompt, **kwargs):
         prompts.append(prompt)
         return "S" * 8000  # each chunk summary is large, so the join overflows
 
@@ -101,6 +101,83 @@ def test_persistent_junk_output_raises():
         with pytest.raises(JunkSummaryError):
             editor.summarize_debate("Test Bill", "Short debate.", chamber="Dáil")
     assert gen.call_count == editor.FINAL_ATTEMPTS
+
+
+def _two_section_transcript():
+    # Two 12k-char sections ("AAA" lines, then "BBB" lines): over MAX_CHARS, so two chunks.
+    return "AAA\n" * 3000 + "BBB\n" * 3000
+
+
+def test_chunk_calls_are_capped_and_use_strict_prompt():
+    """Regression: chunk notes were uncapped (~700 tokens) and chatty; they must be bounded."""
+    editor = LocalLegislativeEditor()
+    calls = []
+
+    def fake_generate(model, system, prompt, **kwargs):
+        calls.append((system, prompt, kwargs))
+        return "Final summary." if "Consolidated" in prompt or "Notes:" in prompt else "Notes."
+
+    with mock.patch.object(editor, "_generate_with_model", side_effect=fake_generate):
+        editor.summarize_debate("Test Bill", _two_section_transcript(), chamber="Dáil")
+    chunk_calls = [c for c in calls if c[2].get("max_tokens")]
+    assert len(chunk_calls) == 2
+    for system, prompt, kwargs in chunk_calls:
+        assert kwargs["max_tokens"] == editor.CHUNK_MAX_TOKENS
+        assert "No preamble" in system and "helpful assistant" not in system
+        assert f"at most {editor.CHUNK_WORDS} words" in prompt
+    # The final pass is not capped (a cut-off report summary would be worse than a long one).
+    assert not calls[-1][2].get("max_tokens")
+
+
+def test_conversational_chunk_output_is_retried():
+    editor = LocalLegislativeEditor()
+    seen = {}
+
+    def fake_generate(model, system, prompt, **kwargs):
+        if not kwargs.get("max_tokens"):
+            return "Final summary."
+        seen[prompt] = seen.get(prompt, 0) + 1
+        return "Okay, here's a summary of the section." if seen[prompt] == 1 else "Real notes."
+
+    with mock.patch.object(editor, "_generate_with_model", side_effect=fake_generate):
+        out = editor.summarize_debate("Test Bill", _two_section_transcript(), chamber="Dáil")
+    assert out == "Final summary."
+    assert sorted(seen.values()) == [2, 2]  # each chunk: junk once, then good
+
+
+def test_persistently_conversational_chunk_is_dropped_not_fed_forward():
+    editor = LocalLegislativeEditor()
+    final_prompts = []
+
+    def fake_generate(model, system, prompt, **kwargs):
+        if not kwargs.get("max_tokens"):
+            final_prompts.append(prompt)
+            return "Final summary."
+        return "Okay, sure thing!" if "BBB" in prompt else "Notes on section A."
+
+    with mock.patch.object(editor, "_generate_with_model", side_effect=fake_generate):
+        out = editor.summarize_debate("Test Bill", _two_section_transcript(), chamber="Dáil")
+    assert out == "Final summary."
+    assert "Notes on section A." in final_prompts[0]
+    assert "Okay" not in final_prompts[0]
+
+
+def test_all_chunks_conversational_raises_instead_of_summarising_nothing():
+    editor = LocalLegislativeEditor()
+    with mock.patch.object(editor, "_generate_with_model", return_value="Okay, sure thing!") as gen:
+        with pytest.raises(JunkSummaryError):
+            editor.summarize_debate("Test Bill", _two_section_transcript(), chamber="Dáil")
+    assert gen.call_count == 2 * editor.CHUNK_ATTEMPTS  # no final call over empty notes
+
+
+def test_output_cap_is_passed_to_ollama_only_when_requested():
+    editor = LocalLegislativeEditor()
+    with mock.patch("editor_local.ollama.generate", return_value={"response": "x"}) as gen:
+        editor._generate_with_model("m", "s", "p", max_tokens=400)
+        editor._generate_with_model("m", "s", "p")
+    assert gen.call_args_list[0].kwargs["options"]["num_predict"] == 400
+    assert "num_predict" not in gen.call_args_list[1].kwargs["options"]
+    assert gen.call_args_list[1].kwargs["options"]["num_ctx"] == 8192
 
 
 def test_summarize_debate_uses_direct_path_when_short():
