@@ -106,3 +106,56 @@ def test_sponsor_metrics_basic():
     assert "Sponsor A" in sponsor_names
     assert "Sponsor B" in sponsor_names
 
+
+
+ROSTER = {
+    "debate_date": "2026-02-12",
+    "chamber": "Dáil",
+    "speakers": [{"display_name": "Eoin Ó Broin", "is_member": True, "member_code": "Eoin-Ó-Broin.D.2016-10-03"}],
+}
+
+
+def test_speaker_roster_column_is_added_to_an_old_database(tmp_path):
+    import sqlite3
+
+    path = str(tmp_path / "old.db")
+    conn = sqlite3.connect(path)
+    conn.execute(
+        "CREATE TABLE debates (debate_id TEXT PRIMARY KEY, bill_id TEXT, debate_date TEXT, "
+        "transcript_content TEXT, is_summarized INTEGER DEFAULT 0)"
+    )
+    conn.execute("INSERT INTO debates (debate_id, bill_id, debate_date, transcript_content, is_summarized) VALUES ('old', 'b', '2026-01-01', 's', 1)")
+    conn.commit()
+    conn.close()
+
+    db = LegislativeDB(db_path=path)
+    cols = {r[1] for r in db.conn.execute("PRAGMA table_info(debates)")}
+    assert "speaker_roster" in cols
+    assert db.conn.execute("SELECT speaker_roster FROM debates WHERE debate_id='old'").fetchone()[0] is None
+    assert db.conn.execute("SELECT count(*) FROM debates").fetchone()[0] == 1
+
+
+def test_speaker_roster_round_trips_and_is_kept_when_not_supplied():
+    db = LegislativeDB(db_path=":memory:")
+    _seed_sample_data(db)
+    today = datetime.now().strftime("%Y-%m-%d")
+    db.update_debate_summary(
+        "d-roster", "2026-2", "A valid summary of the debate in the House.",
+        debate_date=today, chamber="Seanad", speaker_roster=ROSTER,
+        qc_flags_extra={"roster_name_check": "pass"},
+    )
+    item = _summaries_for(db)["2026-2"]
+    assert item["speaker_roster"] == ROSTER
+    assert item["qc_flags"]["roster_name_check"] == "pass"
+
+    # Re-storing without a roster must not wipe the one already stored.
+    db.update_debate_summary("d-roster", "2026-2", "A second valid summary of the same debate.", debate_date=today, chamber="Seanad")
+    assert _summaries_for(db)["2026-2"]["speaker_roster"] == ROSTER
+
+
+def test_debates_stored_before_the_change_have_no_roster():
+    db = LegislativeDB(db_path=":memory:")
+    _seed_sample_data(db)
+    today = datetime.now().strftime("%Y-%m-%d")
+    db.update_debate_summary("d-plain", "2026-2", "A valid summary of the debate in the House.", debate_date=today, chamber="Seanad")
+    assert _summaries_for(db)["2026-2"]["speaker_roster"] is None

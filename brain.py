@@ -83,10 +83,13 @@ class LegislativeBrain:
                 
                 # Transcript extraction
                 transcript = ""
+                speakers = []
                 source = "json_fallback"
                 
                 if sec_id and sec_id in xml_sections_map:
-                    transcript = xml_sections_map[sec_id]
+                    record = xml_sections_map[sec_id]
+                    transcript = record.transcript
+                    speakers = record.speakers
                     source = "xml_section"
                 else:
                     # Fallback: extract from JSON section object
@@ -122,7 +125,8 @@ class LegislativeBrain:
                                     'debate_id': debate_id,
                                     'date': debate_date,
                                     'chamber': chamber,
-                                    'transcript': transcript
+                                    'transcript': transcript,
+                                    'speakers': speakers,
                                 })
                             matched = True
 
@@ -149,14 +153,15 @@ class LegislativeBrain:
                                     'debate_id': debate_id,
                                     'date': debate_date,
                                     'chamber': chamber,
-                                    'transcript': transcript
+                                    'transcript': transcript,
+                                    'speakers': speakers,
                                 })
 
         return pending_summaries
 
     def _extract_transcript_sections(self, item):
         """
-        Fetches XML and parses it into a map of section_id -> text.
+        Fetches XML and parses it into a map of section_id -> SectionRecord (transcript, speakers).
         Returns empty dict if XML unavailable or fetch fails.
         """
         xml_uri = (item.get("formats") or {}).get("xml", {}).get("uri")

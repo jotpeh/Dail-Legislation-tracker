@@ -2,13 +2,25 @@ import json
 import os
 import sys
 import xml.etree.ElementTree as ET
+from collections import namedtuple
 
 import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
+from speakers import (
+    collect_speakers,
+    member_code_from_href,
+    speech_identity,
+    speech_label,
+)
+
 # Timeout for XML fetches (seconds); avoids indefinite hang on stalled endpoints.
 XML_FETCH_TIMEOUT = 10
+
+# One debate section: the transcript shown to the model and its speakers (before
+# party and office details are added from the member reference).
+SectionRecord = namedtuple("SectionRecord", ["transcript", "speakers"])
 
 
 class OireachtasParser:
@@ -82,7 +94,7 @@ class OireachtasParser:
             return None
 
     def parse_debate_sections(self, xml_content):
-        """Extracts text organized by debate section ID."""
+        """Extracts a SectionRecord (transcript, speakers) per debate section ID."""
         if not xml_content:
             return {}
 
@@ -96,6 +108,15 @@ class OireachtasParser:
         def is_tag(elem, local_name):
             tag = elem.tag or ""
             return tag.endswith(f"}}{local_name}") or tag == local_name
+
+        # The record's own table of people: eId -> member code and display name.
+        people = {}
+        for elem in root.iter():
+            if is_tag(elem, "TLCPerson") and elem.get("eId"):
+                people[elem.get("eId")] = {
+                    "member_code": member_code_from_href(elem.get("href")),
+                    "show_as": elem.get("showAs") or "",
+                }
 
         # Find all debate sections
         for section in root.iter():
@@ -115,26 +136,33 @@ class OireachtasParser:
 
                 # Extract speeches within this section
                 speeches = []
+                identities = []
                 for elem in section.iter():
                     if is_tag(elem, "speech"):
-                        # Extract speaker
-                        by_attrib = elem.get('by')
-                        speaker_name = by_attrib.replace('#', '') if by_attrib else "Unknown"
-                        
+                        from_text = ""
+                        for child in elem:
+                            if is_tag(child, "from"):
+                                from_text = "".join(child.itertext())
+                                break
+                        identity = speech_identity(
+                            {"by": elem.get("by"), "as": elem.get("as"), "from": from_text}, people
+                        )
+
                         paragraphs = []
                         for p in elem.iter():
                             if is_tag(p, "p"):
                                 text = "".join(p.itertext()).strip()
                                 if text:
                                     paragraphs.append(text)
-                        
+
                         text = "\n".join(paragraphs)
                         if text:
-                            speeches.append(f"{speaker_name}: {text}")
-                
+                            speeches.append(f"{speech_label(identity)}: {text}")
+                            identities.append(dict(identity, words=len(text.split())))
+
                 full_text = "\n\n".join(speeches)
                 if full_text:
-                    sections_map[sec_id] = full_text
+                    sections_map[sec_id] = SectionRecord(full_text, collect_speakers(identities))
                     
         return sections_map
 

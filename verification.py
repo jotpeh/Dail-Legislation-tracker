@@ -7,6 +7,10 @@ name_check_failures, mentioned_persons), role_check (and optionally role_check_w
 
 import re
 import logging
+import unicodedata
+
+from reference_members import name_keys, normalize_name
+from speakers import speaker_roles
 
 logger = logging.getLogger(__name__)
 
@@ -133,12 +137,253 @@ def run_name_check(summary, transcript):
     }
 
 
-def run_current_member_check(summary, reference):
+# A capitalised name word; the first needs two letters, later ones may be an initial or "Ó"/"O".
+_NAME_FIRST = r"[A-ZÀ-Ý][A-Za-zÀ-ÿ'’\-]+"
+_NAME_NEXT = r"[A-ZÀ-Ý][A-Za-zÀ-ÿ'’\-]*"
+_NAME_WORDS = rf"{_NAME_FIRST}(?:\s+{_NAME_NEXT}){{0,2}}"
+# Title followed by capitalised words only. TITLE_NAME_RE also takes lowercase words, so
+# "the Minister was wrong. Senator X" swallows the next title; this pattern does not.
+_CAP_TITLE_RE = re.compile(
+    rf"\b(?:Deputy|Senator|Teachta|Minister of State|Minister|TD|Mr|Mrs|Ms|Dr|Professor|Prof)\.?\s+({_NAME_WORDS})"
+)
+# "Louise O'Reilly, a TD" / "Eoin Ó Broin, the Sinn Féin TD"
+_APPOSITIVE_RE = re.compile(
+    rf"\b({_NAME_FIRST}(?:\s+{_NAME_NEXT}){{1,2}}),?\s+(?:a|an|the)\s+(?:[\w\-]+\s+){{0,2}}(?:TD|Senator|Deputy|Teachta)\b",
+    re.UNICODE,
+)
+
+
+_UNTITLED_RE = None
+
+
+def _untitled_person_names(summary, reference):
+    """Names written with no title before a claim verb ("Ged Nash argued…").
+
+    Only words that are a member's first name in the reference start a person's name here,
+    so "Sinn Féin said" or "Health Service Executive said" are not read as people.
     """
-    Validate extracted summary names against the current-members reference list.
+    global _UNTITLED_RE
+    first_names = reference.first_name_keys() if reference is not None and hasattr(reference, "first_name_keys") else set()
+    if not first_names:
+        return set()
+    if _UNTITLED_RE is None:
+        _UNTITLED_RE = re.compile(
+            rf"(?<![A-Za-zÀ-ÿ'\-])({_NAME_FIRST}(?:\s+{_NAME_NEXT}){{1,3}})\s+(?:{_CLAIM_VERBS})\b", re.UNICODE
+        )
+    names = set()
+    for m in _UNTITLED_RE.finditer(summary):
+        words = m.group(1).split()
+        for start in range(len(words) - 1):  # leading words such as "Taoiseach" are skipped
+            if name_keys(words[start]) & first_names:
+                names.add(" ".join(words[start:]))
+                break
+    return names
+
+
+def _extract_roster_names(summary, reference=None):
+    """Names the roster check looks at: everything the existing extractor finds plus
+    Teachta-titled, appositive ("X, a TD") and untitled-before-a-verb mentions."""
+    # A typographic apostrophe would cut "Jim O’Callaghan" to "Jim O" in the older extractor.
+    summary = (summary or "").replace("\u2019", "'").replace("\u2018", "'")
+    # The existing extractor lets a name run across a full stop ("Smith. Deputy Sinn"); drop those.
+    names = {n for n in _extract_names_from_summary(summary) if not re.search(r"\w{2,}\.", n)}
+    for pattern in (_CAP_TITLE_RE, _APPOSITIVE_RE):
+        for m in pattern.finditer(summary):
+            words = m.group(1).split()
+            while words and words[-1].lower() in _TRAILING_STOP:
+                words.pop()
+            name = " ".join(words)
+            if name and _looks_like_person_name(name):
+                names.add(name)
+    names |= _untitled_person_names(summary, reference)
+    # "Deputy Boyd Barrett's amendment": the person is Boyd Barrett.
+    return {re.sub(r"'s$", "", n) for n in names}
+
+
+def _speaker_full_keys(speaker, reference):
+    keys = name_keys(speaker.get("display_name")) | name_keys(speaker.get("label"))
+    code = speaker.get("member_code")
+    if reference is not None and code:
+        keys |= reference.alias_keys(code)
+    return keys
+
+
+def _speaker_surname_keys(speaker, reference):
+    code = speaker.get("member_code")
+    if reference is not None and code and reference.surname_keys(code):
+        return reference.surname_keys(code)
+    parts = normalize_name(speaker.get("display_name")).split()
+    return name_keys(parts[-1]) if parts else set()
+
+
+class _SpeakerIndex:
+    """Finds the roster speaker a name in a summary refers to."""
+
+    def __init__(self, speakers, reference):
+        self.speakers = speakers
+        self._full = [_speaker_full_keys(s, reference) for s in speakers]
+        self._surname = [_speaker_surname_keys(s, reference) for s in speakers]
+
+    def lookup(self, name):
+        """(status, speakers): 'match' (one or more full-name hits, or one surname hit),
+        'ambiguous' (a bare surname shared by several speakers) or 'missing'."""
+        keys = name_keys(name)
+        full = [i for i, fk in enumerate(self._full) if keys & fk]
+        if full:
+            return "match", [self.speakers[i] for i in full]
+        surname = [i for i, sk in enumerate(self._surname) if keys & sk]
+        if len(surname) == 1:
+            return "match", [self.speakers[surname[0]]]
+        if len(surname) > 1:
+            return "ambiguous", [self.speakers[i] for i in surname]
+        return "missing", []
+
+
+def _fold(text):
+    decomposed = unicodedata.normalize("NFKD", text or "")
+    return "".join(c for c in decomposed if not unicodedata.combining(c)).lower().replace("\u2019", "'")
+
+
+_CLAIM_VERBS = (
+    "argued|said|stated|outlined|told|replied|responded|noted|stressed|insisted|claimed|explained|"
+    "defended|confirmed|acknowledged|welcomed|criticised|criticized|announced|added|emphasised|"
+    "emphasized|highlighted|maintained|rejected|described|suggested|proposed|moved|introduced|"
+    "expressed|warned|accepted|conceded|ruled|urged|told the House|pointed out"
+)
+# Verbs that say the office holder made a case, which needs more than a word or two of speech.
+_ARGUMENT_VERBS = {
+    "argued", "outlined", "explained", "stressed", "insisted", "claimed", "defended", "highlighted",
+    "emphasised", "emphasized", "maintained", "described", "suggested", "proposed", "criticised",
+    "criticized", "warned", "rejected", "urged", "introduced",
+}
+MIN_ARGUMENT_WORDS = 25
+_OFFICE_CLAIM_RE = re.compile(
+    r"\b[Tt]he\s+(Minister of State|Minister|Taoiseach|Tánaiste|Ceann Comhairle|Leas-Cheann Comhairle|"
+    r"Leas-Chathaoirleach|Cathaoirleach)\b(?P<rest>[^.;:!?]{0,100}?)\b(?P<verb>" + _CLAIM_VERBS + r")\b",
+    re.UNICODE,
+)
+_PORTFOLIO_RE = re.compile(r"^\s+for\s+(?P<portfolio>[A-Z][^.;:!?]*?)\s*$")
+# "for Housing, Deputy Browne, said": only the first segment is the portfolio; a portfolio
+# such as "Housing, Local Government and Heritage" is matched on its first segment.
+_PORTFOLIO_END_RE = re.compile(r"[,(]")
+
+
+def _speaker_role_texts(speaker):
+    roles = [_fold(r) for r in speaker_roles(speaker)]
+    if not speaker.get("is_member"):
+        roles += [_fold(speaker.get("display_name")), _fold(speaker.get("label"))]
+    return roles
+
+
+def _office_held(office, portfolio, speakers, min_words=None):
+    """True if a speaker held `office` (and, when `min_words` is given and the roster counts
+    words, said at least that many)."""
+    office_f = _fold(office)
+    for speaker in speakers:
+        if min_words and speaker.get("word_count") is not None and speaker["word_count"] < min_words:
+            continue
+        for role in _speaker_role_texts(speaker):
+            if office_f not in role:
+                continue
+            if portfolio and office_f.startswith("minister") and _fold(portfolio) not in role:
+                continue
+            return True
+    return False
+
+
+def run_office_claim_check(summary, roster):
+    """Every "the Minister argued…" style claim needs a speaker who held that office.
+
+    Returns:
+      office_claim_check: "pass" | "fail" | "skip" (no roster)
+      office_claims_unmatched: the claimed offices no speaker held on the debate date
+    """
+    speakers = (roster or {}).get("speakers") or []
+    if not speakers:
+        return {"office_claim_check": "skip", "office_claims_unmatched": []}
+    unmatched = []
+    for m in _OFFICE_CLAIM_RE.finditer(summary or ""):
+        office = m.group(1)
+        portfolio = None
+        pm = _PORTFOLIO_RE.match(m.group("rest") or "")
+        if pm and office.startswith("Minister"):
+            portfolio = _PORTFOLIO_END_RE.split(pm.group("portfolio"))[0].strip(" ,") or None
+        needs_substance = m.group("verb") in _ARGUMENT_VERBS
+        if not _office_held(office, portfolio, speakers, MIN_ARGUMENT_WORDS if needs_substance else None):
+            claim = f"the {office}" + (f" for {portfolio}" if portfolio else "")
+            if claim not in unmatched:
+                unmatched.append(claim)
+    return {
+        "office_claim_check": "fail" if unmatched else "pass",
+        "office_claims_unmatched": unmatched,
+    }
+
+
+def run_roster_name_check(summary, roster, reference=None):
+    """Every person named in the summary must be a recorded speaker in the debate.
+
+    Returns:
+      roster_name_check: "pass" | "fail" | "skip" (no roster stored for this debate)
+      names_not_in_roster: names matching no speaker (hard failure)
+      ambiguous_surnames: bare surnames matching two or more speakers (soft)
+      no_roster_recorded: True when there is no roster to check against
+    """
+    speakers = (roster or {}).get("speakers") or []
+    if not speakers:
+        return {
+            "roster_name_check": "skip",
+            "names_not_in_roster": [],
+            "ambiguous_surnames": [],
+            "no_roster_recorded": True,
+        }
+    index = _SpeakerIndex(speakers, reference)
+    missing, ambiguous = [], []
+    for name in sorted(_extract_roster_names(summary, reference)):
+        status, _ = index.lookup(name)
+        if status == "missing":
+            missing.append(name)
+        elif status == "ambiguous":
+            ambiguous.append(name)
+    return {
+        "roster_name_check": "fail" if missing else "pass",
+        "names_not_in_roster": missing,
+        "ambiguous_surnames": ambiguous,
+        "no_roster_recorded": False,
+    }
+
+
+def _current_member_check_as_of(summary, reference, debate_date):
+    """Each named member must have held a seat on `debate_date` (not merely today)."""
+    hard, soft = [], []
+    for name in sorted(_extract_roster_names(summary, reference)):
+        matches = reference.find_by_name(name)
+        single_word = len(name.split()) == 1
+        if not matches:
+            (soft if single_word else hard).append(name)
+            continue
+        if any(reference.memberships_on(m["member_code"], debate_date) for m in matches):
+            continue
+        # Known member(s), none in a seat on that date: hard unless a bare surname is ambiguous.
+        (soft if single_word and len(matches) > 1 else hard).append(name)
+    return {
+        "current_member_check": "fail" if hard else "pass",
+        "non_current_member_mentions": sorted(set(hard)),
+        "non_current_member_mentions_soft": sorted(set(soft)),
+    }
+
+
+def run_current_member_check(summary, reference, debate_date=None):
+    """
+    Validate extracted summary names against the members reference.
+
+    With a `debate_date` (YYYY-MM-DD) and a dated reference, a member counts if they held
+    a seat on that date, so someone who left or joined mid-term is judged as of the
+    debate, not as of today. Otherwise the names are checked against today's members.
     """
     if reference is None:
         return {"current_member_check": "skip", "non_current_member_mentions": []}
+    if debate_date and getattr(reference, "members", None):
+        return _current_member_check_as_of(summary, reference, debate_date)
     try:
         current = reference.get_current_member_names() or set()
     except AttributeError:
@@ -244,17 +489,46 @@ def _normalize_name_for_match(name):
     return " ".join((name or "").lower().split())
 
 
-def run_role_check(summary, reference):
-    """
-    Check that opposition/government attributions in the summary match the reference.
+def _run_roster_role_check(summary, roster, reference):
+    """Role labels checked against the debate's speakers: a minister on the date is
+    Government; anyone else is Government or Opposition only if the maintainer's CSV says so."""
+    index = _SpeakerIndex(roster["speakers"], reference)
+    warnings = []
+    for name, stated in _extract_role_attributions(summary):
+        words = name.split()
+        while words and words[-1].lower() in _TRAILING_STOP:
+            words.pop()
+        name = " ".join(words)
+        if not name:
+            continue
+        status, found = index.lookup(name)
+        sides = {s.get("side") for s in found}
+        if status == "match" and len(sides) == 1 and next(iter(sides)) in ("government", "opposition"):
+            expected = next(iter(sides))
+            if expected != stated:
+                warnings.append((name, stated, expected))
+        else:
+            warnings.append((name, stated, "unverifiable"))
+    hard = [w for w in warnings if w[2] in ("government", "opposition")]
+    state = "fail" if hard else ("soft_fail" if warnings else "pass")
+    return {"role_check": state, "role_check_warnings": [list(w) for w in warnings]}
 
-    reference must provide get_government_members() and get_opposition_members()
-    returning sets of names.
+
+def run_role_check(summary, reference, roster=None):
+    """
+    Check that opposition/government attributions in the summary are supported.
+
+    With a roster, each labelled person is looked up among the debate's speakers (a
+    minister on the debate date is Government; other labels come from the CSV).
+    Without one, the labels are checked against reference.get_government_members() and
+    get_opposition_members(); with neither roster nor CSV data the check skips.
 
     Returns a dict to merge into qc_flags:
-      role_check: "pass" | "fail" | "skip"
+      role_check: "pass" | "soft_fail" | "fail" | "skip"
       role_check_warnings: list of (name, stated_role, expected_role) or similar
     """
+    if roster and roster.get("speakers"):
+        return _run_roster_role_check(summary, roster, reference)
     if reference is None:
         return {"role_check": "skip"}
     try:
@@ -316,14 +590,14 @@ def run_role_check(summary, reference):
     return result
 
 
-def run_summary_reference_sanity(summary, reference, expected_chamber=None):
+def run_summary_reference_sanity(summary, reference, expected_chamber=None, debate_date=None):
     """
     Lightweight sanity check usable at report time (without transcript):
     - role labels must align to reference
-    - named people should be current members
+    - named people should have been members on the debate date (today's members if no date)
     """
     role = run_role_check(summary, reference)
-    current = run_current_member_check(summary, reference)
+    current = run_current_member_check(summary, reference, debate_date)
     role_state = role.get("role_check")
     # Only hard role or member failures should flip the overall sanity check.
     failed = (
@@ -347,36 +621,6 @@ def run_summary_reference_sanity(summary, reference, expected_chamber=None):
         out["chamber_warning"] = chamber_warning
     elif expected_chamber:
         out["chamber_check"] = "pass"
-    return out
-
-
-def build_reference_roles_for_transcript(transcript, reference, cap=80):
-    """
-    Build a compact name->role map for names that appear in the transcript.
-    This is passed to the LLM prompt to discourage role hallucinations.
-    """
-    if reference is None:
-        return {}
-    try:
-        gov = reference.get_government_members() or set()
-        opp = reference.get_opposition_members() or set()
-    except AttributeError:
-        return {}
-    if not gov and not opp:
-        return {}
-
-    text = (transcript or "").lower()
-    out = {}
-    for name in gov:
-        if name and name.lower() in text:
-            out[name] = "government"
-            if len(out) >= cap:
-                return out
-    for name in opp:
-        if name and name.lower() in text:
-            out[name] = "opposition"
-            if len(out) >= cap:
-                return out
     return out
 
 

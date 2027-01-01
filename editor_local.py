@@ -4,6 +4,7 @@ import json
 import ollama
 
 from chamber import infer_chamber
+from speakers import roster_prompt_block
 from verification import looks_conversational
 
 logger = logging.getLogger(__name__)
@@ -27,17 +28,27 @@ class LocalLegislativeEditor:
         # Allow override via env; default to the requested local model tag
         self.model = model_name or os.environ.get("OIREACHTAS_MODEL", "gemma3:latest")
 
-    def summarize_debate(self, bill_title, transcript_text, chamber=None, stage=None, reference_roles=None):
-        """Generates a narrative using a local model."""
+    def summarize_debate(self, bill_title, transcript_text, chamber=None, stage=None, roster=None):
+        """Generates a narrative using a local model.
+
+        roster: the debate's speaker roster (see speakers.build_roster). The model is told
+        it may name only those people.
+        """
         # Prefer explicit chamber if provided; otherwise infer from transcript text.
         chamber = chamber or infer_chamber(text=transcript_text)
-        roles_text = ""
-        if reference_roles:
-            # Keep context compact to avoid prompt bloat.
-            sample = list(reference_roles.items())[:80]
-            roles_text = (
-                "\n\nReference role hints (only for names already in the transcript):\n"
-                + "\n".join([f"- {n}: {r}" for n, r in sample])
+        participants = roster_prompt_block(roster)
+        participants_text = f"\n\n{participants}" if participants else ""
+        if participants:
+            label_rule = (
+                "Use \"Opposition\"/\"Government\" labels only when BOTH are true: "
+                "(1) the label is explicit in the transcript, and "
+                "(2) the person is in the participants list below. "
+                "If either condition is missing, use a neutral label such as \"a TD\" or \"a Senator\".\n"
+            )
+        else:
+            label_rule = (
+                "Use \"Opposition\"/\"Government\" labels only when the transcript states them explicitly; "
+                "otherwise use a neutral label such as \"a TD\" or \"a Senator\".\n"
             )
         stage_clause = f" at the stage '{stage}'" if stage else ""
 
@@ -58,35 +69,32 @@ class LocalLegislativeEditor:
             "Do not infer that someone is \"Opposition\" or \"Government\" unless the transcript clearly states it "
             "(e.g. \"Opposition TD\", \"the Minister\"). Every factual claim about names, roles, parties, or the "
             "chamber must be grounded in the transcript; do not use external knowledge.\n"
-            "Use \"Opposition\"/\"Government\" labels only when BOTH are true: "
-            "(1) the label is explicit in the transcript, and "
-            "(2) the label matches the supplied reference role hints for that person. "
-            "If either condition is missing, use a neutral label such as \"a TD\" or \"a Senator\".\n"
+            f"{label_rule}"
             f"The debate you are summarising took place in the {chamber}. You must not describe it as taking place "
             "in any other chamber (for example, do not say it was in the Seanad if it is a Dáil debate, or vice versa). "
             "If the transcript mentions another chamber in passing, treat that as background context only.\n"
             "Output only the finished summary. Do not address the reader, praise the input, "
             "or offer further help.\n"
-            f"{roles_text}"
+            f"{participants_text}"
         )
 
         # Check for length (approx 20k chars is roughly 5k tokens, leaving room in 8k context)
         if len(transcript_text) > self.MAX_CHARS:
             logger.info(f"Transcript too long ({len(transcript_text)} chars). Chunking...")
-            return self._summarize_long_debate(bill_title, transcript_text, chamber, stage, reference_roles, system_instructions)
+            return self._summarize_long_debate(bill_title, transcript_text, chamber, stage, participants, system_instructions)
 
         prompt = f"Debate Transcript:\n\n{transcript_text}"
         return self._generate_final(system_instructions, prompt)
 
-    def _summarize_long_debate(self, bill_title, transcript_text, chamber, stage, reference_roles, final_system_instructions):
-        combined_summary = self._summarize_chunks(bill_title, transcript_text)
+    def _summarize_long_debate(self, bill_title, transcript_text, chamber, stage, participants, final_system_instructions):
+        combined_summary = self._summarize_chunks(bill_title, transcript_text, participants)
 
         # Reduce hierarchically until the combined summaries fit the context budget
         while len(combined_summary) > self.MAX_CHARS:
             logger.info(
                 f"Combined summaries too long ({len(combined_summary)} chars). Reducing..."
             )
-            reduced = self._summarize_chunks(bill_title, combined_summary)
+            reduced = self._summarize_chunks(bill_title, combined_summary, participants)
             if len(reduced) >= len(combined_summary):
                 # Model failed to condense; hard-cap so the final prompt still fits
                 logger.warning("Reduction did not shrink the text; truncating to budget.")
@@ -115,7 +123,7 @@ class LocalLegislativeEditor:
             )
         raise JunkSummaryError("Model returned conversational text instead of a summary.")
 
-    def _summarize_chunks(self, bill_title, text):
+    def _summarize_chunks(self, bill_title, text, participants=""):
         chunks = self._chunk_text(text)
         chunk_summaries = []
         chunk_system = (
@@ -124,6 +132,8 @@ class LocalLegislativeEditor:
             "No preamble, no headings, no bullet points, no bold text, and never address the reader "
             "or offer further help. Output only the notes."
         )
+        if participants:
+            chunk_system += f"\n\n{participants}"
         for i, chunk in enumerate(chunks):
             logger.info(f"Summarizing chunk {i+1}/{len(chunks)}...")
             chunk_prompt = (

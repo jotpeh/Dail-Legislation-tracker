@@ -9,12 +9,14 @@ from persistence import LegislativeDB
 from brain import LegislativeBrain
 from editor_local import LocalLegislativeEditor, JunkSummaryError
 from messenger import LegislativeMessenger
-from reference_members import load_or_refresh
+from reference_members import load_or_refresh, require_usable
+from speakers import build_roster
 from verification import (
     run_name_check,
+    run_office_claim_check,
     run_role_check,
     run_current_member_check,
-    build_reference_roles_for_transcript,
+    run_roster_name_check,
 )
 
 
@@ -80,6 +82,16 @@ def main():
         editor = LocalLegislativeEditor()
         messenger = LegislativeMessenger(db)
 
+        # Summaries and reports are checked against the member reference; a run never
+        # proceeds with an empty one (raises with the fix if it is missing).
+        ref_members = require_usable(load_or_refresh())
+        age = ref_members.age_days()
+        logger.info(
+            "Member reference: %d members, %s days old.",
+            ref_members.member_count(),
+            "unknown" if age is None else f"{age:.1f}",
+        )
+
         # 3. Sync Bills
         logger.info("📥 Fetching latest bill statuses...")
         with timed(logger, "Fetch active bills", args.debug):
@@ -141,11 +153,6 @@ def main():
                     )
 
                 logger.info(f"✍️  Summarizing {len(new_content)} sessions...")
-                ref_members = None
-                try:
-                    ref_members = load_or_refresh()
-                except Exception as e:
-                    logger.debug("Reference members unavailable (name/role checks may skip): %s", e)
                 with timed(logger, "Summarize debates", args.debug):
                     for entry in new_content:
                         if args.debug:
@@ -155,16 +162,18 @@ def main():
                                 entry.get("chamber"),
                                 entry.get("stage"),
                             )
+                        roster = (
+                            build_roster(entry["speakers"], ref_members, entry.get("date"), entry.get("chamber"))
+                            if entry.get("speakers")
+                            else None
+                        )
                         try:
                             summary = editor.summarize_debate(
                                 entry["title"],
                                 entry["transcript"],
                                 chamber=entry.get("chamber"),
                                 stage=entry.get("stage"),
-                                reference_roles=build_reference_roles_for_transcript(
-                                    entry.get("transcript") or "",
-                                    ref_members,
-                                ),
+                                roster=roster,
                             )
                         except JunkSummaryError:
                             logger.warning(
@@ -174,8 +183,10 @@ def main():
                             continue
                         qc_extra = {}
                         qc_extra.update(run_name_check(summary, entry.get("transcript") or ""))
-                        qc_extra.update(run_role_check(summary, ref_members))
-                        qc_extra.update(run_current_member_check(summary, ref_members))
+                        qc_extra.update(run_role_check(summary, ref_members, roster))
+                        qc_extra.update(run_current_member_check(summary, ref_members, entry.get("date")))
+                        qc_extra.update(run_roster_name_check(summary, roster, ref_members))
+                        qc_extra.update(run_office_claim_check(summary, roster))
                         db.update_debate_summary(
                             debate_id=entry["debate_id"],
                             bill_id=entry["bill_id"],
@@ -184,6 +195,7 @@ def main():
                             chamber=entry.get("chamber"),
                             qc_flags_extra=qc_extra,
                             raw_transcript=entry.get("transcript") or "",
+                            speaker_roster=roster,
                         )
 
         # 5. Repair historical chamber labels (for legacy runs)

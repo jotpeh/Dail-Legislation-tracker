@@ -1,3 +1,4 @@
+import json
 import re
 import sqlite3
 from datetime import datetime
@@ -8,6 +9,16 @@ from verification import looks_conversational
 
 def _is_usable_summary(text):
     return bool((text or "").strip()) and not looks_conversational(text)
+
+
+def _loads_or_none(text):
+    """Parse a stored JSON column; None for NULL or unparseable text."""
+    if not text:
+        return None
+    try:
+        return json.loads(text)
+    except (TypeError, ValueError):
+        return None
 
 
 class LegislativeDB:
@@ -72,6 +83,8 @@ class LegislativeDB:
             cursor.execute("ALTER TABLE debates ADD COLUMN qc_notes TEXT")
         if "raw_transcript" not in existing_cols:
             cursor.execute("ALTER TABLE debates ADD COLUMN raw_transcript TEXT")
+        if "speaker_roster" not in existing_cols:
+            cursor.execute("ALTER TABLE debates ADD COLUMN speaker_roster TEXT")
 
         # Table for party policies (architecture for future matching)
         cursor.execute(
@@ -406,12 +419,13 @@ class LegislativeDB:
         cursor.execute("SELECT debate_id FROM debates WHERE is_summarized=1")
         return {row[0] for row in cursor.fetchall() if row and row[0]}
 
-    def update_debate_summary(self, debate_id, bill_id, summary, debate_date=None, chamber=None, qc_flags_extra=None, raw_transcript=None):
+    def update_debate_summary(self, debate_id, bill_id, summary, debate_date=None, chamber=None, qc_flags_extra=None, raw_transcript=None, speaker_roster=None):
         """Upserts a summarized debate record.
 
         summary: LLM-generated narrative summary.
         raw_transcript: full debate text used as model input (for QC).
         qc_flags_extra: merged into heuristic QC flags.
+        speaker_roster: the debate's speaker roster (dict or JSON text); None keeps any stored roster.
         """
         cursor = self.conn.cursor()
 
@@ -434,11 +448,13 @@ class LegislativeDB:
             flags.update(qc_flags_extra)
         qc_status = "unreviewed"
         qc_flags_json = _json.dumps(flags)
+        if speaker_roster is not None and not isinstance(speaker_roster, str):
+            speaker_roster = _json.dumps(speaker_roster, ensure_ascii=False)
 
         cursor.execute(
             """
-            INSERT INTO debates (debate_id, bill_id, debate_date, transcript_content, is_summarized, chamber, qc_status, qc_flags, raw_transcript)
-            VALUES (?, ?, ?, ?, 1, ?, ?, ?, ?)
+            INSERT INTO debates (debate_id, bill_id, debate_date, transcript_content, is_summarized, chamber, qc_status, qc_flags, raw_transcript, speaker_roster)
+            VALUES (?, ?, ?, ?, 1, ?, ?, ?, ?, ?)
             ON CONFLICT(debate_id) DO UPDATE SET
                 transcript_content = excluded.transcript_content,
                 is_summarized = 1,
@@ -447,9 +463,10 @@ class LegislativeDB:
                 chamber = COALESCE(excluded.chamber, debates.chamber),
                 qc_status = COALESCE(excluded.qc_status, debates.qc_status),
                 qc_flags = COALESCE(excluded.qc_flags, debates.qc_flags),
-                raw_transcript = COALESCE(excluded.raw_transcript, debates.raw_transcript)
+                raw_transcript = COALESCE(excluded.raw_transcript, debates.raw_transcript),
+                speaker_roster = COALESCE(excluded.speaker_roster, debates.speaker_roster)
             """,
-            (debate_id, bill_id, debate_date, summary, chamber, qc_status, qc_flags_json, raw_transcript),
+            (debate_id, bill_id, debate_date, summary, chamber, qc_status, qc_flags_json, raw_transcript, speaker_roster),
         )
         self.conn.commit()
 
@@ -461,7 +478,8 @@ class LegislativeDB:
         base_query = '''
             SELECT d.debate_id, b.bill_id, b.title, b.status, d.transcript_content as narrative_summary, d.chamber,
                    b.date_initiated, b.date_enacted, d.debate_date, b.stage, b.sponsor, d.raw_transcript,
-                   (SELECT MIN(d2.debate_date) FROM debates d2 WHERE d2.bill_id = b.bill_id AND d2.debate_date IS NOT NULL) AS min_debate_date
+                   (SELECT MIN(d2.debate_date) FROM debates d2 WHERE d2.bill_id = b.bill_id AND d2.debate_date IS NOT NULL) AS min_debate_date,
+                   d.qc_flags, d.speaker_roster
             FROM bills b
             JOIN debates d ON b.bill_id = d.bill_id
             WHERE d.is_summarized = 1
@@ -501,6 +519,8 @@ class LegislativeDB:
                 'sponsor': row[10],
                 'raw_transcript': row[11],
                 'duration_days': LegislativeDB._compute_duration_days(row[6], row[7], row[12]),
+                'qc_flags': _loads_or_none(row[13]),
+                'speaker_roster': _loads_or_none(row[14]),
             } for row in rows
         ]
 

@@ -196,3 +196,68 @@ if __name__ == "__main__":
     test_summarize_debate_uses_chunked_path_when_long()
     test_summarize_debate_uses_direct_path_when_short()
     print("All tests passed.")
+
+
+# --- participants block ------------------------------------------------------------
+
+ROSTER = {
+    "speakers": [
+        {"display_name": "Eoin Ó Broin", "is_member": True, "house": "dail", "party": "Sinn Féin",
+         "represents": "Dublin Mid-West", "capacities": [], "offices_on_date": [], "side": None, "speech_count": 3},
+        {"display_name": "Mr. Graham Doyle", "is_member": False, "capacities": [], "offices_on_date": [], "speech_count": 1},
+    ]
+}
+
+
+def _capture(editor, transcript, roster):
+    calls = []
+
+    def fake_generate(model, system, prompt, **kwargs):
+        calls.append((system, prompt, kwargs))
+        return "A summary of the debate."
+
+    with mock.patch.object(editor, "_generate_with_model", side_effect=fake_generate):
+        editor.summarize_debate("Test Bill", transcript, chamber="Dáil", roster=roster)
+    return calls
+
+
+def test_participants_block_is_in_the_single_pass_prompt():
+    calls = _capture(LocalLegislativeEditor(), "Short debate.", ROSTER)
+    system = calls[0][0]
+    assert "Participants in this debate (the only people you may name):" in system
+    assert "- Eoin Ó Broin, TD, Sinn Féin, Dublin Mid-West" in system
+    assert "- Mr. Graham Doyle (not a member of the Oireachtas)" in system
+    assert "Reference role hints" not in system
+
+
+def test_participants_block_is_in_every_chunk_pass_and_the_final_pass():
+    editor = LocalLegislativeEditor()
+    calls = _capture(editor, "AAA\n" * 3000 + "BBB\n" * 3000, ROSTER)
+    assert len(calls) == 3  # two chunk passes and the final pass
+    assert all("- Eoin Ó Broin, TD" in system for system, _, _ in calls)
+
+
+def test_no_participants_block_without_a_roster():
+    system = _capture(LocalLegislativeEditor(), "Short debate.", None)[0][0]
+    assert "Participants in this debate" not in system
+
+
+def test_participants_block_tells_the_model_to_credit_offices_only_to_listed_people():
+    system = _capture(LocalLegislativeEditor(), "Short debate.", ROSTER)[0][0]
+    assert 'Credit an argument to an office (for example "the Minister") only when a person listed above holds that office.' in system
+    assert '"a speaker"' in system
+
+
+def test_without_a_roster_the_prompt_does_not_point_at_a_participants_list():
+    system = _capture(LocalLegislativeEditor(), "Short debate.", None)[0][0]
+    assert "participants list" not in system
+    assert "only when the transcript states them explicitly" in system
+
+
+def test_people_beyond_the_prompt_cap_are_not_nameable():
+    many = {"speakers": [
+        {"display_name": f"Person {i}", "is_member": False, "capacities": [], "offices_on_date": [], "speech_count": 100 - i}
+        for i in range(60)
+    ]}
+    system = _capture(LocalLegislativeEditor(), "Short debate.", many)[0][0]
+    assert "- …and 20 others (do not name them" in system and "Person 40" not in system

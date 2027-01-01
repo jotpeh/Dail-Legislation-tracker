@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13">
+  <debate name="dail">
+    <meta>
+      <references source="#source">
+        <TLCPerson eId="GeraldNash" href="/ie/oireachtas/member/id/Gerald-Nash.D.2011-03-09" showAs="Ged Nash"/>
+        <TLCPerson eId="EoinOBroin" href="/ie/oireachtas/member/id/Eoin-Ó-Broin.D.2016-10-03" showAs="Eoin Ó Broin"/>
+        <TLCPerson eId="PeterBurke" href="/ie/oireachtas/member/id/Peter-Burke.D.2016-10-03" showAs="Peter Burke"/>
+        <TLCPerson eId="DavidMaxwell" href="/ie/oireachtas/member/id/David-Maxwell.D.2024-11-29" showAs="David Maxwell"/>
+        <TLCPerson eId="NobodyKnown" href="/ie/oireachtas/member/id/Nobody-Known.D.1999-01-01" showAs="Nobody Known"/>
+      </references>
+    </meta>
+    <debateBody>
+      <debateSection eId="dbsect_1" name="bill">
+        <heading>Sample Bill 2026</heading>
+        <speech by="#DavidMaxwell" as="#An_Cathaoirleach_Gníomhach" eId="spk_1">
+          <from>An Cathaoirleach Gníomhach (Deputy David Maxwell)</from>
+          <p eId="para_1">The House will now take Second Stage.</p>
+        </speech>
+        <speech by="#PeterBurke" as="#Minister_for_Enterprise,_Tourism_and_Employment" eId="spk_2">
+          <from>Minister for Enterprise, Tourism and Employment (Deputy Peter Burke)</from>
+          <p eId="para_2">I move that the Bill be read a Second Time.</p>
+          <p eId="para_2b">The Bill strengthens enterprise supports, reduces the compliance burden on small employers, and gives the Department clearer powers to act when workers are owed wages.</p>
+        </speech>
+        <speech by="#GeraldNash" eId="spk_3">
+          <from>Deputy Ged Nash</from>
+          <p eId="para_3">The Minister has not addressed the waiting lists.</p>
+        </speech>
+        <speech by="#PeterBurke" eId="spk_4">
+          <from>Deputy Peter Burke</from>
+          <p eId="para_4">I note the Deputy's point.</p>
+        </speech>
+        <speech by="#EoinOBroin" eId="spk_5">
+          <from>Deputy Eoin Ó Broin</from>
+          <p eId="para_5">Housing is the issue.</p>
+        </speech>
+        <speech by="#" eId="spk_6">
+          <from>Mr. Graham Doyle</from>
+          <p eId="para_6">As the witness for the agency I can confirm that.</p>
+        </speech>
+        <speech by="#" eId="spk_7">
+          <from>An Leas-Chathaoirleach</from>
+          <p eId="para_7">Time is short.</p>
+        </speech>
+        <speech by="#NotInTable" eId="spk_8">
+          <from>Deputy Mystery Person</from>
+          <p eId="para_8">Unknown id, known label.</p>
+        </speech>
+        <speech by="#NobodyKnown" eId="spk_9">
+          <from>Deputy Nobody Known</from>
+          <p eId="para_9">In the table but not in the reference.</p>
+        </speech>
+        <speech by="#" eId="spk_10">
+          <from></from>
+          <p eId="para_10">No label at all.</p>
+        </speech>
+      </debateSection>
+      <debateSection eId="dbsect_2" name="other">
+        <heading>Other business</heading>
+        <speech by="#GeraldNash" eId="spk_11">
+          <from>Deputy Ged Nash</from>
+          <p eId="para_11">A different section.</p>
+        </speech>
+      </debateSection>
+    </debateBody>
+  </debate>
+</akomaNtoso>

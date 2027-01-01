@@ -68,13 +68,18 @@ class LegislativeMessenger:
                 item.get("narrative_summary") or "",
                 ref_members,
                 expected_chamber=chamber,
+                debate_date=item.get("debate_date"),
             )
             # Keep reports usable: hard-block only role mislabelling.
             # Chamber/member mismatches are shown as QC warnings with the summary.
             role_failed = sanity.get("role_check") == "fail"
             narrative = item.get("narrative_summary") or ""
+            flags = item.get("qc_flags") or {}
+            identity_problem = self._identity_problem(flags)
             if not narrative.strip() or looks_conversational(narrative):
                 report += "> Summary withheld pending QC review: no valid summary was produced.\n\n"
+            elif identity_problem:
+                report += f"> Summary withheld pending QC review: {identity_problem}\n\n"
             elif role_failed:
                 report += "> Summary withheld pending QC review due to role/member reference mismatch.\n\n"
                 warnings = []
@@ -98,6 +103,17 @@ class LegislativeMessenger:
                 cw = sanity.get("chamber_warning")
                 if cw:
                     warnings.append(f"chamber_mismatch={cw[0]}!= {cw[1]}")
+                amb = flags.get("ambiguous_surnames") or []
+                if amb:
+                    warnings.append(f"ambiguous_surnames={', '.join(amb[:3])}")
+                if flags.get("no_roster_recorded") or not item.get("speaker_roster"):
+                    warnings.append("no_roster_recorded")
+                unverified = [
+                    w[0] for w in (flags.get("role_check_warnings") or [])
+                    if len(w) > 2 and w[2] == "unverifiable"
+                ]
+                if flags.get("role_check") == "soft_fail" and unverified:
+                    warnings.append(f"unverified_role_labels={', '.join(unverified[:3])}")
                 if warnings:
                     report += f"_QC note: {'; '.join(warnings)}_\n\n"
             # Full raw transcript (model input) for QC only in debug mode
@@ -113,6 +129,20 @@ class LegislativeMessenger:
             report += "---\n"
             
         return report
+
+    @staticmethod
+    def _identity_problem(flags):
+        """Why stored identity checks block this summary, or None when they do not."""
+        if flags.get("roster_name_check") == "fail":
+            names = ", ".join(flags.get("names_not_in_roster") or [])
+            return f"it names people who did not speak in this debate ({names})."
+        if flags.get("office_claim_check") == "fail":
+            claims = ", ".join(flags.get("office_claims_unmatched") or [])
+            return f"it credits an argument to an office no speaker in this debate held ({claims})."
+        if flags.get("role_check") == "fail":
+            bad = [w[0] for w in (flags.get("role_check_warnings") or []) if len(w) > 2 and w[2] != "unverifiable"]
+            return f"a Government/Opposition label contradicts the record ({', '.join(bad)})."
+        return None
 
     def _compute_duration(self, start_date, end_date):
         try:
