@@ -28,12 +28,7 @@ from parser import OireachtasParser  # noqa: E402
 from persistence import LegislativeDB  # noqa: E402
 from reference_members import load_or_refresh, require_usable  # noqa: E402
 from speakers import build_roster  # noqa: E402
-from verification import (  # noqa: E402
-    run_current_member_check,
-    run_office_claim_check,
-    run_role_check,
-    run_roster_name_check,
-)
+from summary_identity import hard_failures, identity_flags, summarise_with_identity_checks  # noqa: E402
 
 logger = logging.getLogger("evaluate_identity")
 
@@ -120,34 +115,26 @@ def evaluate(debate, reference, editor, summarise):
     roster = build_roster(record.speakers, reference, debate["date"], debate["chamber"])
     out["roster_seconds"] = round(time.perf_counter() - start, 4)
     out["roster"] = roster
-    text = debate["summary"]
     if summarise:
         began = time.perf_counter()
+        entry = {
+            "title": debate["title"] or "Unknown Bill", "transcript": record.transcript,
+            "chamber": debate["chamber"], "stage": debate["stage"], "date": debate["date"],
+        }
         try:
-            text = editor.summarize_debate(
-                debate["title"] or "Unknown Bill", record.transcript,
-                chamber=debate["chamber"], stage=debate["stage"], roster=roster,
-            )
+            text, flags = summarise_with_identity_checks(editor, entry, roster, reference)
         except JunkSummaryError:
             out["error"] = "no valid summary produced"
             return out
         out["summary_seconds"] = round(time.perf_counter() - began, 1)
+    else:
+        text = debate["summary"]
+        checks_start = time.perf_counter()
+        flags = identity_flags(text, record.transcript, roster, reference, debate["date"])
+        out["check_seconds"] = round(time.perf_counter() - checks_start, 4)
     out["summary"] = text
-    checks_start = time.perf_counter()
-    flags = {}
-    flags.update(run_roster_name_check(text, roster, reference))
-    flags.update(run_office_claim_check(text, roster))
-    flags.update(run_role_check(text, reference, roster))
-    flags.update(run_current_member_check(text, reference, debate["date"]))
-    out["check_seconds"] = round(time.perf_counter() - checks_start, 4)
     out["flags"] = flags
-    out["hard_flags"] = [
-        k for k, v in (
-            ("roster_name_check", flags.get("roster_name_check")),
-            ("office_claim_check", flags.get("office_claim_check")),
-            ("role_check", flags.get("role_check")),
-        ) if v == "fail"
-    ]
+    out["hard_flags"] = hard_failures(flags)
     return out
 
 
@@ -209,9 +196,11 @@ def main(argv=None):
             )
             if args.time:
                 logger.info(
-                    "  preparation: roster %.4fs, checks %.4fs%s",
-                    result["roster_seconds"], result["check_seconds"],
-                    f", model {result['summary_seconds']}s" if "summary_seconds" in result else "",
+                    "  preparation: roster %.4fs%s%s",
+                    result["roster_seconds"],
+                    f", checks {result['check_seconds']:.4f}s" if "check_seconds" in result else "",
+                    f", model {result['summary_seconds']}s (retries: {flags.get('identity_retries', 0)})"
+                    if "summary_seconds" in result else "",
                 )
             if result["hard_flags"]:
                 logger.info("  HARD FLAGS: %s", ", ".join(result["hard_flags"]))

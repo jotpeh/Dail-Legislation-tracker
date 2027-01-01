@@ -49,6 +49,10 @@ python -m reference_members validate-csv
 - A summary is withheld from reports if it names someone who did not speak in the debate,
   credits an argument to an office no speaker held ("the Minister argued…"), or uses a
   Government/Opposition label the record does not support. The reason is shown in the report.
+- Before withholding, the pipeline asks the summariser to write the summary again, up to
+  twice, telling it the specific errors and who actually made each argument. The chunk
+  notes are reused, so a retry repeats only the final pass. The number of retries is stored
+  as `identity_retries` in the debate's QC flags.
 - Ministers count as Government on the dates they hold office. Any other Government or
   Opposition label needs a row in `data/government_opposition.csv` (`name,role,house,party`
   with `role` of `government` or `opposition`); party membership alone never creates one.

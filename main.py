@@ -11,13 +11,7 @@ from editor_local import LocalLegislativeEditor, JunkSummaryError
 from messenger import LegislativeMessenger
 from reference_members import load_or_refresh, require_usable
 from speakers import build_roster
-from verification import (
-    run_name_check,
-    run_office_claim_check,
-    run_role_check,
-    run_current_member_check,
-    run_roster_name_check,
-)
+from summary_identity import summarise_with_identity_checks
 
 
 def setup_logging(debug_mode):
@@ -168,12 +162,8 @@ def main():
                             else None
                         )
                         try:
-                            summary = editor.summarize_debate(
-                                entry["title"],
-                                entry["transcript"],
-                                chamber=entry.get("chamber"),
-                                stage=entry.get("stage"),
-                                roster=roster,
+                            summary, qc_extra = summarise_with_identity_checks(
+                                editor, entry, roster, ref_members
                             )
                         except JunkSummaryError:
                             logger.warning(
@@ -181,12 +171,6 @@ def main():
                                 entry.get("title"),
                             )
                             continue
-                        qc_extra = {}
-                        qc_extra.update(run_name_check(summary, entry.get("transcript") or ""))
-                        qc_extra.update(run_role_check(summary, ref_members, roster))
-                        qc_extra.update(run_current_member_check(summary, ref_members, entry.get("date")))
-                        qc_extra.update(run_roster_name_check(summary, roster, ref_members))
-                        qc_extra.update(run_office_claim_check(summary, roster))
                         db.update_debate_summary(
                             debate_id=entry["debate_id"],
                             bill_id=entry["bill_id"],

@@ -261,3 +261,53 @@ def test_people_beyond_the_prompt_cap_are_not_nameable():
     ]}
     system = _capture(LocalLegislativeEditor(), "Short debate.", many)[0][0]
     assert "- …and 20 others (do not name them" in system and "Person 40" not in system
+
+
+# --- corrections and chunk-note reuse on a retry ------------------------------------------------
+
+
+def test_corrections_are_added_to_the_system_prompt_and_only_when_given():
+    editor = LocalLegislativeEditor()
+    note = "Your previous draft was rejected for these errors:\n- You named X, who did not speak."
+    calls = []
+
+    def fake(model, system, prompt, **kwargs):
+        calls.append(system)
+        return "A summary of the debate."
+
+    with mock.patch.object(editor, "_generate_with_model", side_effect=fake):
+        editor.summarize_debate("Test Bill", "Short debate.", chamber="Dáil")
+        editor.summarize_debate("Test Bill", "Short debate.", chamber="Dáil", corrections=note)
+    assert "previous draft was rejected" not in calls[0]
+    assert note in calls[1]
+
+
+def test_retry_with_corrections_repeats_only_the_final_pass_for_a_long_debate():
+    editor = LocalLegislativeEditor()
+    transcript = "AAA\n" * 3000 + "BBB\n" * 3000
+    calls = []
+
+    def fake(model, system, prompt, **kwargs):
+        calls.append(kwargs.get("max_tokens"))
+        return "Notes." if kwargs.get("max_tokens") else "A summary of the debate."
+
+    with mock.patch.object(editor, "_generate_with_model", side_effect=fake):
+        editor.summarize_debate("Test Bill", transcript, chamber="Dáil")
+        first = len(calls)
+        editor.summarize_debate("Test Bill", transcript, chamber="Dáil", corrections="Fix these errors.")
+    assert first == 3  # two chunk passes and the final pass
+    assert len(calls) - first == 1  # the retry reuses the chunk notes
+
+
+def test_a_new_debate_does_not_reuse_the_previous_debates_chunk_notes():
+    editor = LocalLegislativeEditor()
+    calls = []
+
+    def fake(model, system, prompt, **kwargs):
+        calls.append(kwargs.get("max_tokens"))
+        return "Notes." if kwargs.get("max_tokens") else "A summary of the debate."
+
+    with mock.patch.object(editor, "_generate_with_model", side_effect=fake):
+        editor.summarize_debate("Bill A", "AAA\n" * 3000 + "BBB\n" * 3000, chamber="Dáil")
+        editor.summarize_debate("Bill B", "CCC\n" * 3000 + "DDD\n" * 3000, chamber="Dáil")
+    assert len(calls) == 6

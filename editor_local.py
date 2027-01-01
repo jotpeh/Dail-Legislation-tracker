@@ -27,13 +27,20 @@ class LocalLegislativeEditor:
     def __init__(self, model_name=None):
         # Allow override via env; default to the requested local model tag
         self.model = model_name or os.environ.get("OIREACHTAS_MODEL", "gemma3:latest")
+        # Chunk notes of the debate being summarised, reused when it is re-summarised with corrections.
+        self._notes_cache = {}
 
-    def summarize_debate(self, bill_title, transcript_text, chamber=None, stage=None, roster=None):
+    def summarize_debate(self, bill_title, transcript_text, chamber=None, stage=None, roster=None, corrections=None):
         """Generates a narrative using a local model.
 
         roster: the debate's speaker roster (see speakers.build_roster). The model is told
         it may name only those people.
+        corrections: text describing errors in a previous draft of the same debate (see
+        summary_identity.correction_note). The chunk notes from that draft are reused, so
+        only the final pass is repeated.
         """
+        if not corrections:
+            self._notes_cache = {}
         # Prefer explicit chamber if provided; otherwise infer from transcript text.
         chamber = chamber or infer_chamber(text=transcript_text)
         participants = roster_prompt_block(roster)
@@ -77,6 +84,8 @@ class LocalLegislativeEditor:
             "or offer further help.\n"
             f"{participants_text}"
         )
+        if corrections:
+            system_instructions += f"\n\n{corrections}"
 
         # Check for length (approx 20k chars is roughly 5k tokens, leaving room in 8k context)
         if len(transcript_text) > self.MAX_CHARS:
@@ -124,6 +133,14 @@ class LocalLegislativeEditor:
         raise JunkSummaryError("Model returned conversational text instead of a summary.")
 
     def _summarize_chunks(self, bill_title, text, participants=""):
+        key = (bill_title, hash(text), participants)
+        if key in self._notes_cache:
+            return self._notes_cache[key]
+        notes = self._summarize_chunks_uncached(bill_title, text, participants)
+        self._notes_cache[key] = notes
+        return notes
+
+    def _summarize_chunks_uncached(self, bill_title, text, participants=""):
         chunks = self._chunk_text(text)
         chunk_summaries = []
         chunk_system = (
