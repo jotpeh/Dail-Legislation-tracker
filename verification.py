@@ -499,7 +499,8 @@ def _run_roster_role_check(summary, roster, reference):
         while words and words[-1].lower() in _TRAILING_STOP:
             words.pop()
         name = " ".join(words)
-        if not name:
+        # The role patterns are case-insensitive and can capture "whips on votes" after "Government".
+        if not name or not _looks_like_person_name(name):
             continue
         status, found = index.lookup(name)
         sides = {s.get("side") for s in found}

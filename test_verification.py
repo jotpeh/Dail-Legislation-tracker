@@ -496,3 +496,15 @@ def test_last_word_of_a_multi_word_surname_matches_the_member():
     for text in ("Deputy Barrett said no.", "Deputy Boyd Barrett said no.", "Deputy Boyd Barrett\u2019s amendment failed."):
         assert run_roster_name_check(text, roster, ref)["roster_name_check"] == "pass", text
     assert run_current_member_check("Deputy Barrett said no.", ref, "2026-03-01")["current_member_check"] == "pass"
+
+
+def test_role_check_ignores_phrases_that_are_not_names():
+    """Regression (real run): "government whips on votes" and "Government's majority" produced
+    junk 'unverifiable' warnings such as ['whips on votes'] and ['s']."""
+    summary = (
+        "Senators voiced concerns about the influence of government whips on votes and whether the "
+        "Government's majority truly represented the House. Opposition TD Ged Nash spoke."
+    )
+    out = run_role_check(summary, _role_ref(), _role_roster())
+    assert [w[0] for w in out["role_check_warnings"]] == ["Ged Nash"]
+    assert out["role_check"] == "soft_fail"
