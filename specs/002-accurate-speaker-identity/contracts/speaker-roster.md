@@ -102,7 +102,8 @@ New keys merged into `qc_flags`; existing keys keep their meaning.
 | Key | Values |
 |---|---|
 | `roster_name_check` | `pass` \| `fail` \| `skip` |
-| `names_not_in_roster` | list of names |
+| `names_not_in_roster` | list of names matching no speaker and absent from the transcript |
+| `names_mentioned_not_speaking` | list of names matching no speaker but present in the transcript (soft) |
 | `ambiguous_surnames` | list of surnames |
 | `office_claim_check` | `pass` \| `fail` \| `skip` |
 | `office_claims_unmatched` | list of claimed offices |

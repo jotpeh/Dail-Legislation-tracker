@@ -322,12 +322,22 @@ def run_office_claim_check(summary, roster):
     }
 
 
-def run_roster_name_check(summary, roster, reference=None):
-    """Every person named in the summary must be a recorded speaker in the debate.
+def _appears_in_transcript(name, folded_transcript):
+    pattern = r"\b" + r"\s+".join(re.escape(part) for part in _fold(name).split()) + r"\b"
+    return re.search(pattern, folded_transcript) is not None
+
+
+def run_roster_name_check(summary, roster, reference=None, transcript=None):
+    """Every person named in the summary must be a recorded speaker or be named in the transcript.
+
+    A name matching no speaker is a hard failure unless `transcript` is given and the full name
+    appears in it (for example an official thanked by a member who did not speak): that is a
+    soft note, since the summary is faithful to the record.
 
     Returns:
       roster_name_check: "pass" | "fail" | "skip" (no roster stored for this debate)
-      names_not_in_roster: names matching no speaker (hard failure)
+      names_not_in_roster: names matching no speaker and absent from the transcript (hard failure)
+      names_mentioned_not_speaking: names matching no speaker but present in the transcript (soft)
       ambiguous_surnames: bare surnames matching two or more speakers (soft)
       no_roster_recorded: True when there is no roster to check against
     """
@@ -336,20 +346,26 @@ def run_roster_name_check(summary, roster, reference=None):
         return {
             "roster_name_check": "skip",
             "names_not_in_roster": [],
+            "names_mentioned_not_speaking": [],
             "ambiguous_surnames": [],
             "no_roster_recorded": True,
         }
     index = _SpeakerIndex(speakers, reference)
-    missing, ambiguous = [], []
+    missing, mentioned, ambiguous = [], [], []
+    folded_transcript = _fold(transcript) if transcript else None
     for name in sorted(_extract_roster_names(summary, reference)):
         status, _ = index.lookup(name)
         if status == "missing":
-            missing.append(name)
+            if folded_transcript and len(name.split()) > 1 and _appears_in_transcript(name, folded_transcript):
+                mentioned.append(name)
+            else:
+                missing.append(name)
         elif status == "ambiguous":
             ambiguous.append(name)
     return {
         "roster_name_check": "fail" if missing else "pass",
         "names_not_in_roster": missing,
+        "names_mentioned_not_speaking": mentioned,
         "ambiguous_surnames": ambiguous,
         "no_roster_recorded": False,
     }

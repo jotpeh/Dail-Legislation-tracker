@@ -88,7 +88,8 @@ Keys are the QC flag keys defined in `contracts/speaker-roster.md` section 4.
 
 | Flag (QC key) | Raised when | Effect |
 |---|---|---|
-| `roster_name_check: fail`, with `names_not_in_roster` | A person named in the summary matches no roster speaker. | Hard: withhold. |
+| `roster_name_check: fail`, with `names_not_in_roster` | A person named in the summary matches no roster speaker and their full name is absent from the transcript. | Hard: withhold. |
+| `names_mentioned_not_speaking` | A person named in the summary matches no roster speaker but their full name appears in the transcript. | Soft. |
 | `ambiguous_surnames` | A bare surname matches two or more roster speakers. | Soft. |
 | `office_claim_check: fail`, with `office_claims_unmatched` | The summary credits an argument to an office and no roster speaker held it on the debate date. | Hard: withhold. |
 | `role_check: fail`, with `role_check_warnings` | A Government or Opposition label contradicts the roster, the offices on the date, or the override file. | Hard: withhold. |

@@ -124,6 +124,29 @@ def test_roster_name_check_fails_on_a_name_that_is_not_a_speaker():
     assert out["names_not_in_roster"] == ["Rónán Crowe"]
 
 
+def test_roster_name_check_only_notes_a_non_speaker_whose_full_name_is_in_the_transcript():
+    transcript = "Deputy Ged Nash: I thank Ms Rónán Crowe of the Legal Advisers for her help. Senator Mary Murphy: Agreed."
+    summary = "Deputy Ged Nash thanked the office. Ms Rónán Crowe of the Legal Advisers told the committee it was sound."
+    out = run_roster_name_check(summary, ROSTER, _ref(), transcript)  # fada and case are folded
+    assert out["roster_name_check"] == "pass"
+    assert out["names_not_in_roster"] == []
+    assert out["names_mentioned_not_speaking"] == ["Rónán Crowe"]
+
+
+def test_roster_name_check_still_fails_a_name_absent_from_the_transcript():
+    transcript = "Deputy Ged Nash: I thank Ms Rónán Crowe for her help."
+    out = run_roster_name_check("Mr. Derek Tierney told the committee the agency was on track.", ROSTER, _ref(), transcript)
+    assert out["roster_name_check"] == "fail"
+    assert out["names_not_in_roster"] == ["Derek Tierney"]
+    assert out["names_mentioned_not_speaking"] == []
+
+
+def test_roster_name_check_does_not_excuse_a_surname_only_match_in_the_transcript():
+    transcript = "Deputy Ged Nash: I thank Ms Crowe for her help."
+    out = run_roster_name_check("Senator Rónán Crowe agreed with the Bill.", ROSTER, _ref(), transcript)
+    assert out["roster_name_check"] == "fail"
+
+
 def test_roster_name_check_is_not_fooled_by_a_known_first_name_with_a_wrong_surname():
     out = run_roster_name_check("Deputy Eoin Murphy spoke.", ROSTER, _ref())
     assert out["roster_name_check"] == "fail"

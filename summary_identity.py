@@ -30,7 +30,7 @@ def identity_flags(summary, transcript, roster, reference, debate_date):
     flags.update(run_name_check(summary, transcript or ""))
     flags.update(run_role_check(summary, reference, roster))
     flags.update(run_current_member_check(summary, reference, debate_date))
-    flags.update(run_roster_name_check(summary, roster, reference))
+    flags.update(run_roster_name_check(summary, roster, reference, transcript))
     flags.update(run_office_claim_check(summary, roster))
     return flags
 
