@@ -508,3 +508,18 @@ def test_role_check_ignores_phrases_that_are_not_names():
     out = run_role_check(summary, _role_ref(), _role_roster())
     assert [w[0] for w in out["role_check_warnings"]] == ["Ged Nash"]
     assert out["role_check"] == "soft_fail"
+
+
+def test_name_at_the_end_of_a_sentence_does_not_keep_its_full_stop():
+    """Regression (real run): "proposed by TD Carol Nolan." stored name_check=fail for 'Carol Nolan.'"""
+    summary = "The Bill was proposed by TD Carol Nolan. The House agreed."
+    transcript = "Carol Nolan: I move the Bill.\n\nThe Ceann Comhairle: Agreed."
+    out = run_name_check(summary, transcript)
+    assert out["name_check"] == "pass", out
+    assert out["mentioned_persons"] == ["Carol Nolan"]
+
+
+def test_a_middle_initial_keeps_its_dot():
+    from verification import _extract_names_from_summary
+
+    assert "Conor D. McGuinness" in _extract_names_from_summary("Deputy Conor D. McGuinness spoke for Waterford.")

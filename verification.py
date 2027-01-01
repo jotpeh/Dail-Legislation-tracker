@@ -101,6 +101,9 @@ def _extract_names_from_summary(summary):
             ):
                 words.pop()
             name = " ".join(words)
+            # "TD Carol Nolan." ends the sentence; a final initial ("Conor D.") keeps its dot.
+            if name.endswith(".") and len(name.split()[-1].rstrip(".")) > 1:
+                name = name.rstrip(".")
             if len(name) > 1 and name.lower() not in stop:
                 if " and " in name.lower():
                     for part in name.split(" and "):
