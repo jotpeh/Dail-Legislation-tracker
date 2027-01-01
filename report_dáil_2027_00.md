@@ -68,12 +68,35 @@ The debate exposed significant anxieties about the potential escalation of confl
 _QC note: no_roster_recorded_
 
 ---
+## Public Art Mural (Exempted Development) Bill 2026
+**Status:** Current | **Timeline:** 316 days in progress
+
+**Stage:** Second Stage (34th Dáil) | **Sponsor:** Eoin Ó Broin
+
+### Summary of Debates
+> The Dáil today voted to resume Second Stage debate on the Public Art Mural (Exempted Development) Bill 2026, following a postponed division on Thursday, December 3rd, 2026. The motion “That the Bill be now read a Second Time” was put to the vote, resulting in a division being taken under Standing Order 85(2). This indicates the bill’s progression through the legislative process continues despite a previous attempt to halt its consideration.
+
+The debate, which was resumed today, concerns a private members’ bill aiming to introduce a mechanism for designating public art murals as “exempted development” under existing planning regulations. The Minister, who led the initial presentation of the bill, argued that this would streamline the approval process for murals, fostering greater artistic expression within communities. 
+
+Concerns were raised regarding the potential impact of this exemption on broader planning controls and the adequacy of safeguards to ensure murals align with local planning policies. A TD questioned the scope of the bill and the potential for it to be used to bypass established development regulations. 
+
+Following the division, the Dáil proceeded to resume the Second Stage debate, signifying the bill’s continued movement towards potential passage. Further discussion and amendment proposals are expected as the debate unfolds.
+
+_QC note: no_roster_recorded_
+
+---
 ## Child Trafficking and Pornography (Amendment) Bill 2026
 **Status:** Current | **Timeline:** 23 days in progress
 
 **Stage:** Second Stage (34th Dáil) | **Sponsor:** Carol Nolan
 
 ### Summary of Debates
-> Summary withheld pending QC review: it credits an argument to an office no speaker in this debate held (the Minister).
+> The Dáil has begun consideration of the Child Trafficking and Pornography (Amendment) Bill 2026, introduced by Carol Nolan, TD. The Bill aims to strengthen sentencing and supervision arrangements related to the possession of child pornography and non-compliance by sex offenders. Introducing the Bill, Carol Nolan emphasized that while the legislation uses the term "child pornography" due to existing legal terminology, it addresses the “vile and barbaric sexual abuse and exploitation of children.” She acknowledged the work of Ms Karen O'Brien of the Office of Parliamentary Legal Advisers and David Mullins, her parliamentary assistant, in drafting the Bill.
+
+The proposed legislation focuses on four key areas of reform. Firstly, it introduces a presumptive mandatory minimum sentence of two years’ imprisonment for the possession of child pornography, departing from the current system which allows for a wider range of sentences at the judge’s discretion. Secondly, the Bill mandates that specific aggravating factors be considered during sentencing, ensuring greater consistency in judicial decisions. Thirdly, it seeks to improve transparency by requiring the Judicial Council to prepare sentencing guidelines and report annually on sentences imposed for related offences. Finally, the Bill proposes increasing the maximum penalty for sex offenders who breach supervision period conditions from 12 months to two years.
+
+Following Carol Nolan’s introduction, Mary Butler, Minister of State at the Department of the Taoiseach, indicated that the Bill was not opposed. Ceann Comhairle Verona Murphy noted that, as a Private Members' Bill, Second Stage would be taken in Private Members' time. Carol Nolan subsequently moved a motion to that effect.
+
+_QC note: non_current_members=Karen O'Brien_
 
 ---
