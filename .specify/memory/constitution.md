@@ -1,9 +1,9 @@
 <!--
 Sync Impact Report
-Version change: (unfilled template) -> 1.0.0
-Modified principles: none renamed (all newly defined)
-Added sections: Core Principles I-V, Technology & Data Constraints,
-  Development Workflow & Quality Gates, Governance
+Version change: 1.0.0 -> 1.0.1 (PATCH: wording clarification)
+Modified principles: II (the cached reference data, data/members_cache.json, is an
+  untracked local cache regenerated from the Oireachtas API, not a committed file)
+Added sections: none
 Removed sections: none
 Templates requiring updates: none
 Deferred TODOs: none
@@ -24,8 +24,10 @@ a fabricated name or role is a real-world harm.
 ### II. Local-First LLM, Official Data Only
 
 Summarization MUST use the local Ollama model; third-party LLM APIs MUST NOT be used.
-Facts MUST come from the Oireachtas API or cached reference data
-(`data/members_cache.json`), never from model memory.
+Facts MUST come from the Oireachtas API or cached reference data, never from model
+memory. The cached reference data is `data/members_cache.json`, an untracked local cache
+(listed in `.gitignore`) that `python -m reference_members refresh` regenerates from the
+Oireachtas API and that the pipeline refreshes automatically when it is missing or stale.
 
 ### III. Modular Pipeline with Clear Boundaries
 
@@ -50,8 +52,8 @@ remain `active_bills_initiation.csv`.
 
 - Python 3 only; dependencies are limited to `requirements.txt` (requests, ollama,
   tqdm, fastapi, uvicorn). A new dependency MUST be justified in its PR.
-- Generated artifacts (`oireachtas_tracker.db`, `raw_data/`, `*.pyc`, `venv/`) MUST NOT
-  be hand-edited.
+- Generated artifacts (`oireachtas_tracker.db`, `raw_data/`, `data/members_cache.json`,
+  `*.pyc`, `venv/`) MUST NOT be hand-edited.
 - Usage MUST respect Oireachtas API terms and rate limits.
 
 ## Development Workflow & Quality Gates
@@ -70,4 +72,4 @@ MAJOR for removal or redefinition of a principle, MINOR for a new or expanded
 principle or section, PATCH for wording clarifications. Compliance MUST be reviewed on
 every PR. Runtime guidance lives in `README.md`.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-30 | **Last Amended**: 2026-12-30
+**Version**: 1.0.1 | **Ratified**: 2026-12-30 | **Last Amended**: 2027-01-01
