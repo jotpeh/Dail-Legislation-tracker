@@ -28,6 +28,7 @@ from parser import OireachtasParser  # noqa: E402
 from persistence import LegislativeDB  # noqa: E402
 from reference_members import load_or_refresh, require_usable  # noqa: E402
 from speakers import build_roster  # noqa: E402
+from editor_local import escalation_editor  # noqa: E402
 from summary_identity import hard_failures, identity_flags, summarise_with_identity_checks  # noqa: E402
 
 logger = logging.getLogger("evaluate_identity")
@@ -105,7 +106,7 @@ def find_section(debate):
     return best
 
 
-def evaluate(debate, reference, editor, summarise):
+def evaluate(debate, reference, editor, summarise, escalation=None):
     record = find_section(debate)
     out = {"debate_id": debate["debate_id"], "chars": len(debate.get("raw_transcript") or "")}
     if record is None:
@@ -122,7 +123,7 @@ def evaluate(debate, reference, editor, summarise):
             "chamber": debate["chamber"], "stage": debate["stage"], "date": debate["date"],
         }
         try:
-            text, flags = summarise_with_identity_checks(editor, entry, roster, reference)
+            text, flags = summarise_with_identity_checks(editor, entry, roster, reference, escalation=escalation)
         except JunkSummaryError:
             out["error"] = "no valid summary produced"
             return out
@@ -158,6 +159,7 @@ def main(argv=None):
     parser.add_argument("--summarise", action="store_true", help="regenerate summaries with the local model")
     parser.add_argument("--time", action="store_true", help="print roster and check time, excluding model time")
     parser.add_argument("--store", action="store_true", help="save the new summary, roster and flags")
+    parser.add_argument("--no-escalation", action="store_true", help="do not try the larger model after failed retries")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(message)s")
 
@@ -170,13 +172,14 @@ def main(argv=None):
     if ids:
         db = LegislativeDB()
         editor = LocalLegislativeEditor() if args.summarise else None
+        escalation = escalation_editor(editor) if editor and not args.no_escalation else None
         for debate_id in ids:
             debate = _debate_row(db, debate_id)
             if debate is None:
                 logger.info("%s: not in the database", debate_id)
                 ok = False
                 continue
-            result = evaluate(debate, reference, editor, args.summarise)
+            result = evaluate(debate, reference, editor, args.summarise, escalation)
             results.append(result)
             logger.info("%s (%d chars)", debate_id, result["chars"])
             if result.get("error"):
@@ -199,7 +202,8 @@ def main(argv=None):
                     "  preparation: roster %.4fs%s%s",
                     result["roster_seconds"],
                     f", checks {result['check_seconds']:.4f}s" if "check_seconds" in result else "",
-                    f", model {result['summary_seconds']}s (retries: {flags.get('identity_retries', 0)})"
+                    f", model {result['summary_seconds']}s (retries: {flags.get('identity_retries', 0)}"
+                    f", escalated: {flags.get('identity_escalated', False)}, written by {flags.get('identity_summary_model')})"
                     if "summary_seconds" in result else "",
                 )
             if result["hard_flags"]:

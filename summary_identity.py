@@ -71,13 +71,20 @@ def correction_note(flags, roster):
     return "Your previous draft was rejected for these errors. Write the summary again without them:\n" + "\n".join(lines)
 
 
-def summarise_with_identity_checks(editor, entry, roster, reference, max_retries=MAX_IDENTITY_RETRIES):
+def summarise_with_identity_checks(
+    editor, entry, roster, reference, max_retries=MAX_IDENTITY_RETRIES, escalation=None
+):
     """Summarise a debate, check the summary, and retry with corrections while checks fail.
 
-    Returns (summary, flags). `flags` carries `identity_retries`, the number of retries used.
+    Returns (summary, flags). `flags` carries `identity_retries` (retries used),
+    `identity_escalated` (whether `escalation`, an editor on a larger model, was tried) and
+    `identity_summary_model` (the model that wrote the returned summary).
+
     A JunkSummaryError on the first attempt propagates (the debate is skipped); on a retry it
-    keeps the previous draft. After the last retry a still-failing summary is returned as is,
-    and the report withholds it.
+    keeps the previous draft. If the checks still fail after the last retry and `escalation`
+    is given, the larger model gets one attempt with the same corrections and its draft is kept
+    unless it fails more checks than the previous one. A still-failing summary is returned as
+    is, and the report withholds it.
     """
     transcript = entry.get("transcript") or ""
     date = entry.get("date")
@@ -104,5 +111,27 @@ def summarise_with_identity_checks(editor, entry, roster, reference, max_retries
             logger.warning("Retry produced no valid summary; keeping the previous draft.")
             break
         summary, flags = draft, identity_flags(draft, transcript, roster, reference, date)
+    model = getattr(editor, "model", None)
+    escalated = False
+    if hard_failures(flags) and escalation is not None:
+        escalated = True
+        logger.warning(
+            "Summary of '%s' still fails %s after %d retries; escalating to %s.",
+            entry.get("title"), ", ".join(hard_failures(flags)), retries, getattr(escalation, "model", "a larger model"),
+        )
+        try:
+            draft = escalation.summarize_debate(
+                entry["title"], entry["transcript"], chamber=entry.get("chamber"), stage=entry.get("stage"),
+                roster=roster, corrections=correction_note(flags, roster),
+            )
+        except Exception as e:  # optional step (e.g. the model cannot be pulled): keep the previous draft
+            logger.warning("Escalation failed (%s); keeping the previous draft.", e)
+        else:
+            draft_flags = identity_flags(draft, transcript, roster, reference, date)
+            if len(hard_failures(draft_flags)) <= len(hard_failures(flags)):
+                summary, flags = draft, draft_flags
+                model = getattr(escalation, "model", None)
     flags["identity_retries"] = retries
+    flags["identity_escalated"] = escalated
+    flags["identity_summary_model"] = model
     return summary, flags

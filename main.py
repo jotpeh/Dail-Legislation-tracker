@@ -7,7 +7,7 @@ from contextlib import contextmanager
 from harvester import OireachtasHarvester
 from persistence import LegislativeDB
 from brain import LegislativeBrain
-from editor_local import LocalLegislativeEditor, JunkSummaryError
+from editor_local import LocalLegislativeEditor, JunkSummaryError, escalation_editor
 from messenger import LegislativeMessenger
 from reference_members import load_or_refresh, require_usable
 from speakers import build_roster
@@ -74,6 +74,8 @@ def main():
         brain = LegislativeBrain(db)
         # Let editor choose the best available local model (config via OIREACHTAS_MODEL env if needed)
         editor = LocalLegislativeEditor()
+        # A larger model tried only for summaries that still fail the identity checks after retries.
+        escalation = escalation_editor(editor)
         messenger = LegislativeMessenger(db)
 
         # Summaries and reports are checked against the member reference; a run never
@@ -163,7 +165,7 @@ def main():
                         )
                         try:
                             summary, qc_extra = summarise_with_identity_checks(
-                                editor, entry, roster, ref_members
+                                editor, entry, roster, ref_members, escalation=escalation
                             )
                         except JunkSummaryError:
                             logger.warning(

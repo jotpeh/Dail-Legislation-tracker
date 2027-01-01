@@ -14,6 +14,21 @@ class JunkSummaryError(Exception):
     """The model repeatedly returned conversational text instead of a summary."""
 
 
+DEFAULT_ESCALATION_MODEL = "gemma3:12b"
+
+
+def escalation_editor(primary):
+    """A second editor on a larger model, for summaries the primary model cannot get right.
+
+    The model comes from OIREACHTAS_ESCALATION_MODEL (default gemma3:12b); an empty value, or
+    the same model as `primary`, disables escalation (returns None).
+    """
+    model = os.environ.get("OIREACHTAS_ESCALATION_MODEL", DEFAULT_ESCALATION_MODEL).strip()
+    if not model or model == primary.model:
+        return None
+    return LocalLegislativeEditor(model_name=model)
+
+
 class LocalLegislativeEditor:
     FINAL_ATTEMPTS = 3
     # Chunk notes are intermediate: keep them short (decode dominates run time) and retry

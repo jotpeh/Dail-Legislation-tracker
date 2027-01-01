@@ -53,6 +53,11 @@ python -m reference_members validate-csv
   twice, telling it the specific errors and who actually made each argument. The chunk
   notes are reused, so a retry repeats only the final pass. The number of retries is stored
   as `identity_retries` in the debate's QC flags.
+- If the checks still fail after the retries, one more attempt is made with a larger model
+  (`gemma3:12b` by default; set `OIREACHTAS_ESCALATION_MODEL` to change it, or to an empty
+  value to turn it off). It runs only for debates that would otherwise be withheld, and
+  Ollama downloads it (about 8 GB) the first time it is needed. `identity_escalated` and
+  `identity_summary_model` are stored in the QC flags.
 - Ministers count as Government on the dates they hold office. Any other Government or
   Opposition label needs a row in `data/government_opposition.csv` (`name,role,house,party`
   with `role` of `government` or `opposition`); party membership alone never creates one.

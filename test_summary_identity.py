@@ -127,3 +127,85 @@ def test_role_contradiction_is_described_in_the_retry():
 
 def test_no_note_without_hard_failures():
     assert correction_note({"roster_name_check": "pass", "role_check": "soft_fail"}, None) == ""
+
+
+# --- escalation to a larger model --------------------------------------------------------------
+
+BAD_BOTH = "Senator Rónán Crowe said the Minister argued that families lose their place on the housing list."
+
+
+class FakeModelEditor(FakeEditor):
+    def __init__(self, drafts, model):
+        super().__init__(drafts)
+        self.model = model
+
+
+def test_escalation_is_tried_only_after_the_retries_fail_and_its_draft_is_kept_when_it_passes(setup):
+    ref, roster, entry = setup
+    small = FakeModelEditor([BAD_OFFICE] * (MAX_IDENTITY_RETRIES + 1), "gemma3:latest")
+    large = FakeModelEditor([GOOD], "gemma3:12b")
+    summary, flags = summarise_with_identity_checks(small, entry, roster, ref, escalation=large)
+    assert summary == GOOD and hard_failures(flags) == []
+    assert len(small.calls) == MAX_IDENTITY_RETRIES + 1 and len(large.calls) == 1
+    assert "the Minister" in large.calls[0]  # it is told what was wrong
+    assert flags["identity_escalated"] is True and flags["identity_summary_model"] == "gemma3:12b"
+    assert flags["identity_retries"] == MAX_IDENTITY_RETRIES
+
+
+def test_escalation_is_not_used_when_the_small_model_passes(setup):
+    ref, roster, entry = setup
+    small = FakeModelEditor([BAD_OFFICE, GOOD], "gemma3:latest")
+    large = FakeModelEditor([GOOD], "gemma3:12b")
+    summary, flags = summarise_with_identity_checks(small, entry, roster, ref, escalation=large)
+    assert summary == GOOD and large.calls == []
+    assert flags["identity_escalated"] is False and flags["identity_summary_model"] == "gemma3:latest"
+
+
+def test_without_an_escalation_editor_behaviour_is_unchanged(setup):
+    ref, roster, entry = setup
+    small = FakeModelEditor([BAD_OFFICE] * (MAX_IDENTITY_RETRIES + 1), "gemma3:latest")
+    summary, flags = summarise_with_identity_checks(small, entry, roster, ref)
+    assert summary == BAD_OFFICE and hard_failures(flags) == ["office_claim_check"]
+    assert flags["identity_escalated"] is False
+
+
+def test_a_larger_model_that_fails_more_checks_does_not_replace_the_draft(setup):
+    ref, roster, entry = setup
+    small = FakeModelEditor([BAD_OFFICE] * (MAX_IDENTITY_RETRIES + 1), "gemma3:latest")
+    large = FakeModelEditor([BAD_BOTH], "gemma3:12b")
+    summary, flags = summarise_with_identity_checks(small, entry, roster, ref, escalation=large)
+    assert summary == BAD_OFFICE and flags["identity_summary_model"] == "gemma3:latest"
+    assert flags["identity_escalated"] is True
+
+
+def test_a_larger_model_that_still_fails_but_no_worse_is_kept_and_still_withheld(setup):
+    ref, roster, entry = setup
+    small = FakeModelEditor([BAD_OFFICE] * (MAX_IDENTITY_RETRIES + 1), "gemma3:latest")
+    large = FakeModelEditor([BAD_NAME], "gemma3:12b")
+    summary, flags = summarise_with_identity_checks(small, entry, roster, ref, escalation=large)
+    assert summary == BAD_NAME and hard_failures(flags) == ["roster_name_check"]
+    assert flags["identity_summary_model"] == "gemma3:12b"
+
+
+@pytest.mark.parametrize("failure", [JunkSummaryError("chatty"), RuntimeError("model could not be pulled")])
+def test_a_failed_escalation_keeps_the_previous_draft_and_does_not_stop_the_run(setup, failure):
+    ref, roster, entry = setup
+    small = FakeModelEditor([BAD_OFFICE] * (MAX_IDENTITY_RETRIES + 1), "gemma3:latest")
+    large = FakeModelEditor([failure], "gemma3:12b")
+    summary, flags = summarise_with_identity_checks(small, entry, roster, ref, escalation=large)
+    assert summary == BAD_OFFICE and flags["identity_escalated"] is True
+    assert flags["identity_summary_model"] == "gemma3:latest"
+
+
+def test_escalation_model_comes_from_the_environment(monkeypatch):
+    from editor_local import LocalLegislativeEditor, escalation_editor
+
+    primary = LocalLegislativeEditor(model_name="gemma3:latest")
+    monkeypatch.delenv("OIREACHTAS_ESCALATION_MODEL", raising=False)
+    assert escalation_editor(primary).model == "gemma3:12b"
+    monkeypatch.setenv("OIREACHTAS_ESCALATION_MODEL", "qwen3:14b")
+    assert escalation_editor(primary).model == "qwen3:14b"
+    monkeypatch.setenv("OIREACHTAS_ESCALATION_MODEL", "")
+    assert escalation_editor(primary) is None
+    monkeypatch.setenv("OIREACHTAS_ESCALATION_MODEL", "gemma3:latest")
+    assert escalation_editor(primary) is None  # same model as the primary: nothing to escalate to
